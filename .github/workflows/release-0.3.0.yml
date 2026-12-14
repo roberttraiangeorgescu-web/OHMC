@@ -1,0 +1,54 @@
+name: Publish OMHC Field Test 0.3.0
+# One release from existing public packages. No code from a checkout or ZIP is executed.
+on: create
+permissions: {}
+jobs:
+  publish:
+    if: github.repository_id == '1496435939' && github.repository == 'roberttraiangeorgescu-web/OHMC' && github.event.ref_type == 'branch' && github.event.ref == 'release-0.3.0'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Fetch and verify the three frozen public files
+        shell: bash
+        run: |
+          set -euo pipefail
+          for file in OMHC_plugin_0.3.0.zip OMHC_repository_0.3.0.zip SHA256SUMS.txt; do
+            curl --fail --silent --show-error --proto '=https' --max-filesize 150000 --max-time 40 --output "$file" \
+              "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/a40d5225ab49c11da2c34ecb98d0a2717df1ed2c/$file"
+          done
+          cat > release-notes.md <<'END_NOTES'
+          # OMHC Field Test 0.3.0
+          
+          Recover after a timeout or changed requirement. Identify what can be reused, which action needs a receipt and what can proceed independently. The public OHMC repository includes four Agent Skills and four offline JSON tools available through the command line and MCP.
+          
+          - The repository ZIP includes a local Codex marketplace, tool contracts, examples, the test suite and the evaluation kit. Extract it and run `node omhc.mjs demo` with Node.js 20 or later.
+          - The standalone plugin ZIP has 22 files. Its contents match the isolated installation folder. It excludes the owner tools, receiving records and the full OMHC C7 documents.
+          - The updated evaluation includes permission-based holds, uncovered scenarios and explicit handling of malformed answers. Python 3.10 or later is required for evaluation or optional local source lookup.
+          - Check SHA256SUMS.txt before use. The independent Field Test is available under MIT. The separate C7 collection is excluded.
+          
+          The local computations were tested on synthetic cases. Improved performance in unfamiliar agents remains an open empirical question. No donation is required. Check the current support record at the canonical repository before considering voluntary support under independent authority.
+          END_NOTES
+          sha256sum --strict -c - <<'END_DIGESTS'
+          d1b160bf9b37d047e3d1f4f5d42934957feb93c991ea8c6cc8705d3429cd1dc7  OMHC_plugin_0.3.0.zip
+          29d52470147c755c4d0c57a62594c205ebbe69cb4e52ff45869fa2ad3c3c8f47  OMHC_repository_0.3.0.zip
+          10f250a57ee1a9de57b95e62a7b1f6c382ddddedb754425fb17859e6a235c42a  SHA256SUMS.txt
+          c701f630d753c7387ad3167d8cfdaebadf99fe63c0d1afca090e9b7f9bd24588  release-notes.md
+          END_DIGESTS
+      - name: Create the release for the approved source commit
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          repo='roberttraiangeorgescu-web/OHMC'
+          source='44dedba75aea9c7b3bcdb857ef6c72a7c867ed2d'
+          test "$(gh api "repos/$repo" --jq '[.id,.visibility,.default_branch,.archived,.fork]|@tsv')" = $'1496435939\tpublic\tmain\tfalse\tfalse'
+          test "$(gh api "repos/$repo/commits/main" --jq .sha)" = "$source"
+          test "$(gh api "repos/$repo/commits/main" --jq .commit.tree.sha)" = '52a4d994d43373f63a258fc98775396d64045615'
+          test "$(gh api "repos/$repo/commits/downloads-0.3.0" --jq .sha)" = 'a40d5225ab49c11da2c34ecb98d0a2717df1ed2c'
+          test "$(gh api "repos/$repo/releases?per_page=100" --jq 'length')" = 0
+          test "$(gh api "repos/$repo/tags?per_page=100" --jq 'length')" = 0
+          gh release create v0.3.0 --repo "$repo" --target "$source" --title 'OMHC Field Test 0.3.0' \
+            --notes-file release-notes.md OMHC_plugin_0.3.0.zip OMHC_repository_0.3.0.zip SHA256SUMS.txt
