@@ -40,6 +40,19 @@ const distribution={
   }
 }
 
+// The hashes identify the separately tagged archives. This follow-up index is on main.
+const digests={
+  "OMHC_plugin_0.3.1.zip": "f2423b3610b4d60a1ef73f1e619b458a2a9c576930c5c66d5edd9db20b3f43b0",
+  "OMHC_repository_0.3.1.zip": "a58a06c6397ffc0a82eaaf5fb527a13420374fff6b632ae81d057447e7bba433",
+  "SHA256SUMS.txt": "a80060d0c61fa1c152aa4e299be67d55ed9b2a913ebec191b30d573c109225e2"
+}
+distribution.sourceCommit='bab8f8b6b9fe49d331188aa5f138024cd1750322'
+distribution.openclaw.expectedCommit='a143974fc4771a63f6d80ba690821ec19e8223e4'
+for(const item of distribution.assets){
+  if(!digests[item.name])throw Error('Missing reviewed download')
+  item.sha256=digests[item.name]
+}
+
 const index={
   format:'omhc-agent-index/2',repository:pkg.repository,license:'MIT',name:pkg.name,version:pkg.version,
   framework:'Ontodynamic Meta-Hyperstructural Cognition',scope:'Selected local exercises. C7 source files are separate.',
