@@ -1,4 +1,4 @@
-// Two small OMHC-inspired computations. Both are pure, synchronous functions.
+// Four OMHC-inspired computations. All are pure, synchronous functions.
 // The caller owns the truth of each report and the authority behind it.
 export class InputError extends Error {}
 
@@ -21,8 +21,13 @@ function keys(o, required, optional=[]) {
     Object.keys(o).every(k => required.includes(k) || optional.includes(k)),
     'Expected only these fields: '+[...required,...optional].join(', '))
 }
+function dense(xs) {
+  // Native callers can pass sparse arrays even though JSON cannot encode holes.
+  for(let i=0;i<xs.length;i++) if(!own(xs,i)) return false
+  return true
+}
 function uniqueNames(xs, min, max) {
-  return Array.isArray(xs) && xs.length >= min && xs.length <= max &&
+  return Array.isArray(xs) && xs.length >= min && xs.length <= max && dense(xs) &&
     xs.every(name) && new Set(xs).size === xs.length
 }
 
@@ -78,8 +83,11 @@ export function resume(input) {
     return row
   }
   const plan = Array.from(byId.keys()).sort().map(classify)
+  // A blocked result may still apply, but its original inputs must be matched
+  // before the next report can rely on it. Keep such checks separate from known changes.
+  const recheck = plan.filter(j=>byId.get(j.id).state==='verified' && j.decision==='wait' && !changedLineage.has(j.id)).map(j=>j.id)
   const invalidate = plan.filter(j=>byId.get(j.id).state==='verified' && changedLineage.has(j.id)).map(j=>j.id)
-  return {advisoryOnly:true, allVerified:plan.every(j => j.decision === 'keep'), invalidate, plan}
+  return {advisoryOnly:true, allVerified:plan.every(j => j.decision === 'keep'), invalidate, recheck, plan}
 }
 
 export const chooseInput = record({
@@ -103,7 +111,7 @@ export function choose(input) {
     keys(w,['id','costs'])
     requireInput(name(w.id) && !ids.has(w.id),'World identifiers must be valid and unique.')
     ids.add(w.id)
-    requireInput(Array.isArray(w.costs) && w.costs.length===options.length &&
+    requireInput(Array.isArray(w.costs) && w.costs.length===options.length && dense(w.costs) &&
       w.costs.every(c => c===null || cost(c)), 'Each world needs one integer cost or null per option.')
   }
   const available = c => c!==null && c<=budget
@@ -174,7 +182,7 @@ export function coordinate(input) {
     keys(c,['id','observed','allowed'])
     requireInput(name(c.id) && !ids.has(c.id),'Case identifiers must be valid and unique.')
     ids.add(c.id)
-    requireInput(Array.isArray(c.observed) && c.observed.length===2 && c.observed.every(name),
+    requireInput(Array.isArray(c.observed) && c.observed.length===2 && dense(c.observed) && c.observed.every(name),
       'Each case needs exactly two signals.')
     requireInput(uniqueNames(c.allowed,0,4) && c.allowed.every(p=>binPairs.includes(p)),
       'Allowed pairs must be unique strings from 00, 01, 10, 11.')
@@ -250,7 +258,7 @@ export function launchWindow(input) {
     requireInput(Array.isArray(m.windows) && m.windows.length<=64,'Expected up to 64 windows per mode.')
     const list=[]
     for(const pair of m.windows) {
-      requireInput(Array.isArray(pair) && pair.length===2 && pair.every(cost) && pair[0]<=pair[1],
+      requireInput(Array.isArray(pair) && pair.length===2 && dense(pair) && pair.every(cost) && pair[0]<=pair[1],
         'Expected closed windows [start,end] with nonnegative integers and start <= end.')
       const [a,b]=pair
       if(b<m.duration || b-m.duration<m.delay) continue
@@ -268,7 +276,7 @@ export function launchWindow(input) {
 export const actions = [
   {name:'omhc_coordinate',description:'Can two actors choose binary actions using only their own observations? Return a consistent deterministic policy or a conflicting set of cases. No messages are sent.', inputSchema:coordinateInput, run:coordinate},
   {name:'omhc_window',description:'Find every integer launch time that works in all scenarios despite delays and interrupted service windows. No scheduling or booking.', inputSchema:windowInput, run:launchWindow},
-  {name:'omhc_resume',description:'Review a task after a timeout, retry, changed input or handoff. Preserve verified work and isolate uncertain effects. Returns a plan only. No actions are run.', inputSchema:resumeInput, run:resume},
+  {name:'omhc_resume',description:'Review a task after a timeout, retry, changed input or handoff. Preserve verified work, isolate uncertain effects and flag dependent results for rechecking. Returns a plan only. No actions are run.', inputSchema:resumeInput, run:resume},
   {name:'omhc_choose',description:'Choose one option before knowing which scenario applies. Check coverage and a hard budget in every scenario. Minimize worst-case cost and return all ties.',inputSchema:chooseInput,run:choose}
 ]
 export const tools = actions.map(({run,...tool}) => ({

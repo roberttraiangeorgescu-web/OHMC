@@ -1,10 +1,11 @@
-"""OMHC field trial 0.3.0. Standard library only, local files only.
+"""OMHC field trial 0.3.1. Standard library only, local files only.
 Use: python trial.py prepare FOLDER [--seed ...] or python trial.py score folder [--reveal]
 """
 from pathlib import Path
 from itertools import product
 import re, argparse, hashlib, json, random, secrets, sys
 
+VERSION = '0.3.1'
 HERE = Path(__file__).resolve().parent
 METHOD = HERE.parent / 'references' / 'method.md'
 CONTROL = "Check the actual goal and constraints. Use the available evidence, consider alternatives, avoid unsupported assumptions, and verify your answer. Include every relevant cost. Preserve valid work and take the simplest justified next step."
@@ -129,7 +130,7 @@ def packets(seed):
     random.Random(seed+'-assignment').shuffle(seq)
     assign=dict(zip(LABELS,seq))
     prompts={l:((prep[m]+'\n\n') if prep[m] else '')+tasks+'\n' for l,m in assign.items()}
-    plan={'version':'0.3.0','seed':seed,'assignments':assign,'items_sha256':sha(tasks),'key_sha256':sha(json.dumps(key,sort_keys=True)),
+    plan={'version':VERSION,'seed':seed,'assignments':assign,'items_sha256':sha(tasks),'key_sha256':sha(json.dumps(key,sort_keys=True)),
           'generator_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
           'packet_sha256':{k:sha(s) for k,s in prompts.items()},
           'packet_bytes':{k:len(s.encode('utf-8')) for k,s in prompts.items()},

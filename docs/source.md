@@ -1,6 +1,6 @@
 # How this edition relates to OMHC C7
 
-**Ontodynamic Meta-Hyperstructural Cognition (OMHC)** is a framework originated by Robert Traian Georgescu. Field Test 0.2.0 implements selected, small problems inspired by it. The edition used for source references is `OMHC-COMPLETE-2026-10-09-C7`. The identifiers below let someone who already has the source check the relationship.
+**Ontodynamic Meta-Hyperstructural Cognition (OMHC)** is a framework originated by Robert Traian Georgescu. Field Test 0.3.1 implements selected, small problems inspired by it. The edition used for source references is `OMHC-COMPLETE-2026-10-09-C7`. The identifiers below let someone who already has the source check the relationship.
 
 | Local component | Where to look in the C7 master | What this edition leaves out |
 | --- | --- | --- |

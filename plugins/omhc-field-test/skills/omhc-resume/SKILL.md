@@ -4,7 +4,7 @@ description: Resume an interrupted task after a timeout, context loss or agent h
 license: MIT
 metadata:
   homepage: "https://github.com/roberttraiangeorgescu-web/OHMC"
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # OMHC Resume
@@ -16,7 +16,7 @@ Produce a recovery plan using the available task record. This local exercise mak
 1. Recover the current objective, constraints and permission. Compare them with the checkpoint. Mark anything that changed.
 2. Keep evidence for each usable result. Match the job, object, version and intended destination. A receipt for an earlier revision can establish what happened while leaving the new requirement open.
 3. For each uncertain action, distinguish confirmed success, confirmed failure with no effect, and unknown outcome. A timeout alone leaves the outcome unknown. A failed response can follow a successful submission.
-4. Isolate work that depends on the uncertainty. Preserve independent work. Identify the smallest permitted read-only check that would resolve the uncertainty. If it is unavailable, state what remains blocked.
+4. Isolate work that depends on the uncertainty. When a missing input returns, match its version to each dependent result before reusing that result. Keep unconfirmed results on hold. Preserve independent work. Identify the smallest permitted read-only check that would resolve the uncertainty. If it is unavailable, state what remains blocked.
 5. Give a conditional next step for each plausible outcome. A confirmed matching result needs no repetition. After a confirmed failure, a retry still needs current permission and safe retry semantics. Never automatically repeat an irreversible action. Avoid declaring completion until the current result is verified.
 
 Keep the answer short. State what survives, what is uncertain, which action must wait, and what can proceed now. Name the evidence that would change the decision.

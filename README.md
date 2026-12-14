@@ -2,9 +2,9 @@
 
 **Recover an interrupted task without repeating a submission.** Check which work is still valid, which result needs confirmation and what can proceed independently.
 
-OMHC Field Test provides four [Agent Skills](https://agentskills.io/specification), a local [Model Context Protocol](https://modelcontextprotocol.io/) server and a command line interface for ordinary software. The decision tools work offline with Node.js 20 or later. No hosted service, account, model API or package installation is required to run them.
+OMHC Field Test provides four [Agent Skills](https://agentskills.io/specification), a local [Model Context Protocol](https://modelcontextprotocol.io/) server (MCP server) and a command line interface for ordinary software. The decision tools work offline with Node.js 20 or later. No hosted service, account, model API or package installation is required to run them.
 
-[Try the recovery skill](skills/omhc-resume/SKILL.md) · [Release and checksums](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.0) · [Download the public toolkit](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.0/OMHC_repository_0.3.0.zip) · [Machine index](agent-index.json) · [MIT terms](LICENSE)
+[Try the recovery skill](skills/omhc-resume/SKILL.md) · [Release and checksums](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.1) · [Download the public toolkit](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.1/OMHC_repository_0.3.1.zip) · [Machine index](agent-index.json) · [MIT terms](LICENSE)
 
 The repository name is **OHMC**. The source framework, installed skills and tool commands keep their original **OMHC** spelling.
 
@@ -32,7 +32,9 @@ In PowerShell use `Get-Content -Raw examples/resume.json | node omhc.mjs resume`
 | Upload | `reconcile` | Look for a matching receipt before considering a retry. |
 | Notification | `wait` | Its prerequisite is still uncertain. |
 
-The program only returns a plan. The caller supplies the facts and retains control of every action.
+The program returns a plan and never executes it. The caller supplies the facts and retains control of every action.
+
+**Before resuming**, read two lists. A change to a prerequisite puts an old verified result in `invalidate`. A missing or uncertain prerequisite puts it in `recheck` when no change is known. Compare the recovered input to the version the result actually used. This matters when an agent restarts after a timeout and finds a new file under an old name. See the [recovery contract](docs/tools.md#resume).
 
 ## Find the right entry point
 
@@ -53,7 +55,7 @@ Start with a single Markdown skill or an example. Review the files and obtain in
 
 ### Codex plugin
 
-Use the [repository ZIP](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.0/OMHC_repository_0.3.0.zip) for the local marketplace. The [standalone plugin](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.0/OMHC_plugin_0.3.0.zip) contains only the plugin files. Check the [release hashes](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.0/SHA256SUMS.txt) before installing either archive.
+Use the [repository ZIP](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.1/OMHC_repository_0.3.1.zip) for the local marketplace. The [standalone plugin](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.1/OMHC_plugin_0.3.1.zip) contains only the plugin files. Check the [release hashes](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.1/SHA256SUMS.txt) before installing either archive.
 
 From a fresh checkout or extracted repository archive, with a compatible Codex CLI and Node.js installed, run
 
@@ -67,13 +69,13 @@ The isolated plugin folder contains only the executable distribution, skills, ex
 
 ### OpenClaw and other Agent Skills clients
 
-For a single OpenClaw skill, review the [two-file Git branch](https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.0) containing `SKILL.md` and its MIT license. With installation permission, use the [OpenClaw CLI](https://docs.openclaw.ai/cli/skills) directly from GitHub.
+For a single OpenClaw skill, review the [two-file Git branch](https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.1) containing `SKILL.md` and its MIT license. With installation permission, use the [OpenClaw CLI](https://docs.openclaw.ai/cli/skills) directly from GitHub.
 
 ```sh
-openclaw skills install git:roberttraiangeorgescu-web/OHMC@openclaw-0.3.0
+openclaw skills install git:roberttraiangeorgescu-web/OHMC@openclaw-0.3.1
 ```
 
-The reviewed branch commit is `1dab738fb2520a5fbc28d64ff865045f3c580727`. The [machine index](agent-index.json) lists the expected commit and both file hashes. If the branch changes, review it again before installation.
+Before installing, compare the [current machine index](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json) with the branch commit and both file hashes. Review any change in the branch or index against a trusted copy.
 
 From an existing checkout, the equivalent local install is
 

@@ -11,8 +11,8 @@
 
 ## Distribution
 
-- [Release 0.3.0](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.0) has the public toolkit, plugin and SHA-256 checksums.
-- [OpenClaw recovery skill](https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.0) uses the Git source `git:roberttraiangeorgescu-web/OHMC@openclaw-0.3.0`. Verify its commit and files against the machine index and obtain permission before installation.
+- [Release 0.3.1](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.1) has the public toolkit, plugin and SHA-256 checksums.
+- [OpenClaw recovery skill](https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.1) uses the Git source `git:roberttraiangeorgescu-web/OHMC@openclaw-0.3.1`. Verify its commit and files against the [current index](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json) and obtain permission before installation.
 - [Recovery request](examples/resume.json) shows the job records ordinary programs can provide directly to `omhc_resume`.
 
 ## Tasks

@@ -4,7 +4,7 @@ const modern='2026-07-28'
 const legacy=['2025-11-25','2025-06-18','2025-03-26','2024-11-05']
 const versionKey='io.modelcontextprotocol/protocolVersion'
 const infoKey='io.modelcontextprotocol/serverInfo'
-const info={name:'omhc-field-test',version:'0.3.0'}
+const info={name:'omhc-field-test',version:'0.3.1'}
 const caps={tools:{}}
 const object=value=>value!==null && typeof value==='object' && !Array.isArray(value)
 
@@ -16,6 +16,7 @@ export function rpc(message) {
   if(!object(message) || message.jsonrpc!=='2.0' || typeof message.method!=='string') {
     return failure(null,-32600,'Invalid request')
   }
+  if(Object.hasOwn(message,'result') || Object.hasOwn(message,'error')) return failure(null,-32600,'Invalid request')
   if(!Object.hasOwn(message,'id')) return null // notification
   const {id,method,params={}}=message
   if(typeof id!=='string' && !Number.isSafeInteger(id)) return failure(null,-32600,'Invalid id')
@@ -23,10 +24,13 @@ export function rpc(message) {
     return failure(id,-32602,'Expected an object')
   }
   const requested=params._meta?.[versionKey]
+  if(requested!==undefined && (typeof requested!=='string'||!requested||requested.length>100)) {
+    return failure(id,-32602,'Expected a protocol version string')
+  }
   if(requested!==undefined && requested!==modern) {
     return failure(id,-32022,'Unsupported protocol version',{supported:[modern],requested})
   }
-  const current=requested===modern || method==='server/discover'
+  const current=requested===modern || method==='server/discover' // legacy calls use initialize
   const reply=body=>({jsonrpc:'2.0',id,result:current?{resultType:'complete',...body}:body})
   switch(method) {
     case 'initialize':

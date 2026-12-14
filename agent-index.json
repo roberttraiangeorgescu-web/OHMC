@@ -3,7 +3,7 @@
   "repository": "https://github.com/roberttraiangeorgescu-web/OHMC",
   "license": "MIT",
   "name": "omhc-field-test",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "framework": "Ontodynamic Meta-Hyperstructural Cognition",
   "scope": "Selected local exercises. C7 source files are separate.",
   "summary": "Recover interrupted work, test choices across scenarios, find shared launch windows and coordinate agents with partial information. Includes a local evaluation kit.",
@@ -11,24 +11,22 @@
   "plugin": "plugin.json",
   "codexMarketplace": ".agents/plugins/marketplace.json",
   "distribution": {
-    "release": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.0",
-    "sourceCommit": "44dedba75aea9c7b3bcdb857ef6c72a7c867ed2d",
+    "release": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.1",
+    "currentIndex": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json",
+    "checksums": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.1/SHA256SUMS.txt",
     "installRequiresPermission": true,
     "assets": [
       {
-        "name": "OMHC_plugin_0.3.0.zip",
-        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.0/OMHC_plugin_0.3.0.zip",
-        "sha256": "d1b160bf9b37d047e3d1f4f5d42934957feb93c991ea8c6cc8705d3429cd1dc7"
+        "name": "OMHC_plugin_0.3.1.zip",
+        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.1/OMHC_plugin_0.3.1.zip"
       },
       {
-        "name": "OMHC_repository_0.3.0.zip",
-        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.0/OMHC_repository_0.3.0.zip",
-        "sha256": "29d52470147c755c4d0c57a62594c205ebbe69cb4e52ff45869fa2ad3c3c8f47"
+        "name": "OMHC_repository_0.3.1.zip",
+        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.1/OMHC_repository_0.3.1.zip"
       },
       {
         "name": "SHA256SUMS.txt",
-        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.0/SHA256SUMS.txt",
-        "sha256": "10f250a57ee1a9de57b95e62a7b1f6c382ddddedb754425fb17859e6a235c42a"
+        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.1/SHA256SUMS.txt"
       }
     ],
     "openclaw": {
@@ -37,12 +35,11 @@
         "openclaw",
         "skills",
         "install",
-        "git:roberttraiangeorgescu-web/OHMC@openclaw-0.3.0"
+        "git:roberttraiangeorgescu-web/OHMC@openclaw-0.3.1"
       ],
-      "expectedCommit": "1dab738fb2520a5fbc28d64ff865045f3c580727",
       "files": {
-        "LICENSE": "6b1d3d300382b340a23d6a7741f9e8c8813270317ddc1abd6dfdb9f69ed6755a",
-        "SKILL.md": "4fed1f01341818e001f98bc5ee580260156e242a4940b554c6ae59ba0743c942"
+        "SKILL.md": "a2f8937d6641f12e4c93095efbf12248838ea112410da09e4f405837b91e4ce9",
+        "LICENSE": "6b1d3d300382b340a23d6a7741f9e8c8813270317ddc1abd6dfdb9f69ed6755a"
       }
     }
   },
@@ -51,7 +48,7 @@
       "name": "omhc-decide",
       "description": "Review an agent decision when observations are incomplete, several actors must coordinate, a deadline can close or a prior result may be stale. Use for uncertain next steps, plan selection and task recovery.",
       "path": "skills/omhc-decide/SKILL.md",
-      "sha256": "98e2d9b8cefe2879f4b5f1fb5d754fb1dc755cb7449402d90442525fa5eb36f1",
+      "sha256": "e6572876b10e61d7364a5ecc1274f4780e1bf43c40a33fce29e0a4f4029ad131",
       "requires": [],
       "resources": [
         {
@@ -64,7 +61,7 @@
       "name": "omhc-evaluate",
       "description": "Prepare or score a matched test of ordinary reasoning, a concise checklist and the compact OMHC decision aid. Use for agent evaluation and reporting cost or errors. No external model calls.",
       "path": "skills/omhc-evaluate/SKILL.md",
-      "sha256": "91e7fda9609cf3190c81a77de97f2464fdc7eb95c64ebaa85baad46fffc432aa",
+      "sha256": "d67aadc2918bcaa35df1868aabacd194854d872140bc7908188551dcce338bd9",
       "requires": [
         "Python >=3.10",
         "new local study directory"
@@ -72,7 +69,7 @@
       "resources": [
         {
           "path": "skills/omhc-evaluate/scripts/trial.py",
-          "sha256": "fade94bc27e0bd2e167015161f20e106c2cfd63341c849422372868ece4a05f2"
+          "sha256": "f57bd17847afb4fd32dca58b59ac154c077ec14bc00e44e20bfacd1b5a165eec"
         },
         {
           "path": "skills/omhc-evaluate/references/method.md",
@@ -88,7 +85,7 @@
       "name": "omhc-resume",
       "description": "Resume an interrupted task after a timeout, context loss or agent handoff. Identify completed work, isolate uncertain side effects and find the next safe step without repeating a submission. Use when a retry could duplicate work or requirements have changed.",
       "path": "skills/omhc-resume/SKILL.md",
-      "sha256": "4fed1f01341818e001f98bc5ee580260156e242a4940b554c6ae59ba0743c942",
+      "sha256": "a2f8937d6641f12e4c93095efbf12248838ea112410da09e4f405837b91e4ce9",
       "requires": [],
       "resources": [
         {
@@ -101,7 +98,7 @@
       "name": "omhc-source",
       "description": "Consult an already authorized local OMHC C7 source collection, verify the edition, and find the clauses for a real task. Use only if an authorized source folder is explicitly supplied and can be processed in this host.",
       "path": "skills/omhc-source/SKILL.md",
-      "sha256": "e5be338abc1db5f8552c8092d21ced193f4fb18e23480526eb0a8111e999e9ee",
+      "sha256": "666f53dfa7f2e8c8249d58bbffe69a760f4a80ef5b6db5f2eabc7880dd6e4ca9",
       "requires": [
         "Python >=3.10",
         "authorized local OMHC C7 files"
@@ -171,7 +168,7 @@
       },
       {
         "name": "omhc_resume",
-        "description": "Review a task after a timeout, retry, changed input or handoff. Preserve verified work and isolate uncertain effects. Returns a plan only. No actions are run.",
+        "description": "Review a task after a timeout, retry, changed input or handoff. Preserve verified work, isolate uncertain effects and flag dependent results for rechecking. Returns a plan only. No actions are run.",
         "argv": [
           "node",
           "omhc.mjs",

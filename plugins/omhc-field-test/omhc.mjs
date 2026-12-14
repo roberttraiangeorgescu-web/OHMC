@@ -8,17 +8,25 @@ const limit=2*1024*1024
 const decoder=new TextDecoder('utf-8',{fatal:true})
 // JSON.parse keeps just the last duplicate and rounds numbers. Examine the
 // original tokens as well. Numeric metadata outside tool inputs may be decimal.
+// Distinguish undecodable input from a parameter error on an identifiable request.
+class WireError extends InputError {
+  constructor(response){super('Invalid request');this.response=response}
+}
 function parse(bytes, rpcMode=false) {
   try {
     const source=decoder.decode(bytes)
     const value=JSON.parse(source)
     const stack=[]
+    let invalidEnvelope=false, invalidParams=false, invalidId=false
     const tokens=/"(?:[^"\\]|\\.)*"|-?[0-9][0-9eE+.\-]*|[{}\[\]]/g
     for(const match of source.matchAll(tokens)){
       const token=match[0], parent=stack.at(-1)
       if(token==='}' || token===']'){ stack.pop(); continue }
       if(token==='{' || token==='['){
-        if(stack.length>=128) throw new InputError('Too many nested containers.')
+        if(stack.length>=128) {
+          if(rpcMode) throw new WireError(failure(null,-32600,'Too many nested containers'))
+          throw new InputError('Too many nested containers.')
+        }
         const key=parent?.next
         if(parent) parent.next=undefined
         stack.push({seen:token==='{'?new Set():null,
@@ -32,15 +40,31 @@ function parse(bytes, rpcMode=false) {
         while(i<source.length && /\s/.test(source[i]))i++
         if(source[i]===':'){
           const key=JSON.parse(token)
-          if(parent.seen.has(key))throw new InputError('Duplicate JSON object key.')
+          if(parent.seen.has(key)){
+            if(!rpcMode) throw new InputError('Duplicate JSON object key.')
+            // Finish scanning before echoing any ID. A later key may redefine it.
+            if(stack.length===1) invalidEnvelope=true
+            else invalidParams=true
+          }
           parent.seen.add(key)
           parent.next=key
           continue
         }
       } else if((parent.strict || (stack.length===1 && parent.next==='id')) && !/^-?(?:0|[1-9]\d*)$/.test(token)){
-        throw new InputError('Use plain integer literals in tool inputs and request IDs.')
+        if(!rpcMode) throw new InputError('Use plain integer literals in tool inputs and request IDs.')
+        if(stack.length===1 && parent.next==='id') invalidId=true
+        else invalidParams=true
       }
       parent.next=undefined
+    }
+    if(rpcMode && (invalidEnvelope || invalidId || invalidParams)){
+      const request=value!==null && typeof value==='object' && !Array.isArray(value) &&
+        value.jsonrpc==='2.0' && typeof value.method==='string' && !Object.hasOwn(value,'result') && !Object.hasOwn(value,'error')
+      if(request && !Object.hasOwn(value,'id')) throw new WireError(null)
+      if(!request || invalidEnvelope || invalidId || !(typeof value.id==='string' || Number.isSafeInteger(value.id))){
+        throw new WireError(failure(null,-32600,'Invalid or ambiguous request'))
+      }
+      throw new WireError(failure(value.id,-32602,'Use unique keys and plain integer literals in tool inputs'))
     }
     return value
   } catch(e) {
@@ -59,7 +83,7 @@ async function stdio() {
       else if(count>0) await send(rpc(parse(Buffer.concat(chunks),true)))
     } catch(e) {
       if(!(e instanceof InputError)) throw e
-      await send(failure(null,-32700,'Parse error'))
+      await send(e instanceof WireError?e.response:failure(null,-32700,'Parse error'))
     }
     chunks=[]
     count=0

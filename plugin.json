@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "omhc-field-test",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "repository": "https://github.com/roberttraiangeorgescu-web/OHMC",
   "description": "Recover interrupted work, test choices across scenarios, find shared launch windows and coordinate agents with partial information. Includes a local evaluation kit.",
   "keywords": [

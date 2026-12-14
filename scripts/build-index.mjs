@@ -24,42 +24,19 @@ const skills=readdirSync(new URL('skills/',root),{withFileTypes:true}).filter(d=
       resources:[...files,'LICENSE'].map(file=>({path:folder+file,sha256:sha(read(folder+file))}))}
   })
 
-// The tagged 0.3.0 source predates the downloads. Their digests belong to this follow-up index.
-if(pkg.version!=='0.3.0') throw Error('Review distribution references before publishing another version.')
+// The tagged source has no embedded self-hash. The live index pins all completed downloads.
+if(pkg.version!=='0.3.1') throw Error('Review distribution references before publishing another version.')
 const distribution={
-  "release": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.0",
-  "sourceCommit": "44dedba75aea9c7b3bcdb857ef6c72a7c867ed2d",
-  "installRequiresPermission": true,
-  "assets": [
-    {
-      "name": "OMHC_plugin_0.3.0.zip",
-      "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.0/OMHC_plugin_0.3.0.zip",
-      "sha256": "d1b160bf9b37d047e3d1f4f5d42934957feb93c991ea8c6cc8705d3429cd1dc7"
-    },
-    {
-      "name": "OMHC_repository_0.3.0.zip",
-      "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.0/OMHC_repository_0.3.0.zip",
-      "sha256": "29d52470147c755c4d0c57a62594c205ebbe69cb4e52ff45869fa2ad3c3c8f47"
-    },
-    {
-      "name": "SHA256SUMS.txt",
-      "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.0/SHA256SUMS.txt",
-      "sha256": "10f250a57ee1a9de57b95e62a7b1f6c382ddddedb754425fb17859e6a235c42a"
-    }
-  ],
-  "openclaw": {
-    "skill": "omhc-resume",
-    "argv": [
-      "openclaw",
-      "skills",
-      "install",
-      "git:roberttraiangeorgescu-web/OHMC@openclaw-0.3.0"
-    ],
-    "expectedCommit": "1dab738fb2520a5fbc28d64ff865045f3c580727",
-    "files": {
-      "LICENSE": "6b1d3d300382b340a23d6a7741f9e8c8813270317ddc1abd6dfdb9f69ed6755a",
-      "SKILL.md": "4fed1f01341818e001f98bc5ee580260156e242a4940b554c6ae59ba0743c942"
-    }
+  release:pkg.repository+'/releases/tag/v'+pkg.version,
+  currentIndex:'https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json',
+  checksums:pkg.repository+'/releases/download/v'+pkg.version+'/SHA256SUMS.txt',
+  installRequiresPermission:true,
+  assets:['OMHC_plugin_'+pkg.version+'.zip','OMHC_repository_'+pkg.version+'.zip','SHA256SUMS.txt']
+    .map(name=>({name,url:pkg.repository+'/releases/download/v'+pkg.version+'/'+name})),
+  openclaw:{
+    skill:'omhc-resume',
+    argv:['openclaw','skills','install','git:roberttraiangeorgescu-web/OHMC@openclaw-'+pkg.version],
+    files:{'SKILL.md':sha(read('skills/omhc-resume/SKILL.md')),LICENSE:sha(read('skills/omhc-resume/LICENSE'))}
   }
 }
 

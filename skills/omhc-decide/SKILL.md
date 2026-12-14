@@ -4,7 +4,7 @@ description: Review an agent decision when observations are incomplete, several 
 license: MIT
 metadata:
   homepage: "https://github.com/roberttraiangeorgescu-web/OHMC"
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # OMHC decision aid

@@ -51,6 +51,7 @@ test('2,048 three-job graphs match independent reachability and dependency check
       for(const j of jobs) if(j.requires.some(x=>group.has(x))) group.add(j.id)
     }
     assert.deepEqual(out.invalidate,jobs.filter(j=>changed.has(j.id)&&j.state==='verified').map(j=>j.id))
+    assert.deepEqual(out.recheck,jobs.filter(j=>bad.has(j.id)&&!changed.has(j.id)&&j.state==='verified').map(j=>j.id))
     for(const row of out.plan) {
       const j=jobs[Number(row.id)]
       const blocked=j.requires.filter(id=>bad.has(id))

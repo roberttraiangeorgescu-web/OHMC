@@ -30,7 +30,14 @@ Results have a `plan` sorted by ID. Each row gives the ID, its decision and `wai
 | `recompute_local` | A missing or changed local result has usable inputs and reported permission. |
 | `check_permission` | Permission for local work is absent. |
 
-Before the next call, account for every ID in `invalidate`. Its old verification depended on a changed input. Mark it changed until evidence establishes that it still applies or a new result is verified. Record completed external operations separately, even if a new revision is needed. A stale delivery does not justify replaying a previous upload. For an uncertain attempt preserve its identity and check its outcome before reclassifying it. `allVerified` is true exactly when every row is `keep`. It only summarizes the supplied graph.
+Before calling the tool again, carry forward both sorted lists. They contain only previously verified jobs and never overlap.
+
+- `invalidate` lists results that depend on a known change. Treat them as changed until you verify that they still apply or replace them.
+- `recheck` lists results waiting on a missing or uncertain input with no known change. Compare the recovered input to the version the result actually used. Mark a confirmed mismatch as changed and an unresolved match as uncertain. Keep a verified state only for a confirmed match. A new copy with the same filename is insufficient.
+
+For example, a verified summary based on a missing table waits and appears in `recheck`. If you recover the same table, the summary can be kept. If you rebuild the table with new values, the old summary needs review. The planner is stateless and cannot perform the comparison on your behalf.
+
+Record completed external operations separately, even if a new revision is needed. A stale delivery does not justify replaying a previous upload. For an uncertain attempt preserve its identity and check its outcome before reclassifying it. `allVerified` is true exactly when every row is `keep`. It only summarizes the supplied graph.
 
 ## Choose
 
@@ -66,4 +73,4 @@ For a service window [a,b], candidate launch times range from max(0, a − delay
 
 Use `node /absolute/path/to/omhc.mjs mcp` as a local [stdio](https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio) process. Send newline-delimited JSON-RPC messages. [Discovery](https://modelcontextprotocol.io/specification/2026-07-28/server/discover), `tools/list`, `tools/call` and `ping` are available. The process also accepts the [legacy initialization handshake](https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle). No HTTP endpoint is required.
 
-Successful calls return a text JSON representation and matching structured data. Invalid decision inputs are tool errors. Unknown methods and names produce protocol errors. The local server cannot read C7 sources or run the evaluation scripts. Those are separate, explicitly invoked Python programs.
+Successful calls return a text JSON representation and matching structured data. Decision inputs that fail the tool contract are tool errors. In a valid JSON request, ambiguous argument keys or numeric spellings return a parameter error with the original ID. An ambiguous request ID cannot be echoed. Unknown methods and names produce protocol errors. The local server cannot read C7 sources or run the evaluation scripts. Those are separate, explicitly invoked Python programs.

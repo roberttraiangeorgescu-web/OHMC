@@ -13,11 +13,13 @@ python -m unittest discover -s tests
 
 | Check | Independent comparison or failure condition |
 | --- | --- |
-| Recovery | 2,048 three-job combinations compared with a repeated reachability calculation. Separate cases cover missing parents, cycles, permissions and external actions. |
+| Recovery | 2,048 three-job combinations compared with a repeated reachability calculation. Separate cases cover missing parents, cycles, permissions, external actions and rechecking output after a dependency returns. |
 | Choice | 768 small cost and budget combinations compared with a threshold search. |
 | Timing | 4,096 pairs of schedules checked against integer time simulation, plus boundary and gap examples. |
 | Coordination | All 65,536 allowed-output tables for four binary observation pairs compared with a direct search of the 16 possible policies. The test removes each member of each reported conflict. |
 | Evaluation | 100 seeded studies with 16 cases each, solved by a second algorithm from the rendered text. The scorer sees altered packets, duplicate answers, invalid encoding, missing files, ties and losses. |
+
+An additional protocol test sends ambiguous inputs and checks that the server correlates each rejection with the correct request. The test also checks that the following message remains usable.
 
 The tests use synthetic data. They are public regression cases. A solver with access to this repository has access to their construction. Full files are unnecessary for these tests.
 

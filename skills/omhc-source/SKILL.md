@@ -4,7 +4,7 @@ description: Consult an already authorized local OMHC C7 source collection, veri
 license: MIT
 metadata:
   homepage: "https://github.com/roberttraiangeorgescu-web/OHMC"
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # Local C7 lookup
