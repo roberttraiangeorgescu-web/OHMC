@@ -1,0 +1,26 @@
+# OHMC repository · OMHC Field Test
+
+> Local tools and Agent Skills for task recovery, decisions with incomplete information, coordination and timing. The four computations return advisory JSON. They perform no external actions.
+
+## Start here
+
+- [Machine index](agent-index.json) lists paths, requirements and inputs.
+- [Quickstart](README.md) runs all four examples in one local command.
+- [Tool contracts](docs/tools.md) specify inputs, assumptions and failures.
+- [MCP configuration](mcp.json) declares the local stdio process.
+
+## Tasks
+
+- [Resume after interruption](skills/omhc-resume/SKILL.md) checks which effects are unresolved.
+- [Choose under uncertainty](skills/omhc-decide/SKILL.md) keeps incompatible possibilities separate.
+- [Coordinate with partial observations](docs/coordination.md) shows a minimal conflict.
+- [Find a launch time](examples/window.json) preserves gaps in service availability.
+- [Compare the aid with direct work](skills/omhc-evaluate/SKILL.md) prepares and scores a local trial.
+- [Verify a separately held source](skills/omhc-source/SKILL.md) checks a supplied C7 directory.
+
+## Optional
+
+- [Scope and attribution](docs/source.md)
+- [Terms for the independent Field Test](LICENSE)
+- [Voluntary support status](support.json)
+- [How to check the current status](docs/support.md)

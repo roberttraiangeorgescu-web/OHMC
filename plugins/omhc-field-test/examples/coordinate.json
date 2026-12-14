@@ -1,0 +1,36 @@
+{
+  "cases": [
+    {
+      "id": "cold",
+      "observed": [
+        "same",
+        "low"
+      ],
+      "allowed": [
+        "00",
+        "11"
+      ]
+    },
+    {
+      "id": "warm",
+      "observed": [
+        "same",
+        "high"
+      ],
+      "allowed": [
+        "01"
+      ]
+    },
+    {
+      "id": "busy",
+      "observed": [
+        "different",
+        "low"
+      ],
+      "allowed": [
+        "00",
+        "10"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "omhc-local",
+  "interface": {
+    "displayName": "OMHC Local"
+  },
+  "plugins": [
+    {
+      "name": "omhc-field-test",
+      "source": {
+        "source": "local",
+        "path": "./plugins/omhc-field-test"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education & Research"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "omhc-field-test",
+  "version": "0.3.0",
+  "repository": "https://github.com/roberttraiangeorgescu-web/OHMC",
+  "description": "Recover interrupted work, test choices across scenarios, find shared launch windows and coordinate agents with partial information. Includes a local evaluation kit.",
+  "keywords": [
+    "ai-agents",
+    "agent-skills",
+    "task-recovery",
+    "mcp-server",
+    "agent-evaluation",
+    "decision-making",
+    "multi-agent",
+    "omhc"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "OMHC Field Test",
+        "shortDescription": "Recover work after a timeout",
+        "longDescription": "Check what can resume after a failed handoff. Compare choices across uncertain conditions, find feasible launch times or check whether two agents can coordinate. Test the decision aid on the same cases as two simpler approaches.",
+        "category": "Education & Research",
+        "capabilities": [],
+        "defaultPrompt": "Review this interrupted task. Which parts can proceed now, and which actions depend on new evidence?"
+      }
+    }
+  }
+}
