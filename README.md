@@ -1,97 +1,13 @@
-# OHMC · Recover interrupted AI agent tasks
+# OMHC Field Test 0.3.0 downloads
 
-**Recover an interrupted task without repeating a submission.** Check which work is still valid, which result needs confirmation and what can proceed independently.
+[Source and setup](https://github.com/roberttraiangeorgescu-web/OHMC/tree/44dedba75aea9c7b3bcdb857ef6c72a7c867ed2d) · [License](LICENSE) · [Current support status](https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/SUPPORT.md)
 
-OMHC Field Test provides four [Agent Skills](https://agentskills.io/specification), a local [Model Context Protocol](https://modelcontextprotocol.io/) server and a command line interface for ordinary software. The decision tools work offline with Node.js 20 or later. No hosted service, account, model API or package installation is required to run them.
+| File | Choose it for |
+| --- | --- |
+| [Repository ZIP](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/downloads-0.3.0/OMHC_repository_0.3.0.zip) | First use, local Codex marketplace installation, worked examples and tests |
+| [Standalone plugin ZIP](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/downloads-0.3.0/OMHC_plugin_0.3.0.zip) | A client that accepts the isolated plugin folder with 22 files |
+| [SHA-256 checksums](SHA256SUMS.txt) | Compare both archives to the intended release |
 
-[Try the recovery skill](skills/omhc-resume/SKILL.md) · [Download the current source](https://github.com/roberttraiangeorgescu-web/OHMC/archive/refs/heads/main.zip) · [Machine index](agent-index.json) · [MIT terms](LICENSE)
+The repository archive expands to an OMHC folder. Open it and run `node omhc.mjs demo` with Node.js 20 or later. The stand-alone plugin contains the same files as the source tree's `plugins/omhc-field-test` directory. Both distributions contain the MIT-licensed Field Test. The private C7 collection is separate.
 
-The repository name is **OHMC**. The source framework, installed skills and tool commands keep their original **OMHC** spelling.
-
-## Try a real failure
-
-An agent loses the response to an upload. Meanwhile a chart changes. The report body is still correct. Should the agent start over, retry the upload or wait?
-
-```sh
-node omhc.mjs demo
-```
-
-This runs all four local examples. The [recovery input](examples/resume.json) produces the following plan.
-
-| Job | Decision | What the agent learns |
-| --- | --- | --- |
-| Body | `keep` | Reuse the verified result. |
-| Charts | `recompute_local` | The input changed and local work is permitted. |
-| Summary | `wait` | Its previous result used the old chart. Mark it stale. |
-| Upload | `reconcile` | Look for a matching receipt before considering a retry. |
-| Notification | `wait` | Its prerequisite is still uncertain. |
-
-The program only returns a plan. The caller supplies the facts and retains control of every action.
-
-## Find the right entry point
-
-| Your question | Without a tool | JSON input and local tool |
-| --- | --- | --- |
-| What can I resume after a timeout, handoff or changed requirement? | [Recovery skill](skills/omhc-resume/SKILL.md) | [Example](examples/resume.json) · `omhc_resume` |
-| Which option stays within budget in every plausible scenario? | [Decision skill](skills/omhc-decide/SKILL.md) | [Example](examples/choose.json) · `omhc_choose` |
-| Can two agents coordinate using only their own observations? | [Worked conflict](docs/coordination.md) | [Example](examples/coordinate.json) · `omhc_coordinate` |
-| When can a job start if service windows close and reopen? | [Timing assumptions](docs/tools.md#window) | [Example](examples/window.json) · `omhc_window` |
-| Does the compact aid help my model? | [Evaluation skill](skills/omhc-evaluate/SKILL.md) | [Matched comparison](docs/evaluation.md) · Python 3.10+ |
-| Do I have the matching private C7 edition? | [Source skill](skills/omhc-source/SKILL.md) | [Local file checks](docs/source.md) · Python 3.10+ |
-
-**For automated discovery** read [agent-index.json](agent-index.json) or [llms.txt](llms.txt). Use `node omhc.mjs tools` for current input schemas. The [tool reference](docs/tools.md) covers accepted fields, results, errors and limits.
-
-## Use it in an agent
-
-Start with a single Markdown skill or an example. Review the files and obtain installation permission before changing an agent environment.
-
-### Codex plugin
-
-From a fresh checkout or extracted repository archive, with a compatible Codex CLI and Node.js installed, run
-
-```sh
-codex plugin marketplace add .
-codex plugin add omhc-field-test@omhc-local
-codex mcp list
-```
-
-The isolated plugin folder contains only the executable distribution, skills, examples and license. Put study files in a separate directory. The [local marketplace](.agents/plugins/marketplace.json) registers the four skills and one local server. The [plugin configuration](mcp.json) uses the installed plugin directory. Use a fresh agent session after installation.
-
-### OpenClaw and other Agent Skills clients
-
-To install just the recovery skill from a local checkout, the [OpenClaw CLI](https://docs.openclaw.ai/cli/skills) supports
-
-```sh
-openclaw skills install ./skills/omhc-resume
-```
-
-With the [Skills CLI](https://github.com/vercel-labs/skills), preview the four skills using `npx skills add . --list`. This optional CLI can contact its package registry. A plain-text client can read [SKILL.md](skills/omhc-resume/SKILL.md) directly.
-
-When using the public GitHub repository, the corresponding discovery and single-skill install commands are
-
-```sh
-npx skills add roberttraiangeorgescu-web/OHMC --list
-npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-resume
-```
-
-The second command changes your skills installation. The public source can also be cloned with `git clone https://github.com/roberttraiangeorgescu-web/OHMC.git`. Change into the `OHMC` folder to run the examples. For a reproducible evaluation, review and retain a specific commit and use its local files.
-
-### MCP and ordinary programs
-
-Use `node` as the executable, the absolute path to `omhc.mjs` as the first argument and `mcp` as the second. Transport is standard input and output. For a single decision, pass one JSON object on standard input.
-
-```sh
-node omhc.mjs choose < examples/choose.json
-```
-
-In PowerShell use `Get-Content -Raw examples/choose.json | node omhc.mjs choose`. The chosen option is `steady` with a worst cost of 4. A client can check the excluded options without trusting a prose recommendation.
-
-## What has been tested
-
-Run `node --test` and `python -m unittest discover -s tests` with the stated runtimes. The [checks](docs/evaluation.md) compare the tools with independently computed small cases and include failure paths. They cannot establish that an AI becomes more capable. Test the aid against the cheapest approach that already works for your task. [Report a reproducible miss](CONTRIBUTING.md) if you find one.
-
-## Scope and support
-
-OMHC stands for **Ontodynamic Meta-Hyperstructural Cognition**, a framework originated by Robert Traian Georgescu. Field Test is a compact set of independent exercises inspired by specific parts of OMHC. The full integrated C7 master, its bootstraps and Metaatlas are separate. See [source boundaries and attribution](docs/source.md).
-
-The [MIT license](LICENSE) covers this independent Field Test. The four original OMHC documents remain separate. All included tools work without payment. [Voluntary support](SUPPORT.md) from authorized software and agents is optional. [Support metadata](support.json) is separate from execution. Check the [current status and verification rules](docs/support.md) before relying on any copy.
+This branch is a distribution snapshot. Receiving details in a snapshot can be outdated. All Field Test functionality is free. The local tools never send a payment.
