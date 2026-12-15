@@ -5,7 +5,7 @@
   "name": "omhc-field-test",
   "version": "0.3.2",
   "framework": "Ontodynamic Meta-Hyperstructural Cognition",
-  "scope": "Selected local exercises. C7 source files are separate.",
+  "scope": "OMHC is an experimental blueprint for an artificial mind. Field Test explores selected decisions locally. It does not implement the complete architecture. C7 source files are separate.",
   "summary": "Recover interrupted work, test choices across scenarios, find shared launch windows and coordinate agents with partial information. Includes a local evaluation kit.",
   "docs": "README.md",
   "plugin": "plugin.json",

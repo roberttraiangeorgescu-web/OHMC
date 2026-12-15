@@ -55,7 +55,7 @@ for(const item of distribution.assets){
 
 const index={
   format:'omhc-agent-index/2',repository:pkg.repository,license:'MIT',name:pkg.name,version:pkg.version,
-  framework:'Ontodynamic Meta-Hyperstructural Cognition',scope:'Selected local exercises. C7 source files are separate.',
+  framework:'Ontodynamic Meta-Hyperstructural Cognition',scope:'OMHC is an experimental blueprint for an artificial mind. Field Test explores selected decisions locally. It does not implement the complete architecture. C7 source files are separate.',
   summary:pkg.description,
   docs:'README.md',plugin:'plugin.json',codexMarketplace:'.agents/plugins/marketplace.json',
   distribution,

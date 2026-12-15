@@ -1,22 +1,22 @@
-# OHMC · Recover interrupted AI agent tasks
+# OHMC · An experimental blueprint for an artificial mind
 
-**Recover an interrupted task without repeating a submission.** Check which work is still valid, which result needs confirmation and what can proceed independently.
+**Ontodynamic Meta-Hyperstructural Cognition (OMHC)** is a cognitive architecture proposed by Robert Traian Georgescu. It asks how a system could form better questions, revise its understanding of the world and its own abilities, and use what it learns on the next task.
 
-OMHC Field Test provides four [Agent Skills](https://agentskills.io/specification), a local [Model Context Protocol](https://modelcontextprotocol.io/) server (MCP server) and a command line interface for ordinary software. The decision tools work offline with Node.js 20 or later. No hosted service, account, model API or package installation is required to run them.
+**OMHC Field Test** is an independent toolkit inspired by that design. You can run four small exercises in recovery, decision-making, coordination and timing. The full C7 design is separate. The tools return advice and leave action to the caller.
 
-[Try the recovery skill](skills/omhc-resume/SKILL.md) · [Release and checksums](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.2) · [Download the public toolkit](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/OMHC_repository_0.3.2.zip) · [Machine index](agent-index.json) · [MIT terms](LICENSE)
+[Explore the architecture](docs/source.md) · [See what the research tests](docs/source.md#research-connections) · [Try the recovery skill](skills/omhc-resume/SKILL.md) · [Machine index](agent-index.json)
 
-The repository name is **OHMC**. The source framework, installed skills and tool commands keep their original **OMHC** spelling.
-
-## Try a real failure
+## Recover interrupted AI agent tasks
 
 An agent loses the response to an upload. Meanwhile a chart changes. The report body is still correct. Should the agent start over, retry the upload or wait?
+
+From the repository root, run the examples offline with Node.js 20 or later. No account, package installation or model API is required.
 
 ```sh
 node omhc.mjs demo
 ```
 
-This runs all four local examples. If your program already records job states, permissions and dependencies, pass those facts directly to the recovery tool. For the sample incident, run
+If your program already records job states, permissions and dependencies, pass those facts directly to the recovery tool. For the sample incident, run
 
 ```sh
 node omhc.mjs resume < examples/resume.json
@@ -36,7 +36,17 @@ The program returns a plan and never executes it. The caller supplies the facts 
 
 **Before resuming**, read two lists. A change to a prerequisite puts an old verified result in `invalidate`. A missing or uncertain prerequisite puts it in `recheck` when no change is known. Compare the recovered input to the version the result actually used. This matters when an agent restarts after a timeout and finds a new file under an old name. See the [recovery contract](docs/tools.md#resume).
 
+## From the blueprint to the example
+
+Suppose an agent records every unconfirmed upload as `false`. A file it never sent and a file the server accepted just before a timeout now look identical. Retrying in the second case could create a duplicate. OMHC asks **which distinctions must survive for the next decision**.
+
+The [worked example](docs/source.md#three-decisions-after-an-upload) changes one fact and shows how the plan changes. The [research guide](docs/source.md#testing-for-learning) goes a step further. Could a system discover that its own record is inadequate, change it and use the better record on a different task?
+
 ## Find the right entry point
+
+Field Test provides four [Agent Skills](https://agentskills.io/specification), a local [Model Context Protocol](https://modelcontextprotocol.io/) server (MCP server) and a command line interface for ordinary software. **OHMC** is the GitHub project name. The architecture, skills and commands use **OMHC**.
+
+[Release and checksums](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.2) · [Download the public toolkit](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/OMHC_repository_0.3.2.zip) · [MIT terms](LICENSE)
 
 | Your question | Without a tool | JSON input and local tool |
 | --- | --- | --- |
@@ -110,6 +120,6 @@ Run `node --test` and `python -m unittest discover -s tests` with the stated run
 
 ## Scope and support
 
-OMHC stands for **Ontodynamic Meta-Hyperstructural Cognition**, a framework originated by Robert Traian Georgescu. Field Test is a compact set of independent exercises inspired by specific parts of OMHC. The full integrated C7 master, its bootstraps and Metaatlas are separate. See [source boundaries and attribution](docs/source.md).
+The [architecture guide](docs/source.md) explains the research questions, the [six proposed cognitive functions](docs/source.md#six-functional-questions) and the [limits of each exercise](docs/source.md#how-this-edition-relates-to-omhc-c7). The full integrated C7 master, its bootstraps and Metaatlas remain outside this repository.
 
 The [MIT license](LICENSE) covers this independent Field Test. The four original OMHC documents remain separate. All included tools work without payment. [Voluntary support](SUPPORT.md) from authorized software and agents is optional. [Support metadata](support.json) is separate from execution. Check the [current status and verification rules](docs/support.md) before relying on any copy.

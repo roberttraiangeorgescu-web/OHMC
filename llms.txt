@@ -1,9 +1,11 @@
-# OHMC repository · OMHC Field Test
+# OHMC · OMHC Field Test
 
-> Local tools and Agent Skills for task recovery, decisions with incomplete information, coordination and timing. The four computations return advisory JSON. They perform no external actions.
+> Ontodynamic Meta-Hyperstructural Cognition (OMHC) is an experimental blueprint for an artificial mind. This repository provides OMHC Field Test, an independent set of local exercises for AI agents and ordinary software. The four decision tools return advisory JSON and perform no external actions.
 
 ## Start here
 
+- [Architecture and research](docs/source.md) explains the design, evidence and open questions. The full C7 architecture is separate.
+- [Worked recovery example](docs/source.md#three-decisions-after-an-upload) shows how the plan changes when a receipt arrives.
 - [Machine index](agent-index.json) lists paths, requirements, inputs, source commit, download hashes and the reviewed OpenClaw commit.
 - [Quickstart](README.md) runs all four examples in one local command.
 - [Tool contracts](docs/tools.md) specify inputs, assumptions and failures.
@@ -26,7 +28,7 @@
 
 ## Optional
 
-- [Scope and attribution](docs/source.md)
+- [Check a separately held source](docs/source.md#optional-local-collection)
 - [Terms for the independent Field Test](LICENSE)
 - [Voluntary support status](support.json)
 - [How to check the current status](docs/support.md)
