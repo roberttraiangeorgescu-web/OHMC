@@ -18,15 +18,18 @@
     "assets": [
       {
         "name": "OMHC_plugin_0.3.2.zip",
-        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/OMHC_plugin_0.3.2.zip"
+        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/OMHC_plugin_0.3.2.zip",
+        "sha256": "b0ca596bf5ed13281412384d27d562b4d91adaa24689eabbf12415658938030f"
       },
       {
         "name": "OMHC_repository_0.3.2.zip",
-        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/OMHC_repository_0.3.2.zip"
+        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/OMHC_repository_0.3.2.zip",
+        "sha256": "e6bf1d8e3de919865d687b9548a50de244a349cee67e1f15ac5ba958cc664940"
       },
       {
         "name": "SHA256SUMS.txt",
-        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/SHA256SUMS.txt"
+        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/SHA256SUMS.txt",
+        "sha256": "7f4941202ac7faaa8301bdd58581973d8d617da0d9190587a63ab86392453329"
       }
     ],
     "openclaw": {
@@ -40,8 +43,10 @@
       "files": {
         "SKILL.md": "f3920703b4966154b5d4ca62084502924279d62f99c688dd2bd8d80798e0cc50",
         "LICENSE": "6b1d3d300382b340a23d6a7741f9e8c8813270317ddc1abd6dfdb9f69ed6755a"
-      }
-    }
+      },
+      "expectedCommit": "1e41093c91e6f367e91d856583df9b047c0fc294"
+    },
+    "sourceCommit": "acadc6eb6313b8c293526d3b17bea4e7d4492c29"
   },
   "skills": [
     {

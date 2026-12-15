@@ -55,7 +55,7 @@ Start with a single Markdown skill or an example. Review the files and obtain in
 
 ### Codex plugin
 
-Use the [repository ZIP](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/OMHC_repository_0.3.2.zip) for the local marketplace. The [standalone plugin](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/OMHC_plugin_0.3.2.zip) contains only the plugin files. Check the [release hashes](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/SHA256SUMS.txt) before installing either archive.
+Use the [repository ZIP](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/OMHC_repository_0.3.2.zip) for the local marketplace. The [standalone plugin](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/OMHC_plugin_0.3.2.zip) contains only the plugin files. The [machine index](agent-index.json) includes the tagged source commit and SHA-256 for each asset. Check the [release hashes](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/SHA256SUMS.txt) before installing either archive.
 
 From a fresh checkout or extracted repository archive, with a compatible Codex CLI and Node.js installed, run
 
@@ -75,7 +75,7 @@ For a single OpenClaw skill, review the [two-file Git branch](https://github.com
 openclaw skills install git:roberttraiangeorgescu-web/OHMC@openclaw-0.3.2
 ```
 
-Before installing, compare the [current machine index](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json) with the branch commit and both file hashes. Review any change in the branch or index against a trusted copy.
+The reviewed OpenClaw branch points to [`1e41093c91e6`](https://github.com/roberttraiangeorgescu-web/OHMC/commit/1e41093c91e6f367e91d856583df9b047c0fc294). Before installing, compare the [current machine index](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json) with the branch commit and both file hashes. Review any change in the branch or index against a trusted copy.
 
 From an existing checkout, the equivalent local install is
 

@@ -4,7 +4,7 @@
 
 ## Start here
 
-- [Machine index](agent-index.json) lists paths, requirements and inputs.
+- [Machine index](agent-index.json) lists paths, requirements, inputs, source commit, download hashes and the reviewed OpenClaw commit.
 - [Quickstart](README.md) runs all four examples in one local command.
 - [Tool contracts](docs/tools.md) specify inputs, assumptions and failures.
 - [MCP configuration](mcp.json) declares the local stdio process.
