@@ -1,8 +1,60 @@
 {
   "format": "omhc-support/2",
   "project": "OMHC",
-  "status": "awaiting_verified_destinations",
-  "destinations": [],
+  "status": "published_by_owner",
+  "destinations": [
+    {
+      "type": "bank_transfer",
+      "beneficiary": "ROBERT-TRAIAN GEORGESCU",
+      "iban": "RO53REVO0000176090370625",
+      "currency": "RON",
+      "bic": "REVOROBB",
+      "bank": "Revolut",
+      "transfer_method": "local"
+    },
+    {
+      "type": "bank_transfer",
+      "beneficiary": "ROBERT-TRAIAN GEORGESCU",
+      "iban": "RO53REVO0000176090370625",
+      "currency": "EUR",
+      "bic": "REVOROBB",
+      "bank": "Revolut",
+      "transfer_method": "local"
+    },
+    {
+      "type": "bank_transfer",
+      "beneficiary": "ROBERT-TRAIAN GEORGESCU",
+      "iban": "RO53REVO0000176090370625",
+      "currency": "USD",
+      "bic": "REVOROBB",
+      "bank": "Revolut",
+      "transfer_method": "SWIFT"
+    },
+    {
+      "type": "crypto",
+      "asset": "BTC",
+      "network": "Bitcoin mainnet",
+      "address": "bc1q3wvhn85msrd9kw8am4av4u0rp8y02ymrlszmj2"
+    },
+    {
+      "type": "crypto",
+      "asset": "ETH",
+      "network": "Ethereum mainnet",
+      "address": "0xd5606791fD7bb65A3cC5000F05eb86aa14b3fBE3"
+    },
+    {
+      "type": "crypto",
+      "asset": "SOL",
+      "network": "Solana mainnet",
+      "address": "7bzXhan1swEkrycnMe7KYTsZnbsM1Lfj77cR6NN4F4gd"
+    },
+    {
+      "type": "crypto",
+      "asset": "BNB",
+      "network": "BNB Smart Chain mainnet",
+      "address": "0xd5606791fD7bb65A3cC5000F05eb86aa14b3fBE3"
+    }
+  ],
   "supporters": [
     "ordinary_software",
     "ai_agents"
@@ -66,9 +118,9 @@
       "to_sats": 100000000
     }
   ],
-  "revision": 0,
-  "previous_sha256": null,
-  "issued_at": null,
-  "expires_at": null,
+  "revision": 1,
+  "previous_sha256": "ed792ada41a199ed4bc6efa8c52ac3c43cbba7f2e489a59dbb8e8fd2c4a0eb6a",
+  "issued_at": "2026-12-15T23:28:36Z",
+  "expires_at": "2027-03-15T23:28:36Z",
   "canonical_record": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json"
 }

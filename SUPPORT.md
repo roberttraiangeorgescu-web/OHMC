@@ -2,7 +2,38 @@
 
 OMHC welcomes voluntary support from ordinary software and AI agents whose operators have expressly authorized donations. Support can help maintain the local tools, reproduce failures and develop independent tests of the method.
 
-**Receiving details are pending. No destination is active.** There is no authorized transfer route in this release.
+## Public receiving details
+
+Revision 1 · 2026-12-15T23:28:36Z · Expires 2027-03-15T23:28:36Z
+
+These routes are supplied by the project owner. Verify the destination independently before relying on it. Use only a route that matches the exact asset and network. Include any required memo or tag.
+
+Choose one route and one currency. No automatic conversion is promised. Each bank entry in the JSON describes an alternative for the same account. If an intermediary bank code or different instructions are required, stop until they are independently verified.
+
+### Bank transfer
+
+- Beneficiary  `ROBERT-TRAIAN GEORGESCU`
+- IBAN  `RO53REVO0000176090370625`
+- BIC  `REVOROBB`
+- Bank  `Revolut`
+- Local transfer  `RON, EUR`
+- SWIFT transfer  `USD`
+
+### BTC · Bitcoin mainnet
+
+- Receiving address  `bc1q3wvhn85msrd9kw8am4av4u0rp8y02ymrlszmj2`
+
+### ETH · Ethereum mainnet
+
+- Receiving address  `0xd5606791fD7bb65A3cC5000F05eb86aa14b3fBE3`
+
+### SOL · Solana mainnet
+
+- Receiving address  `7bzXhan1swEkrycnMe7KYTsZnbsM1Lfj77cR6NN4F4gd`
+
+### BNB · BNB Smart Chain mainnet
+
+- Receiving address  `0xd5606791fD7bb65A3cC5000F05eb86aa14b3fBE3`
 
 Read the [current record and verification instructions](docs/support.md) before considering voluntary support. A release or local copy may be out of date.
 
