@@ -4,7 +4,7 @@ description: Prepare or score a matched test of ordinary reasoning, a concise ch
 license: MIT
 metadata:
   homepage: "https://github.com/roberttraiangeorgescu-web/OHMC"
-  version: "0.3.1"
+  version: "0.3.2"
 ---
 
 # Compare decision methods

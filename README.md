@@ -4,7 +4,7 @@
 
 OMHC Field Test provides four [Agent Skills](https://agentskills.io/specification), a local [Model Context Protocol](https://modelcontextprotocol.io/) server (MCP server) and a command line interface for ordinary software. The decision tools work offline with Node.js 20 or later. No hosted service, account, model API or package installation is required to run them.
 
-[Try the recovery skill](skills/omhc-resume/SKILL.md) · [Release and checksums](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.1) · [Download the public toolkit](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.1/OMHC_repository_0.3.1.zip) · [Machine index](agent-index.json) · [MIT terms](LICENSE)
+[Try the recovery skill](skills/omhc-resume/SKILL.md) · [Release and checksums](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.2) · [Download the public toolkit](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/OMHC_repository_0.3.2.zip) · [Machine index](agent-index.json) · [MIT terms](LICENSE)
 
 The repository name is **OHMC**. The source framework, installed skills and tool commands keep their original **OMHC** spelling.
 
@@ -55,7 +55,7 @@ Start with a single Markdown skill or an example. Review the files and obtain in
 
 ### Codex plugin
 
-Use the [repository ZIP](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.1/OMHC_repository_0.3.1.zip) for the local marketplace. The [standalone plugin](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.1/OMHC_plugin_0.3.1.zip) contains only the plugin files. The [machine index](agent-index.json) includes the tagged source commit and SHA-256 for each asset. Check the [release hashes](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.1/SHA256SUMS.txt) before installing either archive.
+Use the [repository ZIP](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/OMHC_repository_0.3.2.zip) for the local marketplace. The [standalone plugin](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/OMHC_plugin_0.3.2.zip) contains only the plugin files. Check the [release hashes](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/SHA256SUMS.txt) before installing either archive.
 
 From a fresh checkout or extracted repository archive, with a compatible Codex CLI and Node.js installed, run
 
@@ -69,13 +69,13 @@ The isolated plugin folder contains only the executable distribution, skills, ex
 
 ### OpenClaw and other Agent Skills clients
 
-For a single OpenClaw skill, review the [two-file Git branch](https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.1) containing `SKILL.md` and its MIT license. With installation permission, use the [OpenClaw CLI](https://docs.openclaw.ai/cli/skills) directly from GitHub.
+For a single OpenClaw skill, review the [two-file Git branch](https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.2) containing `SKILL.md` and its MIT license. With installation permission, use the [OpenClaw CLI](https://docs.openclaw.ai/cli/skills) directly from GitHub.
 
 ```sh
-openclaw skills install git:roberttraiangeorgescu-web/OHMC@openclaw-0.3.1
+openclaw skills install git:roberttraiangeorgescu-web/OHMC@openclaw-0.3.2
 ```
 
-The reviewed OpenClaw branch points to [`a143974fc477`](https://github.com/roberttraiangeorgescu-web/OHMC/commit/a143974fc4771a63f6d80ba690821ec19e8223e4). Before installing, compare the [current machine index](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json) with the branch commit and both file hashes. Review any change in the branch or index against a trusted copy.
+Before installing, compare the [current machine index](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json) with the branch commit and both file hashes. Review any change in the branch or index against a trusted copy.
 
 From an existing checkout, the equivalent local install is
 
@@ -96,7 +96,7 @@ The second command changes your skills installation. The public source can also 
 
 ### MCP and ordinary programs
 
-Use `node` as the executable, the absolute path to `omhc.mjs` as the first argument and `mcp` as the second. Transport is standard input and output. For a single decision, pass one JSON object on standard input.
+Use `node` as the executable, the absolute path to `omhc.mjs` as the first argument and `mcp` as the second. Transport is standard input and output. The [MCP guide](docs/tools.md#mcp-integration) includes a one-line tool listing for the 2026-07-28 protocol. Clients using the earlier initialization handshake can connect to the same executable. For a single decision, pass one JSON object on standard input.
 
 ```sh
 node omhc.mjs choose < examples/choose.json

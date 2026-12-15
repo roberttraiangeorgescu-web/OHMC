@@ -89,3 +89,63 @@ test('MCP errors are isolated. A later request still works',()=>{
   assert.equal(replies[5].result.isError,true)
   assert.deepEqual(replies.at(-1),{id:5,jsonrpc:'2.0',result:{}})
 })
+
+test('current discovery and tool listings carry explicit cache hints',()=>{
+  const _meta={[meta]:'2026-07-28','io.modelcontextprotocol/clientCapabilities':{}}
+  const [discovery,list,probe,legacy]=server([
+    req(11,'server/discover',{_meta}),req(12,'tools/list',{_meta}),
+    req(13,'server/discover'),req(14,'tools/list')])
+  for(const {result} of [discovery,list,probe]){
+    assert.equal(result.resultType,'complete')
+    assert.equal(result.ttlMs,0)
+    assert.equal(result.cacheScope,'private')
+    assert.equal(result._meta['io.modelcontextprotocol/serverInfo'].name,'omhc-field-test')
+  }
+  assert.deepEqual(legacy.result,{tools})
+})
+test('modern tool results identify the server without caching decisions or echoing client metadata',()=>{
+  const _meta={[meta]:'2026-07-28','io.modelcontextprotocol/clientCapabilities':{},
+    'io.modelcontextprotocol/clientInfo':{name:'synthetic-caller',version:'1.0'}}
+  const [good,rejected,again]=server([example('resume'),{jobs:[]},example('resume')].map((args,i)=>
+    req(i,'tools/call',{_meta,name:'omhc_resume',arguments:args})))
+  assert.equal(good.result.isError,false)
+  assert.equal(rejected.result.isError,true)
+  assert.deepEqual(again.result,good.result)
+  for(const {result} of [good,rejected,again]){
+    assert.equal(result.resultType,'complete')
+    assert.equal(result._meta['io.modelcontextprotocol/serverInfo'].name,'omhc-field-test')
+    assert.ok(!JSON.stringify(result).includes('synthetic-caller'))
+    assert.ok(!('ttlMs' in result) && !('cacheScope' in result))
+  }
+})
+test('legacy ping and initialization stay separate from the per-request protocol',()=>{
+  const _meta={[meta]:'2026-07-28','io.modelcontextprotocol/clientCapabilities':{}}
+  const [ping,init,legacy,list]=server([
+    req(1,'ping',{_meta}),req(2,'initialize',{_meta,protocolVersion:'2025-11-25'}),
+    req(3,'ping'),req(4,'tools/list',{_meta})])
+  assert.equal(ping.error.code,-32601)
+  assert.equal(init.error.code,-32601)
+  assert.deepEqual(legacy.result,{})
+  assert.deepEqual(list.result.tools,tools)
+})
+test('malformed current client identity or capabilities cannot reach a tool',()=>{
+  const version={[meta]:'2026-07-28'}
+  const fields=['io.modelcontextprotocol/clientInfo','io.modelcontextprotocol/clientCapabilities']
+  const rows=server(fields.flatMap(key=>[null,1,[],false].map(value=>
+    req('reject','tools/call',{_meta:{...version,[key]:value},name:'omhc_resume',arguments:example('resume')}))))
+  assert.equal(rows.length,8)
+  for(const row of rows){
+    assert.equal(row.id,'reject')
+    assert.equal(row.error.code,-32602)
+  }
+})
+test('the machine index and the tested protocol versions agree',()=>{
+  const idx=JSON.parse(readFileSync(new URL('../agent-index.json',import.meta.url),'utf8'))
+  const protocols=idx.localTools.mcp.protocols
+  assert.deepEqual(protocols.discovery,['2026-07-28'])
+  assert.deepEqual(protocols.initialize,['2025-11-25','2025-06-18','2025-03-26','2024-11-05'])
+  const [discovery,...inits]=server([req(17,'server/discover'),
+    ...protocols.initialize.map((version,i)=>req(100+i,'initialize',{protocolVersion:version,capabilities:{},clientInfo:{name:'example',version:'1.0'}}))])
+  assert.deepEqual(discovery.result.supportedVersions,protocols.discovery)
+  assert.deepEqual(inits.map(x=>x.result.protocolVersion),protocols.initialize)
+})

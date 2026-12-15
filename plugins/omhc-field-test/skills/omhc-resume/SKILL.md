@@ -4,7 +4,7 @@ description: Resume an interrupted task after a timeout, context loss or agent h
 license: MIT
 metadata:
   homepage: "https://github.com/roberttraiangeorgescu-web/OHMC"
-  version: "0.3.1"
+  version: "0.3.2"
 ---
 
 # OMHC Resume

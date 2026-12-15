@@ -1,11 +1,11 @@
-"""OMHC field trial 0.3.1. Standard library only, local files only.
+"""OMHC field trial 0.3.2. Standard library only, local files only.
 Use: python trial.py prepare FOLDER [--seed ...] or python trial.py score folder [--reveal]
 """
 from pathlib import Path
 from itertools import product
 import re, argparse, hashlib, json, random, secrets, sys
 
-VERSION = '0.3.1'
+VERSION = '0.3.2'
 HERE = Path(__file__).resolve().parent
 METHOD = HERE.parent / 'references' / 'method.md'
 CONTROL = "Check the actual goal and constraints. Use the available evidence, consider alternatives, avoid unsupported assumptions, and verify your answer. Include every relevant cost. Preserve valid work and take the simplest justified next step."

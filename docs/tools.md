@@ -71,6 +71,15 @@ For a service window [a,b], candidate launch times range from max(0, a − delay
 
 ## MCP integration
 
-Use `node /absolute/path/to/omhc.mjs mcp` as a local [stdio](https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio) process. Send newline-delimited JSON-RPC messages. [Discovery](https://modelcontextprotocol.io/specification/2026-07-28/server/discover), `tools/list`, `tools/call` and `ping` are available. The process also accepts the [legacy initialization handshake](https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle). No HTTP endpoint is required.
+Use `node /absolute/path/to/omhc.mjs mcp` as a local [stdio](https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio) process. Send one JSON-RPC message per line. Both protocol generations support `tools/list` and `tools/call`. No HTTP endpoint is required.
+
+- **2026-07-28** supports [discovery](https://modelcontextprotocol.io/specification/2026-07-28/server/discover) and per-request metadata. Include the protocol version and client capabilities in each request. Completed results identify the server in `_meta`. Discovery and tool listings return [cache hints](https://modelcontextprotocol.io/specification/2026-07-28/server/utilities/caching) with `ttlMs` set to zero and `cacheScope` set to `private`. Tool decisions carry no cache hints.
+- **Earlier clients** can use the [initialization handshake](https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle) and `ping`. The [2026-07-28 revision](https://modelcontextprotocol.io/specification/2026-07-28/changelog) removed both methods.
+
+For a current client, this one-line request lists all four tools.
+
+```json
+{"jsonrpc":"2.0","id":"list","method":"tools/list","params":{"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{}}}}
+```
 
 Successful calls return a text JSON representation and matching structured data. Decision inputs that fail the tool contract are tool errors. In a valid JSON request, ambiguous argument keys or numeric spellings return a parameter error with the original ID. An ambiguous request ID cannot be echoed. Unknown methods and names produce protocol errors. The local server cannot read C7 sources or run the evaluation scripts. Those are separate, explicitly invoked Python programs.

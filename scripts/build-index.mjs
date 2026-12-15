@@ -25,7 +25,7 @@ const skills=readdirSync(new URL('skills/',root),{withFileTypes:true}).filter(d=
   })
 
 // The tagged source has no embedded self-hash. The live index pins all completed downloads.
-if(pkg.version!=='0.3.1') throw Error('Review distribution references before publishing another version.')
+if(pkg.version!=='0.3.2') throw Error('Review distribution references before publishing another version.')
 const distribution={
   release:pkg.repository+'/releases/tag/v'+pkg.version,
   currentIndex:'https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json',
@@ -40,19 +40,6 @@ const distribution={
   }
 }
 
-// The hashes identify the separately tagged archives. This follow-up index is on main.
-const digests={
-  "OMHC_plugin_0.3.1.zip": "f2423b3610b4d60a1ef73f1e619b458a2a9c576930c5c66d5edd9db20b3f43b0",
-  "OMHC_repository_0.3.1.zip": "a58a06c6397ffc0a82eaaf5fb527a13420374fff6b632ae81d057447e7bba433",
-  "SHA256SUMS.txt": "a80060d0c61fa1c152aa4e299be67d55ed9b2a913ebec191b30d573c109225e2"
-}
-distribution.sourceCommit='bab8f8b6b9fe49d331188aa5f138024cd1750322'
-distribution.openclaw.expectedCommit='a143974fc4771a63f6d80ba690821ec19e8223e4'
-for(const item of distribution.assets){
-  if(!digests[item.name])throw Error('Missing reviewed download')
-  item.sha256=digests[item.name]
-}
-
 const index={
   format:'omhc-agent-index/2',repository:pkg.repository,license:'MIT',name:pkg.name,version:pkg.version,
   framework:'Ontodynamic Meta-Hyperstructural Cognition',scope:'Selected local exercises. C7 source files are separate.',
@@ -62,7 +49,8 @@ const index={
   skills,
   localTools:{
     runtime:'Node.js >=20',networkRequired:false,externalEffects:false,advisoryOnly:true,
-    mcp:{transport:'stdio',manifest:'mcp.json',argv:['node','omhc.mjs','mcp']},
+    mcp:{transport:'stdio',manifest:'mcp.json',argv:['node','omhc.mjs','mcp'],
+      protocols:{discovery:['2026-07-28'],initialize:['2025-11-25','2025-06-18','2025-03-26','2024-11-05']}},
     cli:{schemas:['node','omhc.mjs','tools'],demo:['node','omhc.mjs','demo'],input:'one UTF-8 JSON object on stdin'},
     contracts:'docs/tools.md',
     tools:tools.map(({name,description})=>{
