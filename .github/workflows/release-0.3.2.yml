@@ -1,0 +1,59 @@
+name: Publish OMHC Field Test 0.3.2
+# One release from existing public packages. No code from a checkout or ZIP is executed.
+on: create
+permissions: {}
+jobs:
+  publish:
+    if: github.repository_id == '1496435939' && github.repository == 'roberttraiangeorgescu-web/OHMC' && github.event.ref_type == 'branch' && github.event.ref == 'release-0.3.2'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Fetch and verify the three frozen public files
+        shell: bash
+        run: |
+          set -euo pipefail
+          for file in OMHC_plugin_0.3.2.zip OMHC_repository_0.3.2.zip SHA256SUMS.txt; do
+            curl --retry 4 --retry-all-errors --retry-delay 4 --fail --silent --show-error --proto '=https' --max-filesize 150000 --max-time 40 --output "$file" \
+              "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/51b8e9753346763071f85fac25a6fe05ea48e533/$file"
+          done
+          cat > release-notes.md <<'END_NOTES'
+          # OMHC Field Test 0.3.2
+
+          An MCP client using the 2026-07-28 protocol could discover the server and then reject the tool list. This release fixes that failure.
+
+          - Discovery and tool listings now carry the required cache hints. Every current result identifies the server. Decisions carry no cache hints.
+          - The [current protocol](https://modelcontextprotocol.io/specification/2026-07-28/changelog) uses per-request metadata. Earlier clients can still initialize and ping the server.
+          - The machine index lists the supported protocol versions. The [tool guide](https://github.com/roberttraiangeorgescu-web/OHMC/blob/v0.3.2/docs/tools.md#mcp-integration) includes a one-line listing request.
+          - The four decision algorithms, voluntary support rules and license are unchanged.
+
+          Use the repository ZIP for the local Codex marketplace, examples, evaluation and tests. The standalone plugin ZIP contains 22 files. Verify the SHA-256 checksums before installation. Run `node omhc.mjs demo` with Node.js 20 or later. Python 3.10 or later is optional for the evaluation and source reader.
+
+          The independent Field Test is available under MIT terms. The full OMHC C7 source collection remains separate. All tools run locally without payment. A downloaded support record cannot authorize a transfer.
+          END_NOTES
+          sha256sum --strict -c - <<'END_DIGESTS'
+          b0ca596bf5ed13281412384d27d562b4d91adaa24689eabbf12415658938030f  OMHC_plugin_0.3.2.zip
+          e6bf1d8e3de919865d687b9548a50de244a349cee67e1f15ac5ba958cc664940  OMHC_repository_0.3.2.zip
+          7f4941202ac7faaa8301bdd58581973d8d617da0d9190587a63ab86392453329  SHA256SUMS.txt
+          784ecedb7b6e22d2b9bfd62bcb5a181b422dc71245c96d668b745cd848256f7d  release-notes.md
+          END_DIGESTS
+      - name: Create the release for the verified source commit
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          repo='roberttraiangeorgescu-web/OHMC'
+          source='acadc6eb6313b8c293526d3b17bea4e7d4492c29'
+          test "$(gh api "repos/$repo" --jq '[.id,.visibility,.default_branch,.archived,.fork]|@tsv')" = $'1496435939\tpublic\tmain\tfalse\tfalse'
+          test "$(gh api "repos/$repo/commits/main" --jq .sha)" = "$source"
+          test "$(gh api "repos/$repo/commits/main" --jq .commit.tree.sha)" = '4ef979e726532d6338ba4799d3f409090fb5aae0'
+          test "$(gh api "repos/$repo/commits/downloads-0.3.2" --jq .sha)" = '51b8e9753346763071f85fac25a6fe05ea48e533'
+          test "$(gh api "repos/$repo/commits/openclaw-0.3.2" --jq .sha)" = '1e41093c91e6f367e91d856583df9b047c0fc294'
+          test "$(gh api "repos/$repo/releases/tags/v0.3.1" --jq .tag_name)" = 'v0.3.1'
+          test "$(gh api "repos/$repo/commits/v0.3.1" --jq .sha)" = 'bab8f8b6b9fe49d331188aa5f138024cd1750322'
+          test "$(gh api "repos/$repo/releases?per_page=100" --jq '[.[] | select(.tag_name == "v0.3.2")] | length')" = 0
+          test "$(gh api "repos/$repo/tags?per_page=100" --jq '[.[] | select(.name == "v0.3.2")] | length')" = 0
+          gh release create v0.3.2 --repo "$repo" --target "$source" --title 'OMHC Field Test 0.3.2' \
+            --notes-file release-notes.md OMHC_plugin_0.3.2.zip OMHC_repository_0.3.2.zip SHA256SUMS.txt
