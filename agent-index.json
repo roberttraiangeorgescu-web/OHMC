@@ -18,11 +18,13 @@
     "assets": [
       {
         "name": "OMHC_plugin_0.3.3.zip",
-        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/OMHC_plugin_0.3.3.zip"
+        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/OMHC_plugin_0.3.3.zip",
+        "sha256": "b3a742114715d8552264206fca3a6a6bf8340f5f2bb4c83e8b683ed13309ff01"
       },
       {
         "name": "OMHC_repository_0.3.3.zip",
-        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/OMHC_repository_0.3.3.zip"
+        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/OMHC_repository_0.3.3.zip",
+        "sha256": "e82e1378035404b40f6097286f0e7f8177a775502d43c5e7cfb05d58b9c03d0c"
       },
       {
         "name": "omhc-field-test-0.3.3.mcpb",
@@ -31,7 +33,8 @@
       },
       {
         "name": "SHA256SUMS.txt",
-        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/SHA256SUMS.txt"
+        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/SHA256SUMS.txt",
+        "sha256": "f59045e25778eb3b71cbdac6f08330da93cbf82caaf4e1db84e11f9fdb0d8697"
       }
     ],
     "openclaw": {
@@ -47,7 +50,8 @@
         "LICENSE": "6b1d3d300382b340a23d6a7741f9e8c8813270317ddc1abd6dfdb9f69ed6755a"
       },
       "expectedCommit": "3fba2dd80610b2ceee11445b147c22d2ba7b44e3"
-    }
+    },
+    "sourceCommit": "694129471c264a6ed1ab21da581c0069160aa9d6"
   },
   "skills": [
     {

@@ -40,7 +40,7 @@ const distribution={
   }
 }
 
-// The release tag cannot embed its own source commit or archive hash.
+// Main pins the completed release. The tagged source cannot embed its own hash.
 distribution.openclaw.expectedCommit='3fba2dd80610b2ceee11445b147c22d2ba7b44e3'
 
 const record=JSON.parse(read('server.json'))
@@ -51,6 +51,21 @@ if (record.version!==pkg.version || record.name!=='io.github.roberttraiangeorges
     artifact.registryType!=='mcpb' || artifact.transport.type!=='stdio' || !/^[0-9a-f]{64}$/.test(artifact.fileSha256))
   throw Error('Review the release bundle and server descriptor')
 bundle.sha256=artifact.fileSha256
+
+// All four assets have been read back from the published release.
+const digests={
+  "OMHC_plugin_0.3.3.zip": "b3a742114715d8552264206fca3a6a6bf8340f5f2bb4c83e8b683ed13309ff01",
+  "OMHC_repository_0.3.3.zip": "e82e1378035404b40f6097286f0e7f8177a775502d43c5e7cfb05d58b9c03d0c",
+  "SHA256SUMS.txt": "f59045e25778eb3b71cbdac6f08330da93cbf82caaf4e1db84e11f9fdb0d8697",
+  "omhc-field-test-0.3.3.mcpb": "fe682ed21a22628fbf3228b5c67159946cc8d4ccda6299d29049c2d48a68fff0"
+}
+distribution.sourceCommit='694129471c264a6ed1ab21da581c0069160aa9d6'
+if (Object.keys(digests).length!==distribution.assets.length || digests[bundle.name]!==bundle.sha256)
+  throw Error('Review the release checksums and MCPB digest')
+for(const entry of distribution.assets) {
+  if (!/^[a-f0-9]{64}$/.test(digests[entry.name])) throw Error('Missing reviewed download')
+  entry.sha256=digests[entry.name]
+}
 
 const index={
   format:'omhc-agent-index/2',repository:pkg.repository,license:'MIT',name:pkg.name,version:pkg.version,

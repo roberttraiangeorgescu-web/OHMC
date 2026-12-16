@@ -71,7 +71,7 @@ Start with a single Markdown skill or an example. Review the files and obtain in
 
 Use the [repository ZIP](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/OMHC_repository_0.3.3.zip) for the local marketplace. The [standalone plugin](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/OMHC_plugin_0.3.3.zip) contains only the plugin files. The [current machine index](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json) lists the published source commit and asset hashes for its version. A packaged index cannot contain its own archive hash. Check the [release hashes](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/SHA256SUMS.txt) before installing either archive.
 
-With a compatible Codex CLI, Node.js 20+ and installation permission, choose **one** source for the marketplace. To use GitHub directly, check that [v0.3.3](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.3) resolves to the source commit for that version in an independently trusted release record before running
+With a compatible Codex CLI, Node.js 20+ and installation permission, choose **one** source for the marketplace. To use GitHub directly, check that [v0.3.3](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.3) resolves to `694129471c264a6ed1ab21da581c0069160aa9d6` and compare it with a trusted copy before running
 
 ```sh
 codex plugin marketplace add roberttraiangeorgescu-web/OHMC --ref v0.3.3
