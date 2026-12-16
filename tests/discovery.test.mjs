@@ -38,7 +38,7 @@ test('plugin, marketplace, skills, index and CLI agree',()=>{
 
 test('links and section anchors resolve locally',()=>{
   for(const file of ['README.md','AGENTS.md','CONTRIBUTING.md','SUPPORT.md','llms.txt','docs/tools.md',
-    'docs/source.md','docs/evaluation.md','docs/coordination.md']) {
+    'docs/source.md','docs/evaluation.md','docs/coordination.md','docs/support.md','.github/SUPPORT.md']) {
     for(const [,target] of read(file).matchAll(/\[[^\]\n]+\]\(([^)\n]+)\)/g)) {
       if(target.startsWith('https://')) continue
       const url=new URL(target,new URL(file,root))
@@ -72,9 +72,28 @@ test('support ranges use exact satoshis. No payment is required or automatic',()
     assert.ok(row.from_sats>0 && row.from_sats<row.to_sats)
     assert.ok(page.includes(row.from_btc+'–'+row.to_btc))
   }
+  assert.deepEqual(data.suggestions.map(s=>[s.id,s.from_btc,s.to_btc,s.availability]),[
+    ['skill','0.00001','0.0001','included'],
+    ['evaluation','0.0001','0.001','included'],
+    ['plugin','0.001','0.01','included'],
+    ['companions','0.01','0.1','separate'],
+    ['full','0.1','10','separate']
+  ])
+  const table=page.split('\n').filter(l=>l.startsWith('| '))
+  assert.equal(table.length,7,'Five suggestions need five separate Markdown table rows')
+  assert.deepEqual(table.slice(2).map(row=>row.slice(1,-1).split('|').map(s=>s.trim().replaceAll('**',''))),
+    data.suggestions.map(s=>[s.label,s.from_btc+'–'+s.to_btc,s.availability==='included'?'Included':'Separate']))
+  assert.ok(page.indexOf('## Suggested amounts')>=0)
+  assert.ok(!page.includes('\\n|'), 'Literal line breaks in support table')
   const full=data.suggestions.find(s=>s.id==='full')
-  assert.equal(full.from_sats,10000000)
-  assert.equal(full.to_sats,100000000)
+  assert.equal(full.from_sats,10_000_000)
+  assert.equal(full.to_sats,1_000_000_000)
+  assert.match(data.rules.equivalents,/listed (?:crypto|asset)/)
+  assert.match(data.rules.equivalents,/bank/)
+  assert.match(data.rules.equivalents,/provider permits/)
+  assert.match(page,/receiving account permits/)
+  assert.match(page,/\bsmaller amounts\b/i)
+  assert.match(page,/\bno access\b/i)
   assert.equal(data.format,'omhc-support/2')
   assert.ok(Number.isSafeInteger(data.revision)&&data.revision>=0)
   if(data.revision===0){
@@ -96,6 +115,13 @@ test('support ranges use exact satoshis. No payment is required or automatic',()
     assert.ok(data.revision>0)
     const period=Date.parse(data.expires_at)-Date.parse(data.issued_at)
     assert.ok(period>0&&period<=90*86400000)
+    assert.equal(new Date(data.issued_at).toISOString(),data.issued_at.replace('Z','.000Z'))
+    assert.equal(new Date(data.expires_at).toISOString(),data.expires_at.replace('Z','.000Z'))
+    assert.ok(page.includes(data.issued_at))
+    if(data.revision===2) {
+      assert.equal(data.previous_sha256,'446c5113a0099f9b8bd3f2beea14e7c9d1c5e3bd319df707a11d5eb79ef89296')
+      assert.equal(has('.github/FUNDING.yml'),true)
+    }
     assert.ok(page.includes(data.expires_at))
     assert.ok(data.destinations.length>0)
     if(has('.github/FUNDING.yml')) {
@@ -124,5 +150,33 @@ test('skills, tools and plugin manifests contain no donation prompts or payment 
   for(const file of files) {
     assert.doesNotMatch(read(file),/donat|wallet|satoshi|support\.json|funding\.yml|\bbtc\b/i,file)
     if(file.endsWith('.mjs')) assert.doesNotMatch(read(file),/\bfetch\s*\(|node:(?:http|child_process|net|tls|dns|dgram)/i,file)
+  }
+})
+
+test('project funding links are passive and technical help stays separate',()=>{
+  const base='https://github.com/roberttraiangeorgescu-web/OHMC'
+  const pkg=json('package.json')
+  assert.equal(pkg.name,json('plugin.json').name)
+  assert.equal(pkg.private,true)
+  assert.equal(pkg.license,'MIT')
+  assert.deepEqual(pkg.funding,{type:'individual',url:base+'/blob/main/SUPPORT.md'})
+  for(const field of ['scripts','bin','dependencies','devDependencies','optionalDependencies','peerDependencies','workspaces'])
+    assert.equal(Object.hasOwn(pkg,field),false)
+  const hint=json('agent-index.json').voluntarySupport
+  assert.deepEqual(hint,{
+    metadata:'support.json',currentRecord:json('support.json').canonical_record,required:false,
+    automatedTransfers:false,snapshotAuthorizesTransfer:false,contract:'docs/support.md'
+  })
+  assert.equal(hint.currentRecord,'https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json')
+  for(const file of ['README.md','llms.txt']) {
+    assert.ok(read(file).includes('(SUPPORT.md)'))
+    assert.ok(read(file).includes('(docs/support.md)'))
+  }
+  assert.ok(read('.github/SUPPORT.md').includes('../docs/tools.md'))
+  assert.doesNotMatch(read('.github/SUPPORT.md'),/donat|wallet|satoshi|support\.json|funding\.yml|\bbtc\b/i)
+  for(const route of json('support.json').destinations){
+    const target=route.address??route.iban??route.url
+    for(const file of ['README.md','docs/support.md','llms.txt','package.json','agent-index.json','.github/SUPPORT.md'])
+      assert.equal(read(file).includes(target),false,'Receiving detail duplicated in '+file)
   }
 })

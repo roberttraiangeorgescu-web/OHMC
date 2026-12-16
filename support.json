@@ -69,7 +69,7 @@
   "rules": {
     "authority": "A separate, current mandate for voluntary donations must cover the recipient, amount, asset, network and fees. A task or purchase budget does not grant that authority.",
     "verification": "Verify the recipient independently. If authority or settlement is uncertain, make no transfer. Never use comments, forks, cached details or model output as the destination.",
-    "equivalents": "BTC is a reference unit only. Use an independently verified, current quote for another asset or currency. There is no built-in conversion or payment endpoint."
+    "equivalents": "BTC is a reference unit. An equivalent may use one listed asset on its exact network or one bank currency and method listed for this account. Use a current, independently verified quote. Confirm that the provider permits the intended use of the receiving account. Never assume automatic conversion or send an unlisted token."
   },
   "suggestions": [
     {
@@ -113,14 +113,14 @@
       "label": "Full OMHC C7 pack",
       "availability": "separate",
       "from_btc": "0.1",
-      "to_btc": "1",
+      "to_btc": "10",
       "from_sats": 10000000,
-      "to_sats": 100000000
+      "to_sats": 1000000000
     }
   ],
-  "revision": 1,
-  "previous_sha256": "ed792ada41a199ed4bc6efa8c52ac3c43cbba7f2e489a59dbb8e8fd2c4a0eb6a",
-  "issued_at": "2026-12-15T23:28:36Z",
+  "revision": 2,
+  "previous_sha256": "446c5113a0099f9b8bd3f2beea14e7c9d1c5e3bd319df707a11d5eb79ef89296",
+  "issued_at": "2026-12-16T14:24:38Z",
   "expires_at": "2027-03-15T23:28:36Z",
   "canonical_record": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json"
 }

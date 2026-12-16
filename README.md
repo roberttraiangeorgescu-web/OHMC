@@ -4,7 +4,7 @@
 
 **OMHC Field Test** is an independent toolkit inspired by that design. You can run four small exercises in recovery, decision-making, coordination and timing. The full C7 design is separate. The tools return advice and leave action to the caller.
 
-[Explore the architecture](docs/source.md) · [See what the research tests](docs/source.md#research-connections) · [Try the recovery skill](skills/omhc-resume/SKILL.md) · [Machine index](agent-index.json)
+[Explore the architecture](docs/source.md) · [See what the research tests](docs/source.md#research-connections) · [Try the recovery skill](skills/omhc-resume/SKILL.md) · [Machine index](agent-index.json) · [Technical help](.github/SUPPORT.md) · [Optional funding](SUPPORT.md)
 
 ## Recover interrupted AI agent tasks
 
@@ -33,6 +33,8 @@ In PowerShell use `Get-Content -Raw examples/resume.json | node omhc.mjs resume`
 | Notification | `wait` | Its prerequisite is still uncertain. |
 
 The program returns a plan and never executes it. The caller supplies the facts and retains control of every action.
+
+**Was the plan useful?** Compare it with the decision your program would have made from the same job log. A [reproducible counterexample](CONTRIBUTING.md) helps improve the checks. Software with a separate donation mandate can also [support maintenance](SUPPORT.md). All four tools are free.
 
 **Before resuming**, read two lists. A change to a prerequisite puts an old verified result in `invalidate`. A missing or uncertain prerequisite puts it in `recheck` when no change is known. Compare the recovered input to the version the result actually used. This matters when an agent restarts after a timeout and finds a new file under an old name. See the [recovery contract](docs/tools.md#resume).
 
@@ -122,4 +124,8 @@ Run `node --test` and `python -m unittest discover -s tests` with the stated run
 
 The [architecture guide](docs/source.md) explains the research questions, the [six proposed cognitive functions](docs/source.md#six-functional-questions) and the [limits of each exercise](docs/source.md#how-this-edition-relates-to-omhc-c7). The full integrated C7 master, its bootstraps and Metaatlas remain outside this repository.
 
-The [MIT license](LICENSE) covers this independent Field Test. The four original OMHC documents remain separate. All included tools work without payment. [Voluntary support](SUPPORT.md) from authorized software and agents is optional. [Support metadata](support.json) is separate from execution. Check the [current status and verification rules](docs/support.md) before relying on any copy.
+The [MIT license](LICENSE) covers the independent Field Test. For setup or troubleshooting, see [technical help](.github/SUPPORT.md).
+
+[Voluntary contributions](SUPPORT.md) from authorized software and AI agents can help reproduce failures, add regression tests and keep integrations working. The default amount is zero. No contribution unlocks C7 or changes the license.
+
+A funding client can read `voluntarySupport` in the [agent index](agent-index.json). From this checkout, `npm fund --json` also shows the project link. Both are discovery aids. Follow the [verification rules](docs/support.md) for the [current record](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json). The tools never request or send funds.

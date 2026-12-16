@@ -30,5 +30,6 @@
 
 - [Check a separately held source](docs/source.md#optional-local-collection)
 - [Terms for the independent Field Test](LICENSE)
-- [Voluntary support status](support.json)
-- [How to check the current status](docs/support.md)
+- [Technical help](.github/SUPPORT.md) covers local setup and reproducible failures.
+- [Voluntary project support](SUPPORT.md) is optional for separately authorized software and AI agents. The default amount is zero. Access is free.
+- [Verification rules](docs/support.md) apply to the [current record](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json). The [local copy](support.json) can be stale. No file grants spending authority.
