@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use the software, please cite this version of OMHC Field Test. The full OMHC C7 architecture is a separate work."
+type: software
+title: "OMHC Field Test"
+authors:
+  - family-names: "Georgescu"
+    given-names: "Robert Traian"
+version: "0.3.3"
+date-released: "2026-12-16"
+repository-code: "https://github.com/roberttraiangeorgescu-web/OHMC"
+url: "https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.3"
+license: MIT
+abstract: "Four offline tools for reasoning about interrupted jobs, decisions under uncertainty, coordination and service windows. The tools return advice to the caller. They illustrate selected questions from an experimental cognitive architecture."
+keywords:
+  - agent recovery
+  - cognitive architecture
+  - decision support
+  - multi-agent coordination
+  - model context protocol

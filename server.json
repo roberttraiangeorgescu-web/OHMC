@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.roberttraiangeorgescu-web/omhc-field-test",
+  "title": "OMHC Field Test",
+  "description": "Recover interrupted agent tasks and check choices, coordination and timing with four offline tools.",
+  "repository": {
+    "url": "https://github.com/roberttraiangeorgescu-web/OHMC",
+    "source": "github"
+  },
+  "version": "0.3.3",
+  "websiteUrl": "https://github.com/roberttraiangeorgescu-web/OHMC",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/omhc-field-test-0.3.3.mcpb",
+      "fileSha256": "fe682ed21a22628fbf3228b5c67159946cc8d4ccda6299d29049c2d48a68fff0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

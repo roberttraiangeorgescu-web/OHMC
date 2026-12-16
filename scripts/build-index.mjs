@@ -25,13 +25,13 @@ const skills=readdirSync(new URL('skills/',root),{withFileTypes:true}).filter(d=
   })
 
 // The tagged source has no embedded self-hash. The live index pins all completed downloads.
-if(pkg.version!=='0.3.2') throw Error('Review distribution references before publishing another version.')
+if(pkg.version!=='0.3.3') throw Error('Review distribution references before publishing another version.')
 const distribution={
   release:pkg.repository+'/releases/tag/v'+pkg.version,
   currentIndex:'https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json',
   checksums:pkg.repository+'/releases/download/v'+pkg.version+'/SHA256SUMS.txt',
   installRequiresPermission:true,
-  assets:['OMHC_plugin_'+pkg.version+'.zip','OMHC_repository_'+pkg.version+'.zip','SHA256SUMS.txt']
+  assets:['OMHC_plugin_'+pkg.version+'.zip','OMHC_repository_'+pkg.version+'.zip','omhc-field-test-'+pkg.version+'.mcpb','SHA256SUMS.txt']
     .map(name=>({name,url:pkg.repository+'/releases/download/v'+pkg.version+'/'+name})),
   openclaw:{
     skill:'omhc-resume',
@@ -40,18 +40,17 @@ const distribution={
   }
 }
 
-// The hashes identify the separately tagged archives. This follow-up index is on main.
-const digests={
-  "OMHC_plugin_0.3.2.zip": "b0ca596bf5ed13281412384d27d562b4d91adaa24689eabbf12415658938030f",
-  "OMHC_repository_0.3.2.zip": "e6bf1d8e3de919865d687b9548a50de244a349cee67e1f15ac5ba958cc664940",
-  "SHA256SUMS.txt": "7f4941202ac7faaa8301bdd58581973d8d617da0d9190587a63ab86392453329"
-}
-distribution.sourceCommit='acadc6eb6313b8c293526d3b17bea4e7d4492c29'
-distribution.openclaw.expectedCommit='1e41093c91e6f367e91d856583df9b047c0fc294'
-for(const item of distribution.assets){
-  if(!digests[item.name])throw Error('Missing reviewed download')
-  item.sha256=digests[item.name]
-}
+// The release tag cannot embed its own source commit or archive hash.
+distribution.openclaw.expectedCommit='3fba2dd80610b2ceee11445b147c22d2ba7b44e3'
+
+const record=JSON.parse(read('server.json'))
+const artifact=record.packages[0]
+const bundle=distribution.assets.find(entry=>entry.name.endsWith('.mcpb'))
+if (record.version!==pkg.version || record.name!=='io.github.roberttraiangeorgescu-web/omhc-field-test' ||
+    record.repository.url!==pkg.repository || record.packages.length!==1 || artifact.identifier!==bundle.url ||
+    artifact.registryType!=='mcpb' || artifact.transport.type!=='stdio' || !/^[0-9a-f]{64}$/.test(artifact.fileSha256))
+  throw Error('Review the release bundle and server descriptor')
+bundle.sha256=artifact.fileSha256
 
 const index={
   format:'omhc-agent-index/2',repository:pkg.repository,license:'MIT',name:pkg.name,version:pkg.version,
@@ -72,7 +71,8 @@ const index={
       return {name,description,argv:['node','omhc.mjs',cmd],example,example_sha256:sha(read(example))}
     })
   },
-  evaluation:'docs/evaluation.md',sourceNotes:'docs/source.md',
+  evaluation:'docs/evaluation.md',sourceNotes:'docs/source.md',evidence:'docs/evidence.md',
+  mcpDescriptor:'server.json',citation:'CITATION.cff',security:'SECURITY.md',
   voluntarySupport:{metadata:'support.json',currentRecord:'https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json',
     required:false,automatedTransfers:false,snapshotAuthorizesTransfer:false,contract:'docs/support.md'}
 }

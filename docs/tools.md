@@ -83,3 +83,18 @@ For a current client, this one-line request lists all four tools.
 ```
 
 Successful calls return a text JSON representation and matching structured data. Decision inputs that fail the tool contract are tool errors. In a valid JSON request, ambiguous argument keys or numeric spellings return a parameter error with the original ID. An ambiguous request ID cannot be echoed. Unknown methods and names produce protocol errors. The local server cannot read C7 sources or run the evaluation scripts. Those are separate, explicitly invoked Python programs.
+
+## Reproduce the bundle
+
+An MCPB file is a ZIP package for a compatible client. This one runs a local Node.js 20+ process over standard input and output. It includes a manifest, a short guide, the license, three JavaScript source files and four synthetic examples. The package is unsigned. A hash from the same source checks consistency only.
+
+From a trusted checkout of version 0.3.3 with LF line endings and Python 3.10 or later, choose an existing directory outside the checkout. For example, with the parent directory as the destination, run
+
+```sh
+python scripts/build-bundle.py --out ..
+python -m unittest discover -s tests -p test_bundle.py
+```
+
+Compare the printed SHA-256 with the `fileSha256` in a separately trusted [server descriptor](../server.json) for this exact version. Verify the downloaded bytes too. Use `Get-FileHash -Algorithm SHA256` on Windows or `sha256sum` on Linux. Stop if anything differs. The builder refuses to replace a different file.
+
+The manifest describes what a compatible client may launch after approval. The descriptor identifies the artifact. Its presence does not establish a registry listing. You can also use the [direct stdio setup](#mcp-integration) without installing a bundle.

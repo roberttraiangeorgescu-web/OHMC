@@ -12,7 +12,7 @@ A caller that lost an upload response may need to check a receipt before retryin
 
 - GitHub's Sponsor link and the `funding.url` in [package.json](../package.json) point to the [project page](../SUPPORT.md). A current checkout can expose that URL with `npm fund --json`. No installation is needed.
 - [agent-index.json](../agent-index.json) gives the canonical record URL under `voluntarySupport.currentRecord`. The format is specific to OMHC. Read it as data. It grants no permissions.
-- A release preserves its original files. The 0.3.2 archive predates active receiving details. A page or discovery link can remain visible after expiry or suspension.
+- A release preserves its original files. The 0.3.2 archive predates active receiving details. The 0.3.3 archive includes a dated snapshot. Always check the current record. A page or discovery link can remain visible after expiry or suspension.
 
 ## Read the status safely
 

@@ -89,7 +89,23 @@ test('release links, direct skill files and optional completed hashes identify t
   assert.equal(d.release,root+'tag/v'+idx.version)
   const base=root+'download/v'+idx.version+'/'
   assert.equal(d.checksums,base+'SHA256SUMS.txt')
-  assert.equal(d.assets.length,3)
+  assert.deepEqual(d.assets.map(a=>a.name).sort(),[
+    'OMHC_plugin_'+idx.version+'.zip','OMHC_repository_'+idx.version+'.zip',
+    'omhc-field-test-'+idx.version+'.mcpb','SHA256SUMS.txt'
+  ].sort())
+  const record=JSON.parse(read(idx.mcpDescriptor))
+  const artifact=d.assets.find(a=>a.name.endsWith('.mcpb'))
+  assert.equal(record.version,idx.version)
+  assert.equal(record.packages.length,1)
+  assert.equal(record.packages[0].identifier,artifact.url)
+  assert.match(artifact.sha256,/^[a-f0-9]{64}$/)
+  assert.equal(record.packages[0].fileSha256,artifact.sha256)
+  for(const name of ['citation','security','evidence','mcpDescriptor']) {
+    assert.ok(read(idx[name]).trim())
+    assert.ok(read('llms.txt').includes('('+idx[name]+')'))
+  }
+  assert.match(d.openclaw.expectedCommit,/^[a-f0-9]{40}$/)
+  assert.ok(read('README.md').includes(idx.repository+'/commit/'+d.openclaw.expectedCommit+')'))
   assert.equal(d.openclaw.argv.at(-1),'git:roberttraiangeorgescu-web/OHMC@openclaw-'+idx.version)
   const skill=idx.skills.find(s=>s.name==='omhc-resume')
   assert.equal(d.openclaw.files['SKILL.md'],skill.sha256)

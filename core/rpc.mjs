@@ -4,7 +4,7 @@ const modern='2026-07-28'
 const legacy=['2025-11-25','2025-06-18','2025-03-26','2024-11-05']
 const versionKey='io.modelcontextprotocol/protocolVersion'
 const infoKey='io.modelcontextprotocol/serverInfo'
-const info={name:'omhc-field-test',version:'0.3.2'}
+const info={name:'omhc-field-test',version:'0.3.3'}
 const caps={tools:{}}
 const object=value=>value!==null && typeof value==='object' && !Array.isArray(value)
 

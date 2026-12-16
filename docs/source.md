@@ -74,6 +74,8 @@ The joint claim requires **one compatible system** to support the functions toge
 
 ## Testing for learning
 
+The [reproducible recovery comparison](evidence.md) shows why the system might need a better record. In the fixed example a simple direct rule performs just as well as the general tool once both can see that record.
+
 Suppose a system develops a way to match uploads to receipts. Save the method with its version and assumptions. Later, give the system a different problem, such as a batch job that timed out after submission. Can it recognize when the method applies, use it correctly and avoid submitting the batch twice?
 
 One proposed experiment would keep model weights fixed and let the system revise an external procedure. Measure performance before the change, during acquisition, on later reuse and on fresh tasks. Check what the later process actually loaded and used. Then vary a corrected fact, a change in the environment and a withdrawal of permission separately.
@@ -94,7 +96,7 @@ Each study has its own assumptions. Their mathematical results do not establish 
 
 ## How this edition relates to OMHC C7
 
-These exercises draw on the C7 master (`OMHC-COMPLETE-2026-10-09-C7`). The V31 Metaatlas helps readers locate the relevant clauses. The table maps Field Test 0.3.2 to line numbers in the original C7 Markdown master.
+These exercises draw on the C7 master (`OMHC-COMPLETE-2026-10-09-C7`). The V31 Metaatlas helps readers locate the relevant clauses. The table maps Field Test 0.3.3 to line numbers in the original C7 Markdown master.
 
 | Local component | Where to look in the C7 master | What this edition leaves out |
 | --- | --- | --- |

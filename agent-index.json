@@ -3,7 +3,7 @@
   "repository": "https://github.com/roberttraiangeorgescu-web/OHMC",
   "license": "MIT",
   "name": "omhc-field-test",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "framework": "Ontodynamic Meta-Hyperstructural Cognition",
   "scope": "OMHC is an experimental blueprint for an artificial mind. Field Test explores selected decisions locally. It does not implement the complete architecture. C7 source files are separate.",
   "summary": "Recover interrupted work, test choices across scenarios, find shared launch windows and coordinate agents with partial information. Includes a local evaluation kit.",
@@ -11,25 +11,27 @@
   "plugin": "plugin.json",
   "codexMarketplace": ".agents/plugins/marketplace.json",
   "distribution": {
-    "release": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.2",
+    "release": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.3",
     "currentIndex": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json",
-    "checksums": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/SHA256SUMS.txt",
+    "checksums": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/SHA256SUMS.txt",
     "installRequiresPermission": true,
     "assets": [
       {
-        "name": "OMHC_plugin_0.3.2.zip",
-        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/OMHC_plugin_0.3.2.zip",
-        "sha256": "b0ca596bf5ed13281412384d27d562b4d91adaa24689eabbf12415658938030f"
+        "name": "OMHC_plugin_0.3.3.zip",
+        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/OMHC_plugin_0.3.3.zip"
       },
       {
-        "name": "OMHC_repository_0.3.2.zip",
-        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/OMHC_repository_0.3.2.zip",
-        "sha256": "e6bf1d8e3de919865d687b9548a50de244a349cee67e1f15ac5ba958cc664940"
+        "name": "OMHC_repository_0.3.3.zip",
+        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/OMHC_repository_0.3.3.zip"
+      },
+      {
+        "name": "omhc-field-test-0.3.3.mcpb",
+        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/omhc-field-test-0.3.3.mcpb",
+        "sha256": "fe682ed21a22628fbf3228b5c67159946cc8d4ccda6299d29049c2d48a68fff0"
       },
       {
         "name": "SHA256SUMS.txt",
-        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/SHA256SUMS.txt",
-        "sha256": "7f4941202ac7faaa8301bdd58581973d8d617da0d9190587a63ab86392453329"
+        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/SHA256SUMS.txt"
       }
     ],
     "openclaw": {
@@ -38,22 +40,21 @@
         "openclaw",
         "skills",
         "install",
-        "git:roberttraiangeorgescu-web/OHMC@openclaw-0.3.2"
+        "git:roberttraiangeorgescu-web/OHMC@openclaw-0.3.3"
       ],
       "files": {
-        "SKILL.md": "f3920703b4966154b5d4ca62084502924279d62f99c688dd2bd8d80798e0cc50",
+        "SKILL.md": "7cea68f2e04de462c9db2d11b00c55148d887a6794bc51790bf75175590d5128",
         "LICENSE": "6b1d3d300382b340a23d6a7741f9e8c8813270317ddc1abd6dfdb9f69ed6755a"
       },
-      "expectedCommit": "1e41093c91e6f367e91d856583df9b047c0fc294"
-    },
-    "sourceCommit": "acadc6eb6313b8c293526d3b17bea4e7d4492c29"
+      "expectedCommit": "3fba2dd80610b2ceee11445b147c22d2ba7b44e3"
+    }
   },
   "skills": [
     {
       "name": "omhc-decide",
       "description": "Review an agent decision when observations are incomplete, several actors must coordinate, a deadline can close or a prior result may be stale. Use for uncertain next steps, plan selection and task recovery.",
       "path": "skills/omhc-decide/SKILL.md",
-      "sha256": "98cb021e8e03f0cdcb2863509a3b6a7c007c1d324069790c6ea7cecbd2c8ef98",
+      "sha256": "15b4933ce39b3f8ca46bff8d49cadcd6f2a0a4149ebbb190b0e9d79273869746",
       "requires": [],
       "resources": [
         {
@@ -66,7 +67,7 @@
       "name": "omhc-evaluate",
       "description": "Prepare or score a matched test of ordinary reasoning, a concise checklist and the compact OMHC decision aid. Use for agent evaluation and reporting cost or errors. No external model calls.",
       "path": "skills/omhc-evaluate/SKILL.md",
-      "sha256": "3024ac60722d4a8215f45770beb58bf4389b405299b744e8bea91fc7381102e7",
+      "sha256": "64024c04d63ec270a2d15ad3678f8aa160bedc9e3b925b677a1ccea06b8302c8",
       "requires": [
         "Python >=3.10",
         "new local study directory"
@@ -74,7 +75,7 @@
       "resources": [
         {
           "path": "skills/omhc-evaluate/scripts/trial.py",
-          "sha256": "0e1da4d6e14eeef113f779757f39f5563bcdb905e97469ff95799f5ce9798363"
+          "sha256": "3eff8713d046b9fa7856057346d5996ef434fca43436ae64b20e55fd1ce5977f"
         },
         {
           "path": "skills/omhc-evaluate/references/method.md",
@@ -90,7 +91,7 @@
       "name": "omhc-resume",
       "description": "Resume an interrupted task after a timeout, context loss or agent handoff. Identify completed work, isolate uncertain side effects and find the next safe step without repeating a submission. Use when a retry could duplicate work or requirements have changed.",
       "path": "skills/omhc-resume/SKILL.md",
-      "sha256": "f3920703b4966154b5d4ca62084502924279d62f99c688dd2bd8d80798e0cc50",
+      "sha256": "7cea68f2e04de462c9db2d11b00c55148d887a6794bc51790bf75175590d5128",
       "requires": [],
       "resources": [
         {
@@ -103,7 +104,7 @@
       "name": "omhc-source",
       "description": "Consult an already authorized local OMHC C7 source collection, verify the edition, and find the clauses for a real task. Use only if an authorized source folder is explicitly supplied and can be processed in this host.",
       "path": "skills/omhc-source/SKILL.md",
-      "sha256": "c0b9dfe034c39dae13fbb4725adda6022c1acddb990aa6359a5db17d43b92642",
+      "sha256": "796754fb5f84589307b94dd72111c8f7eff27d75aad7d7725d0653fe6d7ca5f4",
       "requires": [
         "Python >=3.10",
         "authorized local OMHC C7 files"
@@ -208,6 +209,10 @@
   },
   "evaluation": "docs/evaluation.md",
   "sourceNotes": "docs/source.md",
+  "evidence": "docs/evidence.md",
+  "mcpDescriptor": "server.json",
+  "citation": "CITATION.cff",
+  "security": "SECURITY.md",
   "voluntarySupport": {
     "metadata": "support.json",
     "currentRecord": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json",

@@ -14,6 +14,7 @@ python -m unittest discover -s tests
 | Check | Independent comparison or failure condition |
 | --- | --- |
 | Recovery | 2,048 three-job combinations compared with a repeated reachability calculation. Separate cases cover missing parents, cycles, permissions, external actions and rechecking output after a dependency returns. |
+| Information retained | [Three upload histories](evidence.md), all nine flag rules and a direct rule on twelve cases. The direct rule ties the tool on this example. |
 | Choice | 768 small cost and budget combinations compared with a threshold search. |
 | Timing | 4,096 pairs of schedules checked against integer time simulation, plus boundary and gap examples. |
 | Coordination | All 65,536 allowed-output tables for four binary observation pairs compared with a direct search of the 16 possible policies. The test removes each member of each reported conflict. |

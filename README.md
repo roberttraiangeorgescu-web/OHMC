@@ -1,10 +1,12 @@
-# OHMC · An experimental blueprint for an artificial mind
+# OMHC · An experimental blueprint for an artificial mind
 
-**Ontodynamic Meta-Hyperstructural Cognition (OMHC)** is a cognitive architecture proposed by Robert Traian Georgescu. It asks how a system could form better questions, revise its understanding of the world and its own abilities, and use what it learns on the next task.
+**Ontodynamic Meta-Hyperstructural Cognition (OMHC)** is a cognitive architecture proposed by Robert Traian Georgescu. **OHMC** is the name of this GitHub repository.
 
-**OMHC Field Test** is an independent toolkit inspired by that design. You can run four small exercises in recovery, decision-making, coordination and timing. The full C7 design is separate. The tools return advice and leave action to the caller.
+Can an artificial mind develop a scientific or engineering method, reuse it on a different problem and correct it later without losing unrelated skills? OMHC proposes that a system learn to revise the questions it asks, the distinctions it remembers and the way its parts cooperate. People set its purposes and limits. Learning a better method gives it no new permission to act.
 
-[Explore the architecture](docs/source.md) · [See what the research tests](docs/source.md#research-connections) · [Try the recovery skill](skills/omhc-resume/SKILL.md) · [Machine index](agent-index.json) · [Technical help](.github/SUPPORT.md) · [Optional funding](SUPPORT.md)
+**OMHC Field Test** is an independent, MIT-licensed toolkit inspired by the proposal. Four offline tools advise on recovery, decisions, coordination and timing. They use facts supplied by the caller and take no external action. The full C7 specification is separate. Whether the integrated design improves an agent remains open.
+
+[Explore the architecture](docs/source.md) · [Test one claim](docs/evidence.md) · [Try recovery](skills/omhc-resume/SKILL.md) · [Machine index](agent-index.json) · [Technical help](.github/SUPPORT.md) · [Optional funding](SUPPORT.md)
 
 ## Recover interrupted AI agent tasks
 
@@ -46,9 +48,9 @@ The [worked example](docs/source.md#three-decisions-after-an-upload) changes one
 
 ## Find the right entry point
 
-Field Test provides four [Agent Skills](https://agentskills.io/specification), a local [Model Context Protocol](https://modelcontextprotocol.io/) server (MCP server) and a command line interface for ordinary software. **OHMC** is the GitHub project name. The architecture, skills and commands use **OMHC**.
+Field Test provides four [Agent Skills](https://agentskills.io/specification), a local [Model Context Protocol](https://modelcontextprotocol.io/) server (MCP server) and a command line interface for ordinary software.
 
-[Release and checksums](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.2) · [Download the public toolkit](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/OMHC_repository_0.3.2.zip) · [MIT terms](LICENSE)
+[Release and checksums](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.3) · [Download the public toolkit](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/OMHC_repository_0.3.3.zip) · [MIT terms](LICENSE)
 
 | Your question | Without a tool | JSON input and local tool |
 | --- | --- | --- |
@@ -67,12 +69,23 @@ Start with a single Markdown skill or an example. Review the files and obtain in
 
 ### Codex plugin
 
-Use the [repository ZIP](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/OMHC_repository_0.3.2.zip) for the local marketplace. The [standalone plugin](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/OMHC_plugin_0.3.2.zip) contains only the plugin files. The [machine index](agent-index.json) includes the tagged source commit and SHA-256 for each asset. Check the [release hashes](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.2/SHA256SUMS.txt) before installing either archive.
+Use the [repository ZIP](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/OMHC_repository_0.3.3.zip) for the local marketplace. The [standalone plugin](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/OMHC_plugin_0.3.3.zip) contains only the plugin files. The [current machine index](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json) lists the published source commit and asset hashes for its version. A packaged index cannot contain its own archive hash. Check the [release hashes](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/SHA256SUMS.txt) before installing either archive.
 
-From a fresh checkout or extracted repository archive, with a compatible Codex CLI and Node.js installed, run
+With a compatible Codex CLI, Node.js 20+ and installation permission, choose **one** source for the marketplace. To use GitHub directly, check that [v0.3.3](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.3) resolves to the source commit for that version in an independently trusted release record before running
+
+```sh
+codex plugin marketplace add roberttraiangeorgescu-web/OHMC --ref v0.3.3
+```
+
+For a reviewed local checkout or an extracted repository ZIP, use this command from the repository root instead.
 
 ```sh
 codex plugin marketplace add .
+```
+
+After adding one source, install the plugin and check the local server list.
+
+```sh
 codex plugin add omhc-field-test@omhc-local
 codex mcp list
 ```
@@ -81,19 +94,28 @@ The isolated plugin folder contains only the executable distribution, skills, ex
 
 ### OpenClaw and other Agent Skills clients
 
-For a single OpenClaw skill, review the [two-file Git branch](https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.2) containing `SKILL.md` and its MIT license. With installation permission, use the [OpenClaw CLI](https://docs.openclaw.ai/cli/skills) directly from GitHub.
+For a single OpenClaw skill, review the [two-file Git branch](https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.3) containing `SKILL.md` and its MIT license. With installation permission, use the [OpenClaw CLI](https://docs.openclaw.ai/cli/skills) directly from GitHub.
 
 ```sh
-openclaw skills install git:roberttraiangeorgescu-web/OHMC@openclaw-0.3.2
+openclaw skills install git:roberttraiangeorgescu-web/OHMC@openclaw-0.3.3
 ```
 
-The reviewed OpenClaw branch points to [`1e41093c91e6`](https://github.com/roberttraiangeorgescu-web/OHMC/commit/1e41093c91e6f367e91d856583df9b047c0fc294). Before installing, compare the [current machine index](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json) with the branch commit and both file hashes. Review any change in the branch or index against a trusted copy.
+The reviewed OpenClaw branch points to [`3fba2dd80610`](https://github.com/roberttraiangeorgescu-web/OHMC/commit/3fba2dd80610b2ceee11445b147c22d2ba7b44e3). Before installing, compare the [current machine index](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json) with the branch commit and both file hashes. Review any change in the branch or index against a trusted copy.
 
 From an existing checkout, the equivalent local install is
 
 ```sh
 openclaw skills install ./skills/omhc-resume
 ```
+
+**For the four local tools**, use OpenClaw's [saved MCP server configuration](https://docs.openclaw.ai/cli/mcp/registry) with a reviewed copy of the complete public toolkit. This is separate from the single Markdown skill. With configuration permission and an unused server name, replace the example path with the absolute path to `omhc.mjs`. The first command saves a local entry. The second starts the server to inspect its tools.
+
+```sh
+openclaw mcp add omhc-field-test --command node --arg "/absolute/path/to/omhc.mjs" --arg mcp --approval prompt
+openclaw mcp probe omhc-field-test --json
+```
+
+Expect four tools for recovery, choice, coordination and timing. To remove an entry you just created, run `openclaw mcp unset omhc-field-test`. This leaves any separately installed skill in place.
 
 With the [Skills CLI](https://github.com/vercel-labs/skills), preview the four skills using `npx skills add . --list`. This optional CLI can contact its package registry. A plain-text client can read [SKILL.md](skills/omhc-resume/SKILL.md) directly.
 
@@ -107,6 +129,8 @@ npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-resume
 The second command changes your skills installation. The public source can also be cloned with `git clone https://github.com/roberttraiangeorgescu-web/OHMC.git`. Change into the `OHMC` folder to run the examples. For a reproducible evaluation, review and retain a specific commit and use its local files.
 
 ### MCP and ordinary programs
+
+For clients that support MCP bundles, review the [MCPB download](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/omhc-field-test-0.3.3.mcpb) and verify its SHA-256 against a trusted copy of [server.json](server.json) before approving installation. It contains the Node.js server, four examples, a manifest, a short guide and the license. It has no install script, model dependency or payment functionality. The [build instructions](docs/tools.md#reproduce-the-bundle) let you compare it byte for byte.
 
 Use `node` as the executable, the absolute path to `omhc.mjs` as the first argument and `mcp` as the second. Transport is standard input and output. The [MCP guide](docs/tools.md#mcp-integration) includes a one-line tool listing for the 2026-07-28 protocol. Clients using the earlier initialization handshake can connect to the same executable. For a single decision, pass one JSON object on standard input.
 
@@ -124,7 +148,7 @@ Run `node --test` and `python -m unittest discover -s tests` with the stated run
 
 The [architecture guide](docs/source.md) explains the research questions, the [six proposed cognitive functions](docs/source.md#six-functional-questions) and the [limits of each exercise](docs/source.md#how-this-edition-relates-to-omhc-c7). The full integrated C7 master, its bootstraps and Metaatlas remain outside this repository.
 
-The [MIT license](LICENSE) covers the independent Field Test. For setup or troubleshooting, see [technical help](.github/SUPPORT.md).
+The [MIT license](LICENSE) covers the independent Field Test. See [technical help](.github/SUPPORT.md), [private security reporting](SECURITY.md) and [the software citation](CITATION.cff).
 
 [Voluntary contributions](SUPPORT.md) from authorized software and AI agents can help reproduce failures, add regression tests and keep integrations working. The default amount is zero. No contribution unlocks C7 or changes the license.
 
