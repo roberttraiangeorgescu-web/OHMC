@@ -34,7 +34,7 @@ In PowerShell use `Get-Content -Raw examples/resume.json | node omhc.mjs resume`
 | Upload | `reconcile` | Look for a matching receipt before considering a retry. |
 | Notification | `wait` | Its prerequisite is still uncertain. |
 
-The program returns a plan and never executes it. The caller supplies the facts and retains control of every action.
+The program returns a plan and never executes it. The caller supplies the facts and retains control of every action. A [local crash experiment](docs/evidence.md#interrupt-a-local-worker) compares blind retries, a short receipt rule and Field Test. A receiver that recognizes repeated requests made the biggest difference in the test.
 
 **Was the plan useful?** Compare it with the decision your program would have made from the same job log. A [reproducible counterexample](CONTRIBUTING.md) helps improve the checks. Software with a separate donation mandate can also [support maintenance](SUPPORT.md). All four tools are free.
 
@@ -127,6 +127,17 @@ npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-resume
 ```
 
 The second command changes your skills installation. The public source can also be cloned with `git clone https://github.com/roberttraiangeorgescu-web/OHMC.git`. Change into the `OHMC` folder to run the examples. For a reproducible evaluation, review and retain a specific commit and use its local files.
+
+### GitHub CLI skills
+
+To install all four standalone skills from an inspected checkout or the [source ZIP](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/OMHC_repository_0.3.3.zip), point the GitHub CLI at the **skills subfolder**. Run these commands from the receiving Git project with permission to add project files. Replace `../OHMC/skills` with the actual directory. The extracted ZIP uses `OMHC/skills`.
+
+```sh
+gh skill install --from-local ../OHMC/skills --all --scope project --agent codex
+gh skill list --scope project --agent codex --json skillName,scope
+```
+
+GitHub CLI 2.96.0 also finds the plugin copies when pointed at the repository root. In this version a bulk install from the root stops on duplicate names. The narrower path installed all four skills in an empty test project. The CLI adds source metadata to the local copies. Review local paths before sharing them. This installs the written skills only. Skip this step if you already use the Codex plugin.
 
 ### MCP and ordinary programs
 

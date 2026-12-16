@@ -17,6 +17,8 @@
 - [MCP server descriptor](server.json) identifies the release bundle, its SHA-256 and the local stdio transport. [Reproduce the bundle](docs/tools.md#reproduce-the-bundle) with Python 3.10+.
 - [Release 0.3.3](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.3) has the public toolkit, plugin and SHA-256 checksums.
 - [OpenClaw recovery skill](https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.3) uses the Git source `git:roberttraiangeorgescu-web/OHMC@openclaw-0.3.3`. Verify its commit and files against the [current index](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json) and obtain permission before installation.
+- [GitHub CLI installation](README.md#github-cli-skills) targets the standalone skills directory. A bulk install from the repository root also discovers the plugin copies and can fail on duplicate names.
+- [Interrupt a local worker](docs/evidence.md#interrupt-a-local-worker) compares actual database rows after a lost reply. The informed rule ties the tool.
 - [Recovery request](examples/resume.json) shows the job records ordinary programs can provide directly to `omhc_resume`.
 
 ## Tasks
