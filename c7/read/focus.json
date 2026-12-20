@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "focus",
+  "question": "Can the question itself be wrong?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    6699,
+    6715
+  ],
+  "bytes": [
+    622936,
+    623886
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "80539b0b6c9c104f195e1c7b81b9ddef148b1778e9a4609e051bc814adffcbaf",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "# 37. Focus on the Focusing Function\n\n**OMHC — No recursive self-assurance regress**\n\nDo not create monitor-of-monitor or assurance-of-assurance recursion by default. Reopen the monitor/repair/assurance machinery itself only when its failure is load-bearing to the current protected claim and ordinary native CIRE/Capability/readback checks are insufficient; otherwise preserve the dependency/unknown and stop.\n\n**OMHC — State-conditioned cognitive-adequacy guard**\n\nIf a cognitive reliability/action-selection claim depends on internal capability/support condition, ordinary records must be sufficient to reconstruct:\n\n- observed variable, source, calibration, freshness and missingness;\n- supported interpretation and evidence ceiling;\n- predicted cognitive consequence and falsifier;\n- bounded mode/focus/verification/degraded-operation implication;\n- authority/hard-floor independence;\n- post-outcome calibration and expiry/reopen condition.\n\n"
+}

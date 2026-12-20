@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "adversarial",
+  "question": "How could a conclusion fail under a different condition?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    7149,
+    7168
+  ],
+  "bytes": [
+    656257,
+    657066
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "8889b89141482c110c484133294f24fc5ef4745cec857480753dfd2ebfbbb16f",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "# 42. Adversarial Cognition\n\nR3.1 normative closure. Deep-CIRE assurance preserves refit after reduction, interaction-sensitive/group ablation, multiple search paths, explicit topology and null uncertainty, search-coverage disclosure, and outcome-neutral completion.\n\nAdversarial cognition is the destructive counterpart to candidate generation. It is implemented as operations, not as a separate framework identity.\n\n## 42.1 CIRE-PRE operators\n\nBefore experiment, decision, or build:\n\n    generate_strong_substitutes\n    generate_common_causes\n    test_reverse_causation\n    attack_boundary_definition\n    attack_measurement_model\n    attack_discriminator_adequacy\n    attack_candidate_denominator\n    attack_apparatus_induced_artifact\n    attack_scale_and_clock_alignment\n    attack_information_independence\n"
+}

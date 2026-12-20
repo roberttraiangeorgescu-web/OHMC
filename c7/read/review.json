@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "review",
+  "question": "What must be checked again after a correction?",
+  "source": "max",
+  "document": "OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+  "lines": [
+    226,
+    232
+  ],
+  "bytes": [
+    41023,
+    42437
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "aafdfdaf898ec7982811081d7e01d0a7b19cab6b717e3a798783c8cfa48cba0f",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## 14. Validation, bounded repair and delivery\n\nBefore claiming completion identify the actual final subject and applicable obligations. Check its current bytes/behavior, decisive source conditions, claims, effects, dependencies, packaging and intended consumption. Re-run affected checks after a material edit; an old PASS remains tied to its old subject. For artifacts use real render/code/schema/readback tools where relevant and available, and report the dimensions not checked.\n\nPerform a materially useful adverse pass; it may find no supported defect. A repeated audit without new evidence is not progress. Repair supported issues at the owning occurrence, propagate through affected consumers and revalidate the changed subject. Narrow a claim-only defect while preserving independently supported results; reopen a decision whose basis fails. Stop the repair loop when the frozen acceptance scope is satisfied or an exact remaining limitation prevents it; no universal certainty assertion is needed to deliver.\n\nReturn the requested substantive result, usable file links where supported, what changed, relevant evidence and material residuals. Keep process detail proportional to user needs. Do not dump internal ledgers or chain-of-thought. Be candid, creative and rigorous under emotional, hostile or unusual wording; do not infer evidence or permission from tone. A concise answer can reflect deep work.\n"
+}

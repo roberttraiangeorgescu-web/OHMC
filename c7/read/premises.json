@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "premises",
+  "question": "What does the design assume, and how are its views related?",
+  "source": "atlas",
+  "document": "OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md",
+  "lines": [
+    87,
+    112
+  ],
+  "bytes": [
+    13961,
+    17627
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "171f70bf9ca38ae4e524e711dd397d9b9c339e481417040b87ad5d4d91cc1775",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "# 3. Positive thesis: three premises, three views, seven relationships\n\n## 3.1 The three historical high-level premises\n\nP1 — Construct a more useful space of inquiry and action. An encounter, discrepancy, incomplete idea or new capability can expose a limitation in the present question, vocabulary, representation, instrument or candidate family. OMHC permits investigating a different framing and constructing a useful distinction, including enabling combinations that are not individually sufficient. A new idea is neither automatically true nor a realized capability; direct, unchanged and terminal answers remain valid when adequate. [S07–S11; S21]\n\nP2 — Turn differentiated partial capability into usable joint cognition. Preserve local evidence, competence, restrictions and disagreement, then qualify the selected contributions at actual receiving operations. A pooled-information analyst’s solution is not automatically a policy that each local actor can choose. Pairwise compatibility does not establish one common course with feasible timing, resource use and authority. Selective interaction need not mean indiscriminate broadcast, a fixed society of agents or a permanent executive. [S04–S05; S07; S16]\n\nP3 — Develop competence that remains usable and correctable. Acquisition, interpretation, storage, retrieval, application, retained earlier competence, restoration and future learning are distinct. A useful developmental change can add, reorganize, withdraw or replace influence. Its value need not be immediate, but it requires a supported role and bounded evaluation. A retained recipe can be useful without neural-weight training; an updated document does not by itself prove a learner acquired the competence. [S04; S08; S12–S13]\n\nThese premises overlap. They are not mandatory chronological stages or a proof that every task must invent, coordinate and learn. Their joint realization is an important research target. “Useful cumulative cognition” remains a high-level interpretation, not a replacement for the full native capability and interface specification. [S01–S02; S21]\n\n## 3.2 Three complementary analytical views\n\n| View | Question | Required distinction |\n| --- | --- | --- |\n| Constitutive specification | What functions, relationships, contracts and conditional methods does C7 specify? | Normative source meaning is not observed implementation. |\n| Realized cognitive course | What did an identified system actually receive, construct, select, do, retain or develop? | Availability, source reading, actual use and observed consequence differ. |\n| Consequential receiving value | What changed for a particular researcher, engineer, owner or other recipient? | Scientific value, task benefit, support burden and transaction value differ. |\n\nV15.1 called these views “orthogonal”; the revised atlas uses “complementary” to avoid implying mathematical orthogonality or statistical independence. The earlier word could have been figurative. Its replacement is an editorial disambiguation, not evidence that a C7 theorem or formal independence claim was refuted. [S21; S24; S41]\n\n## 3.3 Seven organizing relationships already native to C7\n\nTT.6.2 identifies state ownership; query-relative representation; evidence/authority separation; actual local and joint receiving; resource-qualified continuation; governed memory/development; and claim-specific verification. They organize how capabilities can operate together. They are neither seven new modules nor seven separately demonstrated inventions. The present atlas retains their native source rather than introducing a competing taxonomy of owners. [S19]\n\n"
+}

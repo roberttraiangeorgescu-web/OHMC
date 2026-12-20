@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "handover",
+  "question": "What does the design require of an implementation?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    47146,
+    47170
+  ],
+  "bytes": [
+    4132228,
+    4135755
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "32c7770af89c95747e9ba56056d92e2d9f9790601ebb528c2a939df3164ca45f",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## TT.1 — What a conforming implementation must preserve\n\nAn implementation is qualified against a declared operation family, information boundary, host, resource envelope and consequence. “All OMHC implemented” is not a substitute for that scope. For each claimed capability identify the current source requirement, the code/build that realizes it, the actual consumer, trusted assumptions, failure behavior, tests and retest triggers. A record that exists but is never checked at its material consumer does not discharge the contract. This is the existing BD.12 requirement, now populated for the delivered reference rather than restated as a new framework.\n\nThe mandatory consequences are logical, not a deployment topology. Fourteen write responsibilities do not require fourteen services. An initial implementation may use one process and one transactional state store; a distributed realization may use several components if the same relevant information, ownership, timing and effect conditions hold. Stage contracts are available operations and obligations, not a demand to run all 33 stages on every simple task.\n\n| Responsibility | Concrete TT1 profile binding | What it does not implement |\n|---|---|---|\n| MissionState | `local-transfer` and `publish-supported-report` bind the finite episode | General mission negotiation or protected-purpose amendment |\n| FocusState | Explicit direct versus mapped mode selected by the caller | Learned resource allocation or a scheduler |\n| RepresentationState | Exact parity relation, finite models and source/profile hashes | Arbitrary world modelling or automatic abstraction discovery |\n| EvidenceState | Exact reports, compatible-state result, payload and evaluation binding | Authentic sensors, causal identification or independent evidence |\n| HypothesisState | All source scenarios consistent with the supplied reports | Open-world hypothesis generation |\n| TrajectoryState | One-step finite policy synthesis and verified mapping, or direct route | General long-horizon planning or arbitrary decentralized execution |\n| ExperimentState | Exposed tests, fixed cases and independent parity oracle | Untouched cognitive trials or an independent laboratory |\n| CapabilityState | Actual Python, filesystem and SQLite facilities used | Authenticated hardware identity or remote tool availability |\n| ConstraintPolicyState | Exact local complete-request grant, expiry and credit checks | Human consent authentication or a production policy service |\n| ActionState | Prepare, current revalidation, transaction, receipt and readback | Arbitrary external effects or global exactly-once semantics |\n| MemoryState | Local persisted artifacts and receipts, keyed by request identity | Full query-sufficient durable cognitive memory |\n| LearningState | No adaptation or promotion occurs in this profile | Model-weight learning, self-modification or durable skill acquisition |\n| CompletionState | Verifies actual stored payload and one debit after retry | Whole-mission or whole-profile EFC qualification |\n| RenderState | Canonical JSON payload; visible code and checked package outputs | Correct interpretation by an arbitrary client or successful browser download |\n\nThese are implementation correspondences, not fourteen newly constructed native aggregates. The full AQ/AP state and record contracts remain in the technical body. A future product must add their actual storage, admission and consumer bindings rather than treating this table as proof that they are running.\n\n"
+}

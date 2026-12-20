@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "alternatives",
+  "question": "How should I keep competing explanations apart?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    6976,
+    6991
+  ],
+  "bytes": [
+    641857,
+    642415
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "daaa64896bbd17e3cb150342b1cbe863e5a2aed367615f27dda9e6f8e1f315a9",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "# 40. Competing-Thesis Field\n\nR3.1 use-contract closure. Retrodiction is set-valued: reason backward from an observation to a maintained set of candidate origins and mechanisms. No unique origin is promoted without an identification witness.\n\nThe competing-thesis field prevents a cognition from collapsing into one story while the evidence remains underdetermining.\n\n## 40.1 Required thesis diversity\n\nWhere applicable, generate:\n\ncontinuation versus reversal;\n\ndirect mechanism versus common cause;\n\ncausal effect versus selection or measurement artifact;\n\n"
+}

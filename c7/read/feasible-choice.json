@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "feasible-choice",
+  "question": "What can an actor choose using the available information?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    27711,
+    27724
+  ],
+  "bytes": [
+    2569264,
+    2571530
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "dd9e0fbfb14f96418051bdfdb738fe510ddf8cb993a13f6ec7a200f43682b687",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "### BE.13.3 The information-feasible choice condition\n\nThe statement “in every supplied future there is some successful route” is weaker than “one policy, using only information available when it decides, succeeds across those futures.” An actor cannot choose incompatible preparations using a goal that has not yet been revealed, or select different launch times for hidden states it cannot distinguish.\n\nA common safe preparation, timely discriminator or adequate common action can solve the problem. Each must fit the actual support and resource course. A central evaluator’s full knowledge is not the information of a distributed actor. Failure of a sure-policy question in one complete finite model does not establish global impossibility or rule out a separately legitimate probabilistic criterion. The solution concept and uncertainty rule remain bound to the actual task. MF04 formalizes one complete finite sure-policy question and provides direct replay. MF05 explains the extra conditions under which optional information cannot reduce a feasible policy set; paid or disruptive acquisition is not covered by that argument.\n\n### BE.13.4 Information acquisition can alter the remaining option\n\nIn P3’s constructed case, the actor has two resource units, the correct action costs two, and learning which action is correct costs one. The inspection and action each look individually affordable, but their paid joint course is not. Three units restore that particular route; an adequate common action can remove the need for inspection. The counterexample does not show that information is generally harmful. It shows that its acquisition has effects and costs which cannot be removed from the eventual exercise model.\n\nThe same issue applies to verification, receiver training, reconstruction and maintenance. A separately subsidized observation certificate and an exercise-only budget do not establish a shared course. Optional costless information can be ignored under suitable conditions without worsening the feasible action set; paid or disruptive observation requires its actual comparison. Model the question rather than choosing a blanket “always inspect” or “never wait” rule.\n\n### BE.13.5 Later launch and phase-specific support\n\n"
+}

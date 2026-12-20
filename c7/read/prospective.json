@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "prospective",
+  "question": "How should a fair comparison measure the incremental benefit of this atlas?",
+  "source": "atlas",
+  "document": "OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md",
+  "lines": [
+    1069,
+    1078
+  ],
+  "bytes": [
+    194993,
+    196795
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "d34e48261fa8a1165e8bbec0e760847d0b3b3950035d81c55cb7774f299c0322",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## 13.2 Minimum prospective comparison contract\n\nBefore confirmation, specify the question and outcome meaning; subject/configuration and allowed changes; initial information and tools; actual actor/effect envelope; assignment and adjudication; serious baselines; assistance and total burden; benefit and non-compensable failure outcomes; practical margin and justified sampling/stopping; missing/failed cases; exposure control; and permitted claim. The protocol is not ready merely because these field names exist. A numerical threshold needs a justified task/design basis rather than a ceremonial round number. [S10; S12; S19]\n\nWhen inquiry is the treatment, equal exogenous starting opportunities need not imply identical information acquired later: the discovery route may be part of the effect. Use a secondary information-fixed contrast for a narrower organizational mechanism. When source delivery is the treatment, the extra source is an intentional treatment difference. When acquisition is the claim, an already-prepared recipient is not automatically a fair acquisition control. [S10 AS.5; S19 TT.5]\n\n## 13.3 Testing whether this metaatlas helps\n\nA future comparison can hold the base host and task opportunity fixed while contrasting native-bootstrap/C7 use, C7 plus MAX, and C7 plus MAX plus this atlas. A concise source-navigation control is important: otherwise any gain could arise from easier routing or additional context rather than this synthesis specifically. Tasks should include source interpretation, constructive inquiry, joined-policy qualification, continuation after change and research/strategic translation. Record omissions, unwarranted restrictions, useful results, time and full burden. This design is proposed, not performed in this audit. [S11 §84.8; S19 TT.5; S24]\n\n"
+}

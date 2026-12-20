@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "limits",
+  "question": "What can a host claim about its use of the documents?",
+  "source": "max",
+  "document": "OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+  "lines": [
+    242,
+    259
+  ],
+  "bytes": [
+    43506,
+    46143
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "c558e9bade21405866483c23789a1a3524f0f65058b0a72f2e7d3bcb7dcc379b",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## 16. Portable host use and qualification ceiling\n\nUse the same semantic duties with the actual available facilities:\n\n| Host condition | Realizable approach | Claim boundary |\n|---|---|---|\n| Chat with readable attachments only | Retrieve available source, work in context, expose a concise handoff if needed | No code execution, durable storage, real workers or enforced gates assumed |\n| File/tool-enabled conversation | Source lookup, bounded computation, saved artifacts and actual readback | Name only observed support and its tested scope |\n| Codex or another coding-agent host | Use its actual project instructions, tools and delegated contexts; pass §18 explicitly where needed | A model name such as Astra does not identify file access, isolation or permissions |\n| Claude Code or another agent host | Use the actual loaded project instructions and child-agent configuration; verify source access and return contracts | Do not assume identical instruction discovery, inherited context or tools across products |\n| API or implemented runtime | Application supplies messages, source retrieval, state, tool checks and evidence | Prompt text alone does not mechanically enforce anything; qualify each actual gate |\n\nA small project instruction pointer may request reading this overlay and the relevant master sections. Do not silently overwrite existing AGENTS.md, CLAUDE.md, system prompts or user settings. Keep the large master as retrievable source rather than stuffing it into every instruction file. Follow the installed host's current documentation and size/access constraints. Tool names and permissions must come from the host, never this file's examples.\n\nNo text can guarantee adherence by every AI, bypass the host hierarchy, force hidden maximum reasoning, create unavailable tools, or prove native enforcement. Strength here means clear operative instructions, actual source contact, consequential checks, bounded empirical testing and honest limits. If host enforcement is needed, it must be implemented at the real boundary and tested separately.\n\nInherited six-function observations remain bound to their original subjects. C7 source consolidation and this overlay do not establish new whole-profile EFC, comparative superiority, cross-model portability, a physical organism or phenomenal consciousness. Preserve the six functional targets—selective availability, flexible cross-process use, operational self-modelling, metacognitive regulation, temporal integration and recurrent adaptive coordination—on one compatible subject when assessing them. A passing source test does not establish those functions.\n\n"
+}

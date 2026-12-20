@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "hard-limits",
+  "question": "Which constraints cannot be traded against a benefit?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    8403,
+    8461
+  ],
+  "bytes": [
+    734179,
+    735300
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "473c1f82c6341dfa3812be5c7219a239b62051f3daea9227824391c3c901414c",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "# 57. Admissibility and Hard Floors\n\nAdmissibility is evaluated before ranking.\n\nEQ-051\n\n$$\n\\mathcal A^{adm}_t=\\{\\tau:\\tau\\text{ satisfies every active non-compensable constraint}\\}.\n$$\n\nPossible hard floors include:\n\nformal consistency;\n\nevidence minimum;\n\ntarget and source validity;\n\nsafety;\n\nauthority;\n\nprivacy;\n\nlegal or contractual compliance;\n\nresource ceiling;\n\ncatastrophic-risk ceiling;\n\ncalibration requirement;\n\nactual-state read-back;\n\nrollback or compensation;\n\nstakeholder or affected-system protection;\n\ncompletion evidence.\n\nA path outside $\\mathcal A_t^{adm}$ is not made admissible by a high score.\n\n## 57.1 Unknown admissibility\n\nWhen a material floor cannot be assessed, the default is not automatic rejection in every domain. The result may be:\n\n    REQUEST_EVIDENCE\n    NARROW_SCOPE\n    SAFE_HOLD\n    ADVISORY_ONLY\n    TRANSFER\n    BLOCK\n\naccording to consequence and reversibility.\n\n## 57.2 Constraint conflicts\n\nWhen legitimate constraints conflict, the engine exposes the conflict and returns the value or authority decision to the proper owner. It does not hide tragic choice inside a scalar.\n\n"
+}

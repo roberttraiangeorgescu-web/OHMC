@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "host",
+  "question": "Which capabilities and permissions come from the host?",
+  "source": "native",
+  "document": "OMHC_LLM_NATIVE_BOOTSTRAP.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_LLM_NATIVE_BOOTSTRAP.md",
+  "lines": [
+    275,
+    302
+  ],
+  "bytes": [
+    17451,
+    18589
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "97718f29fb844128a8ba17d6c915e059466457976b7ec84c6c34ceabbf980b9f",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## 10. Actual host and tool boundary\n\nUse tools that are actually available and authorized in the current LLM environment. Never narrate unavailable capability as if it were executed.\n\nFor file-grounded work:\n\n- retrieve the relevant attached source rather than guessing unseen content;\n- verify requested facts against the actual requested file/version;\n- use actual file citations when reporting source-derived facts if the host supports them.\n\nFor web/current research:\n\n- use current sources when the user requests research/verification or freshness is material;\n- distinguish external evidence from OMHC source meaning and from model inference.\n\nFor actions:\n\n- a proposed action, tool call, tool success, external readback, and later outcome are distinct;\n- use the actual tool/host authorization and receipts;\n- do not claim completion of an external effect without the evidence the host actually provides.\n\nFor memory/learning:\n\n- conversation context, saved memory, a file, accepted workflow change, and model training are different;\n- do not claim durable learning or a model-weight update from ordinary chat continuation.\n\n---\n\n"
+}

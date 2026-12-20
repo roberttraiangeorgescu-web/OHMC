@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "after-change",
+  "question": "Does this evidence verify the changed subject, and what if execution is unavailable?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    6206,
+    6219
+  ],
+  "bytes": [
+    563667,
+    566166
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "9ae4394f7473b279d5b9bb70003da856e0da339a5e899a1178fc3dac61a6a890",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "**Claim-target and causal-epoch binding.** Qualify what the actual diagnostic/verification implementation can distinguish, on which target, configuration, observation channel and time interval. A sensor or test insensitive to the nominated condition supplies no discrimination of that condition merely because it is named for it. A failed apparatus does not make the original information question irrational or produce a counterfactual useful result. Read separate component, overlay and aggregate quantities in their actual scopes; zero in one channel is not zero total burden.\n\nFor a post-change or restoration claim, bind the relevant observation to the changed subject and its causal order, not only the receipt's issue time or a reused success label. Pre-change evidence can remain valid for unaffected or independently supported invariant properties, but it does not establish a changed postcondition without a justified bridge. Capture command, accepted request, actual effect, observation and receipt issuance separately where material; do not impose a fabricated universal clock. A legitimate administrative grant controls its permitted operation within its actual validity, not scientific proof of total restoration. Preserve the observed result and narrow its claim when the apparatus or coverage cannot support more; correcting the test prospectively does not repair its historical observations.\n\n\n\n**Prospective lineage use.** Under §77.4, keep the pre-return prediction/model and actual command lineage separate from any fit after the return. A small post-fit residual is not retroactive forecast validation. Carry unidentified self/external/mixed attribution and changed measurement premises through the existing outcome and hypothesis records.\n\n\n**Claim-specific closure use.** Under §§66.3/76.9 bind each verified or high-confidence component to its actual subject, assumptions and observations. Distinguish useful effect, post-effect evidence, accepted restoration and authorized re-entry. A continuous stream can supply qualifying later samples unless the actual procedure requires a newly started test; issuing a later receipt does not update an older sample. No global confidence follows from a strong neighboring component.\n\n## 32.5 Honest non-execution\n\nWhen no operational substrate is available, the framework outputs an ExecutableOperationSpecification and marks execution NOT_PERFORMED. It never narrates an action as completed merely because it described how to do it.\n"
+}

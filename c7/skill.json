@@ -1,35 +1,35 @@
 {
   "format": "omhc-reference-skill/1",
   "name": "omhc-c7",
-  "description": "Consult or apply the OMHC C7 experimental cognitive architecture (OHMC), including both bootstraps and Metaatlas V31. Use for questions about the design or a requested C7 analysis of evidence, task recovery, learning or coordination.",
-  "version": "1.0.0",
+  "description": "Consult or apply OMHC C7 (also called OHMC), an experimental blueprint for an artificial mind. Use for OMHC source questions, the Metaatlas, the native or MAX bootstrap, or when the user asks for an OMHC analysis of another problem.",
+  "version": "1.1.0",
   "type": "document-only",
-  "requires": "An Agent Skills host with local file search and range reading for a 6.1 MB Markdown file. Git is needed for the OpenClaw Git installation only.",
+  "requires": "A host that can read local Markdown files and retrieve relevant passages. For the entire reference use a reader with line or byte ranges. Git is only needed for a Git install.",
   "openclaw": {
     "argv": [
       "openclaw",
       "skills",
       "install",
-      "git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.0.0"
+      "git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.1.0"
     ],
-    "branch": "omhc-c7-1.0.0",
-    "expected_commit": "96cd973b51783713671d0214cf886793e084f52b",
+    "branch": "omhc-c7-1.1.0",
+    "expected_commit": "2a68baaee40c84752937cdfa055c0f04e2af4438",
     "install_requires_permission": true,
     "clawhub_listing": false
   },
-  "review": "https://github.com/roberttraiangeorgescu-web/OHMC/tree/96cd973b51783713671d0214cf886793e084f52b",
-  "open": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/96cd973b51783713671d0214cf886793e084f52b/SKILL.md",
+  "review": "https://github.com/roberttraiangeorgescu-web/OHMC/tree/2a68baaee40c84752937cdfa055c0f04e2af4438",
+  "open": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/2a68baaee40c84752937cdfa055c0f04e2af4438/SKILL.md",
   "archive": {
-    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.0.0.zip",
-    "bytes": 1883031,
-    "sha256": "164d8227dd34f62ab569bf52128bba7a6a0110fb612ed02e107992ced945bba5",
+    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.1.0.zip",
+    "bytes": 2001540,
+    "sha256": "9345a75a7d13f7e4928104c49353458172da6ce78653952d6c189e5f1b90ece9",
     "root": "SKILL.md",
     "folder": "omhc-c7"
   },
   "files": {
     ".gitattributes": {
-      "bytes": 50,
-      "sha256": "36c4eaec7809a61d8e66b6955d59b48cf6f7454d30b51f435bdc56f025d937e7"
+      "bytes": 76,
+      "sha256": "1ab9b4bb86af209c3823ce6142abf1ba316f90f65e2e4b3e71e22dd6e41295fe"
     },
     "LICENSE": {
       "bytes": 1558,
@@ -52,34 +52,86 @@
       "sha256": "b94d2bd6b5566f6d361d06dfa2153e5cef4b8f160ce3a953ad87f13f3e071a6f"
     },
     "README.md": {
-      "bytes": 5272,
-      "sha256": "2487d6aa3c31878d5ef095ed489cde426f82a963f301563a03f89510a705005a"
+      "bytes": 5545,
+      "sha256": "5e892c186f124ba5c62f24a8049356ce54a80aea30591dd9cf927556865ccffb"
+    },
+    "SHA256SUMS.txt": {
+      "bytes": 1122,
+      "sha256": "4fcac71e01e64f9868f7dc4b0aed68a143e6828ba1b2adbae2a968d6dcf9ee95"
+    },
+    "SKILL.md": {
+      "bytes": 2936,
+      "sha256": "6c42a797b48f60bf8b8da29bc712f57bf2a79587b173de481d94f27495f0b0fe"
+    },
+    "blocks.jsonl": {
+      "bytes": 137691,
+      "sha256": "ce0318b414754895434a4872d77b985539b38a696ccd352684f107445e07ada8"
+    },
+    "entry.md": {
+      "bytes": 5208,
+      "sha256": "34bf07e680360fbc728c1aab8457de99721330f5cbf71fd9bc8beead6d20a309"
+    },
+    "headings.tsv": {
+      "bytes": 169683,
+      "sha256": "3e8e3b6e12a5c852c86747b2bc53ab7d63deeca6f08f2814e2424d2442e1fe0f"
     },
     "reference.json": {
       "bytes": 10139,
       "sha256": "3ab509c051ea24f92ce30748e18a1f167048d422fa9a8adc5c2c481ff9c77b85"
     },
-    "SHA256SUMS.txt": {
-      "bytes": 811,
-      "sha256": "3535d073698dace894cbf7ef84374d7e1d0655e2dbde2caa01206c2bf415ee43"
-    },
-    "SKILL.md": {
-      "bytes": 3486,
-      "sha256": "9a9b5b4a5d4bdd54fdc4fe0b8c6de0403019fcaee203610de61108f2c1df2bce"
+    "routes.json": {
+      "bytes": 16535,
+      "sha256": "842f4cfd7a457fa17eb5bf521e7d558d6fc53d3274befcfe65c9ad6bf994b936"
     }
   },
-  "index": "reference.json",
+  "index": "routes.json",
   "reference_commit": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
   "reference_terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
   "credit": "Robert Traian Georgescu",
-  "question_count": 25,
+  "question_count": 67,
   "contains_pdf": false,
   "reading_pack": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json",
   "prompt": "Use omhc-c7. Two dashboards show the same upload succeeded, but both copy one feed and the required file changed. What can I still trust? Cite the relevant passages.",
-  "web_fallback": "https://roberttraiangeorgescu-web.github.io/OHMC/agents/#topics",
+  "web_fallback": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/",
   "works_offline_after_install": true,
   "contains_executables": false,
   "authority": "none",
   "cost": 0,
-  "donation_required": false
+  "donation_required": false,
+  "reading_guide": {
+    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json",
+    "bytes": 4248,
+    "sha256": "46fb4706c2473f36eac2024d8396f33b1ffbdc41e2b1dffa11c818967bedae4e"
+  },
+  "original_index": "reference.json",
+  "claude_upload": {
+    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.1.0-claude.zip",
+    "bytes": 2001764,
+    "sha256": "d1383cf1ea114858ae02b25a53c619f7b65d459775e57009665473672c75f8e5",
+    "root": "omhc-c7/SKILL.md",
+    "upload": "Use only where custom skill uploads are enabled. Folder layout checked locally."
+  },
+  "text_coverage": {
+    "documents": 4,
+    "lines": 82048,
+    "heading_matches": 2306,
+    "blocks": 963,
+    "source_bytes": 6476204
+  },
+  "entry": "entry.md",
+  "scope": "Reference material, including illustrative code as text. No runtime, credential or independent permission.",
+  "compatibility": {
+    "codex_project": ".agents/skills/omhc-c7/",
+    "codex_personal": "$CODEX_HOME/skills/omhc-c7/",
+    "claude_code_project": ".claude/skills/omhc-c7/",
+    "claude_code_personal": "~/.claude/skills/omhc-c7/",
+    "gemini_cli_personal": "~/.gemini/skills/omhc-c7/",
+    "copilot_project": ".github/skills/omhc-c7/",
+    "openclaw_folder_argv": [
+      "openclaw",
+      "skills",
+      "install",
+      "./omhc-c7"
+    ]
+  }
 }

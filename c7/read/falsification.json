@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "falsification",
+  "question": "What could overturn a claim or make it expire?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    3479,
+    3500
+  ],
+  "bytes": [
+    352523,
+    353263
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "cc58d0e7226f6277bda448f268f020b81a83fdcb7ff2fce77793935a860417b2",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "# 10. Falsification, Expiry, and Retirement\n\nA rigorous framework must specify how it loses.\n\n## 10.1 Framework-level falsifiers\n\nThe framework is weakened or falsified for a declared class of tasks when:\n\nit cannot represent a required query or intervention without changing its meaning;\n\nits bridge objects systematically conceal semantic loss;\n\nsimpler matched methods achieve equal or better consequence at materially lower burden;\n\nits additional candidate generation does not improve alternative quality;\n\nits assurance mechanisms fail to reduce false promotion or material error;\n\nits operating burden creates more delay or harm than the failures it prevents;\n\nits stopping and dormancy rules do not reliably prevent overactivation;\n\n"
+}

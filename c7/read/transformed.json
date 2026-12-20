@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "transformed",
+  "question": "How must a transformed report be linked to the exact claim?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    5627,
+    5650
+  ],
+  "bytes": [
+    512858,
+    513382
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "cf5c2509cf4dc9bbda7fac2effbd9b7addc8a12a998ff6eb5c47b44cf74667f4",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## 28.3 Transformation discipline\n\nTransformed or summarized evidence requires a transformation receipt identifying:\n\ntool or method;\n\nsource version;\n\noperation;\n\nparameters;\n\noutput hash or identity;\n\nvalidation;\n\nknown loss;\n\nhuman or automated reviewer where applicable.\n\n## 28.4 Evidence contribution\n\nEvidence contributes only to the exact claims and episodes it supports. A source can be high quality yet irrelevant to the current instance. A correct observation can be non-discriminating among surviving hypotheses.\n\n"
+}

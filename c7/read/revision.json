@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "revision",
+  "question": "Which earlier results survive a changed requirement?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    8766,
+    8797
+  ],
+  "bytes": [
+    758805,
+    759794
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "f20897bc784c3640fb651772a8ec3db620bd44dc19a8ecc1014492e26a1c73de",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "# 62. Bounded Update and Retraction\n\nR3.1 normative closure. Accepted deltas create new versions through the target-domain owner. Context or boundary changes trigger a scoped earliest-affected-layer reopen receipt; unaffected state is preserved and stale descendants are demoted or revalidated.\n\n## 62.1 Update envelope\n\nA local result updates the wider system only within:\n\n    evidence class\n    claim and causal scope\n    hypothesis episode\n    population or target\n    scale\n    horizon\n    regime\n    stakeholders or affected systems\n    authority\n    expiry\n\n## 62.2 Update rule\n\nEQ-053\n\n$$\n\\sigma_{t+1}=\\operatorname{Update}(\\sigma_t,\\Delta_t\\mid\\mathcal E^{upd}_t),\n$$\n\nwhere $\\mathcal E_t^{upd}$ is the update envelope.\n\n## 62.3 Retraction propagation\n\nIf support is retracted, the system traverses dependency edges and performs the narrowest required demotion. It does not overreact by deleting unrelated knowledge, and it does not underreact by leaving downstream claims active.\n"
+}

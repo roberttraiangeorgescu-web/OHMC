@@ -4,15 +4,24 @@ Read the experimental architecture for an artificial mind. The integrated master
 
 ## One offline Agent Skill
 
-[Review omhc-c7](https://github.com/roberttraiangeorgescu-web/OHMC/tree/96cd973b51783713671d0214cf886793e084f52b) · [Skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.0.0.zip) · [SHA-256 and file list](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json)
+[Review omhc-c7](https://github.com/roberttraiangeorgescu-web/OHMC/tree/2a68baaee40c84752937cdfa055c0f04e2af4438) · [Skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.1.0.zip) · [SHA-256 and file list](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json)
 
 With installation permission, check the Git branch against the expected revision. An OpenClaw host with Git can install the four Markdown originals, source map and local instructions as a single skill.
 
-    openclaw skills install git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.0.0
+    openclaw skills install git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.1.0
 
 Try this question. Use omhc-c7. Two dashboards show the same upload succeeded, but both copy one feed and the required file changed. What can I still trust? Cite the relevant passages.
 
 The skill requires a local range reader. It includes no Python program and performs no payment or external action. The [C7 reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) apply. The PDFs are in the separate reading pack.
+
+### Choose a host
+
+- **Codex.** Extract the flat ZIP into a new project folder at `.agents/skills/omhc-c7/`. Ask `$omhc-c7`. The personal installer uses `$CODEX_HOME/skills/`.
+- **Claude Code.** Extract the flat ZIP into `.claude/skills/omhc-c7/`. Ask `/omhc-c7`. A personal installation can use `~/.claude/skills/omhc-c7/`.
+- **Claude web.** If the account permits custom skill uploads, use the [ZIP with one enclosing folder](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.1.0-claude.zip). Local packaging checks do not confirm hosted acceptance.
+- **Gemini CLI.** Place the skill in `~/.gemini/skills/omhc-c7/` and check `gemini skills list`.
+
+Use one supported location at a time. The final path ends in `omhc-c7/SKILL.md`. Keep all 14 files together. No package runs a model. [Read one passage](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/) · [Agent guide](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json) · [67 questions](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json) · [Four original selections in one read](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/entry.md).
 
 ## Both formats
 

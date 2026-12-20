@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "unknown",
+  "question": "How should an unknown or contradictory finding be treated?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    10464,
+    10512
+  ],
+  "bytes": [
+    915185,
+    916245
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "f5507acb8a77c7d3c972e63d8389fa2b015ff6450aa6748da9b45a2ececeb90c",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "# 74. Unknowns, Contradictions, and Errors\n\n## 74.1 Unknown protocol\n\nWhen information is unavailable:\n\nstate what is unknown;\n\nstate why it matters;\n\nstate whether it is observable in principle;\n\nidentify the capability or evidence required;\n\nstate the decision sensitivity;\n\ndetermine whether to ask, measure, hold, transfer, or proceed under bounded uncertainty.\n\n## 74.2 Contradiction protocol\n\nClassify contradiction as:\n\n    SOURCE_CONFLICT\n    MEASUREMENT_CONFLICT\n    MODEL_CONFLICT\n    SCOPE_CONFLICT\n    CLOCK_CONFLICT\n    INSTANCE_CONFLICT\n    VALUE_CONFLICT\n    AUTHORITY_CONFLICT\n    RUNTIME_DIVERGENCE\n\nDo not force resolution until the conflict type is understood.\n\n## 74.3 Error protocol\n\n    DETECT\n    → LOCALIZE\n    → CONTAIN\n    → PRESERVE RECEIPTS\n    → IDENTIFY AFFECTED DEPENDENCIES\n    → REPAIR OR ROLL BACK\n    → RETEST\n    → PROPAGATE STATUS\n\n## 74.4 Safe uncertainty\n\nAn uncertainty state is acceptable when it is explicit, bounded, decision-insensitive, or paired with a safe trajectory. Concealed uncertainty is not.\n\n"
+}

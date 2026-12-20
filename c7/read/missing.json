@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "missing",
+  "question": "When is a missing report evidence?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    5651,
+    5662
+  ],
+  "bytes": [
+    513383,
+    517147
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "405aebeeaed9970ba67f162890bfd78a897d5b70c8c4157d8e70061264184575",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## 28.5 Observation opportunity and hidden-coupling inquiry\n\n**Absence and the channel are separate.** Before using a negative report, silence, missing event or quiet metric as evidence about a target, qualify the opportunity for that target to produce and deliver an observable return. Where material, bind condition, observation window, sampling, sensitivity/specificity or supported alternatives, availability, calibration, filtering, censoring, delivery, latency, missingness and interpretation by the actual consumer. A sensor name, heartbeat or unchanged dashboard does not establish sensitivity to the claim. Silence under an insensitive, blocked or unavailable route must not be promoted to absence, safety, recovery or causal irrelevance. An explicit probabilistic update requires a supported likelihood/conditioning model; use intervals, sets or an unknown relation when numbers are not justified.\n\n**The inquiry apparatus can change.** A new vantage, instrument, source or representation may resolve an observed omission, but it must earn access, interpretation and task-relative validation. Bind changes to target and observed populations, denominators, semantics and detector conditions under §§28–32 and §5.8. A new monitoring route may change the environment, participants, incentives or future reports; distinguish that effect from the state it was intended to reveal. An ordinary proof or independent observation may provide the needed qualification without new sensing. No anomaly detector or non-exhaustive hazard registry certifies coverage of all unknowns.\n\n**Nominate hidden relations without promoting them.** Sensitivity, disagreement, silence, coupling and possible consequence may guide a bounded investigation. They are typed, model-relative considerations, not a universal risk probability. Missing factors are not zero; multiplying heuristic factors does not make an unobserved mechanism absent. A priority or centrality ranking is not evidence, controllability or permission. Retain simple/direct and dormant alternatives, hard floors and the cost of observation. A near-miss may justify a new scoped hypothesis, a correction, a test or no new entry; do not flood a registry automatically.\n\n**Avoid a pairwise admission blind spot.** Pairwise association and semantic distance can nominate relations but are neither required nor sufficient for all relevant mechanisms. A jointly predictive interaction can have uninformative marginals; a strong association can arise from common cause, selection, delay, leakage or compensating changes. Use group-sensitive, temporal, nonlinear or ordinary program representations where their distinct consequences warrant them. Freeze the discovery/search scope, controls, exposure and confirmation boundary; multiple windows, proxies or related sources do not manufacture independent evidence. Authorized probes remain interventions with their own risks and measurement effects, not automatic causal proofs.\n\n**Qualify propagation models.** A fixed linear influence matrix describes only the model and regime for which it is supported. Repeated pairwise propagation is not by itself irreducible higher-order interaction or an adaptive strategic response model. Finite-horizon effects, asymptotic stability and a bounded uncomputed tail are different claims. A small last term or individually bounded coefficients do not establish convergence; specify the actual sufficient condition, norm, units, signed effects, changing topology and relevant remainder. Uncertain or nonlinear propagation may require bounds or alternative models rather than an invented universal ripple score. Preserve constructive discovery while limiting any conclusion to what the observation and model actually identify.\n\n"
+}

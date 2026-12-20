@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "evidence",
+  "question": "Which evidence and validation levels are used?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    3402,
+    3420
+  ],
+  "bytes": [
+    345266,
+    347680
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "08ccccbe4d17ab01aaddd1e569fdd4cf2028f368a77b5b5ac3cfaf8ebcee83f0",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "# 9. Evidence and Validation Ladder\n\n**OMHC — Different claims and source adoption**\n\nExpressibility, operational implementation, construct validity, causal contribution, comparative benefit, transfer, enforcement and EFC assessment are different claims. A schema, source hash, mathematical analogy, declaration of independent review, or catalogue of test cases cannot promote one into another. Repeated same-lineage audits are not independent replications. Source adoption may be authorized before efficacy has been established, but adoption must not be described as empirical promotion.\n\nThe user has authorized applying this specification to the source-bound master. Source integration is performed without claiming comparative efficacy. Publishing an owner-approved specification and promoting its behavioral claims are separate decisions. No static PASS, hash or successful source application settles general correctness, runtime enforcement, independent validation, EFC or improved cognition.\n\n**OMHC — Endogenous observation-selection and denominator integrity**\n\n> A cognitive policy can change not only the world it acts on but also **which parts of that world remain observable to it**. When action, allocation, protection, routing, participation, retention/switching, experiment visibility, monitoring continuity, reporting or label acquisition is consequence-sensitive, preserve the observation/selection process through existing `ObserverModel`, Evidence, causal-identification and participant/RCR semantics. Do not treat policy-conditioned absence of an observation as evidence of absence, success, safety, recovery or causal irrelevance. When the claim concerns a target population, participant ecology, support network or recurrent system, keep the target denominator/population definition distinct from the observed/surviving denominator after contact; exit, abandonment, censoring, switching, lost observation routes or selective labels can improve survivor-only metrics while degrading or leaving unknown the protected target. Any promotion from observed-subset result to target-ecology result requires the applicable sampling/selection/transport/identification support; otherwise preserve a bounded, selected-sample or unidentified claim.\n\nAccordingly:\n\n`observed subset ⇏ target population`\n\n`unobserved ⇏ absent / safe / recovered / no effect`\n\n`survivor PASS ⇏ target-ecology PASS`\n"
+}

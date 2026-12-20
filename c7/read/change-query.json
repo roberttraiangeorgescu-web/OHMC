@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "change-query",
+  "question": "When does changing the question change the claim?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    3050,
+    3065
+  ],
+  "bytes": [
+    327391,
+    331181
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "6dce7f02e710425146de287663ac95c33196132bfb3d4b65ff7b5507fd6ccf1d",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## 5.8 Inquiry-space change and scoped claim transport\n\n**Activation and existing ownership.** When a material discrepancy, new observation route, candidate class, capability, stakeholder, relation or required query changes what can be investigated or achieved, apply the existing atlas, structural-repertoire, hypothesis, capability, trajectory and scoped-reopening contracts together. The change may occur within a fixed vocabulary, alter the representation itself, or alter the actual system; retain mixed or unidentified explanations where discrimination is insufficient. This is a use contract, not a universal space object or an autonomous ontology generator.\n\n**Qualify the transition.** Bind the prior scope and current proposed scope, actual source/configuration identities, reason for change, relevant mapping, retained and lost distinctions, affected claims, required observers/receivers, information available before commitment, current resources and authority. A renamed representation is not a new physical capability; a new sensor is not automatically a valid measurement; an imagined branch is not a supported future. Existing records or a sufficient compact reference can carry these qualifications without a new global schema.\n\n**Transport the claim, not its prestige.** Completeness, optimality, minimum-core and necessity findings remain indexed to their tested repertoire, queries, comparators and assumptions. Adding an eligible alternative can reopen an optimum while preserving every valid earlier observation and the result within the old family. A qualified bijective relabelling, a valid dominance proof or supported invariance can leave the relevant conclusion unchanged. Reopen only consequential dependencies; a new word or speculative possibility does not invalidate the whole mission. Where the scope relationship is unknown, narrow the dependent claim rather than fabricate either invariance or failure. An actual changed mission or protection requires its legitimate owner, not merely a changed research description.\n\n**Decision-space adequacy.** Keep imaginable, represented, generated, semantically qualified, information-feasible, physically executable and currently authorized possibilities distinct. These are typed attributes and relations, not a universally nested set ladder. A possible operation may be prohibited; a permitted operation may lack capability. Equivalent aliases do not enlarge the consequence-relevant opportunity set. Judge present and continuation options through supported policies and enabling transitions under the actual clocks, costs, participants and permissions, preserving unsearched remainder without invented probability or a growth objective.\n\n**Return and stopping.** A valid current course may continue while a separately authorized inquiry explores the affected gap. Preserve original failures, consumed budget, commitments, expiry and restoration limits when a representation is revised. Newly discovered observables or couplings nominate tests, not automatic evidence or mandatory new registry families. Use §§13.3, 28.5, 37.5 and 84.6 at their relevant interfaces; retain sufficient direct, dormant, passive, urgent-protection, no-change and terminal paths. No finite atlas promises discovery of all unknown unknowns.\n\n\n\nKeep the owner-bound decision domain distinct from a claim or proof domain. A valid proof over fewer alternatives cannot itself remove a material eligible option or amend the decision. Conversely, failure of a broader claim may require narrower wording while leaving a supported decision intact. Where the decision basis itself is invalid, reopen it rather than merely narrowing the description. Preserve this distinction across repertoire changes and their dependent claims (BD.3–BD.4).\n\n"
+}

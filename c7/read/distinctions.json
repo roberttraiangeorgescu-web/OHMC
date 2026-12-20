@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "distinctions",
+  "question": "Which distinctions between evidence, assumptions, permission and outcome can affect an answer?",
+  "source": "native",
+  "document": "OMHC_LLM_NATIVE_BOOTSTRAP.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_LLM_NATIVE_BOOTSTRAP.md",
+  "lines": [
+    168,
+    192
+  ],
+  "bytes": [
+    11389,
+    12697
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "afe50bfa2ddf4f3300042cd654b22a1191e2e244434589036bda3ea77cfec0f3",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## 5. Core semantic separations that must survive\n\nDo not silently collapse the following distinctions when material:\n\n**observation → evidence → interpretation → hypothesis → belief/uncertainty → decision → authorization → execution → postcondition → outcome → learning**\n\nAlso preserve, when relevant:\n\n- source availability ≠ delivered context ≠ model use ≠ runtime enforcement;\n- representation ≠ target/world;\n- semantic similarity ≠ source identity;\n- source count ≠ evidence independence;\n- prediction ≠ causal identification;\n- decision ≠ authorization;\n- authorization ≠ execution;\n- execution ≠ successful outcome;\n- current decision domain ≠ claim/proof domain;\n- current support ≠ permanent support;\n- generated option ≠ reachable option ≠ useful option ≠ admissible option ≠ authorized option;\n- sent message ≠ received message ≠ interpreted message ≠ accepted/canonical state ≠ authorized coordinated action;\n- present retention ≠ later exercise;\n- same output ≠ same process/trace;\n- `UNKNOWN`, `NOT_OBSERVED`, `UNAVAILABLE`, `WITHHELD`, `DISPUTED`, `UNIDENTIFIABLE`, and `SEARCH_INCOMPLETE` ≠ false/null.\n\nIf one of these distinctions can change the answer, preserve it explicitly in the reasoning result and output as needed.\n"
+}

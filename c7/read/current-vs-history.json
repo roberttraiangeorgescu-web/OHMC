@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "current-vs-history",
+  "question": "When does an old receipt stop supporting the current decision?",
+  "source": "atlas",
+  "document": "OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md",
+  "lines": [
+    765,
+    776
+  ],
+  "bytes": [
+    138625,
+    140815
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "e25715a51233d9c5840f9e804084ca33edaeefe7a66fbcac40aa3be21bec2dce",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "### Current dependency validity must reach the committing operation\n\nBD.7 includes relevant absence predicates, shared resources, current authority and material history in the dependency footprint. A candidate’s own read list is not proof that it is complete. A value that changes A→B→A can invalidate an older proposal even though its current value looks familiar. A check in memory followed by a separate effect transaction leaves a gap unless the actual committing substrate enforces the same material conditions. A source hash beside a stale process is not an activation witness. [S57]\n\nThe native historical C3 scope-registry and local counter-transaction slices did not implement a general atomic end-to-end scope/effect join. The later WOC local artifact receiver does implement its much narrower represented one-step transaction. These statements concern different implementations and are compatible. Neither should be inflated into a complete host; neither should be erased by a blanket assertion that no bounded implementation exists. [S57 BD.10, BD.14]\n\n### Unknown returns, historical receipts and actual clocks\n\nRejection before effect, committed effect, known failure without effect, pending work and unknown outcome remain distinct. A lost acknowledgment does not prove failure or justify blind retry, refund or release of possibly consumed resources. A supported local historical replay can return the same committed receipt after its original grant window without authorizing a new operation. Arbitrary remote endpoints need their own payload binding, deduplication lifetime, fencing/preconditions, readback and reconciliation; a local nonce or outbox alone cannot supply exactly-once remote effect. [S57]\n\nAdmission, dispatch, actual onset, completion and observation are different events. The condition that must hold at one event cannot silently be checked at another. The local example’s integer admission tick is not proof of wall-clock completion, and its delivery credits account for registered committed delivery cost—not total CPU, preparation, failed attempts, human work or external service burden. Full-course cost remains separately qualified. [S57]\n\n"
+}

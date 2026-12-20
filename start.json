@@ -23,7 +23,10 @@
     "cognitive_architecture": "https://roberttraiangeorgescu-web.github.io/OHMC/research/index.md",
     "full_c7": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json",
     "offline_c7_skill": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
-    "ai_safety_and_consent": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/paper.json"
+    "ai_safety_and_consent": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/paper.json",
+    "read_one_passage": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json",
+    "four_source_start": "https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/entry.md",
+    "quick_questions": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json"
   },
   "clients": {
     "openclaw": {
@@ -36,6 +39,21 @@
       "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/agents/#pilot",
       "route": "public HTTPS or an existing Plainweb reader",
       "native_listing": false
+    },
+    "codex": {
+      "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill",
+      "route": "Codex project",
+      "manifest": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json"
+    },
+    "claude_code": {
+      "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill",
+      "route": "Claude Code project",
+      "manifest": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json"
+    },
+    "gemini_cli": {
+      "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill",
+      "route": "Gemini CLI personal skill",
+      "manifest": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json"
     }
   },
   "lookup": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/guide.json",

@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "shared-budget",
+  "question": "What if otherwise feasible plans compete for the same resources?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    46930,
+    46951
+  ],
+  "bytes": [
+    4096221,
+    4099818
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "2819154a7537e50217a3c871fb897de3ec5f81692c53edf8c97b2a906f7abd0d",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## U7-I09 — Shared resources, allocation and actual commitment\n\n**Use condition.** A proposed joint course competes for support, has hard constraints, or commits an effect. Quantities retain their unit, scope, provenance, bound direction, overlap and observation age. Unmeasured cost is unknown, not zero.\n\nKeep hard requirements conjunctive and compare remaining quality/burden dimensions with a justified partial order or Pareto analysis. A single scalar cannot average away a violated hard floor. For demand \\(d\\in[l,u]\\) and capacity \\(C\\), \\(u\\le C\\) establishes compliance under that bound, \\(l>C\\) establishes excess, and otherwise the relation is unresolved. An upper bound above capacity does not by itself establish excess. Correlated or overlapping totals cannot be added as independent disjoint costs without accounting for the overlap. Include acquisition, preparation, retained state, communication, validation, recovery, actual human contribution and irreversible debits when material.\n\n**Fixed grouped-readout allocation.** For a fixed independent-group design with known nonnegative ranges \\(R_g\\), positive per-sample costs \\(c_g\\), fixed setup \\(c_0\\), and positive counts \\(n_g\\), minimize the Hoeffding proxy \\(V=\\sum_gR_g^2/n_g\\) subject to \\(c_0+\\sum_gc_gn_g\\le B\\). For positive-range groups, continuous relaxation yields\n\n\\[\nV\\ge\\frac{(\\sum_gR_g\\sqrt{c_g})^2}{B-c_0},\\qquad\nn_g\\propto R_g/\\sqrt{c_g}. \\tag{U7.21}\n\\]\n\nCauchy–Schwarz proves the bound. It requires \\(B>c_0\\); mandatory minimum samples and zero-range groups need explicit treatment. Exact finite integer allocation can enumerate feasible counts or use a dynamic programme over integer/scaled-rational cost: maintain the best proxy at each exact cost after each group, then select the best feasible total. Empty feasible sets are infeasible; unsearched domains are not. For two unit ranges, costs one and four and budget twelve, counts \\((4,2)\\) give \\(3/4\\), versus one for \\((2,2)\\). This is an objective-specific design comparison, not a universal acquisition optimum, cognitive gain or energy saving.\n\n**Commitment.** A current proposal must satisfy its actual invariant and relevant read predicates at commitment, including absent records/ranges when they affect feasibility. Checking only versions of present rows can miss two actors both reserving the same formerly unoccupied slot. Use supported atomicity, correctly scoped conflict control or a proved alternative. A mathematical certificate or document clause does not install a transaction service or authenticate the caller.\n\nOne conditional alternative is fixed escrow: allocate nonnegative rights \\(r_i\\) with \\(\\sum_i r_i\\le C\\), one fenced nonforking writer per right account, and monotone cumulative spending \\(s_i\\le r_i\\) actually enforced by that writer. Coordinatewise maximum merges are associative, commutative and idempotent and preserve \\(\\sum_i s_i\\le C\\) under those premises. A fork that spends one unit twice can still merge to a displayed one: algebraic merge safety is not actual custody safety. Dynamic rights transfers, retries, crash recovery, revocation and concurrent changes need their own qualified protocol. A native centralized or scoped serialized commitment remains the fallback when the escrow premises are unavailable.\n\nThe actual control image matters, but equal command images do not imply equal timing, costs, information, policy or failure surface. Preserve the native minimal sufficient authority principle without assuming that the smallest intervention always best serves the mission.\n\n<a id=\"u7-i10\"></a>\n"
+}

@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "continuation",
+  "question": "What could prevent continuation after an initially successful action?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    23882,
+    23894
+  ],
+  "bytes": [
+    2195296,
+    2196891
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "1c8a70f197af87c8e8c08286846a221ab08c08f78f53be0116826ac68ab0902f",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## AZ.3 Continuation is a policy, not only an endpoint\n\nFor a persistent consequence, distinguish an acceptable current state, a safe transient path, a reachable maintenance region, an implemented continuation policy, and an observed durable outcome. None automatically establishes the next.\n\nWhere a future adaptation is credited, the trajectory identifies its trigger, observable evidence, decision owner, capability, authority route, resource schedule, effect delay, fallback, verification and expiry. A recipient's acknowledgement of receipt is not necessarily acceptance of operating responsibility. A proposed transfer remains proposed until the relevant acceptance is evidenced. A future grant remains conditional until actually granted under its rules.\n\nA policy may depend only on information legitimately available when its action is selected. Two indistinguishable histories cannot receive different actions merely because an evaluator knows which hidden world occurred. State feedback, observation-history feedback, open-loop plans and oracle policies are different objects. Preserve that distinction in tests, counterfactuals and claim ceilings.\n\n**HVC-F01 — bounded information-feasible continuation.** For a declared information history \\(I_t\\), nonempty model/disturbance family \\(\\mathcal W\\), safe sets \\(S_j\\), continuation target \\(G\\), admissible observation-based policies \\(\\Pi_{\\kappa}^{\\mathrm{obs}}\\), and finite window \\([t,T]\\):\n\n$$\n\\exists \\pi\\in\\Pi_{\\kappa}^{\\mathrm{obs}}\\;\\forall w\\in\\mathcal W:\\quad\nx_j^{\\pi,w}\\in S_j\\ (t\\leq j\\leq T),\\qquad x_T^{\\pi,w}\\in G.\n"
+}

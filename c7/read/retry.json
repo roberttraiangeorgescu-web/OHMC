@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "retry",
+  "question": "What must be known before repeating an external operation?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    6171,
+    6178
+  ],
+  "bytes": [
+    560220,
+    561012
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "319e47c8f41d620b24bb687ede2ba2fff5dd130f938e0e79e846e7188ef7bc95",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## 32.2 Idempotency and retry\n\n\n**WOC1/R1 receiver illustration.** BD.14 and BE.12.13 describe a local artifact transaction that joins exact selected bytes, current configuration, scoped functional evidence, a separately supplied complete-request grant, committed-delivery debit and receipt. Its direct path needs no optional finite policy. Exact historical replay performs no fresh effect and does not renew authority; genuinely repeated computation still consumes work. A delivery-credit balance is not total CPU/time/coordination accounting. The illustration does not qualify arbitrary remote exactly-once effects.\n\n\nRetries are allowed only when the operation is idempotent or the retry semantics and compensation are explicit. An irreversible operation may not be automatically retried.\n\n"
+}

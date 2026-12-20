@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "verify",
+  "question": "What does a read-back need to establish?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    6179,
+    6205
+  ],
+  "bytes": [
+    561013,
+    563666
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "62fde018ce474ea605ab27447441c772451787d680af6b2d1d721b941fbf093d",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## 32.3 Divergence\n\nDIVERGENT is used when execution is established and the available evidence supports a material discrepancy between the post-execution result and a declared result constraint or prediction target, evaluated under that target's applicable criterion, tolerance, uncertainty model and reference time (§32.4). Identify the comparison that is divergent: prediction discrepancy, postcondition failure and violation of an authorization constraint are distinct judgments.\n\nAssess a set-valued or tolerance-bounded target through its specified membership or comparison relation, not equality to an arbitrarily selected representative. A lower-probability or non-modal observation does not by itself falsify a stochastic prediction; apply the predeclared evaluation criterion and preserve the observed result. Missing, conflicting or insufficient evidence retains its applicable qualified status. An empty compatible set is not successful verification by vacuity. Independently supported observations remain usable.\n\n## 32.4 Outcome contract\n\nAn outcome record states:\n\n    outcome_id\n    mission_id\n    operation_id\n    horizon\n    measurement_regime\n    observed_value_or_state\n    missingness\n    confounders_or_environmental_changes\n    attribution_limits\n    process_quality\n    outcome_quality\n    counterfactual_status\n    calibration_delta\n\n**Failure subject and procedure validity.** Record target failure, procedure failure and failure of the surrounding support as separate possible explanations using the existing operation, observation, error and attribution records. A target crash, rejected hypothesis or violated prediction can be a valid negative result when the intended target was actually exercised and the frozen observation/test procedure validly captured the event. A broken instrument, failed setup or missing execution does not establish that target result. An observed timeout is evidence about the bound execution window only when timing and target execution are supported; it need not identify the cause, prove nontermination, or establish absence of a later effect. An adverse observation does not by itself falsify a probabilistic or stochastic claim; apply its predeclared rejection or evaluation criterion. Procedure validity is claim-relative: one failed measurement can leave a separately valid partial observation usable for a narrower claim. Preserve partial or censored evidence, alternative explanations, the predeclared outcome rule and the actual system boundary. Repairing a procedure creates a new run/version; it does not retroactively turn the original unknown result into a completed target test.\n\n\n"
+}

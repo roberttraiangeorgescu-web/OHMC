@@ -37,7 +37,7 @@
     },
     {
       "name": "omhc-c7",
-      "description": "Consult or apply the OMHC C7 experimental cognitive architecture (OHMC), including both bootstraps and Metaatlas V31. Use for questions about the design or a requested C7 analysis of evidence, task recovery, learning or coordination.",
+      "description": "Consult or apply OMHC C7 (also called OHMC), an experimental blueprint for an artificial mind. Use for OMHC source questions, the Metaatlas, the native or MAX bootstrap, or when the user asks for an OMHC analysis of another problem.",
       "files": [
         "SKILL.md",
         ".gitattributes",
@@ -48,7 +48,11 @@
         "OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md",
         "README.md",
         "SHA256SUMS.txt",
-        "reference.json"
+        "blocks.jsonl",
+        "entry.md",
+        "headings.tsv",
+        "reference.json",
+        "routes.json"
       ]
     }
   ]

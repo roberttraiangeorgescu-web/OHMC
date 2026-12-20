@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "trade-offs",
+  "question": "How should a robust choice be represented?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    8462,
+    8481
+  ],
+  "bytes": [
+    735301,
+    737057
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "771c3491606376c1b8cb0aab59ccd704c025fd7921e84667390fa6aa6b523682",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "# 58. Pareto, Robustness, and Choice\n\n**HVC1/R1 decision/continuation binding (parent Appendix AZ).** When persistent effects or future-option claims can change the disposition, distinguish bounded mission achievement from supported continuation and observed durability. Compare the actual path, its maintenance/depletion and its future option-generating capacity with justified alternatives and present burden. A credited adaptive policy must use available observations, a safe feasible transition, current resources, legitimate authority and a real responsible route before the relevant expiry. Do not substitute an endpoint, option count, biological analogy or projected compounding for this support. Reuse native records, retain UNKNOWN and retirement, respect the exact host output, and do not delay urgent authorized protection for full long-term analysis.\n\nR3.1 use-contract closure. Outcome geometry may be reopened when ownership, scope, counterparty, capability source, financing, timing, interface, or mechanism family is decision-sensitive; alternatives that are unreachable or transition-dominated do not survive.\n\nAfter hard gates, compare admissible trajectories across typed objectives.\n\n## 58.1 Pareto frontier\n\nA trajectory is dominated when another is no worse on every material dimension and strictly better on at least one.\n\nEQ-052\n\n$$\n\\mathfrak P_t=\\operatorname{Pareto}(\\mathcal A^{adm}_t).\n$$\n\n\n**Cognitive-course use.** Under §66.3, compare quality and burden in their legitimate dimensions; a cheaper adequate course does not automatically dominate a materially better feasible one. Keep uncertainty, actual closure costs and the mission resolution rule; no universal quality-cost exchange rate or new Pareto formula is asserted.\n"
+}

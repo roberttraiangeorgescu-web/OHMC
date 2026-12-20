@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "outcomes",
+  "question": "What does a specified design establish about an implemented system?",
+  "source": "atlas",
+  "document": "OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md",
+  "lines": [
+    855,
+    869
+  ],
+  "bytes": [
+    155197,
+    158308
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "dd040a054b5b9b9cf5f0f96cb4810fc3dc4831d9f0436fb53a0931ec684c01ec",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## 11.1 Separate subjects and evidence states\n\nThe same source can contain correct conditional mathematics, bounded passing tests, useful historical functional observations and unassessed integrated claims. These are not contradictory evidence states because they concern different subjects. A current blank EFC export is not proof that no earlier bounded function was observed. Conversely, six historical functions on separate or insufficiently qualified subjects do not constitute a current joint pass. [S18]\n\n| Evidence subject | What is supported or recorded | What is not supplied |\n| --- | --- | --- |\n| C7 source identity | Uploaded PDF identity and exact recovery of 90 declared source inputs; 91 ZIP members including manifest. | Publisher authentication, scientific truth or rights merely from hashes. |\n| C7 native source evidence | Historical SIX_BOUNDED_FUNCTIONS_OBSERVED; WHOLE_PROFILE_NOT_QUALIFIED on original subjects. | A fresh C7 whole-profile result or absence of every useful bounded behavior. |\n| C7 original implementation account | A source-reported 95-pass/one-platform-skip run on its recorded Windows environment. | A current-host rerun or equivalence of every platform behavior. |\n| V15.1 local test account | Archived logs report 96 reference passes; 14 scientific tests with four subtests; 27 release passes, one Windows-specific skip and 85 subtests. | Independent efficacy replication or a whole artificial mind. |\n| Preserved V16 checks | Its receipts record 96 reference passes; 14 scientific tests and four subtests; eleven passing exposed diagnostics and one interface question. | V16 did not rerun the full release suite; its evidence remains tied to V16. |\n| Preserved V17 checks | 96 reference tests; 14 scientific tests and four subtests; 27 release-contract tests and 85 subtests passed, with one Windows-junction skip. The V16 diagnostic script was rerun and seven additional finite checks passed. | No independent cognition trial, metaatlas uplift, complete theorem audit or tested Windows-junction behavior on this Linux host. |\n| Preserved V18 checks | Its reference/scientific and eight finite-check results remain historical; its full release attempt timed out without a terminal result. | Not a fresh V19 completion or demonstrated release-test failure. |\n| Preserved V19 checks | Fresh 96 reference tests; 14 scientific tests plus four subtests; 27 release tests plus 85 subtests passed, with one Windows-only skip. Nine exposed constructed diagnostics also passed. | Recorded unchanged-source regression and finite examples; no cognitive efficacy trial, Windows-junction test on Linux, or exhaustive theorem audit. |\n| Preserved V20 checks | Fresh 96 reference tests and 14 scientific tests with four subtests passed. A supervised full release rerun passed 27 tests and 85 subtests with one Windows-only skip; ten exposed native-helper/constructed checks passed. Field/path and source-body bindings were checked separately. | No independent cognition trial, exhaustive proof audit or new runtime EFC observation; the earlier wrapper interruption is retained. |\n"
+}

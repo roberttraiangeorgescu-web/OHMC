@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "loops",
+  "question": "How do inquiry, experiment, action, learning and reduction interact?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    3642,
+    3665
+  ],
+  "bytes": [
+    358365,
+    359160
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "d66a7e0af0cc7ea78a693ce842128f28826739e2b9597b981da31319cf720958",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## 11.1 Primary loops\n\n### Cognitive loop\n\n    question → focus → representation → hypothesis → challenge → next question\n\n### Experimental loop\n\n    hypothesis → discriminator → capability → execution → trace → mechanism test\n\n### Action loop\n\n    candidate trajectory → admissibility → authorization → execution → read-back → outcome\n\n### Learning loop\n\n    observation/discrepancy or nominated developmental opportunity → scoped update proposal → required tests → bounded owner-governed promotion or rejection\n\n### Reduction loop\n\n    complex representation/control → strong simpler substitute → matched test → retain or delete\n\nNo loop is allowed to close itself through a label. Each closure depends on the appropriate receipts and evidence class.\n\n"
+}

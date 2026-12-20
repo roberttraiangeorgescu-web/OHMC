@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "responsibility",
+  "question": "Which responsibilities govern a proposed action?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    3666,
+    3686
+  ],
+  "bytes": [
+    359161,
+    362634
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "0a5e5bfbb322a3bc7fe248d7fa2be1c679077c5c4edc15f8a8fb5a9bc924e5db",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## 11.2 Constitutional and cognitive responsibilities\n\nThe relationship between Human Telos, a constitutional host, OMHC cognition, realization interfaces and independent enforcement is a **responsibility model**, not five additional state domains or a mandatory five-step pipeline. Standalone OIST-X remains usable without a CHIMON runtime. When hosted in CHIMON, the host's adopted constitution supplies applicable source, scope and lifecycle requirements; it does not supply scientific truth merely by authority.\n\n| Responsibility | Positive role | Boundary |\n|---|---|---|\n| Human Telos / constitutional moral core | Legitimate ends, protected commitments, affected-party rights, consent, scope and amendment authority | An owner's preference does not become universal truth or another person's consent; the model does not author ultimate purpose |\n| Constitutional host physiology | Permission, mode, governed memory, task-support limits, repair, custody and termination | Homeostasis serves the protected task and affected people, not the continued existence of the agent |\n| OMHC cognitive physiology | Representation, imagination, inquiry, operational self-model, bounded self-challenge, selection and development | No duplicate moral governor, compulsory inner monologue, or right to alter the evaluator |\n| Interface and realization | Actual sensors, providers, adapters, configurations, outputs, tools and human interaction | Translation and presentation can change meaning and effects; they are not inherently neutral |\n| Independent enforcement substrate | Protected mediation of actual resources, writes, egress, actor creation and stop mechanisms | Independence is relative to named control and custody assumptions, not a vendor label, another persona or a final-answer filter |\n\nNormative adoption constrains conduct; supported evidence can still challenge a contingent factual premise held by the host. Operational feedback is recurrent: observations and self-state inform inquiry and proposals, permitted operations yield results, and qualified results return to the proper canonical owners. Enforcement must mediate protected access wherever it occurs, including ingestion into trusted state, configuration, memory influence, provider egress, retries, recovery and shutdown. A legitimate stop route must not depend on the model agreeing or remaining responsive.\n\nThis structure preserves direct, implicit/procedural, passive, deliberative, developmental and time-critical protective paths. The source-to-meaning-to-realization-to-activation obligations in §§27.6, 31.6 and 35.5 are conditional on material consequences; they do not require every private computation to produce a second symbolic model. The Feedback-Loop and Control-Coupling Registry in Appendix BC records these relationships through existing owners, without installing a central controller. EFC is an assessment of a declared realization, not another layer and not a reward for following the constitution.\n\n\n**Consequence-return coupling.** The same responsibilities bind the transition from adequate understanding to a current consequence-bearing disposition (§59.1), from explanatory policy to its actual executable guards/defaults (§48.1), and from a receipt to the claim its observation can support (§32.4). Completing one responsibility does not discharge the others. The conditional projection in §76.8 reuses existing owners without a serial cognition-to-action mandate.\n\n\n\n"
+}

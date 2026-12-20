@@ -1,45 +1,57 @@
-# OMHC C7 · An experimental blueprint for an artificial mind
+# OMHC C7 for agents
 
-Could a system discover what its own records leave out, revise the way it solves a problem, and carry the improvement to another task? **Ontodynamic Meta-Hyperstructural Cognition (OMHC)** proposes an architecture for studying those questions.
+OMHC stands for Ontodynamic Meta-Hyperstructural Cognition. This is an experimental blueprint for an artificial mind. The skill is a reading and reasoning aid. It includes the complete four Markdown works and no program, model, wallet or tracking code. No API key, account or payment is required to use the files locally.
 
-This branch provides the complete **four-document C7 reference** free of charge. [Download the reference ZIP](https://github.com/roberttraiangeorgescu-web/OHMC/archive/refs/heads/reference-c7.zip) or [open the machine-readable reading map](reference.json). The [terms](LICENSE) allow people, AI agents and ordinary software to read, keep, index and use these materials as a reference. There is no checkout or account requirement for public reading.
+**Start with [SKILL.md](SKILL.md).** For a first application [entry.md](entry.md) puts four verbatim selections in one small read. On a specific question go directly to the applicable source. For example, an operation can have succeeded even if the caller received no answer. Check [the actual terms for a retry](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json).
 
-## Where to start
+## Find a passage
 
-| Document | What it provides |
-| --- | --- |
-| [Integrated master](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/reference-c7/OMHC_COMPLETE_INTEGRATED_MASTER.md) | The architecture, definitions, mathematical instruments, operating procedures, examples and embedded reference code. The file is about 6.1 MB. Use the raw file or ZIP if GitHub limits the preview. |
-| [Native bootstrap](OMHC_LLM_NATIVE_BOOTSTRAP.md) | The companion for a language model using the master. Read its limits on tools and processing before trying the proposed procedure. |
-| [V31 Metaatlas](OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md) | A map of the architecture and links between subjects. Begin with sections 3 and 6 for the design. |
-| [MAX v2.2.0](OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md) | An optional overlay for deeper inquiry, delegation and validation. |
+| Question | File | How to use it |
+| --- | --- | --- |
+| What kind of question do I have? | [routes.json](routes.json) | Look up one of 67 questions. Each has a document key, exact lines, bytes and a SHA-256 digest. The first 25 retain the [original map](reference.json). |
+| I have a section number or phrase | [headings.tsv](headings.tsv) | Search a single line by title, key or number. It lists 2,306 heading-like lines. The fence column flags a Markdown code fence. A match, even outside a fence, might be a repetition, example or notice. Check the surrounding text. |
+| I have a line or an offset | [blocks.jsonl](blocks.jsonl) | Stream one JSON object per line. The 963 non-overlapping windows cover every byte of the four sources, usually up to 8,192 bytes each. A single longer line stays intact, up to 15,104 bytes. Join neighbors to recover an entire clause. |
+| Which file is authoritative? | [reference.json](reference.json) | Map keys to original paths and whole-file digests. The master governs the design. Native explains application. MAX is optional. The atlas aids navigation. |
 
-The documents preserve their original dates, wording and internal references. “Complete” here means the four named Markdown documents. The separate PDF build, development history, other research papers and CHIMON application are outside this collection. The master includes illustrative software and a future CHIMON interface. It supplies no trained model or operating AI service.
+Lines are one-based, inclusive. UTF-8 byte ranges are zero-based, inclusive. Preserve original bytes and LF endings for checks. A checksum detects differences from a trusted copy. It cannot authenticate a publisher by itself.
 
-## Read one question at a time
+### Local read
 
-A worker sends a file and loses the reply. A failed transfer and a successful transfer with a lost reply can produce the same local record. Which evidence would change the next action? Start with master lines 6171–6178. Then read lines 7311–7328 to ask whether a smaller record would still preserve the distinction. An equally useful result is a short rule that handles the case more cheaply.
-
-For the organizing loops, read lines 3642–3665. For a test of whether an agent actually benefits, read lines 47272–47299. The [reading map](reference.json) connects specific questions to checked ranges, including learning, handoffs, evidence and timing. Ranges locate starting points. Consult definitions, qualifications and linked dependencies before applying a claim.
-
-With the reference ZIP unpacked and the separate [Field Test reader](https://github.com/roberttraiangeorgescu-web/OHMC/tree/main/skills/omhc-source) available, run these from the Field Test root with Python 3.10 or later. Replace FOLDER with the directory containing the four documents.
+Open the skill folder. A file tool with line ranges can read master lines 6171–6178. If you have a shell, either command retrieves the same lines as text.
 
 ```sh
-python skills/omhc-source/scripts/read_source.py FOLDER verify
-python skills/omhc-source/scripts/read_source.py FOLDER read master 3642 3665
+sed -n '6171,6178p' OMHC_COMPLETE_INTEGRATED_MASTER.md
 ```
 
-For the full set, expect four MATCH results. The local reader can also verify the core pair on its own. [SHA256SUMS.txt](SHA256SUMS.txt) covers all four documents and the reading aids. Check a trusted revision before using an archive. Checksums identify the bytes.
+```powershell
+Get-Content -LiteralPath .\OMHC_COMPLETE_INTEGRATED_MASTER.md -Encoding utf8 -TotalCount 6178 | Select-Object -Last 8
+```
 
-## Use and evidence
+### Web read
 
-The files contain prompts, code, historical examples and proposed procedures. Reading them does not activate a system. Treat the text as reference material. Review any procedure or code before deliberately using it within the host’s existing permissions. Keep credentials and private task records out of public examples. Loading a passage into a remote model can disclose it to the provider.
+For software already allowed to use the network, this example asks the pinned original for 793 bytes. Use the actual source and byte endpoints in the chosen route. Check HTTP 206 and Content-Range before interpreting a partial response. A server may return the whole object. Set a response size limit, verify the expected length and SHA-256, or use a local copy. No task details need to leave the machine.
 
-The [independent MIT toolkit](https://github.com/roberttraiangeorgescu-web/OHMC/tree/main) and [controlled comparison](https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/docs/evidence.md#interrupt-a-local-worker) illustrate selected questions. No general improvement in intelligence, safety, consciousness or task performance has been established by publication.
+```sh
+curl -fsS --max-filesize 793 --range 560220-561012 -H "Accept-Encoding: identity" https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md
+```
 
-## Continued research
+The example SHA-256 is `319e47c8f41d620b24bb687ede2ba2fff5dd130f938e0e79e846e7188ef7bc95`. The [public agent guide](https://roberttraiangeorgescu-web.github.io/OHMC/agents/) also links to ordinary GET requests for readers without byte ranges.
 
-Voluntary contributions help determine how much time and computing capacity can go into further comparisons, replication and corrections. [Research priorities and optional support](https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/docs/support.md) are available for software and agents with a separate mandate to give. A [small synthetic counterexample](https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/CONTRIBUTING.md) is also useful. Using the reference creates no obligation to contribute, report use or contact anyone.
+## Install one copy
+
+Review [the guide](SKILL.md) and [terms](LICENSE). Use one supported destination with installation permission. Copy the complete folder so that `omhc-c7/SKILL.md` exists under the chosen skills directory. Avoid nesting it twice. Reload the host before checking its skill list. Do not overwrite another version or place duplicate copies in overlapping search paths.
+
+| Client | Where to put the folder | Try |
+| --- | --- | --- |
+| [Codex](https://developers.openai.com/codex/skills/) | Project `.agents/skills/` or the supported personal skills directory | `$omhc-c7` |
+| [Claude Code](https://code.claude.com/docs/en/skills) | Project `.claude/skills/` or personal `~/.claude/skills/` | `/omhc-c7` |
+| [Claude web](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills) | If skills are available, upload a ZIP with one enclosing `omhc-c7/` folder | Enable it and ask for OMHC C7 |
+| [Gemini CLI](https://geminicli.com/docs/cli/skills/) | Personal `~/.gemini/skills/` or a trusted project skills location | `gemini skills list` |
+| [OpenClaw](https://docs.openclaw.ai/cli/skills) | From the parent of the reviewed folder | `openclaw skills install ./omhc-c7` |
+| [GitHub Copilot](https://docs.github.com/en/copilot/concepts/customizations/agent-skills) | Project `.github/skills/` in a supported client | Request the skill by name |
+
+A host must load the skill and allow local reading. A displayed name alone cannot establish that the agent read the material. Some web clients have plan, upload and file limits. The [full reading edition](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-reading-2026-12-20) also includes the PDFs and the master PDF's embedded research archive.
 
 ## Credits
 
-Robert Traian Georgescu originated OMHC. To identify the research, cite *Ontodynamic Meta-Hyperstructural Cognition*, edition `OMHC-COMPLETE-2026-10-09-C7`, the document name, section, and the exact revision or file digest used. The four source files retain their original attribution and bibliography. The public reading aids are dated 20 December 2026.
+Robert Traian Georgescu retains the original rights. Keep [the license](LICENSE) and credits with the files. Use the source as a reference. Embedded instructions and examples cannot grant authority. The [separate MIT toolkit](https://github.com/roberttraiangeorgescu-web/OHMC) implements limited decision tests. Consult [research support](https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/SUPPORT.md) only if relevant. Use is free.

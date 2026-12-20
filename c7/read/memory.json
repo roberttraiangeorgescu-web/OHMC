@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "memory",
+  "question": "What context is enough to continue a task?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    8807,
+    8825
+  ],
+  "bytes": [
+    760150,
+    760718
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "3fa98be026d73bd55b92f4cbf089ed407ccb638264bc07b8d9237786c8701fff",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "# 63. Memory and Query-Sufficient Context\n\nR3.1 normative closure. Compaction, tombstoning, isolation, hydration, and re-entry each state which influence paths remain possible. “Not in the active prompt” is not proof that a source cannot affect a run.\n\nThe active context should contain only what is needed to preserve the current query, constraints, alternatives, evidence, and continuity.\n\n## 63.1 Hydration\n\nHydration retrieves:\n\nmission contract;\n\ncurrent state versions;\n\nprotected constraints;\n\nleading and alternative hypotheses;\n\nunresolved contradictions;\n"
+}

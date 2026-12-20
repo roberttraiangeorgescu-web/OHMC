@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "candidates",
+  "question": "What if an important alternative has yet to be generated?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    7038,
+    7057
+  ],
+  "bytes": [
+    644033,
+    644794
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "21f9ce9efc1f525ecd3d8a871d0cf5316665226d0c6ab0b1d08ab6c428ebada6",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "# 41. Candidate Generation\n\nR3.1 normative closure. Material generated candidate families require a CandidateGenerationReceipt binding eligible universe, generator/version, source pool, pruning, duplicate lineage, human nominations, outcome exposure, search budget, unknown coverage, and freeze hash.\n\nCandidate generation expands the possibility field before selection. It is not allowed to certify its own completeness.\n\n## 41.1 Representation candidates\n\nGenerate different model families, boundaries, scales, clocks, observation models, and intervention semantics.\n\n## 41.2 Hypothesis candidates\n\nUse the following generators:\n\n    MECHANISM_VARIATION\n    COMMON_CAUSE\n    REVERSE_CAUSATION\n    MEASUREMENT_ARTIFACT\n    SELECTION_EFFECT\n    MISSING_VARIABLE\n"
+}

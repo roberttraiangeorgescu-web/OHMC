@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "hypotheses",
+  "question": "How are credible alternatives represented?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    4298,
+    4313
+  ],
+  "bytes": [
+    430486,
+    432462
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "9380e00352a4023f9087f55e77eaad0d14eabbe6fd533171e7c016357a409b1e",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "# 17. Hypothesis and Alternative Field\n\n**OMHC — Constructive inquiry and bounded regulatory interpretations**\n\nImagination and bounded self-dialogue may generate hypotheses, counterfactuals and constructive options. Their outputs are not independent witnesses or execution receipts. Sensorium denotes actual available observation channels, not sensation. Emulated affect, when used, means an evidence-bounded regulatory function such as salience, urgency or exploration adjustment; it does not, by itself, support a claim of felt emotion, intrinsic mission value, or authority. A moral-core metaphor maps only to the existing human-authorized normative constitution, without an autonomous conscience or power to amend protected norms.\n\n**OMHC — Compensation masking and causal silence**\n\nStable output, weak association, or equal endpoints can coexist with opposing, buffered or compensating causal pathways. Therefore observational invariance or apparent redundancy may establish an output-level relation without establishing causal irrelevance, support independence, or dispensability. When a mechanism/necessity/support claim is load-bearing, route through native intervention/withdrawal/rescue, grouped/JCS1 interaction-sensitive ablation, CIRE and IdentificationWitness semantics as feasible and safe. If those tests are unavailable or non-identifying, retain the weaker descriptive/sufficiency claim.\n\n**OMHC — Native observation-selection coupling — world topology, observation topology and target denominator**\n\nAt HLD level, R17 distinguishes three already-native objects when the distinction can change the protected consequence:\n\n1. **target/coupled ecology** — the actors, participants, states, cases, supports or outcomes to which the claim actually refers;\n2. **observation/selection process** — the `ObserverModel`, measurement/label/reporting/monitoring and participation/retention mechanisms determining what becomes visible after policy contact;\n"
+}
