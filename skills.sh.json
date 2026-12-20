@@ -1,0 +1,22 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Recovery and decisions",
+      "description": "Resume interrupted work without blindly repeating an upload, or compare choices when the evidence is uncertain.",
+      "skills": [
+        "omhc-resume",
+        "omhc-decide"
+      ]
+    },
+    {
+      "title": "Research and evaluation",
+      "description": "Check the original C7 sources or compare a decision aid with a simpler baseline.",
+      "skills": [
+        "omhc-source",
+        "omhc-evaluate"
+      ]
+    }
+  ]
+}

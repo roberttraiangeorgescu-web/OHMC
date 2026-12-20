@@ -62,6 +62,28 @@ class Lookup(unittest.TestCase):
             self.assertIn("docs/lookup/README.md", text)
         self.assertIn(PINS["site_commit"], (FOLDER / "README.md").read_text(encoding="utf-8"))
 
+    def test_pilot_reader_and_skill_groups(self):
+        reader = INDEX["web"]["pilot"]
+        self.assertEqual(reader, {
+            "app": "io.pilot.plainweb", "method": "plainweb.fetch",
+            "params": {"url": SITE + "notes/one-bit/"},
+            "guide": SITE + "agents/#pilot",
+            "appGuide": "https://pilotprotocol.co/apps/io_pilot_plainweb",
+            "purpose": "Read public HTML as Markdown. Use direct JSON for exact bytes.",
+            "requiresSeparatePermission": True,
+        })
+        command = "pilotctl appstore call {app} {method} '".format(**reader)
+        command += json.dumps(reader["params"], separators=(",", ":")) + "'"
+        self.assertIn(command, (FOLDER / "README.md").read_text(encoding="utf-8"))
+        self.assertIn(reader["guide"], (ROOT / "README.md").read_text(encoding="utf-8"))
+        self.assertIn(reader["guide"], (ROOT / "llms.txt").read_text(encoding="utf-8"))
+        cfg = json.loads((ROOT / "skills.sh.json").read_bytes())
+        self.assertEqual(cfg["$schema"], "https://skills.sh/schemas/skills.sh.schema.json")
+        self.assertNotIn("paths", cfg)
+        listed = [s for group in cfg["groupings"] for s in group["skills"]]
+        self.assertCountEqual(listed, [s["name"] for s in INDEX["skills"]])
+        self.assertEqual(len(set(listed)), 4)
+
     def test_bounded_input_wrong_topic_and_mutations(self):
         sample = b'{"ok":1}' + b"\n"
         pins = {"site_commit": "0"*40, "responses": {

@@ -68,13 +68,24 @@
   },
   "web": {
     "site": "https://roberttraiangeorgescu-web.github.io/OHMC/",
-    "siteCommit": "183a239621349c27011c7c7328bd84b6c8e67d59",
+    "siteCommit": "d413e9580870d6fbbaf20204d063a1c84610b4d0",
     "agentGuide": "https://roberttraiangeorgescu-web.github.io/OHMC/agents/",
     "directory": "https://roberttraiangeorgescu-web.github.io/OHMC/llms.txt",
     "articles": "https://roberttraiangeorgescu-web.github.io/OHMC/feed.json",
     "atom": "https://roberttraiangeorgescu-web.github.io/OHMC/feed.xml",
     "citation": "https://roberttraiangeorgescu-web.github.io/OHMC/publication.json",
     "skills": "https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/agent-skills/index.json",
+    "pilot": {
+      "app": "io.pilot.plainweb",
+      "method": "plainweb.fetch",
+      "params": {
+        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/"
+      },
+      "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/agents/#pilot",
+      "appGuide": "https://pilotprotocol.co/apps/io_pilot_plainweb",
+      "purpose": "Read public HTML as Markdown. Use direct JSON for exact bytes.",
+      "requiresSeparatePermission": true
+    },
     "lookup": {
       "documentation": "docs/lookup/README.md",
       "readOnly": true,
@@ -89,7 +100,7 @@
       },
       "pins": {
         "path": "docs/lookup/pins.json",
-        "sha256": "ce900d948aeff658b9858ca676753e45077d4c9a29c5e6a4c650bdc83deb8f19"
+        "sha256": "ef853e1b699bf590d90f2d796030be46953f3aacb4f49c28970b3de8540a3329"
       },
       "verifier": {
         "path": "docs/lookup/check.py",

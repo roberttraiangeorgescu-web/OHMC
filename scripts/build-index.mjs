@@ -94,6 +94,12 @@ const web={
   site,siteCommit:pins.site_commit,
   agentGuide:site+'agents/',directory:site+'llms.txt',articles:site+'feed.json',atom:site+'feed.xml',
   citation:site+'publication.json',skills:site+'.well-known/agent-skills/index.json',
+  pilot:{
+    app:'io.pilot.plainweb',method:'plainweb.fetch',params:{url:site+'notes/one-bit/'},
+    guide:site+'agents/#pilot',appGuide:'https://pilotprotocol.co/apps/io_pilot_plainweb',
+    purpose:'Read public HTML as Markdown. Use direct JSON for exact bytes.',
+    requiresSeparatePermission:true
+  },
   lookup:{
     documentation:'docs/lookup/README.md',readOnly:true,accountRequired:false,
     guide:pins.responses.guide.url,topics:pins.responses.topics.url,

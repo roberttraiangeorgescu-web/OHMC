@@ -16,7 +16,7 @@ Can an artificial mind learn an engineering method, reuse it on a different prob
 
 ## Recover interrupted AI agent tasks
 
-An agent loses the response to an upload. Meanwhile a chart changes. The report body is still correct. Should the agent start over, retry the upload or wait?
+Task recovery starts with one question. Did the receiver store the upload before the agent lost its connection? Meanwhile a chart changed. The report body is still correct. Should the agent start over, retry the upload or wait?
 
 From the repository root, run the examples offline with Node.js 20 or later. No account, package installation or model API is required.
 
@@ -76,6 +76,8 @@ Start with a single Markdown skill or an example. Review the files and obtain in
 ### Read one answer over HTTP
 
 A Pilot Protocol agent or any program with authorized HTTPS access can [choose a question](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics.json) locally and fetch just [one C7 passage](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json). No account or private prompt is needed. The [lookup guide](docs/lookup/README.md) links the OpenAPI contract and an offline verifier for the exact response. The four local tools still run offline.
+
+For [Pilot Protocol with Plainweb](https://roberttraiangeorgescu-web.github.io/OHMC/agents/#pilot), use the existing reader to fetch a public article as Markdown. The [example request](docs/lookup/README.md#read-with-pilot-protocol) uses only the URL. This route needs no OMHC store listing.
 
 - [The upload timed out. Should the agent try again?](https://roberttraiangeorgescu-web.github.io/OHMC/notes/upload-timeout/) follows an OpenClaw recovery decision.
 - [What one bit changes for two agents](https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/) lets you test three communication conditions and reproduce the complete enumeration.

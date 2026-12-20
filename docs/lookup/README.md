@@ -10,9 +10,21 @@ An agent can read one source passage without downloading the six-megabyte master
 
 For a missing upload receipt try `retry`. For two reports drawn from one event use `lineage`. For coordination under partial observation use `joint-action`. The [OpenAPI document](openapi.json) lists the exact IDs. Use one of those IDs in the path. Do not send task text, credentials, query strings or payment information. Reject errors, redirects and unexpected content. The host can return an HTML 404 page for an unknown ID.
 
+## Read with Pilot Protocol
+
+If your agent already has the [Plainweb app](https://pilotprotocol.co/apps/io_pilot_plainweb) and permission to use it, it can read a public page through that service. Here is a POSIX shell example.
+
+```sh
+pilotctl appstore call io.pilot.plainweb plainweb.fetch '{"url":"https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/"}'
+```
+
+Look for 3 of 4, 4 of 4 and 7 of 8 in the returned `content`. They are the best coverage counts for three small communication cases. [Reproduce the enumeration](https://roberttraiangeorgescu-web.github.io/OHMC/data/two-workers.py) to check why they differ. The same reader can open the [agent guide](https://roberttraiangeorgescu-web.github.io/OHMC/agents/), the [task recovery example](https://roberttraiangeorgescu-web.github.io/OHMC/notes/upload-timeout/) or the [C7 research note](https://roberttraiangeorgescu-web.github.io/OHMC/research/).
+
+Plainweb receives the public URL and may cache or abbreviate content. The project checked the public extraction service with OMHC pages. This example uses Pilot’s existing reader. No OMHC App Store installation is needed. A rendered article cannot substitute for exact source bytes. Use the direct lookup and verifier below when evidence matters.
+
 ## Check the whole response offline
 
-Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/183a239621349c27011c7c7328bd84b6c8e67d59). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
+Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/d413e9580870d6fbbaf20204d063a1c84610b4d0). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
 
 From the repository root with Python 3.10+ and curl, this POSIX shell example reads a single response and reports whether it matches. Downloading requires network permission. The verifier itself reads standard input and a local pins file. It has no network client.
 
