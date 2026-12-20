@@ -48,3 +48,20 @@ if (route) {
   show()
   group.hidden = false
 }
+
+const evidence = document.querySelector('#facts')
+if (evidence) {
+  const cases = [...document.querySelectorAll('.recovery-case')]
+  if (cases.length && [...evidence.options].every(o => cases.some(c => c.id === 'case-' + o.value))) {
+    const reveal = () => {
+      for (const c of cases) c.hidden = c.id !== 'case-' + evidence.value
+    }
+    const target = cases.find(c => '#' + c.id === window.location.hash)
+    if (target) evidence.value = target.id.slice(5)
+    evidence.addEventListener('change', reveal)
+    window.addEventListener('pageshow', reveal)
+    evidence.closest('.case-choice').hidden = false
+    evidence.closest('.recovery').classList.add('active')
+    reveal()
+  }
+}

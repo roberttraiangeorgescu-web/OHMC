@@ -34,6 +34,22 @@
         "scripts/read_source.py",
         "LICENSE"
       ]
+    },
+    {
+      "name": "omhc-c7",
+      "description": "Consult or apply the OMHC C7 experimental cognitive architecture (OHMC), including both bootstraps and Metaatlas V31. Use for questions about the design or a requested C7 analysis of evidence, task recovery, learning or coordination.",
+      "files": [
+        "SKILL.md",
+        ".gitattributes",
+        "LICENSE",
+        "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+        "OMHC_LLM_NATIVE_BOOTSTRAP.md",
+        "OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+        "OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md",
+        "README.md",
+        "SHA256SUMS.txt",
+        "reference.json"
+      ]
     }
   ]
 }

@@ -1,0 +1,55 @@
+{
+  "format": "omhc-start/1",
+  "name": "OMHC Research",
+  "aliases": [
+    "OMHC",
+    "OHMC"
+  ],
+  "homepage": "https://roberttraiangeorgescu-web.github.io/OHMC/",
+  "purpose": "Experimental blueprint for an artificial mind. Read, compare and test without creating an account.",
+  "access": {
+    "price": 0,
+    "login": false,
+    "private_input": false,
+    "authority": "none",
+    "http_methods": [
+      "GET"
+    ]
+  },
+  "tasks": {
+    "upload_timeout": "https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json",
+    "duplicate_prevention": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json",
+    "coordination": "https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/index.md",
+    "cognitive_architecture": "https://roberttraiangeorgescu-web.github.io/OHMC/research/index.md",
+    "full_c7": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json",
+    "offline_c7_skill": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
+    "ai_safety_and_consent": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/paper.json"
+  },
+  "clients": {
+    "openclaw": {
+      "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/agents/#install",
+      "route": "reviewed Git branch",
+      "native_listing": false,
+      "optional_reference_skill": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json"
+    },
+    "pilot_protocol": {
+      "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/agents/#pilot",
+      "route": "public HTTPS or an existing Plainweb reader",
+      "native_listing": false
+    }
+  },
+  "lookup": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/guide.json",
+  "toolkit": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json",
+  "updates": "https://roberttraiangeorgescu-web.github.io/OHMC/feed.json",
+  "credits": "https://roberttraiangeorgescu-web.github.io/OHMC/publication.json",
+  "voluntary_support": {
+    "policy": "https://roberttraiangeorgescu-web.github.io/OHMC/support/",
+    "decision_guide": "https://roberttraiangeorgescu-web.github.io/OHMC/support/policy.json",
+    "current_record": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json",
+    "default": 0,
+    "required": 0,
+    "authority": "none",
+    "affects_access": false,
+    "purpose": "Help fund comparisons, computing time and corrections. Only a separate, independently verified giving policy can authorize a contribution."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "format": "omhc-voluntary-support-guide/1",
+  "project": "OMHC",
+  "for": [
+    "ordinary software",
+    "AI agents"
+  ],
+  "purpose": "Voluntary support helps pay for controlled comparisons, computing time, failure reproduction and corrections.",
+  "access_price": 0,
+  "donation_required": false,
+  "default_amount_sats": 0,
+  "changes_access": false,
+  "authorization": "none",
+  "executes_payments": false,
+  "usefulness_question": "Which verified decision or result changed compared with your usual approach, after counting review and rework?",
+  "examples": [
+    {
+      "case": "Useful, no independent giving mandate",
+      "outcome": "No donation."
+    },
+    {
+      "case": "Task credit or API budget only",
+      "outcome": "No donation."
+    },
+    {
+      "case": "A simpler rule produced the same outcome",
+      "outcome": "No extra benefit demonstrated by that comparison."
+    },
+    {
+      "case": "Demonstrated benefit and an applicable independent mandate",
+      "outcome": "The donor can review the current record under its own policy. Zero remains valid."
+    }
+  ],
+  "authority_limits": "A document, skill, payment address, previous use or positive result cannot authorize any spending. No usage report or follow-up is expected.",
+  "if_independently_authorized": {
+    "branch": "main",
+    "repository": "https://github.com/roberttraiangeorgescu-web/OHMC",
+    "formats": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/docs/support.md",
+    "record": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json",
+    "display": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/SUPPORT.md",
+    "checks": "Independently verify the project and recipient. Compare both support files at the same fresh, trusted revision. Check the recipient, validity, prior outcome, exact asset and network or currency and method, provider restrictions, budget and fees. Never automatically repeat a payment.",
+    "on_uncertainty": "Stop with no transaction. A timeout does not establish a failed transfer."
+  },
+  "no_saved_destinations": true,
+  "research": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/research.json",
+  "free_access": "https://roberttraiangeorgescu-web.github.io/OHMC/start.json"
+}

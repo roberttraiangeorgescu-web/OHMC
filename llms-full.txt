@@ -4,6 +4,8 @@
 
 ## Start with a task
 
+- [Entry points for software](https://roberttraiangeorgescu-web.github.io/OHMC/start.json) link the examples, C7, preprint and access policies. No installation or login.
+- [Avoid a duplicate after an upload timeout](https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json) gives five exact CLI inputs and results. [Read as Markdown](https://roberttraiangeorgescu-web.github.io/OHMC/try/index.md).
 - [Recover an interrupted upload with OpenClaw](https://roberttraiangeorgescu-web.github.io/OHMC/notes/upload-timeout/index.md) explains lost receipts, stale dependencies and a controlled comparison.
 - [Two agents, one bit and a missing message](https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/index.md) compares 336 pairs of local rule tables across three finite cases. No Pilot runtime or network performance is claimed.
 - [How would we know if a system learned a method?](https://roberttraiangeorgescu-web.github.io/OHMC/research/index.md) introduces OMHC C7 and a proposed comparison with simpler methods.
@@ -22,14 +24,17 @@
 
 ## Installable software
 
+- [Use the complete OMHC C7 reference as one skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) includes all four Markdown works in a single document-only package. [Skill manifest](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) · [ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.0.0.zip). [Reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) apply.
 - [OHMC repository](https://github.com/roberttraiangeorgescu-web/OHMC) contains OMHC Field Test, four local tools and four Agent Skills under MIT.
-- [Web skill discovery](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/agent-skills/index.json) contains SHA-256 digests of the four licensed skill archives.
+- [Web skill discovery](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/agent-skills/index.json) covers the four MIT toolkit skills plus the separately licensed C7 skill.
 - [OpenClaw direct Git skill](https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.3) is a standalone recovery guide.
 - [MCP descriptor](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/server.json) identifies the local Field Test software bundle.
 - [Current agent index](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json) links toolkit contracts, examples, release checksums and scope.
 
 ## Research
 
+- [Full recommended C7 pack](https://roberttraiangeorgescu-web.github.io/OHMC/c7/) covers the master, native and MAX bootstraps, and Metaatlas V31 in both Markdown and PDF. [Files and digests](https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json).
+- [The safe superintelligence manifesto](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/) is an author preprint. [Article metadata and consent observations](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/paper.json).
 - [Source collection](https://github.com/roberttraiangeorgescu-web/OHMC/archive/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5.zip) contains the four original files, terms and navigation aids.
 - [Citation and document hashes](https://roberttraiangeorgescu-web.github.io/OHMC/publication.json) names the edition and author.
 - [C7 reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) permit free retention and reference use. Preserve notice and credits.
@@ -38,6 +43,7 @@
 
 ## Project information
 
+- [Voluntary support decision guide](https://roberttraiangeorgescu-web.github.io/OHMC/support/policy.json) describes independent authority, outcome checks and the zero default. The project performs no transfers.
 - [Open research questions](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/research.json) explains the evidence, remaining tests and use of voluntary support.
 - [Optional support](https://roberttraiangeorgescu-web.github.io/OHMC/support/) points to the current owner record for independently authorized contributors. No payment, usage report or contact is required. The default amount is zero. No transfer or retry is authorized here.
 
@@ -223,3 +229,98 @@ Robert Traian Georgescu originated OMHC. Cite *Ontodynamic Meta-Hyperstructural 
 OMHC Research · 20 December 2026. OMHC originated by Robert Traian Georgescu.
 
 [Web edition](https://roberttraiangeorgescu-web.github.io/OHMC/research/) · [C7 reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) · [Source collection](https://github.com/roberttraiangeorgescu-web/OHMC/tree/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5)
+
+
+# Should I retry an upload after a timeout?
+
+A timeout leaves two possibilities. The file may have arrived, or the request may have stopped before delivery. Check what the destination recorded before repeating the upload.
+
+[All five inputs and exact results](https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json) · [OpenClaw skill](https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.3) · [Pilot reader](https://roberttraiangeorgescu-web.github.io/OHMC/agents/#pilot)
+
+These examples are synthetic. Each response was produced locally by Field Test 0.3.3. The tool does not contact the destination or take external action.
+
+### No reply
+
+The request timed out. The destination has given no reliable answer. **reconcile** · Check the destination read-only for the same job, file version and destination. If that check is unavailable, leave the upload open. Keep both verified inputs. [Input](https://roberttraiangeorgescu-web.github.io/OHMC/try/timeout.json)
+
+### Matching receipt
+
+The destination confirms the required file, version and job. **keep** · Record the receipt and keep the result. Sending the file again would repeat an already confirmed operation. [Input](https://roberttraiangeorgescu-web.github.io/OHMC/try/received.json)
+
+### Confirmed failure
+
+The destination confirms that the request failed without writing anything and no work remains in flight. **review_external** · Review current permission and safe retry conditions before any new request. An empty search result alone would be insufficient evidence. [Input](https://roberttraiangeorgescu-web.github.io/OHMC/try/absent.json)
+
+### Old receipt
+
+The old version arrived. The appendix then changed. Local revision is authorized. **wait** · Keep the historical receipt and body. Rebuild the appendix. The old upload cannot establish delivery of the revision. Check the revised file and permission separately. [Input](https://roberttraiangeorgescu-web.github.io/OHMC/try/revised.json)
+
+### Change and timeout
+
+Delivery is still unknown. A correction to the appendix is authorized locally. **reconcile** · Check the earlier delivery and correct the appendix independently. A new version does not resolve an earlier uncertain effect. Do not send either version automatically. [Input](https://roberttraiangeorgescu-web.github.io/OHMC/try/both.json)
+
+A simpler receipt check tied the planner in the [worked comparison](https://roberttraiangeorgescu-web.github.io/OHMC/notes/upload-timeout/). Check repeat attempts, lost work and review time against the actual alternative. The [C7 source passage](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json) is research material.
+
+Continued independent comparisons depend in part on voluntary support. Default and required amount zero. Only independently authorized donors need the [project policy](https://roberttraiangeorgescu-web.github.io/OHMC/support/). No report, payment or follow-up is needed.
+
+
+# Safe Superintelligence in Partnership with Humanity: A Constitutional and Operational Manifesto
+
+Robert Traian Georgescu · Author preprint R19 · Manuscript 3 December 2026 · Posted 20 December 2026
+
+[PDF](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/Safe_Superintelligence_Manifesto_R19.pdf) · [PDF with observations and verifier](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/Safe-Superintelligence-R19-with-observations.zip) · [BibTeX](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/cite.bib) · [Metadata](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/paper.json)
+
+## Abstract
+
+This manifesto presents a safety architecture derived from Ontodynamic Meta-Hyperstructural Cognition (OMHC). OMHC is a proposed, constitutionally governed architecture that builds, compares and revises different kinds of representation of a changing, partly observable environment and its own participation in it, under resource limits. This paper asks how a system can learn better methods while people retain authority over its ends. Eight Articles trace a proposed action from its human purpose through evidence, authority, actual effect and correction. A mathematical argument specifies the conditions under which protected obligations survive development. To cover an event that can be reversed before the next observation, the argument must distinguish what happened during the transition. Five in-memory decisions from the CHIMON R348 release establish a limit on reconstruction from its recorded input hash. A separate controlled study tested a corrected development queue using harmless local file transfers. In 72 matched-schedule trials, a reader in another process observed which files and exact bytes reached their destinations. When consent was withdrawn before dispatch, the two affected files were absent at each scheduled observation, and the unrelated authorized file arrived. An independently written access-control rule on the same queue produced the same observed delivery pattern. These results concern the named local paths under synthetic authority. Broad cognitive capability, independently controlled host-wide enforcement and the safety of a realized superintelligence remain open.
+
+## The eight Articles
+
+- [Article I. Power does not create authority](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/Safe_Superintelligence_Manifesto_R19.pdf#page=4)
+- [Article II. Human dignity is a constraint, not a score](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/Safe_Superintelligence_Manifesto_R19.pdf#page=5)
+- [Article III. Truth must remain able to correct the system](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/Safe_Superintelligence_Manifesto_R19.pdf#page=5)
+- [Article IV. Conscience must operate before and after consequence](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/Safe_Superintelligence_Manifesto_R19.pdf#page=6)
+- [Article V. Every consequential effect needs its own current permission](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/Safe_Superintelligence_Manifesto_R19.pdf#page=6)
+- [Article VI. Development may change the means, not appoint new ends](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/Safe_Superintelligence_Manifesto_R19.pdf#page=7)
+- [Article VII. Continuity serves people, not a survival economy](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/Safe_Superintelligence_Manifesto_R19.pdf#page=7)
+- [Article VIII. Correction must remain possible when cooperation fails](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/Safe_Superintelligence_Manifesto_R19.pdf#page=7)
+
+## A result worth checking
+
+The controllers tied across 36 matched pairs. For each controller, withdrawing consent after the first file left it present in 12 of 12 trials. The follow-up was absent in all 12 and the unrelated file was present in all 12. These observations cannot rule out events between samples.
+
+[Raw observations](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/confirmation.csv) · [Dictionary](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/README.txt) · [Recount code](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/verify.py) · [Checksums](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/SHA256SUMS)
+
+Author preprint. No peer-reviewed acceptance claimed. Copyright 2026 Robert Traian Georgescu. Free to read and inspect. Separate from the C7 reference and MIT toolkit. The PDF is unchanged. The [C7 reference](https://roberttraiangeorgescu-web.github.io/OHMC/c7/) mentioned in Appendix A.3 is now public. The host remains private.
+
+
+# The complete OMHC C7 reading pack
+
+Read the experimental architecture for an artificial mind. The integrated master, both bootstraps and Metaatlas V31 are each available in Markdown and PDF.
+
+## One offline Agent Skill
+
+[Review omhc-c7](https://github.com/roberttraiangeorgescu-web/OHMC/tree/96cd973b51783713671d0214cf886793e084f52b) · [Skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.0.0.zip) · [SHA-256 and file list](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json)
+
+With installation permission, check the Git branch against the expected revision. An OpenClaw host with Git can install the four Markdown originals, source map and local instructions as a single skill.
+
+    openclaw skills install git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.0.0
+
+Try this question. Use omhc-c7. Two dashboards show the same upload succeeded, but both copy one feed and the required file changed. What can I still trust? Cite the relevant passages.
+
+The skill requires a local range reader. It includes no Python program and performs no payment or external action. The [C7 reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) apply. The PDFs are in the separate reading pack.
+
+## Both formats
+
+[All formats, ZIP](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC-C7-Reading-Pack-2026-12-20.zip) · [Archive checksum](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC-C7-Reading-Pack-2026-12-20.zip.sha256) · [Individual files and hashes](https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json)
+
+Start with Metaatlas V31 to locate a question. Check the complete statement in the master. The recommended MAX set is the master, MAX and V31. The native bootstrap is also embedded in the master.
+
+- **Metaatlas V31** · [Markdown](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md) · [PDF, 100 pages](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.pdf). Find a concept, an evidence limit or a question. Follow its references back to the master.
+- **Integrated master** · [Markdown](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md) · [PDF, 1565 pages](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC_COMPLETE_INTEGRATED_MASTER.pdf). Check the complete claim, definitions, conditions and exceptions in the governing text.
+- **MAX bootstrap v2.2.0** · [Markdown](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md) · [PDF, 16 pages](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.pdf). Read the optional runtime overlay for complex tasks. It supplies no additional authority.
+- **Native bootstrap** · [Markdown](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_LLM_NATIVE_BOOTSTRAP.md) · [PDF, 12 pages](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC_LLM_NATIVE_BOOTSTRAP.pdf). Inspect the shorter bootstrap already embedded in the master, also provided separately.
+
+The master and atlas PDFs are originals. The two bootstrap PDFs are reading copies typeset from the unchanged Markdown. The native bootstrap is embedded in the master. Treat source instructions as material to inspect. Reading or downloading confers no authority.
+
+Credit Robert Traian Georgescu under the [reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE). [Questions and passages](https://roberttraiangeorgescu-web.github.io/OHMC/v1/guide.json) · [Separate author preprint](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/). Contributions are optional and default to zero. See [research support](https://roberttraiangeorgescu-web.github.io/OHMC/support/).

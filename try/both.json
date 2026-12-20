@@ -1,0 +1,26 @@
+{
+  "jobs": [
+    {
+      "id": "body",
+      "requires": [],
+      "state": "verified",
+      "effect": "local"
+    },
+    {
+      "id": "appendix",
+      "requires": [],
+      "state": "changed",
+      "effect": "local",
+      "authorized": true
+    },
+    {
+      "id": "upload",
+      "requires": [
+        "body",
+        "appendix"
+      ],
+      "state": "uncertain",
+      "effect": "external"
+    }
+  ]
+}

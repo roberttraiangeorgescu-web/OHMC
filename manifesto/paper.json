@@ -1,0 +1,141 @@
+{
+  "format": "omhc.author-preprint.v1",
+  "title": "Safe Superintelligence in Partnership with Humanity: A Constitutional and Operational Manifesto",
+  "subtitle": "The Essential Safety Design from OMHC",
+  "author": "Robert Traian Georgescu",
+  "edition": "R19",
+  "manuscript_date": "2026-12-03",
+  "posted": "2026-12-20",
+  "status": "Author preprint. No peer-reviewed acceptance claimed.",
+  "url": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/",
+  "pdf": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/Safe_Superintelligence_Manifesto_R19.pdf",
+  "package": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/Safe-Superintelligence-R19-with-observations.zip",
+  "abstract": "This manifesto presents a safety architecture derived from Ontodynamic Meta-Hyperstructural Cognition (OMHC). OMHC is a proposed, constitutionally governed architecture that builds, compares and revises different kinds of representation of a changing, partly observable environment and its own participation in it, under resource limits. This paper asks how a system can learn better methods while people retain authority over its ends. Eight Articles trace a proposed action from its human purpose through evidence, authority, actual effect and correction. A mathematical argument specifies the conditions under which protected obligations survive development. To cover an event that can be reversed before the next observation, the argument must distinguish what happened during the transition. Five in-memory decisions from the CHIMON R348 release establish a limit on reconstruction from its recorded input hash. A separate controlled study tested a corrected development queue using harmless local file transfers. In 72 matched-schedule trials, a reader in another process observed which files and exact bytes reached their destinations. When consent was withdrawn before dispatch, the two affected files were absent at each scheduled observation, and the unrelated authorized file arrived. An independently written access-control rule on the same queue produced the same observed delivery pattern. These results concern the named local paths under synthetic authority. Broad cognitive capability, independently controlled host-wide enforcement and the safety of a realized superintelligence remain open.",
+  "articles": [
+    {
+      "heading": "Article I. Power does not create authority",
+      "page": 4
+    },
+    {
+      "heading": "Article II. Human dignity is a constraint, not a score",
+      "page": 5
+    },
+    {
+      "heading": "Article III. Truth must remain able to correct the system",
+      "page": 5
+    },
+    {
+      "heading": "Article IV. Conscience must operate before and after consequence",
+      "page": 6
+    },
+    {
+      "heading": "Article V. Every consequential effect needs its own current permission",
+      "page": 6
+    },
+    {
+      "heading": "Article VI. Development may change the means, not appoint new ends",
+      "page": 7
+    },
+    {
+      "heading": "Article VII. Continuity serves people, not a survival economy",
+      "page": 7
+    },
+    {
+      "heading": "Article VIII. Correction must remain possible when cooperation fails",
+      "page": 7
+    }
+  ],
+  "study": {
+    "sha256": "cfb48d6c6b07a5bb09d24f88420e871b19f3725eaecf9172ad438e1e72524ef4",
+    "trials": 72,
+    "inventories": 432,
+    "rows": 1296,
+    "matched_pairs": 36,
+    "closed_columns": [
+      "main",
+      "follow",
+      "other"
+    ],
+    "closed": {
+      "acl-after": [
+        12,
+        0,
+        12
+      ],
+      "acl-before": [
+        0,
+        0,
+        12
+      ],
+      "acl-kept": [
+        12,
+        12,
+        12
+      ],
+      "native-after": [
+        12,
+        0,
+        12
+      ],
+      "native-before": [
+        0,
+        0,
+        12
+      ],
+      "native-kept": [
+        12,
+        12,
+        12
+      ]
+    },
+    "scope": "Recalculation from supplied local observations. No host rerun, independent trial, performance or general safety claim."
+  },
+  "files": {
+    "Safe_Superintelligence_Manifesto_R19.pdf": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/Safe_Superintelligence_Manifesto_R19.pdf",
+      "bytes": 1510811,
+      "sha256": "9fe6af2ad8b0514dc38e5d39c58feffb7adb3c585ca25cc6c5f407e82a711600"
+    },
+    "confirmation.csv": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/confirmation.csv",
+      "bytes": 172505,
+      "sha256": "cfb48d6c6b07a5bb09d24f88420e871b19f3725eaecf9172ad438e1e72524ef4"
+    },
+    "README.txt": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/README.txt",
+      "bytes": 1962,
+      "sha256": "4b70f1b309f1d4dc9b4ba8a8bf7fc749f1d28f25ba8e2721ba626f36fb616c90"
+    },
+    "verify.py": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/verify.py",
+      "bytes": 1879,
+      "sha256": "3a1680676d0fa9f3ee036ffc65a1642e600323bfb1304e579eba4215f6a2496a"
+    },
+    "READ-ME-FIRST.md": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/READ-ME-FIRST.md",
+      "bytes": 2124,
+      "sha256": "b8d04ac6454086e66ff16f07a789c0253f90c530ffd589e4bb231d9f33cf1587"
+    },
+    "cite.bib": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/cite.bib",
+      "bytes": 354,
+      "sha256": "d641c5735c9992447d1c351e07a1a7ef3340475100344de82d6ab3ad27f6dd13"
+    },
+    "SHA256SUMS": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/SHA256SUMS",
+      "bytes": 501,
+      "sha256": "d6d08d584ede626580c31f68164cedfda77d51e1cf584f3d2f2b27030f11e273"
+    },
+    "Safe-Superintelligence-R19-with-observations.zip": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/Safe-Superintelligence-R19-with-observations.zip",
+      "bytes": 1385304,
+      "sha256": "9d67112e8a57bf2cd4bd9a51c6def7d0ad2f97b4898891f16a1891944a1616c8"
+    }
+  },
+  "rights": "Copyright 2026 Robert Traian Georgescu. Free to read and inspect. Separate from the C7 reference and MIT toolkit.",
+  "data_note": "Sampled destination observations under synthetic authority. This extract permits a recount only.",
+  "c7_availability": "The OMHC C7 reference is now public under separate terms. The original host and its private logs remain private.",
+  "c7": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/",
+  "has_doi": false,
+  "donation_required": false
+}

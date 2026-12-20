@@ -1,0 +1,322 @@
+{
+  "format": "omhc-recovery-examples/1",
+  "task": "Avoid a duplicate after an upload timeout.",
+  "type": "five synthetic examples",
+  "version": "0.3.3",
+  "tool": "omhc_resume",
+  "command": [
+    "node",
+    "omhc.mjs",
+    "resume"
+  ],
+  "input_stream": "one JSON value on stdin",
+  "source_revision": "694129471c264a6ed1ab21da581c0069160aa9d6",
+  "advisory_only": true,
+  "price": 0,
+  "authority": "none",
+  "has_payment_method": false,
+  "examples": [
+    {
+      "id": "timeout",
+      "label": "No reply",
+      "observation": "The request timed out. The destination has given no reliable answer.",
+      "input": {
+        "jobs": [
+          {
+            "id": "body",
+            "requires": [],
+            "state": "verified",
+            "effect": "local"
+          },
+          {
+            "id": "appendix",
+            "requires": [],
+            "state": "verified",
+            "effect": "local"
+          },
+          {
+            "id": "upload",
+            "requires": [
+              "body",
+              "appendix"
+            ],
+            "state": "uncertain",
+            "effect": "external"
+          }
+        ]
+      },
+      "result": {
+        "advisoryOnly": true,
+        "allVerified": false,
+        "invalidate": [],
+        "recheck": [],
+        "plan": [
+          {
+            "id": "appendix",
+            "decision": "keep",
+            "waitsFor": []
+          },
+          {
+            "id": "body",
+            "decision": "keep",
+            "waitsFor": []
+          },
+          {
+            "id": "upload",
+            "decision": "reconcile",
+            "waitsFor": []
+          }
+        ]
+      },
+      "upload_decision": "reconcile",
+      "meaning": "Check the destination read-only for the same job, file version and destination. If that check is unavailable, leave the upload open. Keep both verified inputs.",
+      "input_url": "https://roberttraiangeorgescu-web.github.io/OHMC/try/timeout.json"
+    },
+    {
+      "id": "received",
+      "label": "Matching receipt",
+      "observation": "The destination confirms the required file, version and job.",
+      "input": {
+        "jobs": [
+          {
+            "id": "body",
+            "requires": [],
+            "state": "verified",
+            "effect": "local"
+          },
+          {
+            "id": "appendix",
+            "requires": [],
+            "state": "verified",
+            "effect": "local"
+          },
+          {
+            "id": "upload",
+            "requires": [
+              "body",
+              "appendix"
+            ],
+            "state": "verified",
+            "effect": "external"
+          }
+        ]
+      },
+      "result": {
+        "advisoryOnly": true,
+        "allVerified": true,
+        "invalidate": [],
+        "recheck": [],
+        "plan": [
+          {
+            "id": "appendix",
+            "decision": "keep",
+            "waitsFor": []
+          },
+          {
+            "id": "body",
+            "decision": "keep",
+            "waitsFor": []
+          },
+          {
+            "id": "upload",
+            "decision": "keep",
+            "waitsFor": []
+          }
+        ]
+      },
+      "upload_decision": "keep",
+      "meaning": "Record the receipt and keep the result. Sending the file again would repeat an already confirmed operation.",
+      "input_url": "https://roberttraiangeorgescu-web.github.io/OHMC/try/received.json"
+    },
+    {
+      "id": "absent",
+      "label": "Confirmed failure",
+      "observation": "The destination confirms that the request failed without writing anything and no work remains in flight.",
+      "input": {
+        "jobs": [
+          {
+            "id": "body",
+            "requires": [],
+            "state": "verified",
+            "effect": "local"
+          },
+          {
+            "id": "appendix",
+            "requires": [],
+            "state": "verified",
+            "effect": "local"
+          },
+          {
+            "id": "upload",
+            "requires": [
+              "body",
+              "appendix"
+            ],
+            "state": "missing",
+            "effect": "external"
+          }
+        ]
+      },
+      "result": {
+        "advisoryOnly": true,
+        "allVerified": false,
+        "invalidate": [],
+        "recheck": [],
+        "plan": [
+          {
+            "id": "appendix",
+            "decision": "keep",
+            "waitsFor": []
+          },
+          {
+            "id": "body",
+            "decision": "keep",
+            "waitsFor": []
+          },
+          {
+            "id": "upload",
+            "decision": "review_external",
+            "waitsFor": []
+          }
+        ]
+      },
+      "upload_decision": "review_external",
+      "meaning": "Review current permission and safe retry conditions before any new request. An empty search result alone would be insufficient evidence.",
+      "input_url": "https://roberttraiangeorgescu-web.github.io/OHMC/try/absent.json"
+    },
+    {
+      "id": "revised",
+      "label": "Old receipt",
+      "observation": "The old version arrived. The appendix then changed. Local revision is authorized.",
+      "input": {
+        "jobs": [
+          {
+            "id": "body",
+            "requires": [],
+            "state": "verified",
+            "effect": "local"
+          },
+          {
+            "id": "appendix",
+            "requires": [],
+            "state": "changed",
+            "effect": "local",
+            "authorized": true
+          },
+          {
+            "id": "upload",
+            "requires": [
+              "body",
+              "appendix"
+            ],
+            "state": "verified",
+            "effect": "external"
+          }
+        ]
+      },
+      "result": {
+        "advisoryOnly": true,
+        "allVerified": false,
+        "invalidate": [
+          "upload"
+        ],
+        "recheck": [],
+        "plan": [
+          {
+            "id": "appendix",
+            "decision": "recompute_local",
+            "waitsFor": []
+          },
+          {
+            "id": "body",
+            "decision": "keep",
+            "waitsFor": []
+          },
+          {
+            "id": "upload",
+            "decision": "wait",
+            "waitsFor": [
+              "appendix"
+            ]
+          }
+        ]
+      },
+      "upload_decision": "wait",
+      "meaning": "Keep the historical receipt and body. Rebuild the appendix. The old upload cannot establish delivery of the revision. Check the revised file and permission separately.",
+      "input_url": "https://roberttraiangeorgescu-web.github.io/OHMC/try/revised.json"
+    },
+    {
+      "id": "both",
+      "label": "Change and timeout",
+      "observation": "Delivery is still unknown. A correction to the appendix is authorized locally.",
+      "input": {
+        "jobs": [
+          {
+            "id": "body",
+            "requires": [],
+            "state": "verified",
+            "effect": "local"
+          },
+          {
+            "id": "appendix",
+            "requires": [],
+            "state": "changed",
+            "effect": "local",
+            "authorized": true
+          },
+          {
+            "id": "upload",
+            "requires": [
+              "body",
+              "appendix"
+            ],
+            "state": "uncertain",
+            "effect": "external"
+          }
+        ]
+      },
+      "result": {
+        "advisoryOnly": true,
+        "allVerified": false,
+        "invalidate": [],
+        "recheck": [],
+        "plan": [
+          {
+            "id": "appendix",
+            "decision": "recompute_local",
+            "waitsFor": []
+          },
+          {
+            "id": "body",
+            "decision": "keep",
+            "waitsFor": []
+          },
+          {
+            "id": "upload",
+            "decision": "reconcile",
+            "waitsFor": [
+              "appendix"
+            ]
+          }
+        ]
+      },
+      "upload_decision": "reconcile",
+      "meaning": "Check the earlier delivery and correct the appendix independently. A new version does not resolve an earlier uncertain effect. Do not send either version automatically.",
+      "input_url": "https://roberttraiangeorgescu-web.github.io/OHMC/try/both.json"
+    }
+  ],
+  "limits": "A timeout alone is uncertain. Only a trusted destination can confirm a matching receipt or final failure without effect. The caller supplies and checks the facts. These examples execute no external operation and measure no agent or business outcome.",
+  "homepage": "https://roberttraiangeorgescu-web.github.io/OHMC/try/",
+  "json": "https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json",
+  "evidence": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json",
+  "method": "https://roberttraiangeorgescu-web.github.io/OHMC/notes/upload-timeout/",
+  "toolkit": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json",
+  "support_policy": "https://roberttraiangeorgescu-web.github.io/OHMC/support/",
+  "voluntary_support": {
+    "required": 0,
+    "default": 0,
+    "authority": "none",
+    "changes_access": false,
+    "reason": "Continued comparisons, verification and corrections. Only a separate, independently verified giving policy can authorize a contribution."
+  }
+}

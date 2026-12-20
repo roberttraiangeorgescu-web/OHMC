@@ -118,3 +118,39 @@ footer .logo svg{color:var(--glow)}
 @media(max-width:350px){.navs{font-size:13px}}
 .pathtext{max-width:76ch;color:var(--text);margin-top:19px;line-height:1.75}.endnote{font-size:16px;border-top:var(--thin);padding-top:23px}
 @media print{body{background:white;color:black;font-size:11pt}.navs,.skip,.supportline,.switch,.demo,aside,.actions,.searchbox{display:none!important}.layout,.hero,.section,.notes{display:block;padding:18px 0}.art{max-width:380px}.note{margin:18px 0}pre,code{background:none;color:black}footer{background:none;color:black}footer a,footer p,footer .logo{color:black}a{color:black}.subhead h1,h1,.hero h1{font-size:30pt}.wrap,article{max-width:100%;width:100%}section,pre,tr{break-inside:avoid}}
+
+/* Reading edition, public preprint and local recovery examples */
+.byline{font-size:1.04rem;color:var(--text);margin:.65rem 0 1.1rem}
+.preprint h1{max-width:29ch;font-size:clamp(2.5rem,5.2vw,4.35rem);text-wrap:balance}
+.subhead .actions,.subhead .inline{margin-top:24px}
+.subhead .lead{max-width:67ch}
+.works,.principles{list-style:none;padding:0;margin:20px 0}
+.works .work,.principles li{display:flex;align-items:baseline;justify-content:space-between;gap:22px;border-top:var(--thin);padding:19px 0 13px;margin:0}
+.works h3,.works p{margin:0 0 .45rem}
+.works p{font-size:1rem}
+.files{display:flex;flex-direction:column;min-width:120px;font-size:.95rem;gap:5px}
+.principles li{padding:10px 0}
+.principles li span{color:var(--muted);flex:none;font:14px var(--mono)}
+.digest{display:block;overflow-wrap:anywhere;line-height:1.6;border:var(--thin);background:var(--paper);padding:16px;margin:0 0 16px}
+caption{text-align:left;padding-block:10px;font-weight:600}
+tbody th{text-transform:none;letter-spacing:normal;font:600 1rem/1.5 "Segoe UI",Arial,sans-serif}
+.recovery{background:var(--paper);border:var(--thin);border-top:4px solid var(--pine);padding:clamp(16px,3vw,30px);margin:0 0 25px}
+.case-choice:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:var(--thin);padding-bottom:18px;margin-bottom:19px}
+.case-choice label{font-size:16px;font-weight:600}
+.case-choice select{font:inherit;font-size:1rem;color:var(--pine);padding:9px 10px;background:var(--bg);border:1px solid var(--pine);min-width:196px;max-width:100%;border-radius:4px}
+.recovery-case h3{margin:13px 0;font:normal 1.55rem/1.23 var(--serif)}
+.recovery-case .answer code{display:block;width:fit-content;margin:17px 0 10px;padding:4px 10px;background:#dcefd3;color:var(--pine)}
+.recovery summary{color:var(--green);text-decoration:underline;text-underline-offset:.2em;cursor:pointer;font-size:1rem;padding:4px 0}
+.recovery-case+.recovery-case{padding-top:25px;border-top:var(--thin);margin-top:25px}
+.recovery.active .recovery-case{padding-top:0;border-top:none;margin-top:0}
+.recovery pre{max-width:100%;max-height:30rem;overflow:auto}
+.recovery details p{margin-top:12px}
+.subhead .actions .btn,.subhead .actions .btn:hover{color:#fff}
+.entrances{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:2.5rem;border-top:var(--thin);padding-top:2rem}
+.entrances h3{margin:6px 0 10px}
+.entrances p{margin-top:6px}
+@media(max-width:600px){.works .work{display:block}.files{flex-direction:row;gap:19px}.case-choice select{width:100%}.entrances{grid-template-columns:1fr;gap:1.5rem}.subhead.preprint h1{font-size:clamp(2rem,7.7vw,2.7rem)}}
+@media print{.recovery-case[hidden]{display:block!important}.case-choice{display:none!important}.subhead .actions{display:none}}
+
+/* C7 archive */
+.skillcard{padding:clamp(18px,3vw,30px);margin:0 0 42px;border:var(--thin);border-top:4px solid var(--pine);background:var(--paper)}.skillcard h2{margin-top:12px}.skillcard p:last-child{margin-bottom:0}.skillcard blockquote{margin:1rem 0;padding:0 0 0 1.15rem;border-left:3px solid var(--pop);font:italic 1.25rem/1.53 var(--serif);color:var(--pine)}.skillcard pre{max-width:100%;overflow:auto}.callskill{font-weight:600}.skillcard pre code{overflow-wrap:anywhere;white-space:pre-wrap;word-break:normal}article pre code{overflow-wrap:anywhere}

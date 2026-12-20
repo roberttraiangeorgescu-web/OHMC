@@ -1,0 +1,4 @@
+*.md -text
+*.json -text
+LICENSE -text
+*.txt -text

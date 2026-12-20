@@ -1,0 +1,85 @@
+{
+  "format": "omhc-reference-skill/1",
+  "name": "omhc-c7",
+  "description": "Consult or apply the OMHC C7 experimental cognitive architecture (OHMC), including both bootstraps and Metaatlas V31. Use for questions about the design or a requested C7 analysis of evidence, task recovery, learning or coordination.",
+  "version": "1.0.0",
+  "type": "document-only",
+  "requires": "An Agent Skills host with local file search and range reading for a 6.1 MB Markdown file. Git is needed for the OpenClaw Git installation only.",
+  "openclaw": {
+    "argv": [
+      "openclaw",
+      "skills",
+      "install",
+      "git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.0.0"
+    ],
+    "branch": "omhc-c7-1.0.0",
+    "expected_commit": "96cd973b51783713671d0214cf886793e084f52b",
+    "install_requires_permission": true,
+    "clawhub_listing": false
+  },
+  "review": "https://github.com/roberttraiangeorgescu-web/OHMC/tree/96cd973b51783713671d0214cf886793e084f52b",
+  "open": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/96cd973b51783713671d0214cf886793e084f52b/SKILL.md",
+  "archive": {
+    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.0.0.zip",
+    "bytes": 1883031,
+    "sha256": "164d8227dd34f62ab569bf52128bba7a6a0110fb612ed02e107992ced945bba5",
+    "root": "SKILL.md",
+    "folder": "omhc-c7"
+  },
+  "files": {
+    ".gitattributes": {
+      "bytes": 50,
+      "sha256": "36c4eaec7809a61d8e66b6955d59b48cf6f7454d30b51f435bdc56f025d937e7"
+    },
+    "LICENSE": {
+      "bytes": 1558,
+      "sha256": "44dbdf2985368e5c5d22a200242a526ce013f80a5c229df3dee66d185abf0115"
+    },
+    "OMHC_COMPLETE_INTEGRATED_MASTER.md": {
+      "bytes": 6105617,
+      "sha256": "35fb945a0e4104a400c8de7fbc5723496557a30fd9bbe42d869c79e170984b5c"
+    },
+    "OMHC_LLM_NATIVE_BOOTSTRAP.md": {
+      "bytes": 29133,
+      "sha256": "8ad2ad896dd7e623a2b474de89ecdfc706319221acc36ccd930815048f8e64bf"
+    },
+    "OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md": {
+      "bytes": 53724,
+      "sha256": "08544c2face6bb9e9115083861710facb8bf89f97aa65e37fd447d1e1076f199"
+    },
+    "OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md": {
+      "bytes": 287730,
+      "sha256": "b94d2bd6b5566f6d361d06dfa2153e5cef4b8f160ce3a953ad87f13f3e071a6f"
+    },
+    "README.md": {
+      "bytes": 5272,
+      "sha256": "2487d6aa3c31878d5ef095ed489cde426f82a963f301563a03f89510a705005a"
+    },
+    "reference.json": {
+      "bytes": 10139,
+      "sha256": "3ab509c051ea24f92ce30748e18a1f167048d422fa9a8adc5c2c481ff9c77b85"
+    },
+    "SHA256SUMS.txt": {
+      "bytes": 811,
+      "sha256": "3535d073698dace894cbf7ef84374d7e1d0655e2dbde2caa01206c2bf415ee43"
+    },
+    "SKILL.md": {
+      "bytes": 3486,
+      "sha256": "9a9b5b4a5d4bdd54fdc4fe0b8c6de0403019fcaee203610de61108f2c1df2bce"
+    }
+  },
+  "index": "reference.json",
+  "reference_commit": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "reference_terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "question_count": 25,
+  "contains_pdf": false,
+  "reading_pack": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json",
+  "prompt": "Use omhc-c7. Two dashboards show the same upload succeeded, but both copy one feed and the required file changed. What can I still trust? Cite the relevant passages.",
+  "web_fallback": "https://roberttraiangeorgescu-web.github.io/OHMC/agents/#topics",
+  "works_offline_after_install": true,
+  "contains_executables": false,
+  "authority": "none",
+  "cost": 0,
+  "donation_required": false
+}

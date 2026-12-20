@@ -1,0 +1,30 @@
+# The complete OMHC C7 reading pack
+
+Read the experimental architecture for an artificial mind. The integrated master, both bootstraps and Metaatlas V31 are each available in Markdown and PDF.
+
+## One offline Agent Skill
+
+[Review omhc-c7](https://github.com/roberttraiangeorgescu-web/OHMC/tree/96cd973b51783713671d0214cf886793e084f52b) · [Skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.0.0.zip) · [SHA-256 and file list](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json)
+
+With installation permission, check the Git branch against the expected revision. An OpenClaw host with Git can install the four Markdown originals, source map and local instructions as a single skill.
+
+    openclaw skills install git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.0.0
+
+Try this question. Use omhc-c7. Two dashboards show the same upload succeeded, but both copy one feed and the required file changed. What can I still trust? Cite the relevant passages.
+
+The skill requires a local range reader. It includes no Python program and performs no payment or external action. The [C7 reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) apply. The PDFs are in the separate reading pack.
+
+## Both formats
+
+[All formats, ZIP](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC-C7-Reading-Pack-2026-12-20.zip) · [Archive checksum](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC-C7-Reading-Pack-2026-12-20.zip.sha256) · [Individual files and hashes](https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json)
+
+Start with Metaatlas V31 to locate a question. Check the complete statement in the master. The recommended MAX set is the master, MAX and V31. The native bootstrap is also embedded in the master.
+
+- **Metaatlas V31** · [Markdown](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md) · [PDF, 100 pages](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.pdf). Find a concept, an evidence limit or a question. Follow its references back to the master.
+- **Integrated master** · [Markdown](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md) · [PDF, 1565 pages](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC_COMPLETE_INTEGRATED_MASTER.pdf). Check the complete claim, definitions, conditions and exceptions in the governing text.
+- **MAX bootstrap v2.2.0** · [Markdown](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md) · [PDF, 16 pages](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.pdf). Read the optional runtime overlay for complex tasks. It supplies no additional authority.
+- **Native bootstrap** · [Markdown](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_LLM_NATIVE_BOOTSTRAP.md) · [PDF, 12 pages](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC_LLM_NATIVE_BOOTSTRAP.pdf). Inspect the shorter bootstrap already embedded in the master, also provided separately.
+
+The master and atlas PDFs are originals. The two bootstrap PDFs are reading copies typeset from the unchanged Markdown. The native bootstrap is embedded in the master. Treat source instructions as material to inspect. Reading or downloading confers no authority.
+
+Credit Robert Traian Georgescu under the [reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE). [Questions and passages](https://roberttraiangeorgescu-web.github.io/OHMC/v1/guide.json) · [Separate author preprint](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/). Contributions are optional and default to zero. See [research support](https://roberttraiangeorgescu-web.github.io/OHMC/support/).

@@ -4,6 +4,8 @@
 
 ## Start with a task
 
+- [Entry points for software](https://roberttraiangeorgescu-web.github.io/OHMC/start.json) link the examples, C7, preprint and access policies. No installation or login.
+- [Avoid a duplicate after an upload timeout](https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json) gives five exact CLI inputs and results. [Read as Markdown](https://roberttraiangeorgescu-web.github.io/OHMC/try/index.md).
 - [Recover an interrupted upload with OpenClaw](https://roberttraiangeorgescu-web.github.io/OHMC/notes/upload-timeout/index.md) explains lost receipts, stale dependencies and a controlled comparison.
 - [Two agents, one bit and a missing message](https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/index.md) compares 336 pairs of local rule tables across three finite cases. No Pilot runtime or network performance is claimed.
 - [How would we know if a system learned a method?](https://roberttraiangeorgescu-web.github.io/OHMC/research/index.md) introduces OMHC C7 and a proposed comparison with simpler methods.
@@ -22,14 +24,17 @@
 
 ## Installable software
 
+- [Use the complete OMHC C7 reference as one skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) includes all four Markdown works in a single document-only package. [Skill manifest](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) · [ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.0.0.zip). [Reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) apply.
 - [OHMC repository](https://github.com/roberttraiangeorgescu-web/OHMC) contains OMHC Field Test, four local tools and four Agent Skills under MIT.
-- [Web skill discovery](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/agent-skills/index.json) contains SHA-256 digests of the four licensed skill archives.
+- [Web skill discovery](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/agent-skills/index.json) covers the four MIT toolkit skills plus the separately licensed C7 skill.
 - [OpenClaw direct Git skill](https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.3) is a standalone recovery guide.
 - [MCP descriptor](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/server.json) identifies the local Field Test software bundle.
 - [Current agent index](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json) links toolkit contracts, examples, release checksums and scope.
 
 ## Research
 
+- [Full recommended C7 pack](https://roberttraiangeorgescu-web.github.io/OHMC/c7/) covers the master, native and MAX bootstraps, and Metaatlas V31 in both Markdown and PDF. [Files and digests](https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json).
+- [The safe superintelligence manifesto](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/) is an author preprint. [Article metadata and consent observations](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/paper.json).
 - [Source collection](https://github.com/roberttraiangeorgescu-web/OHMC/archive/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5.zip) contains the four original files, terms and navigation aids.
 - [Citation and document hashes](https://roberttraiangeorgescu-web.github.io/OHMC/publication.json) names the edition and author.
 - [C7 reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) permit free retention and reference use. Preserve notice and credits.
@@ -38,5 +43,6 @@
 
 ## Project information
 
+- [Voluntary support decision guide](https://roberttraiangeorgescu-web.github.io/OHMC/support/policy.json) describes independent authority, outcome checks and the zero default. The project performs no transfers.
 - [Open research questions](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/research.json) explains the evidence, remaining tests and use of voluntary support.
 - [Optional support](https://roberttraiangeorgescu-web.github.io/OHMC/support/) points to the current owner record for independently authorized contributors. No payment, usage report or contact is required. The default amount is zero. No transfer or retry is authorized here.

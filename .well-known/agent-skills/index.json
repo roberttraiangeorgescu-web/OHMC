@@ -28,6 +28,13 @@
       "type": "archive",
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-source-0.3.3.zip",
       "digest": "sha256:d768c149634e9f44870f7bc0fe6be92be2d879dd44a7b76b3ed1094623313f15"
+    },
+    {
+      "name": "omhc-c7",
+      "description": "Consult or apply the OMHC C7 experimental cognitive architecture (OHMC), including both bootstraps and Metaatlas V31. Use for questions about the design or a requested C7 analysis of evidence, task recovery, learning or coordination.",
+      "type": "archive",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.0.0.zip",
+      "digest": "sha256:164d8227dd34f62ab569bf52128bba7a6a0110fb612ed02e107992ced945bba5"
     }
   ]
 }

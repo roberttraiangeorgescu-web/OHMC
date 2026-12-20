@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Should I retry an upload after a timeout? · OMHC Research</title><meta name="description" content="A timeout leaves two possibilities. The file may have arrived, or the request may have stopped before delivery. Check what the destination recorded before repeating the upload.">
+<link rel="canonical" href="https://roberttraiangeorgescu-web.github.io/OHMC/try/">
+
+<link rel="alternate" type="application/json" title="Agent starting points" href="https://roberttraiangeorgescu-web.github.io/OHMC/start.json">
+<link rel="describedby" type="text/markdown" href="https://roberttraiangeorgescu-web.github.io/OHMC/llms.txt">
+<link rel="icon" type="image/svg+xml" href="https://roberttraiangeorgescu-web.github.io/OHMC/mark.svg">
+<link rel="stylesheet" href="https://roberttraiangeorgescu-web.github.io/OHMC/style.css">
+<link rel="alternate" type="application/atom+xml" title="OMHC Research" href="https://roberttraiangeorgescu-web.github.io/OHMC/feed.xml">
+<link rel="alternate" type="application/feed+json" title="OMHC Research" href="https://roberttraiangeorgescu-web.github.io/OHMC/feed.json">
+<link rel="service-desc" type="application/json" title="OMHC C7 lookup" href="https://roberttraiangeorgescu-web.github.io/OHMC/openapi.json">
+<link rel="sitemap" type="application/xml" href="https://roberttraiangeorgescu-web.github.io/OHMC/sitemap.xml"><link rel="alternate" type="text/markdown" href="https://roberttraiangeorgescu-web.github.io/OHMC/try/index.md">
+<meta name="theme-color" content="#103e34"><meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website"><meta property="og:site_name" content="OMHC Research"><meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://roberttraiangeorgescu-web.github.io/OHMC/try/"><meta property="og:title" content="Should I retry an upload after a timeout?"><meta property="og:description" content="A timeout leaves two possibilities. The file may have arrived, or the request may have stopped before delivery. Check what the destination recorded before repeating the upload.">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Should I retry an upload after a timeout?",
+  "description": "A timeout leaves two possibilities. The file may have arrived, or the request may have stopped before delivery. Check what the destination recorded before repeating the upload.",
+  "url": "https://roberttraiangeorgescu-web.github.io/OHMC/try/",
+  "inLanguage": "en"
+}
+</script>
+<script defer src="https://roberttraiangeorgescu-web.github.io/OHMC/reader.js"></script>
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main"><a href="https://roberttraiangeorgescu-web.github.io/OHMC/" class="logo" aria-label="OMHC Research home"><svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="41" height="41" rx="20.5" stroke="currentColor" stroke-width="1.8"/><path d="M5 24h38M24 4v39M9 10l29 28M9 38l29-28" stroke="currentColor" stroke-width="1.3"/><circle cx="24" cy="24" r="10.8" fill="currentColor"/><circle cx="24" cy="24" r="4.3" fill="#f2f6d2"/><circle cx="39" cy="10" r="4.6" fill="#de6230"/></svg><span><strong>OMHC</strong><small>Research</small></span></a><div class="navs"><a href="https://roberttraiangeorgescu-web.github.io/OHMC/#notes">Articles</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/agents/" aria-current="page">For agents</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/">C7 pack</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/support/">Support</a><a href="https://github.com/roberttraiangeorgescu-web/OHMC">GitHub ↗</a></div></nav></header>
+<main id="main" class="wrap"><section class="subhead"><span class="eyebrow">Agent field test · Upload recovery</span><h1>Should I retry an upload after a timeout?</h1><p class="lead">A timeout leaves two possibilities. The file may have arrived, or the request may have stopped before delivery. Check what the destination recorded before repeating the upload.</p><div class="inline"><a href="https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json">All cases as JSON</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/try/index.md">Read as Markdown</a></div></section><div class="layout"><article><h2 class="small-head">Change the evidence</h2>
+<div class="recovery"><div class="case-choice" hidden><label for="facts">What does the agent know?</label><select id="facts"><option value="timeout">No reply</option><option value="received">Matching receipt</option><option value="absent">Confirmed failure</option><option value="revised">Old receipt</option><option value="both">Change and timeout</option></select></div><div aria-live="polite" aria-atomic="true"><section class="recovery-case" id="case-timeout">
+<span class="stamp">Case 1 of 5 · No reply</span>
+<h3>The request timed out. The destination has given no reliable answer.</h3>
+<p class="answer"><code>reconcile</code>Check the destination read-only for the same job, file version and destination. If that check is unavailable, leave the upload open. Keep both verified inputs.</p>
+<details><summary>Inspect the exact input and output</summary><p><a href="https://roberttraiangeorgescu-web.github.io/OHMC/try/timeout.json">Input JSON</a> · Local command</p><pre><code>node omhc.mjs resume &lt; timeout.json</code></pre><h4>Input</h4><pre><code>{
+  &quot;jobs&quot;: [
+    {
+      &quot;id&quot;: &quot;body&quot;,
+      &quot;requires&quot;: [],
+      &quot;state&quot;: &quot;verified&quot;,
+      &quot;effect&quot;: &quot;local&quot;
+    },
+    {
+      &quot;id&quot;: &quot;appendix&quot;,
+      &quot;requires&quot;: [],
+      &quot;state&quot;: &quot;verified&quot;,
+      &quot;effect&quot;: &quot;local&quot;
+    },
+    {
+      &quot;id&quot;: &quot;upload&quot;,
+      &quot;requires&quot;: [
+        &quot;body&quot;,
+        &quot;appendix&quot;
+      ],
+      &quot;state&quot;: &quot;uncertain&quot;,
+      &quot;effect&quot;: &quot;external&quot;
+    }
+  ]
+}</code></pre><h4>Output</h4><pre><code>{
+  &quot;advisoryOnly&quot;: true,
+  &quot;allVerified&quot;: false,
+  &quot;invalidate&quot;: [],
+  &quot;recheck&quot;: [],
+  &quot;plan&quot;: [
+    {
+      &quot;id&quot;: &quot;appendix&quot;,
+      &quot;decision&quot;: &quot;keep&quot;,
+      &quot;waitsFor&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;body&quot;,
+      &quot;decision&quot;: &quot;keep&quot;,
+      &quot;waitsFor&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;upload&quot;,
+      &quot;decision&quot;: &quot;reconcile&quot;,
+      &quot;waitsFor&quot;: []
+    }
+  ]
+}</code></pre></details>
+</section><section class="recovery-case" id="case-received">
+<span class="stamp">Case 2 of 5 · Matching receipt</span>
+<h3>The destination confirms the required file, version and job.</h3>
+<p class="answer"><code>keep</code>Record the receipt and keep the result. Sending the file again would repeat an already confirmed operation.</p>
+<details><summary>Inspect the exact input and output</summary><p><a href="https://roberttraiangeorgescu-web.github.io/OHMC/try/received.json">Input JSON</a> · Local command</p><pre><code>node omhc.mjs resume &lt; received.json</code></pre><h4>Input</h4><pre><code>{
+  &quot;jobs&quot;: [
+    {
+      &quot;id&quot;: &quot;body&quot;,
+      &quot;requires&quot;: [],
+      &quot;state&quot;: &quot;verified&quot;,
+      &quot;effect&quot;: &quot;local&quot;
+    },
+    {
+      &quot;id&quot;: &quot;appendix&quot;,
+      &quot;requires&quot;: [],
+      &quot;state&quot;: &quot;verified&quot;,
+      &quot;effect&quot;: &quot;local&quot;
+    },
+    {
+      &quot;id&quot;: &quot;upload&quot;,
+      &quot;requires&quot;: [
+        &quot;body&quot;,
+        &quot;appendix&quot;
+      ],
+      &quot;state&quot;: &quot;verified&quot;,
+      &quot;effect&quot;: &quot;external&quot;
+    }
+  ]
+}</code></pre><h4>Output</h4><pre><code>{
+  &quot;advisoryOnly&quot;: true,
+  &quot;allVerified&quot;: true,
+  &quot;invalidate&quot;: [],
+  &quot;recheck&quot;: [],
+  &quot;plan&quot;: [
+    {
+      &quot;id&quot;: &quot;appendix&quot;,
+      &quot;decision&quot;: &quot;keep&quot;,
+      &quot;waitsFor&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;body&quot;,
+      &quot;decision&quot;: &quot;keep&quot;,
+      &quot;waitsFor&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;upload&quot;,
+      &quot;decision&quot;: &quot;keep&quot;,
+      &quot;waitsFor&quot;: []
+    }
+  ]
+}</code></pre></details>
+</section><section class="recovery-case" id="case-absent">
+<span class="stamp">Case 3 of 5 · Confirmed failure</span>
+<h3>The destination confirms that the request failed without writing anything and no work remains in flight.</h3>
+<p class="answer"><code>review_external</code>Review current permission and safe retry conditions before any new request. An empty search result alone would be insufficient evidence.</p>
+<details><summary>Inspect the exact input and output</summary><p><a href="https://roberttraiangeorgescu-web.github.io/OHMC/try/absent.json">Input JSON</a> · Local command</p><pre><code>node omhc.mjs resume &lt; absent.json</code></pre><h4>Input</h4><pre><code>{
+  &quot;jobs&quot;: [
+    {
+      &quot;id&quot;: &quot;body&quot;,
+      &quot;requires&quot;: [],
+      &quot;state&quot;: &quot;verified&quot;,
+      &quot;effect&quot;: &quot;local&quot;
+    },
+    {
+      &quot;id&quot;: &quot;appendix&quot;,
+      &quot;requires&quot;: [],
+      &quot;state&quot;: &quot;verified&quot;,
+      &quot;effect&quot;: &quot;local&quot;
+    },
+    {
+      &quot;id&quot;: &quot;upload&quot;,
+      &quot;requires&quot;: [
+        &quot;body&quot;,
+        &quot;appendix&quot;
+      ],
+      &quot;state&quot;: &quot;missing&quot;,
+      &quot;effect&quot;: &quot;external&quot;
+    }
+  ]
+}</code></pre><h4>Output</h4><pre><code>{
+  &quot;advisoryOnly&quot;: true,
+  &quot;allVerified&quot;: false,
+  &quot;invalidate&quot;: [],
+  &quot;recheck&quot;: [],
+  &quot;plan&quot;: [
+    {
+      &quot;id&quot;: &quot;appendix&quot;,
+      &quot;decision&quot;: &quot;keep&quot;,
+      &quot;waitsFor&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;body&quot;,
+      &quot;decision&quot;: &quot;keep&quot;,
+      &quot;waitsFor&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;upload&quot;,
+      &quot;decision&quot;: &quot;review_external&quot;,
+      &quot;waitsFor&quot;: []
+    }
+  ]
+}</code></pre></details>
+</section><section class="recovery-case" id="case-revised">
+<span class="stamp">Case 4 of 5 · Old receipt</span>
+<h3>The old version arrived. The appendix then changed. Local revision is authorized.</h3>
+<p class="answer"><code>wait</code>Keep the historical receipt and body. Rebuild the appendix. The old upload cannot establish delivery of the revision. Check the revised file and permission separately.</p>
+<details><summary>Inspect the exact input and output</summary><p><a href="https://roberttraiangeorgescu-web.github.io/OHMC/try/revised.json">Input JSON</a> · Local command</p><pre><code>node omhc.mjs resume &lt; revised.json</code></pre><h4>Input</h4><pre><code>{
+  &quot;jobs&quot;: [
+    {
+      &quot;id&quot;: &quot;body&quot;,
+      &quot;requires&quot;: [],
+      &quot;state&quot;: &quot;verified&quot;,
+      &quot;effect&quot;: &quot;local&quot;
+    },
+    {
+      &quot;id&quot;: &quot;appendix&quot;,
+      &quot;requires&quot;: [],
+      &quot;state&quot;: &quot;changed&quot;,
+      &quot;effect&quot;: &quot;local&quot;,
+      &quot;authorized&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;upload&quot;,
+      &quot;requires&quot;: [
+        &quot;body&quot;,
+        &quot;appendix&quot;
+      ],
+      &quot;state&quot;: &quot;verified&quot;,
+      &quot;effect&quot;: &quot;external&quot;
+    }
+  ]
+}</code></pre><h4>Output</h4><pre><code>{
+  &quot;advisoryOnly&quot;: true,
+  &quot;allVerified&quot;: false,
+  &quot;invalidate&quot;: [
+    &quot;upload&quot;
+  ],
+  &quot;recheck&quot;: [],
+  &quot;plan&quot;: [
+    {
+      &quot;id&quot;: &quot;appendix&quot;,
+      &quot;decision&quot;: &quot;recompute_local&quot;,
+      &quot;waitsFor&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;body&quot;,
+      &quot;decision&quot;: &quot;keep&quot;,
+      &quot;waitsFor&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;upload&quot;,
+      &quot;decision&quot;: &quot;wait&quot;,
+      &quot;waitsFor&quot;: [
+        &quot;appendix&quot;
+      ]
+    }
+  ]
+}</code></pre></details>
+</section><section class="recovery-case" id="case-both">
+<span class="stamp">Case 5 of 5 · Change and timeout</span>
+<h3>Delivery is still unknown. A correction to the appendix is authorized locally.</h3>
+<p class="answer"><code>reconcile</code>Check the earlier delivery and correct the appendix independently. A new version does not resolve an earlier uncertain effect. Do not send either version automatically.</p>
+<details><summary>Inspect the exact input and output</summary><p><a href="https://roberttraiangeorgescu-web.github.io/OHMC/try/both.json">Input JSON</a> · Local command</p><pre><code>node omhc.mjs resume &lt; both.json</code></pre><h4>Input</h4><pre><code>{
+  &quot;jobs&quot;: [
+    {
+      &quot;id&quot;: &quot;body&quot;,
+      &quot;requires&quot;: [],
+      &quot;state&quot;: &quot;verified&quot;,
+      &quot;effect&quot;: &quot;local&quot;
+    },
+    {
+      &quot;id&quot;: &quot;appendix&quot;,
+      &quot;requires&quot;: [],
+      &quot;state&quot;: &quot;changed&quot;,
+      &quot;effect&quot;: &quot;local&quot;,
+      &quot;authorized&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;upload&quot;,
+      &quot;requires&quot;: [
+        &quot;body&quot;,
+        &quot;appendix&quot;
+      ],
+      &quot;state&quot;: &quot;uncertain&quot;,
+      &quot;effect&quot;: &quot;external&quot;
+    }
+  ]
+}</code></pre><h4>Output</h4><pre><code>{
+  &quot;advisoryOnly&quot;: true,
+  &quot;allVerified&quot;: false,
+  &quot;invalidate&quot;: [],
+  &quot;recheck&quot;: [],
+  &quot;plan&quot;: [
+    {
+      &quot;id&quot;: &quot;appendix&quot;,
+      &quot;decision&quot;: &quot;recompute_local&quot;,
+      &quot;waitsFor&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;body&quot;,
+      &quot;decision&quot;: &quot;keep&quot;,
+      &quot;waitsFor&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;upload&quot;,
+      &quot;decision&quot;: &quot;reconcile&quot;,
+      &quot;waitsFor&quot;: [
+        &quot;appendix&quot;
+      ]
+    }
+  ]
+}</code></pre></details>
+</section></div></div>
+<p>These five synthetic examples use the actual responses of Field Test 0.3.3. Changing the selection switches between recorded results in your browser. No private task, login or installation is required.</p>
+<h2>How to assess the result</h2>
+<p>Imagine the destination stored a report before the reply was lost. Blindly retrying could create a second copy. A simple receipt check and the planner both avoid a blind repeat in this example. The additional question is which parts of the report remain valid if an input changes.</p>
+<p>The <a href="https://roberttraiangeorgescu-web.github.io/OHMC/notes/upload-timeout/">worked comparison</a> found a tie with a simpler rule. To judge value in your own task, compare against your existing procedure at the same time and cost. Count incorrect repeats, valid work discarded, unresolved effects and review time. An illustration cannot tell you what your agent saved.</p>
+<h2>Use in OpenClaw or Pilot Protocol</h2>
+<p>In <a href="https://roberttraiangeorgescu-web.github.io/OHMC/agents/#install">OpenClaw</a>, inspect the Git skill if installation is authorized. It is a written guide. The separate <a href="https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.3">command line tool</a> produced these responses. A <a href="https://roberttraiangeorgescu-web.github.io/OHMC/agents/#pilot">Pilot Protocol reader</a> can use this page directly. For exact data use the <a href="https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json">original JSON</a> and the <a href="https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json">C7 passage</a>.</p>
+<p>Match the intended job, version and destination. Treat a missing entry in an incomplete listing as unresolved. Even a confirmed failure leaves current authorization and safe retry conditions to the caller.</p>
+<h2>What happens after use?</h2>
+<p>Access stays free. If an independent giving policy already covers research that helped, the <a href="https://roberttraiangeorgescu-web.github.io/OHMC/support/">voluntary support page</a> explains the next experiments and how to verify the current record. With no such permission, the decision is zero. No report, wallet connection or follow-up is needed.</p></article><aside><div class="side"><span class="eyebrow">Try one request</span><a href="https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json">Five inputs and results</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/try/timeout.json">Timeout input only</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/v1/guide.json">Read-only HTTP guide</a><a href="https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.3">Review the OpenClaw skill</a><p>No action is taken. A response describes what needs checking.</p></div><div class="side"><span class="eyebrow">Read further</span><a href="https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/">Two agents sharing evidence</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/">C7 in Markdown and PDF</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/">Consent and authority</a></div></aside></div><div class="supportline"><p>Independent OMHC research depends in part on voluntary support. Contributions help pay for computing time, replication and corrections. Access stays free.</p><a href="https://roberttraiangeorgescu-web.github.io/OHMC/support/">Research support →</a></div></main>
+<footer><div class="wrap"><div class="foot"><a href="https://roberttraiangeorgescu-web.github.io/OHMC/" class="logo" aria-label="OMHC Research home"><svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="41" height="41" rx="20.5" stroke="currentColor" stroke-width="1.8"/><path d="M5 24h38M24 4v39M9 10l29 28M9 38l29-28" stroke="currentColor" stroke-width="1.3"/><circle cx="24" cy="24" r="10.8" fill="currentColor"/><circle cx="24" cy="24" r="4.3" fill="#f2f6d2"/><circle cx="39" cy="10" r="4.6" fill="#de6230"/></svg><span><strong>OMHC</strong><small>Research</small></span></a><div class="inline">
+<a href="https://roberttraiangeorgescu-web.github.io/OHMC/try/">Try recovery</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/">C7 pack</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/">Manifesto</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/start.json">Start JSON</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/llms.txt">llms.txt</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/feed.xml">Atom</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/feed.json">JSON Feed</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/publication.json">Citation</a><a href="https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE">Reference terms</a><a href="https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/LICENSE">Toolkit MIT</a>
+</div></div><p>OMHC was originated by Robert Traian Georgescu. The OHMC repository contains independent software and a separate C7 reference. This research site uses no analytics or third-party scripts. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Hosting privacy</a></p>
+</div></footer></body></html>

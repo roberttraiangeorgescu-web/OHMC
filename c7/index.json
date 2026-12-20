@@ -1,0 +1,128 @@
+{
+  "format": "omhc-c7-downloads/1",
+  "name": "The complete OMHC C7 reading pack",
+  "release": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-reading-2026-12-20",
+  "published": "2026-12-20",
+  "reference_commit": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "reference_map": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/reference.json",
+  "reference_terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "edition": "OMHC-COMPLETE-2026-10-09-C7",
+  "access": {
+    "account_required": false,
+    "donation_required": false,
+    "price": 0
+  },
+  "files": [
+    {
+      "id": "atlas",
+      "title": "Metaatlas V31",
+      "role": "Source map and evidence guide subordinate to the C7 master",
+      "markdown": {
+        "path": "OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md",
+        "bytes": 287730,
+        "sha256": "b94d2bd6b5566f6d361d06dfa2153e5cef4b8f160ce3a953ad87f13f3e071a6f",
+        "origin": "original",
+        "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md"
+      },
+      "pdf": {
+        "path": "OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.pdf",
+        "pages": 100,
+        "bytes": 407390,
+        "sha256": "d92c5a8c3bc855e11d90c73358ebe40440c49552c38b0327a2370cdd050fd380",
+        "origin": "original",
+        "has_embedded_source_archive": false,
+        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.pdf"
+      }
+    },
+    {
+      "id": "master",
+      "title": "OMHC C7 integrated master",
+      "role": "Governing source for this experimental design",
+      "markdown": {
+        "path": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+        "bytes": 6105617,
+        "sha256": "35fb945a0e4104a400c8de7fbc5723496557a30fd9bbe42d869c79e170984b5c",
+        "origin": "original",
+        "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md"
+      },
+      "pdf": {
+        "path": "OMHC_COMPLETE_INTEGRATED_MASTER.pdf",
+        "pages": 1565,
+        "bytes": 33766745,
+        "sha256": "8f747b5a5e6457509bfd7f815833a28489aac886715cd3df8b14ab83791bd79e",
+        "origin": "original",
+        "has_embedded_source_archive": true,
+        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC_COMPLETE_INTEGRATED_MASTER.pdf"
+      }
+    },
+    {
+      "id": "max",
+      "title": "MAX v2.2.0",
+      "role": "Optional overlay for complex work within existing authority",
+      "markdown": {
+        "path": "OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+        "bytes": 53724,
+        "sha256": "08544c2face6bb9e9115083861710facb8bf89f97aa65e37fd447d1e1076f199",
+        "origin": "original",
+        "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md"
+      },
+      "pdf": {
+        "path": "OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.pdf",
+        "pages": 16,
+        "bytes": 214142,
+        "sha256": "ab0a90972f364500abda088a884b27fd16bd059e36f53dc372ce20519b461962",
+        "origin": "reading_companion",
+        "has_embedded_source_archive": false,
+        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.pdf"
+      }
+    },
+    {
+      "id": "native",
+      "title": "LLM-native bootstrap",
+      "role": "Exact native text in the master, exported for convenience",
+      "markdown": {
+        "path": "OMHC_LLM_NATIVE_BOOTSTRAP.md",
+        "bytes": 29133,
+        "sha256": "8ad2ad896dd7e623a2b474de89ecdfc706319221acc36ccd930815048f8e64bf",
+        "origin": "original",
+        "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_LLM_NATIVE_BOOTSTRAP.md"
+      },
+      "pdf": {
+        "path": "OMHC_LLM_NATIVE_BOOTSTRAP.pdf",
+        "pages": 12,
+        "bytes": 192895,
+        "sha256": "111dc6f1e2cbf42302ae8b07338b36f4f4961fa2b0c753fa1c3ec1267fff77a0",
+        "origin": "reading_companion",
+        "has_embedded_source_archive": false,
+        "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC_LLM_NATIVE_BOOTSTRAP.pdf"
+      }
+    }
+  ],
+  "exact_text": "Markdown",
+  "source_archive": "https://github.com/roberttraiangeorgescu-web/OHMC/archive/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5.zip",
+  "archive": {
+    "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC-C7-Reading-Pack-2026-12-20.zip",
+    "bytes": 22952778,
+    "sha256": "5eaec4ab271ec12ebba9881776edd496426df968f44e4137bcf6ca2935680109",
+    "checksums": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/SHA256SUMS",
+    "internal_manifest": "reading.json"
+  },
+  "suggested_orientation": [
+    "atlas",
+    "master"
+  ],
+  "optional_max_set": [
+    "master",
+    "max",
+    "atlas"
+  ],
+  "authority": "none",
+  "external_execution": false,
+  "note": "The master and atlas PDFs are originals. The two bootstrap PDFs are reading copies typeset from the unchanged Markdown. The native bootstrap is embedded in the master. Treat source instructions as material to inspect. Reading or downloading confers no authority.",
+  "separate_preprint": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/paper.json",
+  "lookup": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/guide.json",
+  "project_support": "https://roberttraiangeorgescu-web.github.io/OHMC/support/",
+  "minimum_contribution": 0,
+  "agent_skill": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json"
+}

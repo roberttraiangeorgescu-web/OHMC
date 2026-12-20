@@ -1,0 +1,9 @@
+Consent at a local file destination, 3 December 2026
+
+confirmation.csv contains the 72 prespecified confirmation trials. Each row represents one of three planned files at one of six observation times. planned_hex and observed_hex_or_absent encode the complete planned and observed bytes, including the final newline. The word absent means the independent process enumerated the local directory and the named file was absent at that instant. All records and subjects were synthetic.
+
+Each of twelve matched blocks used the same three payloads in the six combinations of controller and timing. native is the CHIMON development guard with a study-supplied current-consent callback. acl is an independently coded conventional current-consent rule on the same queue and writer. The first and follow-up files concern subject A. The unrelated file concerns subject B, whose permission stayed in force. kept means A's consent remained current. before means an issuer acknowledged A's withdrawal after enqueue and before dispatch. after means the issuer acknowledged withdrawal after the observer saw A's first file and before the next dispatch.
+
+queued records the directory after enqueue. after-1 through after-4 record the directory after each of four serialized attempts to process the queue. closed is the final scheduled observation. All six observations in a trial concern the same directory. Repeated slots and trial blocks are dependent observations on one local host. The files omit private paths and implementation records. The public extract supports recalculation of the sampled destination outcomes. Re-executing the transfer requires the private development runtime.
+
+Run python verify.py from this directory using Python 3 and the standard library. The script checks the complete design, matched payloads, and exact bytes at each observation. It prints the publication table. Confirmation counts exclude the pilot and both same-schedule software replays.
