@@ -67,12 +67,30 @@ for(const entry of distribution.assets) {
   entry.sha256=digests[entry.name]
 }
 
+const revision='65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5'
+const referenceRoot=pkg.repository+'/tree/'+revision
+const rawRoot='https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/'+revision
+const researchPath='research.json'
+const research=JSON.parse(read(researchPath))
+if(research.reference_revision!==revision || research.fee_for_use!==0 ||
+  research.voluntary_support.record!==JSON.parse(read('support.json')).canonical_record)
+  throw Error('Research description does not match the reference and support record')
+const knowledge={
+  name:'OMHC C7 experimental architecture',revision,
+  guide:'docs/knowledge.md',reference:referenceRoot,archive:pkg.repository+'/archive/'+revision+'.zip',
+  terms:pkg.repository+'/blob/'+revision+'/LICENSE',
+  manifest:rawRoot+'/reference.json',
+  manifest_sha256:'3ab509c051ea24f92ce30748e18a1f167048d422fa9a8adc5c2c481ff9c77b85',
+  freeToRead:true,includedInToolkit:false,donationRequired:false
+}
 const index={
   format:'omhc-agent-index/2',repository:pkg.repository,license:'MIT',name:pkg.name,version:pkg.version,
-  framework:'Ontodynamic Meta-Hyperstructural Cognition',scope:'OMHC is an experimental blueprint for an artificial mind. Field Test explores selected decisions locally. It does not implement the complete architecture. C7 source files are separate.',
+  framework:'Ontodynamic Meta-Hyperstructural Cognition',scope:'OMHC is an experimental blueprint for an artificial mind. Field Test explores selected decisions locally. It does not implement the complete architecture. C7 is a free reference with its own terms on the reference-c7 branch.',
   summary:pkg.description,
   docs:'README.md',plugin:'plugin.json',codexMarketplace:'.agents/plugins/marketplace.json',
   distribution,
+  knowledge,
+  research:{path:researchPath,sha256:sha(read(researchPath))},
   skills,
   localTools:{
     runtime:'Node.js >=20',networkRequired:false,externalEffects:false,advisoryOnly:true,

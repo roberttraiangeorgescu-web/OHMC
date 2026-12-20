@@ -14,4 +14,4 @@ title: "[Case] "
 
 ## Cost or assumptions that affect the outcome
 
-Use invented identifiers. Omit real records, credentials, private OMHC passages, study responses and payment information.
+Use invented identifiers. Omit real records, credentials, unpublished material, study responses and payment information.

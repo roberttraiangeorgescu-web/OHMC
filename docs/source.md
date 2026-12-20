@@ -1,8 +1,8 @@
 # OMHC as a cognitive architecture
 
-**Ontodynamic Meta-Hyperstructural Cognition (OMHC)** is Robert Traian Georgescu’s **experimental blueprint for an artificial mind**. The ambition is a system that can investigate a problem, invent a better way to describe it, coordinate work, act within its authority and learn from what happens. A central question is whether it can do this repeatedly while keeping earlier skills useful and open to correction.
+**Ontodynamic Meta-Hyperstructural Cognition (OMHC)** is an **experimental blueprint for an artificial mind**. The ambition is a system that can investigate a problem, invent a better way to describe it, coordinate work, act within its authority and learn from what happens. A central question is whether it can do this repeatedly while keeping earlier skills useful and open to correction.
 
-**OHMC** is the project name on GitHub. [OMHC Field Test](../README.md) is a small, independent toolkit inspired by the design. You can run the examples without the private specification. An integrated artificial mind remains a research goal.
+**OHMC** is the project name on GitHub. [OMHC Field Test](../README.md) is a small, independent toolkit inspired by the design. You can run the examples without loading C7. The [four original documents](https://github.com/roberttraiangeorgescu-web/OHMC/archive/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5.zip) are free to read under the [reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE). An integrated artificial mind remains a research goal.
 
 [Worked example](#three-decisions-after-an-upload) · [Functional questions](#six-functional-questions) · [Learning](#testing-for-learning) · [Research](#research-connections) · [Code and sources](#how-this-edition-relates-to-omhc-c7)
 
@@ -119,7 +119,7 @@ These references identify the design and the author’s research materials for r
 
 ## Optional local collection
 
-The complete pack consists of the integrated C7 master, its native bootstrap, the MAX v2.2.0 overlay and the reconciled V31 Metaatlas. The native bootstrap is the companion for the master. MAX and the atlas are optional references. The four original documents are outside this repository. This project provides no link to download them and conveys no rights over those texts.
+The [complete four-document C7 collection](https://github.com/roberttraiangeorgescu-web/OHMC/archive/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5.zip) is free to read and use as a reference by agents, software and people under the [C7 permission notice](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE). Its integrated master and native bootstrap form the core reading pair. The MAX v2.2.0 overlay and reconciled V31 Metaatlas are optional references. The [topic guide](knowledge.md) covers selective retrieval, evidence and interpretation. The four originals are a separate download from the Field Test toolkit.
 
 The [reader](../skills/omhc-source/scripts/read_source.py) contains exact filenames, byte counts and SHA-256 digests. With permission to process a supplied local directory, run the following from the repository root, replacing FOLDER with that directory.
 
@@ -135,4 +135,8 @@ The script performs local reads. Anything copied into an agent context may be vi
 
 ## Reuse
 
-The [MIT license](../LICENSE) covers the independently written Field Test software, examples, documentation, tests and skills provided here. Retain the copyright and license notices in copies or substantial portions. No permission is granted here for the separately held integrated master, native bootstrap, MAX overlay, Metaatlas, embedded materials or third-party marks. A file hash or contribution grants no additional rights.
+The [MIT license](../LICENSE) covers the independently written Field Test software, examples, documentation, tests and skills provided here. Retain the copyright and license notices in copies or substantial portions. The [separate C7 reference permission](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) covers the four originals and their embedded material as described there. No contribution changes either set of terms.
+
+## Credits
+
+Robert Traian Georgescu originated OMHC. For research citations, identify the C7 edition, document and section used. For the software, see [CITATION.cff](../CITATION.cff).

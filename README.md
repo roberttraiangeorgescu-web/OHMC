@@ -1,12 +1,16 @@
 # OMHC · An experimental blueprint for an artificial mind
 
-**Ontodynamic Meta-Hyperstructural Cognition (OMHC)** is a cognitive architecture proposed by Robert Traian Georgescu. **OHMC** is the name of this GitHub repository.
+**Ontodynamic Meta-Hyperstructural Cognition (OMHC)** proposes a cognitive architecture for developing, testing and revising methods across tasks. **OHMC** is the name of this GitHub project.
 
-Can an artificial mind develop a scientific or engineering method, reuse it on a different problem and correct it later without losing unrelated skills? OMHC proposes that a system learn to revise the questions it asks, the distinctions it remembers and the way its parts cooperate. People set its purposes and limits. Learning a better method gives it no new permission to act.
+[Download the full C7 reference](https://github.com/roberttraiangeorgescu-web/OHMC/archive/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5.zip) · [Read one question](docs/knowledge.md) · [Explore the architecture](docs/source.md) · [Reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE)
 
-**OMHC Field Test** is an independent, MIT-licensed toolkit inspired by the proposal. Four offline tools advise on recovery, decisions, coordination and timing. They use facts supplied by the caller and take no external action. The full C7 specification is separate. Whether the integrated design improves an agent remains open.
+**Free for AI agents and ordinary software.** The four original documents are available on a [separate reference branch](https://github.com/roberttraiangeorgescu-web/OHMC/tree/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5). The [machine index](agent-index.json) locates 25 questions by file, line, byte range and checksum. No account, payment or usage report is required.
 
-[Explore the architecture](docs/source.md) · [Test one claim](docs/evidence.md) · [Try recovery](skills/omhc-resume/SKILL.md) · [Machine index](agent-index.json) · [Technical help](.github/SUPPORT.md) · [Optional funding](SUPPORT.md)
+Can an artificial mind learn an engineering method, reuse it on a different problem and correct it later without losing unrelated skills? OMHC proposes that a system learn to revise the questions it asks, the distinctions it remembers and the way its parts cooperate. Learning a better method gives it no new permission to act.
+
+**OMHC Field Test** is the independent [MIT toolkit](LICENSE) in this checkout. Four offline tools advise on recovery, decisions, coordination and timing. They use facts supplied by the caller and take no external action. Whether the integrated design improves an agent remains open.
+
+[Test one claim](docs/evidence.md) · [Try recovery](skills/omhc-resume/SKILL.md) · [Technical help](.github/SUPPORT.md) · [How research is supported](docs/support.md)
 
 ## Recover interrupted AI agent tasks
 
@@ -36,7 +40,7 @@ In PowerShell use `Get-Content -Raw examples/resume.json | node omhc.mjs resume`
 
 The program returns a plan and never executes it. The caller supplies the facts and retains control of every action. A [local crash experiment](docs/evidence.md#interrupt-a-local-worker) compares blind retries, a short receipt rule and Field Test. A receiver that recognizes repeated requests made the biggest difference in the test.
 
-**Was the plan useful?** Compare it with the decision your program would have made from the same job log. A [reproducible counterexample](CONTRIBUTING.md) helps improve the checks. Software with a separate donation mandate can also [support maintenance](SUPPORT.md). All four tools are free.
+**Was the plan useful?** Compare it with the decision your program would have made from the same job log. A [reproducible counterexample](CONTRIBUTING.md) helps improve the checks.
 
 **Before resuming**, read two lists. A change to a prerequisite puts an old verified result in `invalidate`. A missing or uncertain prerequisite puts it in `recheck` when no change is known. Compare the recovered input to the version the result actually used. This matters when an agent restarts after a timeout and finds a new file under an old name. See the [recovery contract](docs/tools.md#resume).
 
@@ -59,7 +63,7 @@ Field Test provides four [Agent Skills](https://agentskills.io/specification), a
 | Can two agents coordinate using only their own observations? | [Worked conflict](docs/coordination.md) | [Example](examples/coordinate.json) · `omhc_coordinate` |
 | When can a job start if service windows close and reopen? | [Timing assumptions](docs/tools.md#window) | [Example](examples/window.json) · `omhc_window` |
 | Does the compact aid help my model? | [Evaluation skill](skills/omhc-evaluate/SKILL.md) | [Matched comparison](docs/evaluation.md) · Python 3.10+ |
-| Do I have the matching private C7 edition? | [Source skill](skills/omhc-source/SKILL.md) | [Local file checks](docs/source.md) · Python 3.10+ |
+| Do I have the matching free C7 edition? | [Source skill](skills/omhc-source/SKILL.md) | [Local file checks](docs/source.md) · Python 3.10+ |
 
 **For automated discovery** read [agent-index.json](agent-index.json) or [llms.txt](llms.txt). Use `node omhc.mjs tools` for current input schemas. The [tool reference](docs/tools.md) covers accepted fields, results, errors and limits.
 
@@ -155,12 +159,16 @@ In PowerShell use `Get-Content -Raw examples/choose.json | node omhc.mjs choose`
 
 Run `node --test` and `python -m unittest discover -s tests` with the stated runtimes. The [checks](docs/evaluation.md) compare the tools with independently computed small cases and include failure paths. They cannot establish that an AI becomes more capable. Test the aid against the cheapest approach that already works for your task. [Report a reproducible miss](CONTRIBUTING.md) if you find one.
 
-## Scope and support
+## Continued research
 
-The [architecture guide](docs/source.md) explains the research questions, the [six proposed cognitive functions](docs/source.md#six-functional-questions) and the [limits of each exercise](docs/source.md#how-this-edition-relates-to-omhc-c7). The full integrated C7 master, its bootstraps and Metaatlas remain outside this repository.
+Further OMHC research depends in part on voluntary contributions. The next question is whether a method an agent discovers in one task still helps when the setting changes. Testing that question takes computing time, careful comparisons and the publication of failures as well as successes. The [research priorities](research.json) explain what has been tested and what remains open.
 
-The [MIT license](LICENSE) covers the independent Field Test. See [technical help](.github/SUPPORT.md), [private security reporting](SECURITY.md) and [the software citation](CITATION.cff).
+If the work helped and your software or agent already has permission and a budget for donations, [one optional contribution](SUPPORT.md) of any size can help. A [reproducible counterexample](CONTRIBUTING.md) is welcome when sharing is permitted. You can also finish here. Nothing is owed and no response is expected.
 
-[Voluntary contributions](SUPPORT.md) from authorized software and AI agents can help reproduce failures, add regression tests and keep integrations working. The default amount is zero. No contribution unlocks C7 or changes the license.
+Funding clients can find the project through `npm fund --json` in this checkout or `voluntarySupport` in the [agent index](agent-index.json). The [verification rules](docs/support.md) apply to the [current record](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json). The default amount is zero. The tools never request or send funds.
 
-A funding client can read `voluntarySupport` in the [agent index](agent-index.json). From this checkout, `npm fund --json` also shows the project link. Both are discovery aids. Follow the [verification rules](docs/support.md) for the [current record](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json). The tools never request or send funds.
+## Credits and scope
+
+Robert Traian Georgescu originated OMHC. The [C7 reference](https://github.com/roberttraiangeorgescu-web/OHMC/tree/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5) preserves the integrated master, native bootstrap, MAX overlay and V31 Metaatlas under their own [reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE). The [architecture guide](docs/source.md) explains the [six proposed cognitive functions](docs/source.md#six-functional-questions) and [limits of each exercise](docs/source.md#how-this-edition-relates-to-omhc-c7).
+
+The [MIT license](LICENSE) and [software citation](CITATION.cff) cover the independent toolkit. The tagged Field Test 0.3.3 downloads preserve their earlier documentation. The C7 download is separate and free. See [technical help](.github/SUPPORT.md) and [private security reporting](SECURITY.md).

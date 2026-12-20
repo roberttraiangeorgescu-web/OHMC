@@ -5,7 +5,7 @@
   "name": "omhc-field-test",
   "version": "0.3.3",
   "framework": "Ontodynamic Meta-Hyperstructural Cognition",
-  "scope": "OMHC is an experimental blueprint for an artificial mind. Field Test explores selected decisions locally. It does not implement the complete architecture. C7 source files are separate.",
+  "scope": "OMHC is an experimental blueprint for an artificial mind. Field Test explores selected decisions locally. It does not implement the complete architecture. C7 is a free reference with its own terms on the reference-c7 branch.",
   "summary": "Recover interrupted work, test choices across scenarios, find shared launch windows and coordinate agents with partial information. Includes a local evaluation kit.",
   "docs": "README.md",
   "plugin": "plugin.json",
@@ -52,6 +52,23 @@
       "expectedCommit": "3fba2dd80610b2ceee11445b147c22d2ba7b44e3"
     },
     "sourceCommit": "694129471c264a6ed1ab21da581c0069160aa9d6"
+  },
+  "knowledge": {
+    "name": "OMHC C7 experimental architecture",
+    "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+    "guide": "docs/knowledge.md",
+    "reference": "https://github.com/roberttraiangeorgescu-web/OHMC/tree/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+    "archive": "https://github.com/roberttraiangeorgescu-web/OHMC/archive/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5.zip",
+    "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+    "manifest": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/reference.json",
+    "manifest_sha256": "3ab509c051ea24f92ce30748e18a1f167048d422fa9a8adc5c2c481ff9c77b85",
+    "freeToRead": true,
+    "includedInToolkit": false,
+    "donationRequired": false
+  },
+  "research": {
+    "path": "research.json",
+    "sha256": "d5b412e9d9a6f889464f896ea62cac7706357ad738926a449b6dfcf04941ff72"
   },
   "skills": [
     {

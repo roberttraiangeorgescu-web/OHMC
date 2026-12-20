@@ -38,7 +38,7 @@ test('plugin, marketplace, skills, index and CLI agree',()=>{
 
 test('links and section anchors resolve locally',()=>{
   for(const file of ['README.md','AGENTS.md','CONTRIBUTING.md','SUPPORT.md','llms.txt','docs/tools.md',
-    'docs/source.md','docs/evidence.md','SECURITY.md','docs/evaluation.md','docs/coordination.md','docs/support.md','.github/SUPPORT.md']) {
+    'docs/source.md','docs/knowledge.md','docs/evidence.md','SECURITY.md','docs/evaluation.md','docs/coordination.md','docs/support.md','.github/SUPPORT.md']) {
     for(const [,target] of read(file).matchAll(/\[[^\]\n]+\]\(([^)\n]+)\)/g)) {
       if(target.startsWith('https://')) continue
       const url=new URL(target,new URL(file,root))

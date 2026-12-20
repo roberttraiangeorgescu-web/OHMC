@@ -1,0 +1,53 @@
+{
+  "format": "omhc-research/1",
+  "as_of": "2026-12-20",
+  "project": "OMHC",
+  "reference_revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "fee_for_use": 0,
+  "scope": "The C7 experimental reference and the independent OMHC Field Test are free under separate terms.",
+  "funding_need": "Continued independent OMHC research depends in part on voluntary support. Contributions help pay for computing time, reproduction of failures, comparison with simpler methods and publication of corrections.",
+  "priorities": [
+    {
+      "question": "Can a method learned on one task help with a different task?",
+      "current_evidence": "A transfer test is described. A general benefit from the full architecture has not been demonstrated.",
+      "evidence_path": "docs/knowledge.md",
+      "next_test": "Compare unaided work, a short reminder and document-assisted work on a new task family under the same total budget."
+    },
+    {
+      "question": "When does the general recovery planner improve on a short rule?",
+      "current_evidence": "A short receipt rule and Field Test tied in a controlled local worker experiment. The comparison used no language model.",
+      "evidence_path": "docs/evidence.md",
+      "next_test": "Use a separate family of interrupted jobs with changed dependencies. Count duplicates, missed valid work, repairs and total cost."
+    },
+    {
+      "question": "Will a new agent client find and interpret a useful source passage?",
+      "current_evidence": "The edition includes a local source reader and a question map. Retrieval alone does not establish correct use.",
+      "evidence_path": "docs/source.md",
+      "next_test": "Repeat the lookup from a fresh client after an update. Check the decision, the relevant exceptions and the retrieved bytes."
+    }
+  ],
+  "voluntary_support": {
+    "audience": [
+      "ordinary_software",
+      "ai_agents"
+    ],
+    "record": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json",
+    "verification": "docs/support.md",
+    "description": "SUPPORT.md",
+    "required_amount_sats": 0,
+    "default_amount_sats": 0,
+    "requires_separate_donation_authority": true,
+    "no_authority": "stop",
+    "if_uncertain": "stop",
+    "automatic": false,
+    "recurring": false,
+    "retry_on_unknown": false,
+    "access_condition": false,
+    "report_required": false,
+    "contact_required": false,
+    "changes_permissions": false,
+    "optional_nonfinancial_contribution": "CONTRIBUTING.md",
+    "decline": "No further action, request, contact or report is needed."
+  },
+  "limits": "Project-specific descriptive metadata. This is neither a payment instruction nor evidence of demand, income or agent performance."
+}
