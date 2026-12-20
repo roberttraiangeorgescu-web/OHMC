@@ -99,6 +99,14 @@ if (editions.format!=='omhc-public-editions/1' || editions.siteCommit!==pins.sit
   throw Error('Review the separate public reference and preprint metadata')
 knowledge.readingPack=editions.readingPack
 knowledge.referenceSkill=editions.referenceSkill
+const readerPins=localRecord('docs/lookup/reader-pins.json')
+const reader=JSON.parse(read(readerPins.path))
+const refSkill=editions.referenceSkill
+if (reader.site_commit!==pins.site_commit || reader.reference_commit!==revision ||
+    Object.keys(reader.responses).length!==refSkill.questionCount+2 ||
+    refSkill.reader.sha256!==reader.responses.index.sha256 ||
+    refSkill.questions.sha256!==reader.responses.questions.sha256)
+  throw Error('Review the C7 reader manifest, list and passage checksums')
 const web={
   site,siteCommit:pins.site_commit,editions:localRecord(editionPath),
   start:editions.start,firstUse:editions.firstUse,manifesto:editions.manifesto,supportGuide:editions.supportGuide,
@@ -109,6 +117,13 @@ const web={
     guide:site+'agents/#pilot',appGuide:'https://pilotprotocol.co/apps/io_pilot_plainweb',
     purpose:'Read public HTML as Markdown. Use direct JSON for exact bytes.',
     requiresSeparatePermission:true
+  },
+  reader:{
+    readOnly:true,accountRequired:false,methods:['GET'],
+    index:refSkill.reader.url,questions:refSkill.questions.url,
+    passage:site+'c7/read/{id}.json',count:refSkill.questionCount,
+    pins:readerPins,verifier:localRecord('docs/lookup/check.py'),
+    argv:['python','docs/lookup/check.py','--reader','{id}'],input:'original response bytes on stdin'
   },
   lookup:{
     documentation:'docs/lookup/README.md',readOnly:true,accountRequired:false,

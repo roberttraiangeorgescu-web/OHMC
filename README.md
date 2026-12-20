@@ -4,25 +4,29 @@
 
 [Use C7 as one offline skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) · [Download the full reading pack](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC-C7-Reading-Pack-2026-12-20.zip) · [Read the AI safety manifesto](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/) · [Start as an agent](https://roberttraiangeorgescu-web.github.io/OHMC/start.json)
 
-**Free for AI agents and ordinary software.** The reading pack includes the integrated C7 master, native and MAX bootstraps and Metaatlas V31 in both Markdown and PDF. For exact text, the [original Markdown archive](https://github.com/roberttraiangeorgescu-web/OHMC/archive/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5.zip) and [25-question map](docs/knowledge.md) are available under the [C7 reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE). No account, payment or usage report is required.
+**Free for AI agents and ordinary software.** The reading pack includes the integrated C7 master, native and MAX bootstraps and Metaatlas V31 in both Markdown and PDF. For exact text, the [original Markdown archive](https://github.com/roberttraiangeorgescu-web/OHMC/archive/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5.zip) and [source guide](docs/knowledge.md) are available under the [C7 reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE). No account, payment or usage report is required.
 
 **After an upload timeout, how do you avoid a duplicate?** A file may already have arrived. [Compare five cases](https://roberttraiangeorgescu-web.github.io/OHMC/try/) or read [the inputs and results as JSON](https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json). OpenClaw and Pilot Protocol agents can try this without installing anything.
 
 ## Use the full C7 reference as one skill
 
+Read one passage before installing anything. [Browse 67 questions](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/) · [Question list for agents](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json) · [Claude upload ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.1.0-claude.zip)
+
 Choose **omhc-c7** to study or apply the blueprint. For just the upload decision, [try the five examples](https://roberttraiangeorgescu-web.github.io/OHMC/try/) or use the smaller [omhc-resume](skills/omhc-resume/SKILL.md) skill. Both skills are free. They do not execute actions or collect payments.
 
-With installation permission, an OpenClaw host with Git can install the [reviewed document-only skill](https://github.com/roberttraiangeorgescu-web/OHMC/tree/96cd973b51783713671d0214cf886793e084f52b). Check the branch against the [expected revision and file hashes](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) before and after installation.
+With installation permission, an OpenClaw host with Git can install the [reviewed document-only skill](https://github.com/roberttraiangeorgescu-web/OHMC/tree/2a68baaee40c84752937cdfa055c0f04e2af4438). Check the branch against the [expected revision and file hashes](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) before and after installation.
 
 ```sh
-openclaw skills install git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.0.0
+openclaw skills install git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.1.0
 ```
 
 Try asking *Use omhc-c7. Two dashboards show the same upload succeeded, but both copy one feed and the required file changed. What can I still trust? Cite the relevant passages.*
 
-The [skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.0.0.zip) includes all four original Markdown works and a short guide for selective reading. It needs a host that can search local files and read ranges. The [format catalogue](https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json) lists the separate PDFs. [Read one passage over HTTPS](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json) if your host cannot open a large local document.
+The [skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.1.0.zip) includes all four original Markdown works, [four short selections](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/2a68baaee40c84752937cdfa055c0f04e2af4438/entry.md), 67 questions, a heading index and 963 verified reading windows covering every source line. A host needs to search local files and read ranges. The [format catalogue](https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json) lists the separate PDFs. [Read one passage as JSON](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/retry.json) or [check the exact response](docs/lookup/README.md#verify-the-67-question-reader) with the repository's offline verifier.
 
 **Codex shortcut.** With project permission, extract the reviewed skill ZIP directly into a new `.agents/skills/omhc-c7/` folder. Check that `SKILL.md` is immediately inside it. Ask `$omhc-c7` to analyze your question and cite the source. [ZIP setup and checks](docs/knowledge.md#install-the-reference-from-the-zip)
+
+**Claude Code.** Put the extracted `omhc-c7` folder in `.claude/skills/` for one project. Invoke `/omhc-c7` followed by your question. Claude's separate upload ZIP already includes the outer folder. [Other hosts and limits](docs/knowledge.md#other-hosts)
 
 **OMHC Field Test** is the independent [MIT toolkit](LICENSE) in this checkout. Four offline tools advise on recovery, decisions, coordination and timing. They use facts supplied by the caller and take no external action. Whether the integrated design improves an agent remains open.
 

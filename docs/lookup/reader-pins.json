@@ -1,0 +1,352 @@
+{
+  "format": "omhc-response-pins/1",
+  "site_commit": "d604e38b323e14bd26a9197bd2599692840e7331",
+  "reference_commit": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "responses": {
+    "index": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json",
+      "bytes": 4248,
+      "sha256": "46fb4706c2473f36eac2024d8396f33b1ffbdc41e2b1dffa11c818967bedae4e"
+    },
+    "questions": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json",
+      "bytes": 6367,
+      "sha256": "614c184ab9716fbf320ef0cd9504614abcf554e508bd67b1cfb97c6eca43539e"
+    },
+    "premises": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/premises.json",
+      "bytes": 4655,
+      "sha256": "6d306327ad387c22c1caaecca9d872bc7d9a52e31cd4eedfee6a181fb88b0ba9"
+    },
+    "organization": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/organization.json",
+      "bytes": 7609,
+      "sha256": "20ddf85b53f7140618d9b5ca0d3f14104eb32508d3579ef83ff936b1fc41787a"
+    },
+    "lookup": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/lookup.json",
+      "bytes": 4586,
+      "sha256": "be6457df91f653584fe63eb71aa1192404705a7b7c12b0db75e44a9b87dc168e"
+    },
+    "host": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/host.json",
+      "bytes": 2086,
+      "sha256": "719d12536ad52ca5f569450f1eae983df4088b0c7b57bef987b3f9675d44cab4"
+    },
+    "binding": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/binding.json",
+      "bytes": 9645,
+      "sha256": "2e711978f21a3af496ecd49e49f0778874690b2c533a2da61a55056941ea3154"
+    },
+    "delegation": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/delegation.json",
+      "bytes": 5268,
+      "sha256": "2136b5fe41eda362d280c41334b14371ba1d55d38b9e2479c5827f9718e0d4eb"
+    },
+    "loops": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/loops.json",
+      "bytes": 1770,
+      "sha256": "088432e57ed5ab1d64a153a9d921c3be55e355a5cf233a6ef211f88b13223f18"
+    },
+    "responsibility": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/responsibility.json",
+      "bytes": 4434,
+      "sha256": "ffc69994f9d8bf37d1239841c39cd96777d89f56a2a7f6d2374c6222d9a867ba"
+    },
+    "functional-evidence": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/functional-evidence.json",
+      "bytes": 9721,
+      "sha256": "fe7d1836111ec3e7eeff913f6abdd405a140de4022f3896b673f6868d733582f"
+    },
+    "coordination": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/coordination.json",
+      "bytes": 8893,
+      "sha256": "ed5e955d60f4bffa6b52d29d3ec82b3132c6d8b0fdf92cd6960de9fa881c4565"
+    },
+    "uncertainty": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/uncertainty.json",
+      "bytes": 10569,
+      "sha256": "85dbdbb2694ddb47cf788c4adc26c5dac4f0dfaca09c08b05208d626ca584f22"
+    },
+    "transfer": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/transfer.json",
+      "bytes": 6226,
+      "sha256": "ef86434a962768483fd54a8dc9da7bd871e9093b8625f17913e575ca8833447c"
+    },
+    "lineage": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/lineage.json",
+      "bytes": 2865,
+      "sha256": "39a99c2f026d8713af370120fd51cb1bb5c83f8a666b3c9ee46b8b898cc16566"
+    },
+    "retry": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/retry.json",
+      "bytes": 1741,
+      "sha256": "70201e19f4bfe88494bc2b427ab3356f2e8c305d1f360d4b69e05f1b6a2e9528"
+    },
+    "learning": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/learning.json",
+      "bytes": 4270,
+      "sha256": "c8ded24064cfd30186e0b3aa95d3b8784c41ff18c2613f7aa9f1f6f3357c7eeb"
+    },
+    "selection": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/selection.json",
+      "bytes": 4820,
+      "sha256": "30cfc43f7aba2b2e635735c16d13aea2c536ba5d44bc1d2de7d257cffb8b99ae"
+    },
+    "representation": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/representation.json",
+      "bytes": 3402,
+      "sha256": "e4cb29c91eaad53e31d8e43c24628d579f11a59a2516a5a79ff9e386d517fdf2"
+    },
+    "handoff": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/handoff.json",
+      "bytes": 6653,
+      "sha256": "d58c4ba3675762d429eab03f70997070593f7ba38d1c266b6ddcfb4344faabc4"
+    },
+    "plasticity": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/plasticity.json",
+      "bytes": 7668,
+      "sha256": "4674885c615c159c8a0d7b4790e88d9cfd4105aa575e49a4745561331d096fb6"
+    },
+    "experiment": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/experiment.json",
+      "bytes": 1521,
+      "sha256": "f755f50f451af17fb3dfc90b4a98a6f7441051132206377536d1eaf5b9baf6d6"
+    },
+    "opportunity": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/opportunity.json",
+      "bytes": 4785,
+      "sha256": "e522a5dc93864faa484a69ebfd51c8a71df95dcd2fbd670b663b2121f583c614"
+    },
+    "timing": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/timing.json",
+      "bytes": 6093,
+      "sha256": "ac671ab28faa83c3e11919cb10e7733ee0b20b7085f1a732a589d6eddc7d04cc"
+    },
+    "joint-action": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/joint-action.json",
+      "bytes": 5149,
+      "sha256": "54e6f7c8e658ed1e2b9c4f51859388572913e413e91a682b276c52d9fba85f72"
+    },
+    "evaluation": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/evaluation.json",
+      "bytes": 4874,
+      "sha256": "4702b80c8e121c87c10e59edc33f16db4cf8b8c7d768c6b9aef8e439f4b2bc06"
+    },
+    "value": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/value.json",
+      "bytes": 3719,
+      "sha256": "fdfe7d073c32e025e1797667029e50d8daa38b27436c82feef7b19b170f7e6a9"
+    },
+    "orientation": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/orientation.json",
+      "bytes": 3957,
+      "sha256": "7a2f60dc6525a8f74b7b81f87cd801f9c7a2be120b16d5a00373c39590aea3d2"
+    },
+    "light": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/light.json",
+      "bytes": 1932,
+      "sha256": "924c36869b473ac80ca927ec3717a2796ffe14d689159c6496ef4b7da803e932"
+    },
+    "native-work": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/native-work.json",
+      "bytes": 2222,
+      "sha256": "f7476e3501d459a114ca1558af08b148275373a530672f154ab90d3afd5294a6"
+    },
+    "distinctions": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/distinctions.json",
+      "bytes": 2301,
+      "sha256": "384e527060025033bec47fcc94b35044e831a90d0020b1fd674d0f9b48d38691"
+    },
+    "max-work": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/max-work.json",
+      "bytes": 3180,
+      "sha256": "4cff7e07432b1be333df7a559a3db7a547cfaea4b7a62876a6c26ab64c4c96f0"
+    },
+    "review": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/review.json",
+      "bytes": 2372,
+      "sha256": "f71e6bd7170a80f4a410e2bae454d4deea34d5cf313e0f2e8b3331875d41627a"
+    },
+    "limits": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/limits.json",
+      "bytes": 3613,
+      "sha256": "d8a4d318d08ff67d6f44bfc7e9603f3dca6853b11abb15dfcc3d1198bf13a19d"
+    },
+    "terms": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/terms.json",
+      "bytes": 5008,
+      "sha256": "2b0a0c96192a2e64c908e1ab0f3ac117b35aa3f0f4d88dc03a1f49c1d3c3deba"
+    },
+    "mind": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/mind.json",
+      "bytes": 4804,
+      "sha256": "6fa2340fbff162d40a9c9b415c18d949457f8aec7735aa5f4ff729414f675641"
+    },
+    "change-query": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/change-query.json",
+      "bytes": 4745,
+      "sha256": "e8fc89e2330fa9a3a40298feac216dcf88f367fbeb5fe7d553cd4635834ea0b5"
+    },
+    "evidence": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/evidence.json",
+      "bytes": 3365,
+      "sha256": "430e4f3281a2494fa045fdc6728620c265a44b16289d2cbffcf43d986dc3929b"
+    },
+    "falsification": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/falsification.json",
+      "bytes": 1699,
+      "sha256": "9b16a05c7f42a0013096516b77bf050b2cf95d0309c88b999305f5bdf27714fe"
+    },
+    "hypotheses": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/hypotheses.json",
+      "bytes": 2922,
+      "sha256": "ab4bc3c712219185e181227d723cfbe5d1c772434b0078b3a04baef8b4a82603"
+    },
+    "missing": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/missing.json",
+      "bytes": 4695,
+      "sha256": "ae549b4a40b84f293cc6e829c618e347ac4e7ac39d76419b4a991a17439e9182"
+    },
+    "transformed": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/transformed.json",
+      "bytes": 1496,
+      "sha256": "d17195b4464d8a7633308938e8d7389b9867dabe941ba26caf8fa1ab510b3ad6"
+    },
+    "verify": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/verify.json",
+      "bytes": 3604,
+      "sha256": "12577bb9f3bf9b34ab3dccee4c331d061fddb37a11ddd4e31ea647aabff382d1"
+    },
+    "after-change": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/after-change.json",
+      "bytes": 3487,
+      "sha256": "cefc1bfd5210343977a2ee6853b9104c18b4dff9735445b76f3c0a7bb1dbaa1a"
+    },
+    "focus": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/focus.json",
+      "bytes": 1883,
+      "sha256": "20386efc571e24ef81486fd082fd68504a7ff16254ecda78e572f5a29ccdf57e"
+    },
+    "alternatives": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/alternatives.json",
+      "bytes": 1511,
+      "sha256": "2b3f0ddc13da31e31498a52b65191b600f323bff9e3fd15dc6504af6fda38d57"
+    },
+    "candidates": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/candidates.json",
+      "bytes": 1726,
+      "sha256": "59bdebb5ee13924e2ab8a4df2d92af1097efffa865bf50a446153d7a7725bb3d"
+    },
+    "adversarial": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/adversarial.json",
+      "bytes": 1774,
+      "sha256": "8ac8f82932492b4b2e22e03b3b2754711c53be9723aeb822f44021267abd570e"
+    },
+    "policy": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/policy.json",
+      "bytes": 7008,
+      "sha256": "82b2c188f7d999479b6e5accbf4aeffc2b48a5b8f22d5ec0c9a3aea4dba41f0e"
+    },
+    "replay": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/replay.json",
+      "bytes": 5498,
+      "sha256": "6efb43a22c94d1c0d452c40d9acbccc72701169cacb7b21069820ffa8c4511cb"
+    },
+    "hard-limits": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/hard-limits.json",
+      "bytes": 2129,
+      "sha256": "05e9be3158ab7c614d40a78f1f32bdad04458f5cab9ce33d599c99c10b49d4f0"
+    },
+    "trade-offs": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/trade-offs.json",
+      "bytes": 2709,
+      "sha256": "e121d07ee45ec44153b527fb6685878efc91784523bd7b2a547d6ff4cb965363"
+    },
+    "next-check": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/next-check.json",
+      "bytes": 5316,
+      "sha256": "3b95c3a433d9f83b67bfe811a221b3ae8178a864039bf16e973f0ea804d93c92"
+    },
+    "revision": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/revision.json",
+      "bytes": 1966,
+      "sha256": "45248f7c16d6a7ce9b206ca7c66d4bbded56e8bacbd156960503852dccce9c55"
+    },
+    "memory": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/memory.json",
+      "bytes": 1513,
+      "sha256": "29092a7636d6c220202d9275144c47254efd4c876e645cdd8a22ff2dc5e92229"
+    },
+    "effort": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/effort.json",
+      "bytes": 6115,
+      "sha256": "fccb4ee2d87892b935e2adf70997706d3cb6c49448845a8645061c3ede83acbe"
+    },
+    "unknown": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/unknown.json",
+      "bytes": 2054,
+      "sha256": "e3482391f7a0d70820d2c648b6fb2770959e6de48257a563747e94ac05035082"
+    },
+    "done": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/done.json",
+      "bytes": 6197,
+      "sha256": "045ff83db81e5cac7e1205a2d6b8553a142982706f01995c4d969f7646341152"
+    },
+    "compare": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/compare.json",
+      "bytes": 4902,
+      "sha256": "c9437a3ee8d77e2ac5552aab980c9e51cef6c4b3773efc68936a559b58b9cfc2"
+    },
+    "handoff-test": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/handoff-test.json",
+      "bytes": 5712,
+      "sha256": "76119628fe6d77c9f0c118b3043bc428262e65014180358e099cd31b82160945"
+    },
+    "continuation": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/continuation.json",
+      "bytes": 2606,
+      "sha256": "c2259acd3164ae1192acadf90bfcb7c1ff38b139f728c25cbe1d40301efd8bfa"
+    },
+    "feasible-choice": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/feasible-choice.json",
+      "bytes": 3234,
+      "sha256": "2fefaa848459f50904fd77de6f5c4b54e6b85e920895e43c4ec48a9e98d41f45"
+    },
+    "shared-budget": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/shared-budget.json",
+      "bytes": 4636,
+      "sha256": "8e485920fb37b40f30f1ec45bfa2149c0f1da03a5d25d54cf3fa2111d3b8dbbf"
+    },
+    "handover": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/handover.json",
+      "bytes": 4492,
+      "sha256": "64214b664df8b7b42baa98fdb6d93e41b05bf63a6668871e63d775070b3a544c"
+    },
+    "current-vs-history": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/current-vs-history.json",
+      "bytes": 3181,
+      "sha256": "d0a75512dbf903595f4c839d24851b942ce2614e612ecc0947e2d563e215ae44"
+    },
+    "outcomes": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/outcomes.json",
+      "bytes": 4100,
+      "sha256": "02e03a845735d88ef43eb369f6b89bdce38defba70267d78a9c1b07cd5afdaf8"
+    },
+    "rivals": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/rivals.json",
+      "bytes": 3715,
+      "sha256": "6ebd57854cbbff5415f1d6186e544e6b9ec2cc81ff47bfa6e88712d973152aed"
+    },
+    "prospective": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/prospective.json",
+      "bytes": 2799,
+      "sha256": "b5fdf0d8501df40ae4f3964f27658c42a05e97849e613cacb3bec41baa5c5312"
+    },
+    "usage": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/usage.json",
+      "bytes": 2841,
+      "sha256": "36abb525d64c9a9e8250437e459a9263f4d928a775c609762c3b456108da22de"
+    }
+  }
+}

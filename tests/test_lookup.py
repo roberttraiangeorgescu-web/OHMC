@@ -18,6 +18,24 @@ SITE = "https://roberttraiangeorgescu-web.github.io/OHMC/"
 
 
 class Lookup(unittest.TestCase):
+    def test_verified_c7_reader(self):
+        reader = json.loads((FOLDER / "reader-pins.json").read_bytes())
+        panel = INDEX["web"]["reader"]
+        self.assertEqual(reader["site_commit"], PINS["site_commit"])
+        self.assertEqual(reader["reference_commit"], PINS["reference_commit"])
+        self.assertEqual(len(reader["responses"]), 69)
+        for key in ("index", "questions"):
+            self.assertEqual(reader["responses"][key]["url"], panel[key])
+        self.assertEqual(panel["count"], 67)
+        for key, entry in reader["responses"].items():
+            self.assertRegex(key, r"^[a-z][a-z0-9-]+$")
+            self.assertEqual(entry["url"], SITE + "c7/read/" + key + ".json")
+            self.assertRegex(entry["sha256"], r"^[a-f0-9]{64}$")
+            self.assertTrue(0 < entry["bytes"] <= CHECK.LIMIT)
+        self.assertNotEqual(reader["responses"]["retry"]["sha256"], PINS["responses"]["retry"]["sha256"])
+        with self.assertRaises(ValueError):
+            CHECK.check("../index", io.BytesIO(b""), reader)
+
     def test_exact_get_routes(self):
         self.assertEqual(API["servers"], [{"url": SITE.rstrip("/")}])
         paths = API["paths"]

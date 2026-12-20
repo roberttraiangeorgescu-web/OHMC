@@ -12,7 +12,7 @@ def check(key, stream, pins):
     """Match the requested ID and the whole response before interpreting any JSON."""
     entry = pins["responses"].get(key)
     if entry is None:
-        raise ValueError("Choose guide, topics or an exact published topic ID.")
+        raise ValueError("Choose an ID from the selected response list.")
     size = entry["bytes"]
     if type(size) is not int or not 0 < size <= LIMIT:
         raise ValueError("Unexpected response size in the local pins file.")
@@ -24,11 +24,15 @@ def check(key, stream, pins):
 
 
 def main():
-    if len(sys.argv) != 2:
-        print("Usage: check.py ID < response.json", file=sys.stderr)
+    if len(sys.argv) == 3 and sys.argv[1] == "--reader":
+        pins, key = PINS.with_name("reader-pins.json"), sys.argv[2]
+    elif len(sys.argv) == 2:
+        pins, key = PINS, sys.argv[1]
+    else:
+        print("Usage: check.py [--reader] ID < response.json", file=sys.stderr)
         return 2
     try:
-        result = check(sys.argv[1], sys.stdin.buffer, json.loads(PINS.read_bytes()))
+        result = check(key, sys.stdin.buffer, json.loads(pins.read_bytes()))
     except (ValueError, KeyError, TypeError, AttributeError, OSError):
         print("No match. Check the ID, exact response bytes and trusted pins file.",
               file=sys.stderr)
