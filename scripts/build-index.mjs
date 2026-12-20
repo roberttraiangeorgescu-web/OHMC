@@ -90,8 +90,18 @@ if (pins.reference_commit!==revision || !/^[0-9a-f]{40}$/.test(pins.site_commit)
     Object.keys(pins.responses).length!==27 ||
     pins.responses.guide.url!==site+'v1/guide.json' || pins.responses.topics.url!==site+'v1/topics.json')
   throw Error('Review the static research lookup pins')
+const editionPath='docs/lookup/editions.json'
+const editions=JSON.parse(read(editionPath))
+if (editions.format!=='omhc-public-editions/1' || editions.siteCommit!==pins.site_commit ||
+    editions.referenceRevision!==revision || editions.referenceSkill.license!==knowledge.terms ||
+    editions.referenceSkill.includedInToolkit!==false || editions.referenceSkill.donationRequired!==false ||
+    editions.readingPack.cost!==0 || editions.manifesto.status!=='Author preprint')
+  throw Error('Review the separate public reference and preprint metadata')
+knowledge.readingPack=editions.readingPack
+knowledge.referenceSkill=editions.referenceSkill
 const web={
-  site,siteCommit:pins.site_commit,
+  site,siteCommit:pins.site_commit,editions:localRecord(editionPath),
+  start:editions.start,firstUse:editions.firstUse,manifesto:editions.manifesto,supportGuide:editions.supportGuide,
   agentGuide:site+'agents/',directory:site+'llms.txt',articles:site+'feed.json',atom:site+'feed.xml',
   citation:site+'publication.json',skills:site+'.well-known/agent-skills/index.json',
   pilot:{

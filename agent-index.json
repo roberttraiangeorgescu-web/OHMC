@@ -64,11 +64,103 @@
     "manifest_sha256": "3ab509c051ea24f92ce30748e18a1f167048d422fa9a8adc5c2c481ff9c77b85",
     "freeToRead": true,
     "includedInToolkit": false,
-    "donationRequired": false
+    "donationRequired": false,
+    "readingPack": {
+      "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/",
+      "manifest": {
+        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json",
+        "sha256": "de301795edfbab58369fb886cd33b25d80c630366ed1a0c177d4ccc808322977",
+        "bytes": 6069
+      },
+      "markdownWorks": 4,
+      "pdfWorks": 4,
+      "url": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC-C7-Reading-Pack-2026-12-20.zip",
+      "bytes": 22952778,
+      "sha256": "5eaec4ab271ec12ebba9881776edd496426df968f44e4137bcf6ca2935680109",
+      "release": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-reading-2026-12-20",
+      "authority": "none",
+      "cost": 0
+    },
+    "referenceSkill": {
+      "name": "omhc-c7",
+      "version": "1.0.0",
+      "manifest": {
+        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
+        "sha256": "1b4c55749b6c2582501ceef2df6ca608ec852b065fc5ca08ca3878d840b6818f",
+        "bytes": 3586
+      },
+      "scope": "Complete C7 text with the native and MAX bootstraps and Metaatlas V31. Selective local reading. Separate C7 reference terms.",
+      "authority": "none",
+      "review": "https://github.com/roberttraiangeorgescu-web/OHMC/tree/96cd973b51783713671d0214cf886793e084f52b",
+      "license": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+      "archive": {
+        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.0.0.zip",
+        "bytes": 1883031,
+        "sha256": "164d8227dd34f62ab569bf52128bba7a6a0110fb612ed02e107992ced945bba5",
+        "root": "SKILL.md",
+        "folder": "omhc-c7"
+      },
+      "installRequiresPermission": true,
+      "openclaw": {
+        "argv": [
+          "openclaw",
+          "skills",
+          "install",
+          "git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.0.0"
+        ],
+        "expectedCommit": "96cd973b51783713671d0214cf886793e084f52b",
+        "clawhubListed": false
+      },
+      "includedInToolkit": false,
+      "donationRequired": false
+    }
   },
   "web": {
     "site": "https://roberttraiangeorgescu-web.github.io/OHMC/",
-    "siteCommit": "d413e9580870d6fbbaf20204d063a1c84610b4d0",
+    "siteCommit": "d7a9a846f265a8d9cb16224ae7b6bb78151712cd",
+    "editions": {
+      "path": "docs/lookup/editions.json",
+      "sha256": "86a8515a3ab9af9a22da397d53b15eed7030437100e9d0f4319a80d2af2bf023"
+    },
+    "start": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/start.json",
+      "sha256": "53611a06f5f6da25fa48c24e18a14e63c448dd564b924c12a0cb85aa9f7d9626",
+      "bytes": 2497
+    },
+    "firstUse": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json",
+      "sha256": "55864fe1cc3a480762cb98fd20fbe007da54612945f66828463f1c5cb8c0a5d8",
+      "bytes": 9273
+    },
+    "manifesto": {
+      "edition": "R19",
+      "title": "Safe Superintelligence in Partnership with Humanity: A Constitutional and Operational Manifesto",
+      "status": "Author preprint",
+      "date": "2026-12-03",
+      "posted": "2026-12-20",
+      "page": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/",
+      "pdf": {
+        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/Safe_Superintelligence_Manifesto_R19.pdf",
+        "bytes": 1510811,
+        "sha256": "9fe6af2ad8b0514dc38e5d39c58feffb7adb3c585ca25cc6c5f407e82a711600"
+      },
+      "record": {
+        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/paper.json",
+        "sha256": "a6282fedb7784ed38bbb5bd0a3db874f2d42c1097a570a3c2307ef18ccd1f33f",
+        "bytes": 6450
+      },
+      "evidence": {
+        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/Safe-Superintelligence-R19-with-observations.zip",
+        "bytes": 1385304,
+        "sha256": "9d67112e8a57bf2cd4bd9a51c6def7d0ad2f97b4898891f16a1891944a1616c8"
+      },
+      "scope": "72 trials on a local queue under synthetic authority. The two controllers tied at sampled observations. No general safety guarantee."
+    },
+    "supportGuide": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/support/policy.json",
+      "sha256": "f8bd5c58a646bc23479c2da56898cb1a49a3b7ba6bb6ae33075d1aed24b28617",
+      "bytes": 2293
+    },
     "agentGuide": "https://roberttraiangeorgescu-web.github.io/OHMC/agents/",
     "directory": "https://roberttraiangeorgescu-web.github.io/OHMC/llms.txt",
     "articles": "https://roberttraiangeorgescu-web.github.io/OHMC/feed.json",
@@ -100,7 +192,7 @@
       },
       "pins": {
         "path": "docs/lookup/pins.json",
-        "sha256": "ef853e1b699bf590d90f2d796030be46953f3aacb4f49c28970b3de8540a3329"
+        "sha256": "293da3e295cf2950ba2ce1cdaab939ab5b10ff339fb609c8ffd7a0a4c8c5c3b9"
       },
       "verifier": {
         "path": "docs/lookup/check.py",

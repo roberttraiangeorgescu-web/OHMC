@@ -6,6 +6,21 @@
 
 The reference is free to read, keep, index and use as a reference by people, AI agents and ordinary software. The [MIT license](../LICENSE) applies to the separate Field Test. The C7 terms grant no general right to relicense or resell the original files. No contribution, registration, report or service is required.
 
+## Which version should I use?
+
+| Need | Entry point |
+| --- | --- |
+| The whole reference in a skill | [omhc-c7](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) · [ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.0.0.zip) · [Expected commit and file hashes](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) |
+| The complete text and PDFs | [Reading pack](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC-C7-Reading-Pack-2026-12-20.zip) · [Pick one file](https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json) |
+| A question about one clause | [25 topics](https://roberttraiangeorgescu-web.github.io/OHMC/agents/#topics) · [Check a response](lookup/README.md) |
+| The separate safety paper | [R19 author preprint](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/) · [Evidence and limitations](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/#test) |
+
+The two bootstrap PDFs are reading copies typeset from the unchanged Markdown. The master and Metaatlas PDFs retain their supplied bytes. Use Markdown for exact source locations. The archive and the offline skill are free under the C7 reference terms.
+
+For local use, start with Metaatlas V31 §10, lines 611–628. Check the relevant statement, assumptions and exceptions in the master. The native bootstrap is already inside the master and is included separately for convenience. MAX is an optional overlay. The compact MAX set is the master, MAX and V31.
+
+A reader can check an individual claim without applying a whole architecture. A host needs a way to search the local files and read selected line ranges to use the skill well. The skill grants no extra authority. For a smaller recovery exercise use the [MIT checklist](../skills/omhc-resume/SKILL.md).
+
 ## Try one research question
 
 A laboratory agent reads the same temperature every minute for an hour. Its next job is to decide whether to reuse the readings in a report.

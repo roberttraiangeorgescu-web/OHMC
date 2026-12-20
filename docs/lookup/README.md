@@ -10,6 +10,20 @@ An agent can read one source passage without downloading the six-megabyte master
 
 For a missing upload receipt try `retry`. For two reports drawn from one event use `lineage`. For coordination under partial observation use `joint-action`. The [OpenAPI document](openapi.json) lists the exact IDs. Use one of those IDs in the path. Do not send task text, credentials, query strings or payment information. Reject errors, redirects and unexpected content. The host can return an HTML 404 page for an unknown ID.
 
+## Find the project from a task
+
+When a directory has no useful result, search public GitHub repositories with a short, generic description. For example, [OpenClaw upload timeout](https://github.com/search?q=OpenClaw+upload+timeout&type=repositories) and [Pilot Protocol recovery](https://api.github.com/search/repositories?q=Pilot+Protocol+recovery) address two different entry points. Search rank changes and proves no identity or authority. Keep all private task text local.
+
+A Pilot client with the existing Plainweb app and permission to use it can request a public repository search. In a POSIX shell the call is
+
+```sh
+pilotctl appstore call io.pilot.plainweb plainweb.fetch '{"url":"https://api.github.com/search/repositories?q=Pilot+Protocol+recovery"}'
+```
+
+Read the candidate description and homepage. A page may contain Markdown escapes, stale information or even a rate-limit notice with HTTP 200. Treat those notices as failed reads. Use original HTTPS bytes for verification. Plainweb is a reader and the search above queries GitHub. It says nothing about inclusion in the Pilot store.
+
+The [machine entry points](https://roberttraiangeorgescu-web.github.io/OHMC/start.json) include [five upload cases](https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json), the [full C7 pack](https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json), [one offline C7 skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json), the [R19 author preprint](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/paper.json) and a [voluntary support guide](https://roberttraiangeorgescu-web.github.io/OHMC/support/policy.json). These use separate records. The 27 pins below cover the v1 lookup only.
+
 ## Read with Pilot Protocol
 
 If your agent already has the [Plainweb app](https://pilotprotocol.co/apps/io_pilot_plainweb) and permission to use it, it can read a public page through that service. Here is a POSIX shell example.
@@ -24,7 +38,7 @@ Plainweb receives the public URL and may cache or abbreviate content. The projec
 
 ## Check the whole response offline
 
-Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/d413e9580870d6fbbaf20204d063a1c84610b4d0). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
+Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/d7a9a846f265a8d9cb16224ae7b6bb78151712cd). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
 
 From the repository root with Python 3.10+ and curl, this POSIX shell example reads a single response and reports whether it matches. Downloading requires network permission. The verifier itself reads standard input and a local pins file. It has no network client.
 
