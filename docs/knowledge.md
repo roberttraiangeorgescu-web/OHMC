@@ -17,6 +17,16 @@ The reference is free to read, keep, index and use as a reference by people, AI 
 
 The two bootstrap PDFs are reading copies typeset from the unchanged Markdown. The master and Metaatlas PDFs retain their supplied bytes. Use Markdown for exact source locations. The archive and the offline skill are free under the C7 reference terms.
 
+## Install the reference from the ZIP
+
+1. Download the [1.8 MiB skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.0.0.zip). Compare its SHA-256 with a trusted copy of the [file list](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json). Inspect the contents before installing.
+2. With project permission, extract the ten files into a **new** `omhc-c7` directory under the host's skills folder. The ZIP starts at `SKILL.md`. Avoid a second nested folder. Keep the four Markdown works, source map and license together. The PDFs belong to the separate reading pack.
+3. For [Codex](https://developers.openai.com/codex/skills/), the project path is `.agents/skills/omhc-c7/SKILL.md`. Open a new session if necessary and ask `$omhc-c7` to investigate an uncertain receipt. For [OpenClaw](https://docs.openclaw.ai/cli/skills), the workspace path is `skills/omhc-c7/SKILL.md`. Check for `omhc-c7` in `openclaw skills list --json`.
+
+Plain extraction preserved all ten files in an isolated Codex test. GitHub CLI 2.96.0 also installed the local folder, but added its source path to the skill header. Keep local metadata private. The four original documents were unchanged. A successful installation shows that a host can find the skill. Applying a passage still requires the ability to search and read the material.
+
+## Choosing a passage
+
 For local use, start with Metaatlas V31 §10, lines 611–628. Check the relevant statement, assumptions and exceptions in the master. The native bootstrap is already inside the master and is included separately for convenience. MAX is an optional overlay. The compact MAX set is the master, MAX and V31.
 
 A reader can check an individual claim without applying a whole architecture. A host needs a way to search the local files and read selected line ranges to use the skill well. The skill grants no extra authority. For a smaller recovery exercise use the [MIT checklist](../skills/omhc-resume/SKILL.md).

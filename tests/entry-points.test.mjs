@@ -68,3 +68,20 @@ test('in eight lost-reply cases a direct receipt rule ties the local planner',()
   }
   assert.deepEqual([matched,duplicatesOnBlindRepeat,open],[8,4,4])
 })
+
+test('short previews give agents a route to the source and a free starting point',()=>{
+  const installation=read(idx.knowledge.guide).toString('utf8')
+  assert.match(installation,/## Install the reference from the ZIP/)
+  assert.ok(installation.includes('.agents/skills/omhc-c7/SKILL.md'))
+  assert.ok(installation.includes(idx.knowledge.referenceSkill.archive.url))
+  const guide=read(idx.sourceNotes).toString('utf8')
+  assert.equal(idx.sourceNotes,'docs/source.md')
+  assert.match(guide,/experimental blueprint for an artificial mind/i)
+  for(const path of ['README.md','llms.txt']) {
+    assert.ok(read(path).toString('utf8').includes('docs/knowledge.md#install-the-reference-from-the-zip'))
+    const preview=read(path).subarray(0,1000).toString('utf8')
+    assert.ok(preview.includes(']('+idx.sourceNotes+')'),path+' must link to the architecture guide')
+    assert.ok(preview.includes(site+'start.json'),path+' must link to the agent entry point')
+    assert.match(preview,/\bfree\b/i)
+  }
+})

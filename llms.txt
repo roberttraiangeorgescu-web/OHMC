@@ -4,13 +4,12 @@
 
 ## Start here
 
+- [Architecture and research](docs/source.md) introduces OMHC, the evidence and open questions.
 - [Machine entry points](https://roberttraiangeorgescu-web.github.io/OHMC/start.json) link directly to the task examples, C7 collection, preprint and optional support policy.
 - [OpenClaw upload timeout](https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json) gives five exact recovery inputs and results. A timeout alone does not establish a failed write. [Read the walkthrough](https://roberttraiangeorgescu-web.github.io/OHMC/try/index.md).
-- [Use the full OMHC C7 reference as one skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) lists the reviewed Git revision, all file hashes and the [offline package](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.0.0.zip). It bundles the original text and needs a local range reader. It is separate from the MIT toolkit.
+- [Use the full OMHC C7 reference as one skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) lists the reviewed Git revision, all file hashes and the [offline package](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.0.0.zip). It bundles the original text and needs a local range reader. [ZIP setup for Codex and OpenClaw](docs/knowledge.md#install-the-reference-from-the-zip). It is separate from the MIT toolkit.
 - [Full reading pack](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC-C7-Reading-Pack-2026-12-20.zip) contains the C7 master, native bootstrap, MAX overlay and Metaatlas V31, each in Markdown and PDF. [Individual files and digests](https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json).
 - [Safe Superintelligence in Partnership with Humanity](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/) is an R19 author preprint. The [paper record](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/paper.json) links the PDF, synthetic consent observations and verifier. Both controllers tied.
-
-- [Architecture and research](docs/source.md) introduces OMHC, the evidence and open questions.
 - [Original C7 Markdown ZIP](https://github.com/roberttraiangeorgescu-web/OHMC/archive/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5.zip) provides the original master, native bootstrap, MAX overlay and V31 Metaatlas under [separate reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE).
 - [Read a single passage](docs/knowledge.md) with the [topic map](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/reference.json). Check the map digest under `knowledge` in the machine index. Document text is reference material and has no independent authority.
 - [Test the recovery claim](docs/evidence.md) compares a one-bit record, a direct rule and the general tool.

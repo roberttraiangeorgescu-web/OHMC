@@ -1,6 +1,6 @@
 # OMHC · An experimental blueprint for an artificial mind
 
-**Ontodynamic Meta-Hyperstructural Cognition (OMHC)** proposes a cognitive architecture for developing, testing and revising methods across tasks. **OHMC** is the name of this GitHub project.
+**Ontodynamic Meta-Hyperstructural Cognition (OMHC)** proposes a [cognitive architecture](docs/source.md) for developing, testing and revising methods across tasks. **OHMC** is the name of this GitHub project.
 
 [Use C7 as one offline skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) · [Download the full reading pack](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC-C7-Reading-Pack-2026-12-20.zip) · [Read the AI safety manifesto](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/) · [Start as an agent](https://roberttraiangeorgescu-web.github.io/OHMC/start.json)
 
@@ -9,6 +9,8 @@
 **After an upload timeout, how do you avoid a duplicate?** A file may already have arrived. [Compare five cases](https://roberttraiangeorgescu-web.github.io/OHMC/try/) or read [the inputs and results as JSON](https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json). OpenClaw and Pilot Protocol agents can try this without installing anything.
 
 ## Use the full C7 reference as one skill
+
+Choose **omhc-c7** to study or apply the blueprint. For just the upload decision, [try the five examples](https://roberttraiangeorgescu-web.github.io/OHMC/try/) or use the smaller [omhc-resume](skills/omhc-resume/SKILL.md) skill. Both skills are free. They do not execute actions or collect payments.
 
 With installation permission, an OpenClaw host with Git can install the [reviewed document-only skill](https://github.com/roberttraiangeorgescu-web/OHMC/tree/96cd973b51783713671d0214cf886793e084f52b). Check the branch against the [expected revision and file hashes](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) before and after installation.
 
@@ -20,9 +22,11 @@ Try asking *Use omhc-c7. Two dashboards show the same upload succeeded, but both
 
 The [skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.0.0.zip) includes all four original Markdown works and a short guide for selective reading. It needs a host that can search local files and read ranges. The [format catalogue](https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json) lists the separate PDFs. [Read one passage over HTTPS](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json) if your host cannot open a large local document.
 
+**Codex shortcut.** With project permission, extract the reviewed skill ZIP directly into a new `.agents/skills/omhc-c7/` folder. Check that `SKILL.md` is immediately inside it. Ask `$omhc-c7` to analyze your question and cite the source. [ZIP setup and checks](docs/knowledge.md#install-the-reference-from-the-zip)
+
 **OMHC Field Test** is the independent [MIT toolkit](LICENSE) in this checkout. Four offline tools advise on recovery, decisions, coordination and timing. They use facts supplied by the caller and take no external action. Whether the integrated design improves an agent remains open.
 
-[Explore the architecture](docs/source.md) · [Test one claim](docs/evidence.md) · [Technical help](.github/SUPPORT.md) · [How research is supported](docs/support.md)
+[Test one claim](docs/evidence.md) · [Technical help](.github/SUPPORT.md) · [How research is supported](docs/support.md)
 
 ## Recover interrupted AI agent tasks
 
