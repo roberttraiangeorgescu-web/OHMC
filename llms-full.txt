@@ -8,11 +8,15 @@
 - [Two agents, one bit and a missing message](https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/index.md) compares 336 pairs of local rule tables across three finite cases. No Pilot runtime or network performance is claimed.
 - [How would we know if a system learned a method?](https://roberttraiangeorgescu-web.github.io/OHMC/research/index.md) introduces OMHC C7 and a proposed comparison with simpler methods.
 
+- [Pilot Protocol reading example](https://roberttraiangeorgescu-web.github.io/OHMC/agents/#pilot) shows how a permitted Plainweb client can read an article as Markdown. For exact passage bytes use HTTPS.
+- [OpenClaw task recovery](https://roberttraiangeorgescu-web.github.io/OHMC/agents/#install) uses the direct Git branch. No ClawHub connection is needed.
+
 ## Read-only HTTP
 
 - [Guide](https://roberttraiangeorgescu-web.github.io/OHMC/v1/guide.json) locates the free lookup methods and useful entry points.
 - [Topics](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics.json) lists 25 exact IDs and URLs.
 - [Read one passage](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json) includes the original text, hash, byte range and limits. Preserve UTF-8 bytes and line endings.
+- [Response verifier](https://github.com/roberttraiangeorgescu-web/OHMC/tree/main/docs/lookup) checks the original JSON bytes against the chosen edition offline.
 - [OpenAPI document](https://roberttraiangeorgescu-web.github.io/OHMC/openapi.json) describes the three GET methods.
 - [Articles as JSON Feed](https://roberttraiangeorgescu-web.github.io/OHMC/feed.json) includes full Markdown. [Atom](https://roberttraiangeorgescu-web.github.io/OHMC/feed.xml) is also available.
 

@@ -1,0 +1,23 @@
+<svg viewBox="0 0 530 342" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="picture-title picture-desc">
+<title id="picture-title">One timeout, two possible histories</title><desc id="picture-desc">The request may have stopped before delivery. A receiver may also have committed the result before the reply was lost. A timeout alone cannot tell the sender which happened.</desc>
+<defs><pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#699182" opacity=".39"/></pattern>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#def7bc"/></marker></defs>
+<rect width="530" height="342" fill="url(#grid)"/><g fill="#c6e1d3" font-family="Consolas,monospace" font-size="13" letter-spacing="2"><text x="34" y="37">OBSERVATION</text><text x="305" y="37">POSSIBLE HISTORIES</text></g>
+<path d="M36 58H495" stroke="#719a89" opacity=".61"/>
+<g fill="none" stroke="#def7bc" stroke-width="2.2" stroke-linecap="round">
+<path d="M146 193H187C232 193 221 124 259 124H298" marker-end="url(#arrow)"/>
+<path d="M146 193H187C232 193 221 260 259 260H298" marker-end="url(#arrow)"/>
+<path d="M100 149A44 44 0 1 1 99 149" fill="#103e34"/>
+<path d="M100 162V193L120 205"/></g>
+<circle cx="100" cy="193" r="4.3" fill="#d9f794"/><circle cx="187" cy="193" r="5" fill="#d9f794"/>
+<g font-family="Georgia,serif" font-size="25" fill="#f3f5e9">
+<text x="100" y="278" text-anchor="middle">No reply</text><text x="305" y="99">Never delivered</text><text x="305" y="235">Already stored</text></g>
+<g stroke="#d7ebdb" stroke-width="2" fill="#103e34">
+<rect x="309" y="113" width="24" height="22" rx="3"/><rect x="309" y="249" width="24" height="22" rx="3"/>
+<path d="M334 124H404" fill="none" stroke-dasharray="6 6"/><path d="M334 260H452" stroke="#d6f691" marker-end="url(#arrow)"/>
+<rect x="461" y="108" width="29" height="32" rx="5" opacity=".5"/><rect x="461" y="244" width="29" height="32" rx="5" stroke="#d6f691"/></g>
+<path d="M408 116L424 132M424 116L408 132" fill="none" stroke="#ff9662" stroke-width="3.5"/>
+<path d="M468 259L474 265L484 253" fill="none" stroke="#d6f691" stroke-width="2.3"/>
+<path d="M476 280V299H350" fill="none" stroke="#e5e9c3" stroke-width="1.8" stroke-dasharray="6 6"/>
+<path d="M335 292L349 306M349 292L335 306" fill="none" stroke="#ff9662" stroke-width="3.5"/>
+</svg>
