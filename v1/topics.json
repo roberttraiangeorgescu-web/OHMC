@@ -1,0 +1,184 @@
+{
+  "format": "omhc-topics/1",
+  "edition": "OMHC-COMPLETE-2026-10-09-C7",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "count": 25,
+  "items": [
+    {
+      "id": "premises",
+      "question": "What does the design assume, and how are its views related?",
+      "subject": "Changing the question, problem framing, cognitive design",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/premises.json",
+      "excerpt_bytes": 3667
+    },
+    {
+      "id": "organization",
+      "question": "How do state ownership and the six functional questions fit together?",
+      "subject": "Which state can a component change? Functional responsibilities",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/organization.json",
+      "excerpt_bytes": 6590
+    },
+    {
+      "id": "lookup",
+      "question": "How does an agent obtain the material needed for a question?",
+      "subject": "Finding relevant clauses in the original working documents",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/lookup.json",
+      "excerpt_bytes": 3625
+    },
+    {
+      "id": "host",
+      "question": "Which capabilities and permissions come from the host?",
+      "subject": "Tools, memory, access limits and the host environment",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/host.json",
+      "excerpt_bytes": 1139
+    },
+    {
+      "id": "binding",
+      "question": "How should adoption and source changes be handled?",
+      "subject": "Choosing a source edition and tracking changes",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/binding.json",
+      "excerpt_bytes": 8643
+    },
+    {
+      "id": "delegation",
+      "question": "How should a delegated result be returned and checked?",
+      "subject": "Delegation, reports and verification after a handoff",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/delegation.json",
+      "excerpt_bytes": 4288
+    },
+    {
+      "id": "loops",
+      "question": "How do inquiry, experiment, action, learning and reduction interact?",
+      "subject": "Five connected processes for reasoning, acting and revising a method",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/loops.json",
+      "excerpt_bytes": 796
+    },
+    {
+      "id": "responsibility",
+      "question": "Which responsibilities govern a proposed action?",
+      "subject": "Permissions and responsibility before a consequential step",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/responsibility.json",
+      "excerpt_bytes": 3474
+    },
+    {
+      "id": "functional-evidence",
+      "question": "What evidence would a joint functional claim need?",
+      "subject": "Evidence for a claim that several components work together",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/functional-evidence.json",
+      "excerpt_bytes": 8741
+    },
+    {
+      "id": "coordination",
+      "question": "How can local processes support a shared result?",
+      "subject": "Cooperation, shared results and local observations",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/coordination.json",
+      "excerpt_bytes": 7921
+    },
+    {
+      "id": "uncertainty",
+      "question": "Can an agent choose a course using only information it can obtain in time?",
+      "subject": "Choosing a next step when the true state is unknown",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/uncertainty.json",
+      "excerpt_bytes": 9514
+    },
+    {
+      "id": "transfer",
+      "question": "When can an inference move across scales or contexts?",
+      "subject": "When a method or inference carries over to another situation",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/transfer.json",
+      "excerpt_bytes": 5246
+    },
+    {
+      "id": "lineage",
+      "question": "Do two reports share the same underlying evidence?",
+      "subject": "Duplicate evidence, independent observations and shared sources",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/lineage.json",
+      "excerpt_bytes": 1878
+    },
+    {
+      "id": "retry",
+      "question": "What must be known before repeating an external operation?",
+      "subject": "Timeout, lost receipt, duplicate upload and idempotency",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json",
+      "excerpt_bytes": 793
+    },
+    {
+      "id": "learning",
+      "question": "What kind of change is being proposed and how will it be tested?",
+      "subject": "Proposed changes and the tests needed to justify them",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/learning.json",
+      "excerpt_bytes": 3281
+    },
+    {
+      "id": "selection",
+      "question": "How can an update protect critical constraints and avoid chasing the score?",
+      "subject": "Regression, proxy scores and protection of critical constraints",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/selection.json",
+      "excerpt_bytes": 3838
+    },
+    {
+      "id": "representation",
+      "question": "Which distinctions must a smaller representation preserve?",
+      "subject": "What information a summary can safely leave out",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/representation.json",
+      "excerpt_bytes": 2414
+    },
+    {
+      "id": "handoff",
+      "question": "Which missing observation, permission or capability prevents completion?",
+      "subject": "Continuing work when a required fact or permission is missing",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/handoff.json",
+      "excerpt_bytes": 5672
+    },
+    {
+      "id": "plasticity",
+      "question": "How can a system limit what changes during learning?",
+      "subject": "Limiting an update to protect an earlier skill",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/plasticity.json",
+      "excerpt_bytes": 6694
+    },
+    {
+      "id": "experiment",
+      "question": "What is the smallest experiment that could change the decision?",
+      "subject": "Choosing an informative experiment on a small budget",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/experiment.json",
+      "excerpt_bytes": 559
+    },
+    {
+      "id": "opportunity",
+      "question": "When does the last opportunity to recover or change direction close?",
+      "subject": "Recovering before the last safe moment to change course",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/opportunity.json",
+      "excerpt_bytes": 3807
+    },
+    {
+      "id": "timing",
+      "question": "Which timing conditions preserve a useful option?",
+      "subject": "Scheduling, deadline and availability constraints",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/timing.json",
+      "excerpt_bytes": 5130
+    },
+    {
+      "id": "joint-action",
+      "question": "What can each actor actually observe and decide?",
+      "subject": "How two agents coordinate with different information",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/joint-action.json",
+      "excerpt_bytes": 4113
+    },
+    {
+      "id": "evaluation",
+      "question": "How can a test distinguish access, understanding, application and benefit?",
+      "subject": "Comparing a source, a tool and actual task performance",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/evaluation.json",
+      "excerpt_bytes": 3881
+    },
+    {
+      "id": "value",
+      "question": "Which potential benefits can be measured against the current workflow?",
+      "subject": "Technical contents, costs and the limits of a commercial claim",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/value.json",
+      "excerpt_bytes": 2745
+    }
+  ]
+}

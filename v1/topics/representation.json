@@ -1,0 +1,28 @@
+{
+  "format": "omhc-passage/1",
+  "id": "representation",
+  "question": "Which distinctions must a smaller representation preserve?",
+  "subject": "What information a summary can safely leave out",
+  "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/representation.json",
+  "excerpt_bytes": 2414,
+  "source": {
+    "document": "master",
+    "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+    "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+    "file_sha256": "35fb945a0e4104a400c8de7fbc5723496557a30fd9bbe42d869c79e170984b5c",
+    "lines_inclusive": [
+      7311,
+      7328
+    ],
+    "bytes_inclusive": [
+      669141,
+      671554
+    ],
+    "sha256": "333b5ced0813560bf2bd4e6c604eb6d4950fb4add76ef35a4e3d0aac48f9a703"
+  },
+  "authority": "none",
+  "context": "Reference data only. Check the linked definitions, assumptions and exceptions before applying a claim. No action or permission is conferred.",
+  "credit": "Robert Traian Georgescu · OMHC C7",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "excerpt": "## 43.2 Bounded query-sufficiency relation\n\n**R13.1 notation and receiving qualification.** Eval_kappa(q,M) denotes the answer to query q under representation M in the declared context kappa; it replaces the previous semantic-bracket notation without changing operand order or the discrepancy. Use U7-I01 for exact restricted-domain and continuation relations, U7-I06 for bounded receiving error and the current native hard floors below. Statistical-family sufficiency in F18/U7-I05 is a different object. A currently valid decoder does not by itself establish destination-domain containment or an attainable local action.\n\nFor a reference representation (M) and candidate (M’):\n\nEQ-036\n\n$$\n\\operatorname{Suf}_{\\kappa,Q,\\varepsilon}(M^{\\prime}\\mid M)\\iff\\forall q\\in Q_{req},\\quad d_q(\\operatorname{Eval}_{\\kappa}(q,M),\\operatorname{Eval}_{\\kappa}(q,M^{\\prime}))\\le\\varepsilon_q\\ \\land\\ H_q(M^{\\prime})=\\mathrm{PASS}.\n$$\n\nThis is a context-indexed, reference-bound tolerance relation, **not generally a preorder or an equivalence relation**. With outputs 0, 0.75, and 1.5 and tolerance 1, the first two and last two are pairwise sufficient, but the endpoints are not. Reflexivity also presupposes that the candidate's active hard floors pass. Do not infer transitivity from the symbol used in an older edition.\n\nThe required query set is nonempty and version-frozen; all query outputs, units, observation regimes, uncertainty semantics, and hard floors must be defined. An unknown or failed required gate does not satisfy PASS. For uncertain discrepancies, a declared upper confidence/credible bound or an identified-set bound must clear the tolerance before equivalence is certified; a point estimate alone cannot do that work. To demonstrate a material failure, use an exact witness or a declared lower bound exceeding tolerance. An interval straddling the boundary yields INCONCLUSIVE, not forced acceptance or rejection.\n\n**Composition:** every reduction is checked against the original frozen reference, not only its immediate predecessor. If the same query metric has a proved triangle inequality and compatible bridges, path errors can be bounded by their sum; that sum must still lie within the original tolerance. Non-metric divergences require a justified composition bound or a direct end-to-end test. Approximate equivalence may not be turned into an equivalence class by taking transitive closure.\n\n"
+}

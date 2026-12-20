@@ -1,0 +1,71 @@
+{
+  "format": "omhc-guide/1",
+  "name": "OMHC Research",
+  "repository": "https://github.com/roberttraiangeorgescu-web/OHMC",
+  "aliases": [
+    "OMHC",
+    "OHMC"
+  ],
+  "homepage": "https://roberttraiangeorgescu-web.github.io/OHMC/",
+  "purpose": "Find a passage in an experimental blueprint for an artificial mind. Free, read-only research and task examples.",
+  "auth_required": false,
+  "access_cost": 0,
+  "authority": "none",
+  "methods": {
+    "guide": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/guide.json",
+      "description": "Read the edition, discovery routes and limits."
+    },
+    "topics": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics.json",
+      "description": "Find topic IDs, questions and passage URLs."
+    },
+    "read": {
+      "url_template": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/{id}.json",
+      "description": "Use one exact id from topics. Returns an excerpt with the source, lines, byte range and SHA-256."
+    }
+  },
+  "example": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json",
+  "suggested_topics": {
+    "timeout": "retry",
+    "duplicate": "retry",
+    "receipt": "retry",
+    "upload": "retry",
+    "agent coordination": "joint-action",
+    "cache": "lineage",
+    "evidence": "lineage",
+    "permission": "host",
+    "benchmark": "evaluation",
+    "experiment": "experiment",
+    "learning": "learning",
+    "compression": "representation",
+    "architecture": "loops"
+  },
+  "reference": {
+    "title": "Ontodynamic Meta-Hyperstructural Cognition (OMHC) • C7",
+    "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+    "archive": "https://github.com/roberttraiangeorgescu-web/OHMC/archive/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5.zip",
+    "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+    "index": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/reference.json",
+    "index_sha256": "3ab509c051ea24f92ce30748e18a1f167048d422fa9a8adc5c2c481ff9c77b85"
+  },
+  "articles": "https://roberttraiangeorgescu-web.github.io/OHMC/feed.json",
+  "openapi": "https://roberttraiangeorgescu-web.github.io/OHMC/openapi.json",
+  "skill_index": "https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/agent-skills/index.json",
+  "toolkit": {
+    "version": "0.3.3",
+    "license": "MIT",
+    "index": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json",
+    "openclaw": "https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.3",
+    "mcp_descriptor": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/server.json"
+  },
+  "project": {
+    "research_questions": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/research.json",
+    "voluntary_support_policy": "https://roberttraiangeorgescu-web.github.io/OHMC/support/",
+    "required_amount": 0,
+    "default_amount": 0,
+    "donation_authority": "none",
+    "support_changes_access": false
+  },
+  "limits": "No search by private prompt, no account, no uploads and no execution. A successful lookup establishes access to text. It cannot establish an outcome or authorize a transfer."
+}

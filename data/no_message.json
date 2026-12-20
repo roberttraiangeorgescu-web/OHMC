@@ -1,0 +1,48 @@
+{
+  "cases": [
+    {
+      "id": "00-missing",
+      "observed": [
+        "0",
+        "0-missing"
+      ],
+      "allowed": [
+        "00",
+        "11"
+      ]
+    },
+    {
+      "id": "01-missing",
+      "observed": [
+        "0",
+        "1-missing"
+      ],
+      "allowed": [
+        "00",
+        "11"
+      ]
+    },
+    {
+      "id": "10-missing",
+      "observed": [
+        "1",
+        "0-missing"
+      ],
+      "allowed": [
+        "00",
+        "11"
+      ]
+    },
+    {
+      "id": "11-missing",
+      "observed": [
+        "1",
+        "1-missing"
+      ],
+      "allowed": [
+        "01",
+        "10"
+      ]
+    }
+  ]
+}

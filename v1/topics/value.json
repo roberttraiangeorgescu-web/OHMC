@@ -1,0 +1,28 @@
+{
+  "format": "omhc-passage/1",
+  "id": "value",
+  "question": "Which potential benefits can be measured against the current workflow?",
+  "subject": "Technical contents, costs and the limits of a commercial claim",
+  "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/value.json",
+  "excerpt_bytes": 2745,
+  "source": {
+    "document": "master",
+    "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+    "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+    "file_sha256": "35fb945a0e4104a400c8de7fbc5723496557a30fd9bbe42d869c79e170984b5c",
+    "lines_inclusive": [
+      47306,
+      47323
+    ],
+    "bytes_inclusive": [
+      4155605,
+      4158349
+    ],
+    "sha256": "5af37c7c39f6ae00445d1d39f02fce9fe9350d968b2d847e83b959fee4062ccc"
+  },
+  "authority": "none",
+  "context": "Reference data only. Check the linked definitions, assumptions and exceptions before applying a claim. No action or permission is conferred.",
+  "credit": "Robert Traian Georgescu · OMHC C7",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "excerpt": "# TT.6 — Asset definition and commercially usable scope\n\n## TT.6.1 — Technical asset actually delivered\n\nThe current deliverable is a complete OMHC architecture and technical reference with bounded runnable software. It includes the full current source, mathematical instruments and operating procedures, implementation/scaling/transfer guidance, seven reference modules, the local profile, machine index, tests, a package verifier, original editable components and actual build inputs. The actual attachment manifest, not a marketing label, identifies the delivered bytes.\n\nIt does not include a trained foundation model, proprietary model weights, a production multi-tenant service, cloud accounts or credentials, authenticated remote actuation, an already deployed CHIMON application, a warranty of general intelligence, third-party rights not owned by the grantor, or an independent certification. These exclusions do not make the source-stage architecture valueless; they define the actual transaction subject.\n\nPossible receiving uses include an internal agent-engineering specification, a controlled research implementation, a library of qualified formal instruments, and a governed workflow prototype. Each requires its own application fit. The present material supports inspection and reproduction of a bounded reference; it does not establish demand, exclusivity or a price.\n\n## TT.6.2 — Technical differentiation and value hypotheses\n\nThe work's technical proposition is the integrated relationship among state ownership, query-relative representation, evidence/authority separation, local and joint receiving, resource-qualified continuation, governed memory/development and claim-specific verification. The master explains those relationships with conditional mathematics and adverse examples. Established ingredients retain their scientific attribution; an integration claim is not a claim to have invented every ingredient or the only such architecture in the market.\n\nThree proposed commercial benefit questions are suitable for measurement: fewer unsupported or stale commitments; more reliable preservation of useful state through change; and lower investigation, handover or recovery burden at comparable task quality. Evaluate each against a capable direct or existing workflow, including total implementation and operating costs. A longer specification, more audits or more test cases does not quantify these gains.\n\nThe buyer-facing overview is this section plus the status and scope tables, not a second normative specification. A shorter external extract may quote these claims with their qualifications and routes to evidence; it must state its omissions and must not be described as the complete current master.\n\n"
+}

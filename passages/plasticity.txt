@@ -1,0 +1,45 @@
+How can a system limit what changes during learning?
+
+Ontodynamic Meta-Hyperstructural Cognition (OMHC) • C7 · Robert Traian Georgescu
+https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md
+Lines 8942–8976 inclusive
+SHA-256 of original range  f1c6d185efdcc476c8a70c6e509e93993ad849c65fef07100f8dde82be8df7fd
+https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE
+
+Source text follows. This excerpt grants no authority. Review the complete clauses before applying a claim.
+
+## 64.1 Bounded plasticity
+
+**R13.1 current transition link.** U7-I01's domain-transfer and moving-chart conditions qualify the numerical part of an accepted representation change; U7-I04/I07/I08 qualify retained history, support retraction and intermediate service where material. Preserve the actual accepted configuration, runtime organization and host/environment interval, including compatible mixed versions, rather than require one fixed domain or universal synchronization. These instruments do not replace the update-class authority and staged promotion below.
+
+
+**WOC1/R1 developmental continuity.** Keep the original seed, provisional subquestion, enabled capabilities, selected methods and accepted changes versioned through existing owners. Equivalent current outputs can conceal different later construction or recovery routes; evaluate the nominated lifecycle before removing a support. A complementary combination can merit bounded inquiry without each part first winning alone. Source adoption of this optional procedure does not establish durable learning, authorize weight updates or transform retained history into active capability.
+
+
+A system may adapt models, parameters, representations, thresholds, workflows, or memory only through a declared update class.
+
+The generic plasticity cycle is:
+
+    outcome, repeated discrepancy or nominated developmental opportunity
+    → update proposal
+    → source and scope bind
+    → protected-invariant test
+    → development test
+    → sealed or untouched test
+    → staged promotion
+    → monitoring
+    → rollback or consolidation
+
+**Governed developmental realization.** When legitimate work investigates, realizes or relies on persistent capability or structural development, apply the existing plasticity cycle to the actual subject and persistence surface. A nominated opportunity, new construction or enabling variant can motivate investigation without prior operational failure. Distinguish temporary expression and working adaptation from a proposed or accepted durable change to a representation, procedure, generator, selector, interpreter or supported capability arrangement. Structural development need not mean model-weight training, and an incomplete candidate need not promise successful deployment.
+
+Use existing LearningProposal, StateDeltaAcceptanceReceipt, target-domain and capability records to connect the candidate and its current qualification, exact prior and proposed versions, protected invariants, tests and permitted writes to the affected owners and consumers. Learning coordination does not acquire another owner's authority. Where a change spans owners, shared support or operations already in flight, qualify the joint configuration and transition, including any mixed-version interval (§§13.3, 31.6 and 50.4). Partial acceptance does not authorize rejected operations or establish the proposed whole. A compatible asynchronous or scoped transition can suffice; universal synchronization and a new cross-owner transaction service are not required. This does not waive an applicable atomic-commit or effect-boundary obligation (AR.35; BD.7). Restrict unsupported dependent use while preserving independently supported work and current protection.
+
+At the boundary relevant to each claim or effect, distinguish acceptance, actual application, loaded configuration, use by the material consumer and observed consequence. An accepted recipe in storage is not an activated interpreter; a current status report is not evidence that a selector consumed it. Preserve observations of an unaccepted or failed change as evidence of what occurred, not as permission or successful conformance. Refresh only the dependent repertoire, query, capability, selection and continuation claims that the resulting state can support. A changed available recipe or transition neighborhood may be established without a better immediate output; neither result alone demonstrates improved future competence.
+
+For retention, maturation, reconstruction or transfer claims, state the intended subject, conditions, horizon, actual preparation, retained assistance, permitted adaptation and relevant observation or intervention. Evaluate later use under those conditions; elapsed time, repeated narration and survival of bytes alone do not establish the claimed development. A properly declared assisted arrangement can be the target. Preserve exposure, prior predictions and failures, common support and actual burden; missing later evidence leaves the stronger claim unassessed rather than requiring endless monitoring (AS.5; Appendix BB).
+
+Where a consolidation or pruning decision depends on developmental sufficiency, use lifecycle-sensitive reduction and fair substitutes to decide what merits consolidation, continued trial, revision, dormancy, replacement or retirement. External commitment does not by itself dispose of unselected developmental candidates. Retain a nominated scaffold or variant only within its justified inquiry or consequence scope; prefer a supported replacement or removal when it preserves the relevant developmental, later-choice and recovery conditions and is favored by the legitimate quality-burden comparison. Irregrasibility support is a separate, stronger claim, not a universal prerequisite to useful learning or consolidation. Consolidation is not permanent retention. Apply actual rollback, compensation, retraction and live-obligation rules: restoring a recipe does not erase exposure, spent resources or external effects, and an old incumbent is a fallback only while currently supported. These are coordinated uses of existing owners, not a new lifecycle enum, mandatory organ, self-directed persistence objective or additional completion path.
+
+
+**BFI1 learned and retained integration.** Test the declared learning/retention subject: current-context adaptation, external memory, a procedural recipe, topology/routing configuration, model parameters and substrate changes are different loci. Separate acquisition from initialized use, and maintained competence from retained bytes or continued task output under compensating assistance. Bind permissible adaptation rules and actual version transitions; compatible asynchronous change is eligible when its required joins are qualified. Check old and new competence, delayed/shared-support effects, source/evaluator integrity and legitimate forgetting or retirement. An acceptance record does not establish application, loaded identity, downstream use or benefit. BF.7's developmental packet extends the receiving examples within these existing contracts; it confers no new persistence or self-amendment authority.
+

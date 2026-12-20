@@ -1,0 +1,98 @@
+Can an agent choose a course using only information it can obtain in time?
+
+Ontodynamic Meta-Hyperstructural Cognition (OMHC) • C7 · Robert Traian Georgescu
+https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md
+Lines 4437–4524 inclusive
+SHA-256 of original range  ff2e8030edc99bc0c15d0fb12a5f4f0d402f597ff272ebbcfdbb690385cb8aad
+https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE
+
+Source text follows. This excerpt grants no authority. Review the complete clauses before applying a claim.
+
+# 18. Trajectory and Decision Architecture
+
+**OMHC — Information-feasible policy and composition**
+
+A separate successful policy for each hidden world (`for every world, some policy`) need not be one policy selectable from the acting role's information (`some admissible observation-based policy, for the declared worlds`). This is the native HVC distinction, not a requirement that every task adopt worst-case robust optimization. Robust, stochastic, expected-loss and qualitative claims use their declared uncertainty semantics without silently swapping them.
+
+In multi-actor work, a centralized evaluator's knowledge is not the actors' knowledge. Local history, real messages or environment traces, receipt/interpretation/acceptance, timing and shared resources constrain the joint course. Likewise, pairwise or isolated-stage validity is not global, temporal or lifecycle validity. Compare actual ordering, overlap, intermediate constraints, cumulative typed stocks/rates and receiving-scale effects. Cycles or strong connectivity are not certificates of support closure, recoverability or sustained operation.
+
+**OMHC — Information-feasible policy reachability under partial observability**
+
+When a robustness, continuation, recovery, diagnosis or representation-selection claim depends on hidden situations that are not yet distinguishable to the acting role, distinguish four distinct claim classes, not a monotonic operational ladder through existing OIST-X records:
+
+1. **state-wise / existential reachability** — for each admitted possible state or hypothesis, some sufficient route exists if that state were known;
+2. **current common-course feasibility** — one present action or safe/enabling prefix is sufficient across all still-observation-compatible states under the actual hard floors;
+3. **observation-conditioned policy reachability** — there exists an implementable policy from the actor's actual information/history that can preserve the consequence and branch only after a discriminator or observation is legitimately available in time;
+4. **oracle/specialist reachability** — the right route can be selected only with hidden state, future information or privileged access unavailable to the acting role at commitment time.
+
+Do not promote (1) or (4) into deployable/autonomous robustness. For a declared **sure-constraint** claim, incompatible required pre-discrimination responses can establish non-realizability only within a sufficiently covered, nonempty admitted situation family, the actual information/deadline boundary and the allowed policy class, when no admissible common or enabling prefix can meet those constraints. This is not a global impossibility result. A common safe prefix that preserves options until a timely discriminator arrives can support continuation even when no immediate common terminal action exists.
+
+For a chance-constrained, expected-loss or other probabilistic claim, use its declared risk functional, conditioning distribution or uncertainty family, allowed randomization, information history and horizon instead of silently imposing success in every latent state. Permitted randomization remains independent of unavailable latent information; averaging oracle-selected specialist actions is not an implementable policy. A probabilistic performance rule never waives a non-compensable hard floor. Empty, inconsistent or insufficiently specified compatible-state families do not yield a vacuous PASS; preserve model/observation mismatch and the bounded unknown or failed claim. This clarifies the existing §43.3/HVC distinction rather than introducing a POMDP engine or a new policy type.
+
+Use native BIONET observation-conditioned selection/common-course logic, `ObserverModel`, DCC/GC prospective adequacy, HVC joint-support/information-feasible policy semantics, `Trajectory`, `NextOperation`, capability/authority/readback and clocks. Information gathering or a new observation may be an enabling trajectory when justified, but no Bayesian belief-state/POMDP engine or new policy state is introduced. A central evaluator, oracle or external refiner may supply evidence or assisted competence; it does not become the acting system's autonomous information unless that access is legitimately inside the frozen system boundary and available before the relevant decision.
+
+**OMHC — Distributed joint-policy realizability and communication feasibility**
+
+When more than one actor/holon is materially required, R12's information-feasible policy distinction is refined by the **actual information structure of the collective**. Distinguish, in ordinary claim/trajectory semantics:
+
+1. **centralized pooled-information joint-policy feasibility** — a joint course exists if one coordinator can use the union of relevant observations;
+2. **decentralized/local-history feasibility** — each actor can choose its local action from information legitimately available to that actor, with the resulting joint course satisfying the protected consequence;
+3. **communication-enabled feasibility** — decentralized execution becomes feasible only if specified information is exchanged through an actual supported communication/handoff route in time;
+4. **oracle/coordinator-only feasibility** — success depends on hidden pooled state, privileged coordination or future information not available through the claimed arrangement.
+
+Do not promote (1) or (4) into distributed/autonomous competence. For (3), bind the actual sender/recipient, information content/semantics, channel or handoff, latency/cadence, reliability/failure, freshness/version, resource burden, privacy/egress, authority, and receipt/interpretation/acceptance/readback required by the policy. A send is not a receive; a receive is not necessarily correct interpretation or canonical admission; canonical admission is not action authority. If the policy requires mutual awareness/acknowledgement before a coordinated branch, preserve that requirement rather than assuming it from shared storage or nominal co-membership.
+
+Communication itself may be an admissible `OperationRequest` when it changes the feasible joint policy, but should compete against a direct local/common course and its burden. Continuous synchronization, universal disclosure and centralized authority are not default solutions. If an ordinary physical/digital action is intentionally used as an **implicit signal**, treat the communicative consequence as part of its effect/recipient interpretation while preserving the action's other task-side effects and ambiguity; do not infer that the intended signal was received or decoded without evidence.
+
+Use native HVC2/HVC-F01, Appendix AD, `CollectiveConfiguration` when active, Readiness-Activation-Coordination, BIONET/DCC, `Trajectory`, Action/Communication receipts, RCR/AOS where relevant, and actual-state readback. No Dec-POMDP, shared-belief/common-knowledge state, communication controller or multi-agent plane is introduced.
+
+---
+
+**OMHC — Native temporal-scale composition coupling — sequence, accumulation, clocks and scales**
+
+At HLD level, R16 couples the ecosystemic projection to four already-existing native surfaces:
+
+1. **ordered trajectory semantics:** parent `EQ-021` and `Trajectory`/`TrajectoryStep` preserve noncommutative order effects rather than composing isolated PASS results as if operations commute;
+2. **cumulative flow/debt semantics:** GC1 cumulative/cross-channel exposure plus HVC AZ.2–5 and existing Effect/Debt/Resource profiles preserve repeated burden, stock/replenishment, capacity occupancy, repair latency and intermediate hard floors without inventing a universal load variable;
+3. **temporal composition:** `TemporalBridge`, current clocks and HVC opportunity/effect horizons bind fast and slow processes, delays, overlap and burst timing before a continuation claim is promoted;
+4. **scale/holon composition:** `ScaleBridge`, JCS1/HVC/cross-holon/RCR/ParticipationViabilityProfile bind local/fine-scale effects to any broader-scale consequence; a local or fast-clock PASS is not exported upward without a qualified bridge and compatible joint state.
+
+The operative metamanifold is therefore history-sensitive **and** trajectory-compositional. Its relevant topography includes not only current edge burden but accumulated debt, replenishment margin, scheduling overlap, recovery capacity and scale/clock propagation where those change reachability. These are projections over native state, never a `TemporalEcologyState`, `CumulativeBurdenState`, `MultiClockState` or `ScaleResilienceState`.
+
+R16 remains sparse: instantiate only clocks, scales, sequence interactions and cumulative quantities that can change the frozen protected consequence.
+
+
+**HVC1/R1 trajectory use.** For materially persistent consequences, a trajectory includes the relevant continuation policy and information boundary, not only an acceptable endpoint. A different hidden-world-specific action plan is not one observation-feasible policy. Use Appendix AZ with the existing option, resource, strategic-response and terminal/nonterminal profiles.
+
+The system reasons over paths, not isolated recommendations.
+
+A trajectory is:
+
+EQ-020
+
+$$
+\tau_i=(\sigma_0,u_0,\sigma_1,u_1,\ldots,\sigma_n),
+$$
+
+with explicit:
+
+preconditions;
+
+sequence;
+
+resource and time costs;
+
+evidence expected at each step;
+
+branch conditions;
+
+stop conditions;
+
+option losses and gains;
+
+restoration class;
+
+strategic response;
+
+terminal and nonterminal outcomes.
+

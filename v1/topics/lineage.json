@@ -1,0 +1,28 @@
+{
+  "format": "omhc-passage/1",
+  "id": "lineage",
+  "question": "Do two reports share the same underlying evidence?",
+  "subject": "Duplicate evidence, independent observations and shared sources",
+  "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/lineage.json",
+  "excerpt_bytes": 1878,
+  "source": {
+    "document": "master",
+    "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+    "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+    "file_sha256": "35fb945a0e4104a400c8de7fbc5723496557a30fd9bbe42d869c79e170984b5c",
+    "lines_inclusive": [
+      5574,
+      5626
+    ],
+    "bytes_inclusive": [
+      510980,
+      512857
+    ],
+    "sha256": "9208649b5f0a520d273ca01d9b30a2eee688e58b1ac772403f1d9c3400d52385"
+  },
+  "authority": "none",
+  "context": "Reference data only. Check the linked definitions, assumptions and exceptions before applying a claim. No action or permission is conferred.",
+  "credit": "Robert Traian Georgescu · OMHC C7",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "excerpt": "## 28.1 EvidenceAtom\n\n    evidence_id\n    observation_id_or_source_id\n    content_or_measurement\n    claim_scope\n    time_and_locus\n    observation_process\n    transformation_chain\n    lineage_nodes\n    independence_cluster\n    uncertainty\n    missingness\n    sensitivity\n    status\n    expiry\n\n## 28.2 Source lineage graph\n\n\n**WOC1/R1 source roles.** Keep discovery ancestry separate from current evidential dependence. A correction to an inspiring source reopens attribution and genuinely dependent claims, not an independently adequate proof by association alone. Repeated exposure can nominate attention without supplying independent corroboration. Earlier unverified-source statuses may be updated only through a versioned adjudication; retaining an archive neither validates its claims nor keeps all of them active.\n\n\nLineage dimensions may include:\n\ndata origin;\n\nauthorship;\n\ninstitution;\n\npublication or distribution chain;\n\nmethod;\n\ntheory;\n\nproxy or measurement rule;\n\ncode;\n\nmodel;\n\ntool, sensor, or transformation path.\n\nAgreement among descendants of a shared material ancestor is correlated convergence.\n\n**Validation route.** The evidence-dependence selection design in §84.9.1 tests whether these existing lineage distinctions change the selected information-producing operation when the stipulated consequence requires it; shared source alone does not make unread information useless.\n\n\n\nFor a material independence or common-mode claim, bind the relevant failure mechanisms and overlapping dependencies, not only actor names or cluster labels. Dependence is not generally an equivalence relation, and a count of authorized signatures does not establish statistical independence. Existing cluster fields may carry a conservative grouping with explicit scope; useful unread information from a shared source is still assessed on its actual consequence (BD.5).\n\n"
+}

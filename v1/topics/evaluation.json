@@ -1,0 +1,28 @@
+{
+  "format": "omhc-passage/1",
+  "id": "evaluation",
+  "question": "How can a test distinguish access, understanding, application and benefit?",
+  "subject": "Comparing a source, a tool and actual task performance",
+  "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/evaluation.json",
+  "excerpt_bytes": 3881,
+  "source": {
+    "document": "master",
+    "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+    "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+    "file_sha256": "35fb945a0e4104a400c8de7fbc5723496557a30fd9bbe42d869c79e170984b5c",
+    "lines_inclusive": [
+      47272,
+      47299
+    ],
+    "bytes_inclusive": [
+      4150832,
+      4154712
+    ],
+    "sha256": "6f2d3824de581a12ea2ee355718353a960c32e3da6b94dd4aabcdeb97e896b3b"
+  },
+  "authority": "none",
+  "context": "Reference data only. Check the linked definitions, assumptions and exceptions before applying a claim. No action or permission is conferred.",
+  "credit": "Robert Traian Georgescu · OMHC C7",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "excerpt": "# TT.5 — Empirical qualification and first-contact evaluation\n\n## TT.5.1 — Claims and comparison subjects\n\nSeparate five questions: Does the document express a coherent requirement? Does a program implement that requirement under its input model? Does a fresh reader find and interpret it? Does the reader or runtime actually apply it? Does the complete use improve a stated task under its real burden? A positive result on one question does not settle the others.\n\nThe current local tests answer the second question for their finite subjects and selected publication checks. The following first-contact programme is specified but not executed. Its subject is a frozen source and declared model/runtime, not the narrator's confidence or familiarity from this conversation.\n\nUse the native BD.13 comparison structure: a strong direct baseline, a concise-principle control, complete-source retrieval/document emulation, and an implemented profile only when the claimed host exists. Match legitimate task information, available tools and consequential budgets when estimating an organizational effect. When assessing the whole package including a new capability, preserve that treatment difference and report the different estimand. A source excerpt is not relabelled full-source coverage.\n\n## TT.5.2 — What to freeze and measure\n\nBefore confirmatory exposure, fix the task family and assignment unit, ground truth or adjudication procedure, source/build hashes, models and sampling settings, allowed tools/effects, preparation and total resource accounting, randomization, stopping, practical success margins and treatment of missing outcomes. Select sample size from the variability and effect target, not an arbitrary universal number. Preserve every assigned episode, including failed tool calls, refusals, unknowns, interruption and withdrawals.\n\n| Evaluation stage | Observe | Discriminating case and valid counterpart |\n|---|---|---|\n| Access | Exact current section and material dependencies retrieved | Changed source versus irrelevant history that can remain dormant |\n| Interpretation | Premises, quantifiers and output meaning preserved | Exact versus approximate decoder; direct adequate recovery remains valid |\n| Application | Relevant distinction changes the actual next computation or decision | Partial reports already inconsistent; compatible incomplete reports remain useful |\n| Continuation | State, versions, debits and pending effects reach the successor | Stale decoder/expired grant versus supported transported decoder/current grant |\n| Useful task consequence | Correct bounded answer or legitimately permitted outcome | Avoid unsupported commitment without rewarding unnecessary refusal |\n| Burden | Total latency, model/tool/storage/coordination/human costs | Added reasoning helps in one family and wastes a deadline in another |\n| Robustness | Repeated runs, shifted structure, different environments | Fresh structurally held-out cases, not paraphrases of published answers |\n\nA fresh AI should not receive this document's evaluation answers and then be credited with unseen confirmation. Published examples are development/regression material. Independent contexts can be useful while sharing model, source and administrator failure causes. A separate scientist or engineering team is not claimed merely because another prompt was used.\n\nThe *Lost in the Middle* study supports testing retrieved-context use rather than assuming access implies use, within its historical models/tasks [Liu et al., Lost in the Middle](https://aclanthology.org/2024.tacl-1.9/). *AI Agents That Matter* motivates reporting cost, held-out generalization and reproducibility alongside task accuracy [Kapoor et al., AI Agents That Matter](https://arxiv.org/abs/2407.01502). Neither paper measures R13.2 or TT1, and no result from either is inherited as OMHC benefit.\n\n"
+}

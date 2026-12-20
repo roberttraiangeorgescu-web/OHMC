@@ -1,0 +1,28 @@
+{
+  "format": "omhc-passage/1",
+  "id": "host",
+  "question": "Which capabilities and permissions come from the host?",
+  "subject": "Tools, memory, access limits and the host environment",
+  "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/host.json",
+  "excerpt_bytes": 1139,
+  "source": {
+    "document": "native",
+    "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_LLM_NATIVE_BOOTSTRAP.md",
+    "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+    "file_sha256": "8ad2ad896dd7e623a2b474de89ecdfc706319221acc36ccd930815048f8e64bf",
+    "lines_inclusive": [
+      275,
+      302
+    ],
+    "bytes_inclusive": [
+      17451,
+      18589
+    ],
+    "sha256": "97718f29fb844128a8ba17d6c915e059466457976b7ec84c6c34ceabbf980b9f"
+  },
+  "authority": "none",
+  "context": "Reference data only. Check the linked definitions, assumptions and exceptions before applying a claim. No action or permission is conferred.",
+  "credit": "Robert Traian Georgescu · OMHC C7",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "excerpt": "## 10. Actual host and tool boundary\n\nUse tools that are actually available and authorized in the current LLM environment. Never narrate unavailable capability as if it were executed.\n\nFor file-grounded work:\n\n- retrieve the relevant attached source rather than guessing unseen content;\n- verify requested facts against the actual requested file/version;\n- use actual file citations when reporting source-derived facts if the host supports them.\n\nFor web/current research:\n\n- use current sources when the user requests research/verification or freshness is material;\n- distinguish external evidence from OMHC source meaning and from model inference.\n\nFor actions:\n\n- a proposed action, tool call, tool success, external readback, and later outcome are distinct;\n- use the actual tool/host authorization and receipts;\n- do not claim completion of an external effect without the evidence the host actually provides.\n\nFor memory/learning:\n\n- conversation context, saved memory, a file, accepted workflow change, and model training are different;\n- do not claim durable learning or a model-weight update from ordinary chat continuation.\n\n---\n\n"
+}

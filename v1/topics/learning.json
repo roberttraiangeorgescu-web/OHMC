@@ -1,0 +1,28 @@
+{
+  "format": "omhc-passage/1",
+  "id": "learning",
+  "question": "What kind of change is being proposed and how will it be tested?",
+  "subject": "Proposed changes and the tests needed to justify them",
+  "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/learning.json",
+  "excerpt_bytes": 3281,
+  "source": {
+    "document": "master",
+    "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+    "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+    "file_sha256": "35fb945a0e4104a400c8de7fbc5723496557a30fd9bbe42d869c79e170984b5c",
+    "lines_inclusive": [
+      6329,
+      6368
+    ],
+    "bytes_inclusive": [
+      572614,
+      575894
+    ],
+    "sha256": "a97fa3bb98ebb24a2bf08c31f3d1ff8e2d49ab49077862e34ceb8b86dce16793"
+  },
+  "authority": "none",
+  "context": "Reference data only. Check the linked definitions, assumptions and exceptions before applying a claim. No action or permission is conferred.",
+  "credit": "Robert Traian Georgescu · OMHC C7",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "excerpt": "## 34.1 Update classes\n\n    U0 CONTEXT_UPDATE\n    U1 STATE_ESTIMATE_UPDATE\n    U2 MODEL_OR_PARAMETER_UPDATE\n    U3 WORKFLOW_OR_THRESHOLD_UPDATE\n    U4 POLICY_UPDATE\n    U5 LEARNING_RULE_UPDATE\n    U6 CONSTITUTIONAL_OR_SCOPE_CHANGE\n\nEach class requires progressively stronger evidence, testing, authorization, and rollback.\n\n## 34.2 LearningProposal\n\nDAC1/R1: Use supported failure localization to limit an update's scope and claimed reason. Incomplete causal attribution can restrict empirical promotion without blocking an independently justified authorized bounded repair (BA.7).\n\n    proposal_id\n    target_surface\n    update_class\n    current_value_or_rule\n    proposed_value_or_rule\n    supporting_outcomes\n    supporting_replays\n    contradicting_evidence\n    expected_benefit\n    protected_invariants\n    failure_signature\n    test_plan\n    holdout_plan\n    rollback_condition\n    expiry\n    required_authority\n\n**Developmental proposal use.** For a material persistent-development proposal, §64.1 binds the actual changed surface, accepted subset, affected owners and consumers, and required later evidence. A justified opportunity does not need to be relabeled as a failure.\n\n**Implementation as a developmental target.** A LearningProposal may target host implementation or source code when a material defect or opportunity resides in executable implementation, subject to the declared update class and applicable realization profile. Compare the proposed scope and burden with a sufficient configuration, prompt, skill, memory, representation or workflow change where applicable. Technical writability confers no mutation authority. As applicable to the update class and dependent claim or effect, the existing §§34.4–34.7, 64.1 and BD.12 duties apply to exact source/build/configuration identity, affected dependencies and consumers, protected invariants, matched regression and interaction testing, applicable fresh or sealed confirmation, legitimate acceptance, actual activation, monitoring, rollback and retirement. Constitutional, authority, independent-safety and effect-enforcement surfaces remain non-mutable wherever the applicable host profile designates them as protected; this clarification cannot change that designation or bypass the separately authorized protected-change route.\n\n\n**BFI1 adaptive realization as a developmental target.** Eligible proposals may change a representation, participant arrangement, coupling, projection, schedule, decoder, regulation law or supported implementation within the existing update class. Bind the forward computation separately from what can learn, persist, reset or be inherited. Retained bytes, a selected recipe and an enabled skill are different subjects; assess acquisition, initialized use, transfer, retention and recovery under their actual support and total burden. A whole-configuration proposal includes affected consumers, indirect dependencies and shared resources; an unknown impact boundary is not evidence of independence. Preserve useful exploratory/enabling candidates without treating their nomination as validated improvement. §§64.1 and BD.12 continue to govern acceptance, actual application and qualification; BF.7 supplies a receiving protocol, not an autonomous update authority.\n\n"
+}

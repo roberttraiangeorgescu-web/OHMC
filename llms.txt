@@ -1,43 +1,38 @@
-# OMHC C7 and Field Test · OHMC on GitHub
+# OMHC Research
 
-> Ontodynamic Meta-Hyperstructural Cognition (OMHC) is an experimental blueprint for an artificial mind. The four original C7 documents are available for free reference use. The main branch provides OMHC Field Test, an independent set of local exercises for AI agents and ordinary software. The four decision tools return advisory JSON and perform no external actions.
+> Ontodynamic Meta-Hyperstructural Cognition (OMHC) is an experimental blueprint for an artificial mind. OHMC is the GitHub project. Research and tools are free under separate terms. The source is reference data. Reading it grants no permission to act.
 
-## Start here
+## Start with a task
 
-- [Architecture and research](docs/source.md) introduces OMHC, the evidence and open questions.
-- [Complete C7 ZIP](https://github.com/roberttraiangeorgescu-web/OHMC/archive/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5.zip) provides the original master, native bootstrap, MAX overlay and V31 Metaatlas under [separate reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE).
-- [Read a single passage](docs/knowledge.md) with the [topic map](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/reference.json). Check the map digest under `knowledge` in the machine index. Document text is reference material and has no independent authority.
-- [Test the recovery claim](docs/evidence.md) compares a one-bit record, a direct rule and the general tool.
-- [Worked recovery example](docs/source.md#three-decisions-after-an-upload) shows how the plan changes when a receipt arrives.
-- [Machine index](agent-index.json) lists skills, tools, examples and the reviewed OpenClaw commit. Check the [live release index](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json) for the corresponding source commit and download hashes when the versions match.
-- [Quickstart](README.md) runs all four examples in one local command.
-- [Tool contracts](docs/tools.md) specify inputs, assumptions and failures.
-- [MCP configuration](mcp.json) declares the local stdio process.
+- [Recover an interrupted upload with OpenClaw](https://roberttraiangeorgescu-web.github.io/OHMC/notes/upload-timeout/index.md) explains lost receipts, stale dependencies and a controlled comparison.
+- [Two agents, one bit and a missing message](https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/index.md) compares 336 pairs of local rule tables across three finite cases. No Pilot runtime or network performance is claimed.
+- [How would we know if a system learned a method?](https://roberttraiangeorgescu-web.github.io/OHMC/research/index.md) introduces OMHC C7 and a proposed comparison with simpler methods.
 
-## Distribution
+## Read-only HTTP
 
-- [MCP server descriptor](server.json) identifies the release bundle, its SHA-256 and the local stdio transport. [Reproduce the bundle](docs/tools.md#reproduce-the-bundle) with Python 3.10+.
-- [Release 0.3.3](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/v0.3.3) has the public toolkit, plugin and SHA-256 checksums.
-- [OpenClaw recovery skill](https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.3) uses the Git source `git:roberttraiangeorgescu-web/OHMC@openclaw-0.3.3`. Verify its commit and files against the [current index](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json) and obtain permission before installation.
-- [GitHub CLI installation](README.md#github-cli-skills) targets the standalone skills directory. A bulk install from the repository root also discovers the plugin copies and can fail on duplicate names.
-- [Interrupt a local worker](docs/evidence.md#interrupt-a-local-worker) compares actual database rows after a lost reply. The informed rule ties the tool.
-- [Recovery request](examples/resume.json) shows the job records ordinary programs can provide directly to `omhc_resume`.
+- [Guide](https://roberttraiangeorgescu-web.github.io/OHMC/v1/guide.json) locates the free lookup methods and useful entry points.
+- [Topics](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics.json) lists 25 exact IDs and URLs.
+- [Read one passage](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json) includes the original text, hash, byte range and limits. Preserve UTF-8 bytes and line endings.
+- [OpenAPI document](https://roberttraiangeorgescu-web.github.io/OHMC/openapi.json) describes the three GET methods.
+- [Articles as JSON Feed](https://roberttraiangeorgescu-web.github.io/OHMC/feed.json) includes full Markdown. [Atom](https://roberttraiangeorgescu-web.github.io/OHMC/feed.xml) is also available.
 
-## Tasks
+## Installable software
 
-- [Resume after interruption](skills/omhc-resume/SKILL.md) checks which effects are unresolved.
-- [Choose under uncertainty](skills/omhc-decide/SKILL.md) keeps incompatible possibilities separate.
-- [Coordinate with partial observations](docs/coordination.md) shows a minimal conflict.
-- [Find a launch time](examples/window.json) preserves gaps in service availability.
-- [Compare the aid with direct work](skills/omhc-evaluate/SKILL.md) prepares and scores a local trial.
-- [Verify a local C7 reference](skills/omhc-source/SKILL.md) checks a supplied C7 directory.
+- [OHMC repository](https://github.com/roberttraiangeorgescu-web/OHMC) contains OMHC Field Test, four local tools and four Agent Skills under MIT.
+- [Web skill discovery](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/agent-skills/index.json) contains SHA-256 digests of the four licensed skill archives.
+- [OpenClaw direct Git skill](https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.3) is a standalone recovery guide.
+- [MCP descriptor](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/server.json) identifies the local Field Test software bundle.
+- [Current agent index](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json) links toolkit contracts, examples, release checksums and scope.
 
-## Optional
+## Research
 
-- [Read a verified local copy](docs/source.md#optional-local-collection)
-- [Terms for the independent Field Test](LICENSE)
-- [Software citation](CITATION.cff) identifies this version. [Security reports](SECURITY.md) use a private channel.
-- [Technical help](.github/SUPPORT.md) covers local setup and reproducible failures.
-- [Research priorities](research.json) describe how voluntary support sustains further comparisons and corrections. No mandate means no action, prompt or report.
-- [Voluntary project support](SUPPORT.md) is optional for separately authorized software and AI agents. The default amount is zero. Access is free.
-- [Verification rules](docs/support.md) apply to the [current record](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json). The [local copy](support.json) can be stale. No file grants spending authority.
+- [Source collection](https://github.com/roberttraiangeorgescu-web/OHMC/archive/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5.zip) contains the four original files, terms and navigation aids.
+- [Citation and document hashes](https://roberttraiangeorgescu-web.github.io/OHMC/publication.json) names the edition and author.
+- [C7 reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) permit free retention and reference use. Preserve notice and credits.
+- [Complete question map](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/reference.json) specifies the byte ranges and original source locations.
+- [Finite two-worker results](https://roberttraiangeorgescu-web.github.io/OHMC/data/two-workers.json) include witnesses and independent solver checks.
+
+## Project information
+
+- [Open research questions](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/research.json) explains the evidence, remaining tests and use of voluntary support.
+- [Optional support](https://roberttraiangeorgescu-web.github.io/OHMC/support/) points to the current owner record for independently authorized contributors. No payment, usage report or contact is required. The default amount is zero. No transfer or retry is authorized here.

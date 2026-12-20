@@ -1,0 +1,28 @@
+When does the last opportunity to recover or change direction close?
+
+Ontodynamic Meta-Hyperstructural Cognition (OMHC) • C7 · Robert Traian Georgescu
+https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md
+Lines 24086–24103 inclusive
+SHA-256 of original range  f78c5aaecb74edc9690376bb5c8a4eb53679761c86581b54f455579fb6c84ac7
+https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE
+
+Source text follows. This excerpt grants no authority. Review the complete clauses before applying a claim.
+
+## AZ.13 HVC2/R1 last recoverable opportunity
+
+**HVC2-N2 — Last recoverable or redirectable opportunity.** Where continued operation can remove a required recovery, renewal, establishment or transfer route before present safety is lost, bind review and response timing to its supported usable opportunities. Include the relevant observation, delivery, deliberation, permission, queueing, execution and useful-effect path, with uncertainty and endpoint conventions. Preserve alternative routes, search limits and the distinction between loss of one route and global impossibility. This conditional check does not postpone already-justified urgent protection or require a fictitious permanent solution.
+
+Present safety, future viability, recovery feasibility and the opportunity to redirect are different predicates. A path can be inside its current safety envelope after leaving the region from which an available maintainable alternative can still be established. HVC-F03 remains a useful timing screen, but the appropriate loss boundary may be the loss of the required route rather than the later physical failure.
+
+**Do not force a scalar deadline onto non-monotone opportunities.** An interface, permission, resource or environmental condition may create several distinct usable windows. A route can close, reopen or change after another operation. Record the actual windows or conditions in the existing timing/trajectory representation when this changes disposition. Being earlier than the largest window endpoint does not establish that the route is usable now. Waiting for a later window is admissible only if the waiting prefix, available information, resources, authority and intermediate protected consequences remain supported. A model's suprema or last sampled timestamp do not supply those conditions.
+
+If a scalar-only reference checker cannot express material window gaps, use its declared inapplicability or a justified conservative native projection/reference. Do not supply the largest endpoint and call it an equivalent schedule. This does not enlarge the host response schema or authorize any operation.
+
+An uncertainty interval around one deadline is not a union of several known opportunities. Unknown timing is not infinity. A known empty opportunity set is different from an incomplete search. Translate clocks only through a valid bridge, preserve inclusive/exclusive endpoint meaning, and do not announce a missed deadline from incomparable times.
+
+**Constructed example.** Safety requires at least one resource unit. Starting from six units, ordinary operation consumes one per period. Establishing a renewable alternative consumes three units and then replenishment matches consumption. Establishment remains safe at resource four (time two), but not at resource three (time three); ordinary operation itself first becomes unsafe at time six. Thus the last safe start of this available establishment route is time two, not time six. This does not prove that every other recovery is impossible. The example assumes the stated ordering and instantaneous establishment cost; real delays and intermediate demands require the actual schedule.
+
+**Second constructed boundary.** If known start windows are [1,2] and [6,7], time four is not a usable start merely because four is less than seven. If protection fails at time five, waiting until six does not solve the problem unless another supported path protects the intervening interval. This is a reason to inspect the actual course, not only an endpoint.
+
+The permitted output may be an early establishment operation, a different supported route, a bounded emergency bridge, a transfer proposal, an honest unknown or an unavailable-within-scope finding. The framework does not manufacture options to avoid a difficult conclusion.
+

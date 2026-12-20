@@ -1,0 +1,34 @@
+How do inquiry, experiment, action, learning and reduction interact?
+
+Ontodynamic Meta-Hyperstructural Cognition (OMHC) • C7 · Robert Traian Georgescu
+https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md
+Lines 3642–3665 inclusive
+SHA-256 of original range  d66a7e0af0cc7ea78a693ce842128f28826739e2b9597b981da31319cf720958
+https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE
+
+Source text follows. This excerpt grants no authority. Review the complete clauses before applying a claim.
+
+## 11.1 Primary loops
+
+### Cognitive loop
+
+    question → focus → representation → hypothesis → challenge → next question
+
+### Experimental loop
+
+    hypothesis → discriminator → capability → execution → trace → mechanism test
+
+### Action loop
+
+    candidate trajectory → admissibility → authorization → execution → read-back → outcome
+
+### Learning loop
+
+    observation/discrepancy or nominated developmental opportunity → scoped update proposal → required tests → bounded owner-governed promotion or rejection
+
+### Reduction loop
+
+    complex representation/control → strong simpler substitute → matched test → retain or delete
+
+No loop is allowed to close itself through a label. Each closure depends on the appropriate receipts and evidence class.
+

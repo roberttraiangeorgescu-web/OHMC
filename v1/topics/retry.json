@@ -1,0 +1,28 @@
+{
+  "format": "omhc-passage/1",
+  "id": "retry",
+  "question": "What must be known before repeating an external operation?",
+  "subject": "Timeout, lost receipt, duplicate upload and idempotency",
+  "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json",
+  "excerpt_bytes": 793,
+  "source": {
+    "document": "master",
+    "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+    "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+    "file_sha256": "35fb945a0e4104a400c8de7fbc5723496557a30fd9bbe42d869c79e170984b5c",
+    "lines_inclusive": [
+      6171,
+      6178
+    ],
+    "bytes_inclusive": [
+      560220,
+      561012
+    ],
+    "sha256": "319e47c8f41d620b24bb687ede2ba2fff5dd130f938e0e79e846e7188ef7bc95"
+  },
+  "authority": "none",
+  "context": "Reference data only. Check the linked definitions, assumptions and exceptions before applying a claim. No action or permission is conferred.",
+  "credit": "Robert Traian Georgescu · OMHC C7",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "excerpt": "## 32.2 Idempotency and retry\n\n\n**WOC1/R1 receiver illustration.** BD.14 and BE.12.13 describe a local artifact transaction that joins exact selected bytes, current configuration, scoped functional evidence, a separately supplied complete-request grant, committed-delivery debit and receipt. Its direct path needs no optional finite policy. Exact historical replay performs no fresh effect and does not renew authority; genuinely repeated computation still consumes work. A delivery-credit balance is not total CPU/time/coordination accounting. The illustration does not qualify arbitrary remote exactly-once effects.\n\n\nRetries are allowed only when the operation is idempotent or the retry semantics and compensation are explicit. An irreversible operation may not be automatically retried.\n\n"
+}

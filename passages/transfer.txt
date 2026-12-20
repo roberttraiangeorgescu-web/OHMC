@@ -1,0 +1,52 @@
+When can an inference move across scales or contexts?
+
+Ontodynamic Meta-Hyperstructural Cognition (OMHC) • C7 · Robert Traian Georgescu
+https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md
+Lines 5465–5506 inclusive
+SHA-256 of original range  bc69a69a29ac8e612b170c9635f8a7c29e1147d88a073b151db476a1424de192
+https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE
+
+Source text follows. This excerpt grants no authority. Review the complete clauses before applying a claim.
+
+## 27.4 Bridge types and validity
+
+    ONTOLOGY_TRANSLATION
+    UNIT_TRANSLATION
+    ABSTRACTION
+    REFINEMENT
+    SCALE_AGGREGATION
+    SCALE_DISAGGREGATION
+    TEMPORAL_COMPACTION
+    TEMPORAL_EXPANSION
+    STATE_COMPRESSION
+    CAUSAL_ABSTRACTION
+    BEHAVIORAL_EQUIVALENCE
+    SIMULATION_EMULATION
+    APPARATUS_MODEL_LINK
+    TEXT_TO_FORMAL_MODEL
+    FORMAL_MODEL_TO_EXPLANATION
+
+Validity classes:
+
+    EXACT
+    QUERY_PRESERVING
+    INTERVENTION_PRESERVING
+    APPROXIMATE_WITH_BOUND
+    LOSSY_DECLARED
+    UNTESTED
+    FAILED
+    NOT_APPLICABLE
+    EXPIRED
+
+**Usable query support.** For a material decoded, compressed, distributed or fused representation, qualify the actual interpretation or reconstruction path for the required query and legitimate user of its output. Encoded information and mathematical invertibility do not establish accessible, accurate, timely or authorized use. Include decision-sensitive observation noise, conditioning, calibration, missingness, runtime resources, latency and model/decoder mismatch; bind approximations to the existing typed loss tolerances and protected conditions. High average accuracy or information retention cannot waive a specified rare-event or hard-floor requirement.
+
+Full-world reconstruction is not required. When several states remain observationally indistinguishable, preserve the uncertainty while testing whether one supported disposition satisfies the required conditions across the relevant set. Failure to identify the state does not prove absence of a safe common action; a mathematically possible decoder does not establish an available capability. Scope invalidation to the affected query, information path and claim. Reuse current bridge, capability, source and expiry records; this adds no universal noise threshold, deterministic guarantee or mandatory decoder implementation.
+
+**CIT1/R1 — Constructive and evidence-bounded interpretation.** When a material claim depends on a recipient using a representation, distinguish recovery of specified source properties, generation of a response or experience, access to existing competence, acquisition of new competence, and an operation intended to write, evoke or restore a state. These achievements may coexist; none establishes the others by itself. Bind the actual recipient/interpreter, relevant prior information, initialization, exposure order, access route, supporting context and information available at the claimed time of use. An encounter may alter transient interpretation or help establish reusable competence, but exposure alone establishes neither. A missing bridge may nominate a bounded change to representation, access, preparation, interpreter or environment; the proposal does not supply that capability.
+
+For reconstruction from partial observations, distinguish measurement-constrained properties from contributions of prior information, decoder assumptions and generated detail. Record unresolved attribution rather than inventing an additive or uniquely identifiable partition. Where the claim warrants it, compare suitable prior-only, mismatched-input or alternative-source controls while preserving their actual task and information conditions. Realism, agreement, vividness and round-trip consistency do not alone establish source fidelity or reconstruction of an originator's private state. Preserve interpretive plurality and creative generation when those are legitimate objectives, without relabeling them as source recovery. Later explanation or preparation cannot be backdated to certify earlier access.
+
+A supported reading or prediction bridge does not establish an inverse operation that writes, evokes or reinstates the represented state. Before such an operation, bind its own intervention mapping, recipient-specific calibration, permissible effects and expected/falsifying signatures to the proposed effect and actual risk. A bounded first experiment may proceed through the existing authorization path without already possessing its outcome. Credit the claimed writing, evocation or restoration only after the required effect and outcome evidence exists; successful reading is not its substitute. Physical transduction is not automatically semantic interpretation; technical access is not an intentional command or authority. Reuse existing bridge, history, capability, effect and learning records; retain adequate fixed interpreters, direct methods and justified no-change.
+
+Mutual agreement or successful round trips can coexist with loss of the required source meaning; test the claimed correspondence against appropriately independent constraints where available, otherwise retain its identification limit. When preparation or co-adaptation changes an encoding, interpreter, access route or receiving condition, identify the resulting version and scope and revalidate the affected downstream bridges before consequential reuse. A source, recipient and action component that pass separately under incompatible conventions do not establish an end-to-end usable course. Reuse the existing composition, information-cut and scoped-reopening rules; neither common timestamps nor matching outputs establish semantic compatibility, and unaffected support need not be discarded.
+

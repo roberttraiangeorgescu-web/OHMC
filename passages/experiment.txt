@@ -1,0 +1,20 @@
+What is the smallest experiment that could change the decision?
+
+Ontodynamic Meta-Hyperstructural Cognition (OMHC) • C7 · Robert Traian Georgescu
+https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md
+Lines 10832–10841 inclusive
+SHA-256 of original range  cf6578be8ae8ca8f20d1d489f0314aed9aa4f604628bbabee27befe844d725e4
+https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE
+
+Source text follows. This excerpt grants no authority. Review the complete clauses before applying a claim.
+
+## 78.6 Asymmetric opportunity search
+
+**Task:** find the most reliable low-irreversible-effort path to a declared outcome.
+
+**Mode:** Standard with trajectory engine.
+
+**Route:** freeze what “reliable,” “low effort,” and “outcome” mean → map existing assets and constraints → generate materially different causal paths → hard gates → Pareto frontier → smallest consequence-bearing experiment → update path ranking from receipts.
+
+The Gamma profile is used only for representation sufficiency, not as a business-attractiveness score.
+

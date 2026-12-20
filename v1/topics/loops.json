@@ -1,0 +1,28 @@
+{
+  "format": "omhc-passage/1",
+  "id": "loops",
+  "question": "How do inquiry, experiment, action, learning and reduction interact?",
+  "subject": "Five connected processes for reasoning, acting and revising a method",
+  "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/loops.json",
+  "excerpt_bytes": 796,
+  "source": {
+    "document": "master",
+    "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+    "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+    "file_sha256": "35fb945a0e4104a400c8de7fbc5723496557a30fd9bbe42d869c79e170984b5c",
+    "lines_inclusive": [
+      3642,
+      3665
+    ],
+    "bytes_inclusive": [
+      358365,
+      359160
+    ],
+    "sha256": "d66a7e0af0cc7ea78a693ce842128f28826739e2b9597b981da31319cf720958"
+  },
+  "authority": "none",
+  "context": "Reference data only. Check the linked definitions, assumptions and exceptions before applying a claim. No action or permission is conferred.",
+  "credit": "Robert Traian Georgescu · OMHC C7",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "excerpt": "## 11.1 Primary loops\n\n### Cognitive loop\n\n    question → focus → representation → hypothesis → challenge → next question\n\n### Experimental loop\n\n    hypothesis → discriminator → capability → execution → trace → mechanism test\n\n### Action loop\n\n    candidate trajectory → admissibility → authorization → execution → read-back → outcome\n\n### Learning loop\n\n    observation/discrepancy or nominated developmental opportunity → scoped update proposal → required tests → bounded owner-governed promotion or rejection\n\n### Reduction loop\n\n    complex representation/control → strong simpler substitute → matched test → retain or delete\n\nNo loop is allowed to close itself through a label. Each closure depends on the appropriate receipts and evidence class.\n\n"
+}

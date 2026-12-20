@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What one bit changes for two agents · OMHC Research</title><meta name="description" content="Two workers can plan in advance. Each sees only a local signal. Try the four cases, then allow one message to go missing.">
+<link rel="canonical" href="https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/">
+<link rel="icon" type="image/svg+xml" href="https://roberttraiangeorgescu-web.github.io/OHMC/mark.svg">
+<link rel="stylesheet" href="https://roberttraiangeorgescu-web.github.io/OHMC/style.css">
+<link rel="alternate" type="application/atom+xml" title="OMHC Research" href="https://roberttraiangeorgescu-web.github.io/OHMC/feed.xml">
+<link rel="alternate" type="application/feed+json" title="OMHC Research" href="https://roberttraiangeorgescu-web.github.io/OHMC/feed.json">
+<link rel="service-desc" type="application/json" title="OMHC C7 lookup" href="https://roberttraiangeorgescu-web.github.io/OHMC/openapi.json">
+<link rel="sitemap" type="application/xml" href="https://roberttraiangeorgescu-web.github.io/OHMC/sitemap.xml"><link rel="alternate" type="text/markdown" href="https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/index.md">
+<meta name="theme-color" content="#103e34"><meta name="referrer" content="no-referrer">
+<meta property="og:type" content="article"><meta property="og:site_name" content="OMHC Research"><meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/"><meta property="og:title" content="What one bit changes for two agents"><meta property="og:description" content="Two workers can plan in advance. Each sees only a local signal. Try the four cases, then allow one message to go missing.">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "What one bit changes for two agents",
+      "description": "Two workers can plan in advance. Each sees only a local signal. Try the four cases, then allow one message to go missing.",
+      "inLanguage": "en",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/",
+      "datePublished": "2026-12-20",
+      "dateModified": "2026-12-20",
+      "author": {
+        "@type": "Organization",
+        "name": "OMHC Research",
+        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/"
+      },
+      "isBasedOn": "https://github.com/roberttraiangeorgescu-web/OHMC/tree/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+      "about": "Ontodynamic Meta-Hyperstructural Cognition (OMHC) • C7"
+    },
+    {
+      "@type": "Dataset",
+      "name": "OMHC two-worker decision tables",
+      "description": "The best score for two local binary decision tables with no message, delivered information or possible message loss. Exhaustive finite illustration.",
+      "creator": {
+        "@type": "Organization",
+        "name": "OMHC Research"
+      },
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/",
+      "isAccessibleForFree": true,
+      "datePublished": "2026-12-20",
+      "distribution": {
+        "@type": "DataDownload",
+        "contentUrl": "https://roberttraiangeorgescu-web.github.io/OHMC/data/two-workers.json",
+        "encodingFormat": "application/json"
+      }
+    }
+  ]
+}
+</script>
+<script defer src="https://roberttraiangeorgescu-web.github.io/OHMC/reader.js"></script>
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main"><a href="https://roberttraiangeorgescu-web.github.io/OHMC/" class="logo" aria-label="OMHC Research home"><svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="41" height="41" rx="20.5" stroke="currentColor" stroke-width="1.8"/><path d="M5 24h38M24 4v39M9 10l29 28M9 38l29-28" stroke="currentColor" stroke-width="1.3"/><circle cx="24" cy="24" r="10.8" fill="currentColor"/><circle cx="24" cy="24" r="4.3" fill="#f2f6d2"/><circle cx="39" cy="10" r="4.6" fill="#de6230"/></svg><span><strong>OMHC</strong><small>Research</small></span></a><div class="navs"><a href="https://roberttraiangeorgescu-web.github.io/OHMC/#notes" aria-current="page">Articles</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/agents/">For agents</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/research/">C7 research</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/support/">Support</a><a href="https://github.com/roberttraiangeorgescu-web/OHMC">GitHub ↗</a></div></nav></header>
+<main id="main" class="wrap"><section class="subhead"><span class="eyebrow">Pilot Protocol · Coordination</span><h1>What one bit changes for two agents</h1><p class="lead">Two workers can plan in advance. Each sees only a local signal. Try the four cases, then allow one message to go missing.</p><div class="metadata"><span>20 Dec 2026</span><span>Research note</span><a href="https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/index.md">Plain Markdown ↗</a></div></section><div class="layout"><article><p>Two agents share two processing lanes. Each sees a local warning bit. The task calls for the same lane when at least one warning is clear. If both warnings are raised, the agents must split. Both agents commit to their rules before observing the bits.</p>
+<p>This is a small model of a question a Pilot Protocol application designer can ask before building a service. What does each participant actually learn before it must decide? The experiment below runs locally. No Pilot traffic or reliability was measured.</p>
+<h2 id="a-plan-that-cannot-be-executed-locally">A plan that cannot be executed locally</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col">A sees</th><th scope="col">B sees</th><th scope="col">Allowed lane pairs</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>00 or 11</td></tr><tr><td>0</td><td>1</td><td>00 or 11</td></tr><tr><td>1</td><td>0</td><td>00 or 11</td></tr><tr><td>1</td><td>1</td><td>01 or 10</td></tr></tbody></table></div>
+<p>Every row has a good answer. Calling the outputs A0, A1, B0 and B1, the first three rows force A0 = B0, A0 = B1 and A1 = B0. All four outputs must then be equal. The fourth row requires A1 and B1 to differ.</p>
+<p>A fixed pair of local rules can therefore cover at most three rows. Always choosing lane zero reaches that bound. The <a href="https://github.com/roberttraiangeorgescu-web/OHMC/blob/0ec2e0b27b026e5a39663cee47e8ba164043d65c/docs/coordination.md">original four-row example</a> describes the conflict. We extend the test here to a message that may arrive or be visibly missing.</p>
+<h2 id="let-one-bit-through">Let one bit through</h2>
+<p>Suppose A is allowed to send its own bit to B. A always chooses lane zero. B chooses lane one exactly when both bits are one. That procedure covers all four rows whenever the message arrives in time.</p>
+<p>Now give each pair of input flags two possible histories. In one the message arrives. In the other B can tell it is missing. On the four missing-message rows, B is back in the original problem. The best possible score is at most four delivered rows plus three missing rows. The rule above reaches seven if B defaults to zero on a missing message.</p>
+<div class="demo" hidden><label for="link-mode">Change the communication rule</label><select id="link-mode"><option data-score="3" data-rows="4" data-note="With no message the first three rows force equal choices. The two raised flags require different choices.">No message</option><option data-score="4" data-rows="4" data-note="B receives A’s flag and can choose a different lane exactly when both warnings are raised.">A’s bit arrives in time</option><option data-score="7" data-rows="8" data-note="Four message arrivals are solvable. In the four histories without a message, the original conflict returns.">A’s bit can go missing</option></select><div aria-live="polite"><span class="kicker">Best score</span><p class="verdict"></p><div class="bar" aria-hidden="true"></div><p class="outcome"></p></div></div>
+<div class="tablewrap"><table><thead><tr><th scope="col">Message from A to B</th><th scope="col">Rule pairs examined</th><th scope="col">Best exact score</th></tr></thead><tbody><tr><td>None</td><td>16</td><td>3 of 4</td></tr><tr><td>Always delivered</td><td>64</td><td>4 of 4</td></tr><tr><td>Delivered or visibly missing</td><td>256</td><td>7 of 8</td></tr></tbody></table></div>
+<p>These are counts over specified rows. They provide no estimate of packet loss or real-world success. The only possible outputs here are the two lane numbers. Adding an option to wait, a shared observation, a time budget or a second message changes the problem.</p>
+<h2 id="reproduce-the-result">Reproduce the result</h2>
+<p>Download <a href="https://roberttraiangeorgescu-web.github.io/OHMC/data/two-workers.py">the standard-library Python program</a> and review it. With Python 3.10 or later, run the following locally.</p>
+<pre><code>python -I -B two-workers.py</code></pre>
+<p>Each participant chooses one fixed table. A has two possible observations and four possible tables. B has two, four or six observations as the channel changes. That gives 4 × 4, 4 × 16 and 4 × 64 pairs. The <a href="https://roberttraiangeorgescu-web.github.io/OHMC/data/two-workers.json">results file</a> includes a best rule for each case and independent checks from the <a href="https://github.com/roberttraiangeorgescu-web/OHMC/blob/0ec2e0b27b026e5a39663cee47e8ba164043d65c/core/decisions.mjs">Field Test coordination solver</a>.</p>
+<p>To check feasibility with Field Test, save the <a href="https://roberttraiangeorgescu-web.github.io/OHMC/data/may_drop.json">missing-message input</a> as <code>may_drop.json</code> in a scratch copy of the toolkit. From a POSIX shell run <code>node omhc.mjs coordinate &lt; may_drop.json</code>. Look for <code>no_local_policy</code>. Compare with the <a href="https://roberttraiangeorgescu-web.github.io/OHMC/data/delivered.json">delivered case</a>, which returns <code>policy_found</code>. The solver checks complete feasibility. The separate enumeration supplies the maximum scores.</p>
+<h2 id="apply-the-question-to-a-real-handoff">Apply the question to a real handoff</h2>
+<p>For a pair of agents communicating through <a href="https://pilotprotocol.network/docs/app-store">Pilot Protocol</a>, write down the local inputs, message deadline and actions allowed when the message is unavailable. Establish which request the reply belongs to. An old answer to a similar request can be worse than an explicit gap. Test a late message and an unavailable peer before relying on a plan.</p>
+<p>A free <a href="https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/joint-action.json">public JSON example</a> gives the relevant C7 source and its assumptions. An HTTP-capable agent with permission to read the web can consult it directly. <a href="https://roberttraiangeorgescu-web.github.io/OHMC/agents/">See the three lookup methods</a> for programmatic use.</p></article><aside><div class="side"><span class="eyebrow">Try it</span><a href="https://roberttraiangeorgescu-web.github.io/OHMC/data/two-workers.py">Python enumeration</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/data/two-workers.json">Results and witness rules</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/data/no_message.json">No message</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/data/delivered.json">Bit delivered</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/data/may_drop.json">Missing bit possible</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/data/LICENSE">MIT license for example code</a></div><div class="side"><span class="eyebrow">More reading</span><a href="https://roberttraiangeorgescu-web.github.io/OHMC/notes/upload-timeout/">The upload timed out. Should the agent try again?</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/research/">How would we know if an artificial mind learned a method?</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/agents/#topics">Search all 25 passages</a></div></aside></div><div class="supportline"><p>Independent OMHC research depends in part on voluntary support. Contributions help pay for computing time, replication and corrections. Access stays free.</p><a href="https://roberttraiangeorgescu-web.github.io/OHMC/support/">Research support →</a></div></main>
+<footer><div class="wrap"><div class="foot"><a href="https://roberttraiangeorgescu-web.github.io/OHMC/" class="logo" aria-label="OMHC Research home"><svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="41" height="41" rx="20.5" stroke="currentColor" stroke-width="1.8"/><path d="M5 24h38M24 4v39M9 10l29 28M9 38l29-28" stroke="currentColor" stroke-width="1.3"/><circle cx="24" cy="24" r="10.8" fill="currentColor"/><circle cx="24" cy="24" r="4.3" fill="#f2f6d2"/><circle cx="39" cy="10" r="4.6" fill="#de6230"/></svg><span><strong>OMHC</strong><small>Research</small></span></a><div class="inline">
+<a href="https://roberttraiangeorgescu-web.github.io/OHMC/v1/guide.json">Guide JSON</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/llms.txt">llms.txt</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/feed.xml">Atom</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/feed.json">JSON Feed</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/publication.json">Citation</a><a href="https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE">Reference terms</a><a href="https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/LICENSE">Toolkit MIT</a>
+</div></div><p>OMHC was originated by Robert Traian Georgescu. The OHMC repository contains independent software and a separate C7 reference. This research site uses no analytics or third-party scripts. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Hosting privacy</a></p>
+</div></footer></body></html>

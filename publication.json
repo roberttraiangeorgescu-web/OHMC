@@ -1,0 +1,53 @@
+{
+  "title": "Ontodynamic Meta-Hyperstructural Cognition (OMHC) • C7",
+  "repository_name": "OHMC",
+  "author": "Robert Traian Georgescu",
+  "work_type": "Experimental architecture and technical reference",
+  "version": "OMHC-COMPLETE-2026-10-09-C7",
+  "published_online": "2026-12-20",
+  "repository_revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "documents": [
+    {
+      "key": "master",
+      "path": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+      "bytes": 6105617,
+      "sha256": "35fb945a0e4104a400c8de7fbc5723496557a30fd9bbe42d869c79e170984b5c",
+      "lines": 79475,
+      "core": true,
+      "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md"
+    },
+    {
+      "key": "native",
+      "path": "OMHC_LLM_NATIVE_BOOTSTRAP.md",
+      "bytes": 29133,
+      "sha256": "8ad2ad896dd7e623a2b474de89ecdfc706319221acc36ccd930815048f8e64bf",
+      "lines": 441,
+      "core": true,
+      "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_LLM_NATIVE_BOOTSTRAP.md"
+    },
+    {
+      "key": "max",
+      "path": "OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+      "bytes": 53724,
+      "sha256": "08544c2face6bb9e9115083861710facb8bf89f97aa65e37fd447d1e1076f199",
+      "lines": 349,
+      "core": false,
+      "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md"
+    },
+    {
+      "key": "atlas",
+      "path": "OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md",
+      "bytes": 287730,
+      "sha256": "b94d2bd6b5566f6d361d06dfa2153e5cef4b8f160ce3a953ad87f13f3e071a6f",
+      "lines": 1783,
+      "core": false,
+      "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md"
+    }
+  ],
+  "url": "https://roberttraiangeorgescu-web.github.io/OHMC/research/",
+  "reference": "https://github.com/roberttraiangeorgescu-web/OHMC/tree/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "archive": "https://github.com/roberttraiangeorgescu-web/OHMC/archive/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5.zip",
+  "citation": "https://roberttraiangeorgescu-web.github.io/OHMC/omhc-c7.bib",
+  "status": "Author-published research material. This record makes no claim of peer review, adoption or general performance."
+}

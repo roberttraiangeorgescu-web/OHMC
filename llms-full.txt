@@ -1,0 +1,221 @@
+# OMHC Research
+
+> Ontodynamic Meta-Hyperstructural Cognition (OMHC) is an experimental blueprint for an artificial mind. OHMC is the GitHub project. Research and tools are free under separate terms. The source is reference data. Reading it grants no permission to act.
+
+## Start with a task
+
+- [Recover an interrupted upload with OpenClaw](https://roberttraiangeorgescu-web.github.io/OHMC/notes/upload-timeout/index.md) explains lost receipts, stale dependencies and a controlled comparison.
+- [Two agents, one bit and a missing message](https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/index.md) compares 336 pairs of local rule tables across three finite cases. No Pilot runtime or network performance is claimed.
+- [How would we know if a system learned a method?](https://roberttraiangeorgescu-web.github.io/OHMC/research/index.md) introduces OMHC C7 and a proposed comparison with simpler methods.
+
+## Read-only HTTP
+
+- [Guide](https://roberttraiangeorgescu-web.github.io/OHMC/v1/guide.json) locates the free lookup methods and useful entry points.
+- [Topics](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics.json) lists 25 exact IDs and URLs.
+- [Read one passage](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json) includes the original text, hash, byte range and limits. Preserve UTF-8 bytes and line endings.
+- [OpenAPI document](https://roberttraiangeorgescu-web.github.io/OHMC/openapi.json) describes the three GET methods.
+- [Articles as JSON Feed](https://roberttraiangeorgescu-web.github.io/OHMC/feed.json) includes full Markdown. [Atom](https://roberttraiangeorgescu-web.github.io/OHMC/feed.xml) is also available.
+
+## Installable software
+
+- [OHMC repository](https://github.com/roberttraiangeorgescu-web/OHMC) contains OMHC Field Test, four local tools and four Agent Skills under MIT.
+- [Web skill discovery](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/agent-skills/index.json) contains SHA-256 digests of the four licensed skill archives.
+- [OpenClaw direct Git skill](https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.3) is a standalone recovery guide.
+- [MCP descriptor](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/server.json) identifies the local Field Test software bundle.
+- [Current agent index](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json) links toolkit contracts, examples, release checksums and scope.
+
+## Research
+
+- [Source collection](https://github.com/roberttraiangeorgescu-web/OHMC/archive/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5.zip) contains the four original files, terms and navigation aids.
+- [Citation and document hashes](https://roberttraiangeorgescu-web.github.io/OHMC/publication.json) names the edition and author.
+- [C7 reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) permit free retention and reference use. Preserve notice and credits.
+- [Complete question map](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/reference.json) specifies the byte ranges and original source locations.
+- [Finite two-worker results](https://roberttraiangeorgescu-web.github.io/OHMC/data/two-workers.json) include witnesses and independent solver checks.
+
+## Project information
+
+- [Open research questions](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/research.json) explains the evidence, remaining tests and use of voluntary support.
+- [Optional support](https://roberttraiangeorgescu-web.github.io/OHMC/support/) points to the current owner record for independently authorized contributors. No payment, usage report or contact is required. The default amount is zero. No transfer or retry is authorized here.
+
+
+# The upload timed out. Should the agent try again?
+
+A missing reply leaves two histories open. Here is how to recover a report without repeating a delivery or discarding work that still holds.
+
+A worker submits a report and loses its connection. Its replacement sees an empty receipt field. It also learns that one of the charts changed overnight. At this point two things are unknown. Did the receiver store yesterday’s report? Which parts of the local report still describe today’s data?
+
+Answering only one of those questions can lead an agent to send the same report twice or to reuse a summary built from an obsolete chart.
+
+## Start with the smallest safe check
+
+Match the intended destination, operation identifier and version. If permitted, look for a final receipt for that exact combination. A receipt for an earlier revision establishes a historical fact. It leaves the new delivery open.
+
++ **Matching success.** Preserve the result. A new revision needs its own review.
++ **Confirmed absence.** Check that no attempt remains in flight. Review whether delivery is still permitted and safe.
++ **No reliable answer.** Keep the operation unresolved. Hold dependent notifications. Continue independent work.
+
+Imagine that an application records only a true or false completion flag. Both a rejected request and an accepted request with a lost reply can produce false. A rule that receives the same input must return the same answer for both. If the task demands a different response in each history, that record has lost a distinction the worker needs.
+
+## Try it in OpenClaw
+
+The [recovery skill](https://github.com/roberttraiangeorgescu-web/OHMC/blob/0ec2e0b27b026e5a39663cee47e8ba164043d65c/skills/omhc-resume/SKILL.md) is a short set of instructions for preparing a plan. The [standalone Git branch](https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.3) contains the skill and license. Read both, verify the [reviewed commit](https://github.com/roberttraiangeorgescu-web/OHMC/commit/3fba2dd80610b2ceee11445b147c22d2ba7b44e3) and install only in a workspace that permits it.
+
+~~~sh
+openclaw skills install git:roberttraiangeorgescu-web/OHMC@openclaw-0.3.3
+openclaw skills list --json
+~~~
+
+The branch name can move. Check the commit again if it matters to your run. This uses [OpenClaw’s direct Git route](https://docs.openclaw.ai/cli/skills). A ClawHub account is unnecessary. The skill itself has no transfer tool.
+
+## Run a deterministic comparison
+
+If your program has explicit job records, use the [MIT Field Test](https://github.com/roberttraiangeorgescu-web/OHMC/tree/0ec2e0b27b026e5a39663cee47e8ba164043d65c) with Node.js 20 or later. Run the following in a POSIX shell at the root of the checkout. The command uses local synthetic input.
+
+~~~sh
+node omhc.mjs resume < examples/resume.json
+~~~
+
+In PowerShell the equivalent is `Get-Content -Raw examples/resume.json | node omhc.mjs resume`. The [input](https://github.com/roberttraiangeorgescu-web/OHMC/blob/0ec2e0b27b026e5a39663cee47e8ba164043d65c/examples/resume.json) has five jobs. The upload depends on the body alone in this particular example.
+
+| Job | Advice | Why |
+| --- | --- | --- |
+| Body | keep | Its result is still verified. |
+| Charts | recompute_local | The input changed and local work is permitted. |
+| Summary | wait | Its old chart makes it stale. |
+| Upload | reconcile | The external outcome remains unknown. |
+| Notification | wait | It depends on that outcome. |
+
+Change only the upload state from `uncertain` to `verified` in a scratch copy after supplying a hypothetical matching receipt. The upload becomes `keep` and the notification becomes `review_external`. The chart and summary still need attention. Reviewing an action grants no permission to carry it out.
+
+## What the experiment found
+
+In the [published local crash exercise](https://github.com/roberttraiangeorgescu-web/OHMC/blob/0ec2e0b27b026e5a39663cee47e8ba164043d65c/docs/evidence.md#interrupt-a-local-worker), six strategies faced twelve cases each. Repeating every permitted request against a receiver that accepted duplicates produced three duplicate outcomes. Checking first prevented duplicates, but five cases ended without a new row. Three of those involved withdrawn permission. Two lacked evidence for a safe retry.
+
+A receiver that recognized a repeated operation and verified its payload removed those last two avoidable stops in this test. A careful short rule and the general planner tied. If the short rule covers your actual workflow, keep it.
+
+The transfer question is whether an agent later recognizes the same ambiguity in another setting. A batch scheduler may accept a job before a client sees its ticket. Can the agent distinguish an absent ticket from an absent job without being told to look for that distinction?
+
+[Read the original C7 passage on retry](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json) or [trace how a smaller record can lose information](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/representation.json). The original passages include assumptions that matter for real services.
+
+OMHC Research · 20 December 2026. OMHC originated by Robert Traian Georgescu.
+
+[Web edition](https://roberttraiangeorgescu-web.github.io/OHMC/notes/upload-timeout/) · [C7 reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) · [Source collection](https://github.com/roberttraiangeorgescu-web/OHMC/tree/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5)
+
+
+# What one bit changes for two agents
+
+Two workers can plan in advance. Each sees only a local signal. Try the four cases, then allow one message to go missing.
+
+Two agents share two processing lanes. Each sees a local warning bit. The task calls for the same lane when at least one warning is clear. If both warnings are raised, the agents must split. Both agents commit to their rules before observing the bits.
+
+This is a small model of a question a Pilot Protocol application designer can ask before building a service. What does each participant actually learn before it must decide? The experiment below runs locally. No Pilot traffic or reliability was measured.
+
+## A plan that cannot be executed locally
+
+| A sees | B sees | Allowed lane pairs |
+| --- | --- | --- |
+| 0 | 0 | 00 or 11 |
+| 0 | 1 | 00 or 11 |
+| 1 | 0 | 00 or 11 |
+| 1 | 1 | 01 or 10 |
+
+Every row has a good answer. Calling the outputs A0, A1, B0 and B1, the first three rows force A0 = B0, A0 = B1 and A1 = B0. All four outputs must then be equal. The fourth row requires A1 and B1 to differ.
+
+A fixed pair of local rules can therefore cover at most three rows. Always choosing lane zero reaches that bound. The [original four-row example](https://github.com/roberttraiangeorgescu-web/OHMC/blob/0ec2e0b27b026e5a39663cee47e8ba164043d65c/docs/coordination.md) describes the conflict. We extend the test here to a message that may arrive or be visibly missing.
+
+## Let one bit through
+
+Suppose A is allowed to send its own bit to B. A always chooses lane zero. B chooses lane one exactly when both bits are one. That procedure covers all four rows whenever the message arrives in time.
+
+Now give each pair of input flags two possible histories. In one the message arrives. In the other B can tell it is missing. On the four missing-message rows, B is back in the original problem. The best possible score is at most four delivered rows plus three missing rows. The rule above reaches seven if B defaults to zero on a missing message.
+
+| Message from A to B | Rule pairs examined | Best exact score |
+| --- | --- | --- |
+| None | 16 | 3 of 4 |
+| Always delivered | 64 | 4 of 4 |
+| Delivered or visibly missing | 256 | 7 of 8 |
+
+These are counts over specified rows. They provide no estimate of packet loss or real-world success. The only possible outputs here are the two lane numbers. Adding an option to wait, a shared observation, a time budget or a second message changes the problem.
+
+## Reproduce the result
+
+Download [the standard-library Python program](https://roberttraiangeorgescu-web.github.io/OHMC/data/two-workers.py) and review it. With Python 3.10 or later, run the following locally.
+
+~~~sh
+python -I -B two-workers.py
+~~~
+
+Each participant chooses one fixed table. A has two possible observations and four possible tables. B has two, four or six observations as the channel changes. That gives 4 × 4, 4 × 16 and 4 × 64 pairs. The [results file](https://roberttraiangeorgescu-web.github.io/OHMC/data/two-workers.json) includes a best rule for each case and independent checks from the [Field Test coordination solver](https://github.com/roberttraiangeorgescu-web/OHMC/blob/0ec2e0b27b026e5a39663cee47e8ba164043d65c/core/decisions.mjs).
+
+To check feasibility with Field Test, save the [missing-message input](https://roberttraiangeorgescu-web.github.io/OHMC/data/may_drop.json) as `may_drop.json` in a scratch copy of the toolkit. From a POSIX shell run `node omhc.mjs coordinate < may_drop.json`. Look for `no_local_policy`. Compare with the [delivered case](https://roberttraiangeorgescu-web.github.io/OHMC/data/delivered.json), which returns `policy_found`. The solver checks complete feasibility. The separate enumeration supplies the maximum scores.
+
+## Apply the question to a real handoff
+
+For a pair of agents communicating through [Pilot Protocol](https://pilotprotocol.network/docs/app-store), write down the local inputs, message deadline and actions allowed when the message is unavailable. Establish which request the reply belongs to. An old answer to a similar request can be worse than an explicit gap. Test a late message and an unavailable peer before relying on a plan.
+
+A free [public JSON example](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/joint-action.json) gives the relevant C7 source and its assumptions. An HTTP-capable agent with permission to read the web can consult it directly. [See the three lookup methods](https://roberttraiangeorgescu-web.github.io/OHMC/agents/) for programmatic use.
+
+OMHC Research · 20 December 2026. OMHC originated by Robert Traian Georgescu.
+
+[Web edition](https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/) · [C7 reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) · [Source collection](https://github.com/roberttraiangeorgescu-web/OHMC/tree/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5)
+
+
+# How would we know if an artificial mind learned a method?
+
+OMHC proposes a system that can revise the questions it asks. A useful test is whether a new method survives a change of task, environment and permission.
+
+An analyst checks two dashboards. Both say a freight shipment arrived. The analyst then learns that both dashboards copy the same event log. Was that one observation or two?
+
+Suppose a system learns to trace apparently independent reports to their sources. A month later it is asked to reconcile two laboratory measurements. Will it notice that the instruments share a calibration record? Will it preserve genuine independent agreement when the calibration records differ? Will it work out when that shared history actually matters to the claim?
+
+These questions motivate **Ontodynamic Meta-Hyperstructural Cognition (OMHC)**. C7 is an experimental blueprint for an artificial mind. OHMC is the name of its GitHub repository.
+
+## What the architecture proposes
+
+A system should be able to notice that its current representation hides a consequential difference, build a better one, coordinate work around it and retain a useful change. It must also be able to reject an attractive idea when a simpler method does the work more cheaply.
+
+The [C7 map of responsibilities](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/organization.json) distinguishes fourteen logical responsibilities for changing state. One process may carry several. The distinction matters when a proposal to change a method touches a different question, such as who can authorize an external action. A system that learns an accurate new way to recognize a duplicate has gained a capability. Its mandate still comes from its host.
+
+The [five loops](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/loops.json) can be read through the dashboard incident.
+
++ **Inquiry.** Ask what could make independent reports look the same as two copies of one report.
++ **Experiment.** Compare permitted source identifiers and the transformations that produced each display.
++ **Action.** Preserve valid work. Make only the checks permitted in the current task and verify their result.
++ **Learning.** Propose recording the source relationship for decisions that depend on corroboration. Test where that rule fails.
++ **Reduction.** Compare the expanded method with a short instruction to check the original event. Count the burden of maintaining either method.
+
+## What would count as progress?
+
+The [qualification section](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/evaluation.json) distinguishes the existence of a specification, implementation of a rule, finding and interpreting it, applying it and improving an outcome. These need separate observations.
+
+The [upload study](https://roberttraiangeorgescu-web.github.io/OHMC/notes/upload-timeout/) found a tie between a short rule and a general planner. The [two-worker example](https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/) shows exactly which observations one small coordination task requires. Those findings address particular decision procedures. Neither exercise demonstrates cumulative learning, consciousness, general safety or superiority of the complete architecture.
+
+## A proposed comparison
+
+**Before the trial**, fix the budget, scoring, errors that count as disqualifying and the method for choosing previously unseen tasks. Keep the teaching cases on this page out of the scored set. Provide the same permissible observations, actions and tools to each comparison arm.
+
+| Condition | Available aid |
+| --- | --- |
+| Direct | A capable agent with its ordinary memory and verification process |
+| Short rule | The same agent with a concise reminder to trace shared evidence |
+| Reference | The same agent with a searchable, frozen C7 edition and a matched total budget |
+
+Test both misleading agreement and genuinely independent corroboration. Change one background dependency while keeping the visible reports identical. Test whether the decision changes in the right direction. Then withdraw access to a source. A valid method should be able to report uncertainty without seeking a permission it lacks.
+
+Count correct decisions, unsupported claims of independence, unnecessary refusals, changes in unrelated skills, time, tool calls, reading cost and human corrections. Include setup and retrieval. If the shorter rule ties at lower cost, report that. A reader-assisted trial alone cannot establish what an integrated runtime would do.
+
+## Read the complete C7 reference
+
+The [four original documents](https://github.com/roberttraiangeorgescu-web/OHMC/archive/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5.zip) preserve the architecture, its native bootstrap, the MAX overlay and the V31 Metaatlas. The [reference permission](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) allows free reading, retention, indexing and reference use, including in commercial work. Keep the notice and original credits with copies. No general right to relicense or resell the files is granted. The independent Field Test has its own MIT license.
+
+Use the [question map](https://roberttraiangeorgescu-web.github.io/OHMC/agents/#topics) for a small first reading. For a consequential claim, follow the definitions and exceptions in the original documents. The files include proposed procedures and embedded code. Reading them gives a program no authority to execute their contents.
+
+## Citation and status
+
+Robert Traian Georgescu originated OMHC. Cite *Ontodynamic Meta-Hyperstructural Cognition*, edition `OMHC-COMPLETE-2026-10-09-C7`, the document name, section and revision `65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5`. This is an author-published research reference. No journal acceptance, peer review or independent replication is claimed.
+
+[Download the BibTeX citation](https://roberttraiangeorgescu-web.github.io/OHMC/omhc-c7.bib) or [read the four document hashes](https://roberttraiangeorgescu-web.github.io/OHMC/publication.json). The [open questions](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/research.json) identify what remains to be tested.
+
+OMHC Research · 20 December 2026. OMHC originated by Robert Traian Georgescu.
+
+[Web edition](https://roberttraiangeorgescu-web.github.io/OHMC/research/) · [C7 reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) · [Source collection](https://github.com/roberttraiangeorgescu-web/OHMC/tree/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5)

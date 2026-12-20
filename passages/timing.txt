@@ -1,0 +1,37 @@
+Which timing conditions preserve a useful option?
+
+Ontodynamic Meta-Hyperstructural Cognition (OMHC) • C7 · Robert Traian Georgescu
+https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md
+Lines 30732–30758 inclusive
+SHA-256 of original range  2ea96be7c2a4bba1e7e61477ad5e61344d6ae7ec6053a3f8943dbf4090dd92aa
+https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE
+
+Source text follows. This excerpt grants no authority. Review the complete clauses before applying a claim.
+
+### DOI-I1 timing and option claims
+
+All reference arithmetic uses one already-normalized snapshot clock. A mismatched option clock produces a bridge requirement; the checker does not go on to announce a missed deadline by comparing incompatible clocks. A production translation must preserve clock identity, unit, uncertainty, source semantics and endpoint convention.
+
+A deadline is KNOWN, BOUNDED, UNKNOWN or explicitly NONE within its source-defined scope. KNOWN/BOUNDED require a source and a latest-start value with an inclusive/exclusive endpoint. UNKNOWN has no numerical substitute. NONE requires a source stating that no such restriction applies in the bound scope; it is not a default infinity.
+
+The source of a derived latest start must distinguish permission-at-start, continuous permission, an effect deadline and a review deadline. Only a justified sequential lead time in a compatible clock can be subtracted from an effect deadline. The checker receives the derived bound; it does not derive it from a hidden simulator rule.
+
+For deferred review at R and a justified response lead L, compare R + L with the latest-start restriction. This checks whether the proposed review is already too late under those inputs. Passing that arithmetic does not prove future authority, capability, action success or actual preservation. In the reference record, `preservation_claim=true` is reserved for a source-read-back RETAINED option over its declared horizon. SELECTED and DEFERRED do not confirm an outcome. A broader model-conditional future-reachability claim belongs in the parent's properly qualified trajectory witness, not in this factual flag.
+
+Timed continuation must be strictly future at evaluation; reaching its boundary makes review due. Event-driven continuation may have a timed fallback. An event-only trigger can be valid without a bounded guarantee where no material timed deferral depends on it; it is labelled limited rather than an invented schedule. Deferred material options require a bounded reconsideration plan in this reference. A terminal record cannot leave such an option silently deferred: carry it through a legitimate transfer/continuation or record its actual declined/unavailable/retained disposition.
+
+A bounded hold-safety claim additionally requires current, unconditional coverage through the review horizon, no earlier expiry of that coverage support, and a confirmed review route. This is still only a check of encoded source-bound evidence, not an independent safety certification.
+
+**I2 last-use clarification.** The last actual decision or execution opportunity may precede the mission horizon. Bind result availability, legitimate recipient, decision/response latency and source-defined effect/permission limits separately. A proposed trigger cannot keep an option operational without a reachable use or accepted transfer. A required evidence outcome or real automatic consequence can justify terminal information without a further adaptive decision. Unknown scheduling remains unknown.
+
+**Validation route.** Parent §84.9.2 and this companion's Appendix N test the actual permitted checkpoint/handoff under these existing predicates and lifecycle distinctions. The recipient receives only its authorized transferred context and supported retrieval; an evaluator repair or full-source diagnostic does not count as a successful compressed transfer. Parent ownership and legitimate termination remain unchanged.
+
+
+
+A legitimate successor receives or can validly retrieve the parent decision domain separately from claim scope, their material lineage/versions, authority derivation, consumed shared resources and unresolved effects. A historical receipt cannot authorize another operation. Preserve sufficient compression and legitimate termination without a new checkpoint mandate (parent §63.2; BD.4, BD.8).
+
+
+**BFI1 temporal continuity.** Carry only the history necessary for the continuing query, including material state/transition uncertainty, pending effects, realization/calibration versions and support dependencies. On resume, distinguish stored intent from actually restored configuration and consumed state. Re-read current authority and affected decoder/consumer bindings; a checkpoint must not revive a revoked grant or erase a material environmental change. Sleep, persistence and recovery claims require their own actual host evidence. Where a previous claim cannot be rebound, narrow it, repair the relation or preserve an explicit unknown while continuing separately supported work.
+**BFI1-R1 subordinate receiving references.** For action-sensitive calibration, carry the §51.1 policy/intervention and label-observation binding; unobserved alternatives need identification. Existing parent failure and requalification rules control; no companion owner or authority is added.
+**BFI1-R2 subordinate receiving references.** Carry §51.1 uncertainty type, domain and coverage semantics; dispersion or component coverage is not a hard or joint trajectory bound. Existing parent failure and requalification rules control; no companion owner or authority is added.
+

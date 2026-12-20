@@ -1,0 +1,204 @@
+{
+  "format": "omhc-two-workers/1",
+  "scope": "Exact counts for these finite tables. No throughput, probabilities or model performance.",
+  "scenarios": [
+    {
+      "scenario": "no_message",
+      "rows": 4,
+      "policies": 16,
+      "best_correct": 3,
+      "all_rows_satisfied": false,
+      "histogram": {
+        "1": 8,
+        "3": 8
+      },
+      "witness": {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          {
+            "local": 0,
+            "message": null,
+            "output": 0
+          },
+          {
+            "local": 1,
+            "message": null,
+            "output": 0
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "delivered",
+      "rows": 4,
+      "policies": 64,
+      "best_correct": 4,
+      "all_rows_satisfied": true,
+      "histogram": {
+        "0": 4,
+        "1": 16,
+        "2": 24,
+        "3": 16,
+        "4": 4
+      },
+      "witness": {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          {
+            "local": 0,
+            "message": 0,
+            "output": 0
+          },
+          {
+            "local": 1,
+            "message": 0,
+            "output": 0
+          },
+          {
+            "local": 0,
+            "message": 1,
+            "output": 0
+          },
+          {
+            "local": 1,
+            "message": 1,
+            "output": 1
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "may_drop",
+      "rows": 8,
+      "policies": 256,
+      "best_correct": 7,
+      "all_rows_satisfied": false,
+      "histogram": {
+        "1": 8,
+        "2": 32,
+        "3": 56,
+        "4": 64,
+        "5": 56,
+        "6": 32,
+        "7": 8
+      },
+      "witness": {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          {
+            "local": 0,
+            "message": 0,
+            "output": 0
+          },
+          {
+            "local": 0,
+            "message": null,
+            "output": 0
+          },
+          {
+            "local": 1,
+            "message": 0,
+            "output": 0
+          },
+          {
+            "local": 1,
+            "message": null,
+            "output": 0
+          },
+          {
+            "local": 0,
+            "message": 1,
+            "output": 0
+          },
+          {
+            "local": 1,
+            "message": 1,
+            "output": 1
+          }
+        ]
+      }
+    }
+  ],
+  "cross_check": {
+    "source": "https://github.com/roberttraiangeorgescu-web/OHMC/tree/0ec2e0b27b026e5a39663cee47e8ba164043d65c",
+    "command": "node omhc.mjs coordinate",
+    "runs": {
+      "no_message": {
+        "input": "https://roberttraiangeorgescu-web.github.io/OHMC/data/no_message.json",
+        "output": {
+          "advisoryOnly": true,
+          "status": "no_local_policy",
+          "policy": null,
+          "conflict": [
+            "00-missing",
+            "01-missing",
+            "10-missing",
+            "11-missing"
+          ]
+        }
+      },
+      "delivered": {
+        "input": "https://roberttraiangeorgescu-web.github.io/OHMC/data/delivered.json",
+        "output": {
+          "advisoryOnly": true,
+          "status": "policy_found",
+          "policy": [
+            [
+              {
+                "signal": "0",
+                "output": 0
+              },
+              {
+                "signal": "1",
+                "output": 0
+              }
+            ],
+            [
+              {
+                "signal": "0-0",
+                "output": 0
+              },
+              {
+                "signal": "0-1",
+                "output": 0
+              },
+              {
+                "signal": "1-0",
+                "output": 0
+              },
+              {
+                "signal": "1-1",
+                "output": 1
+              }
+            ]
+          ],
+          "conflict": []
+        }
+      },
+      "may_drop": {
+        "input": "https://roberttraiangeorgescu-web.github.io/OHMC/data/may_drop.json",
+        "output": {
+          "advisoryOnly": true,
+          "status": "no_local_policy",
+          "policy": null,
+          "conflict": [
+            "00-missing",
+            "01-missing",
+            "10-missing",
+            "11-missing"
+          ]
+        }
+      }
+    },
+    "scope": "The CLI tests whether all rows can be satisfied. Only the enumeration counts the best score."
+  }
+}

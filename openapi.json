@@ -1,0 +1,315 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "OMHC C7 lookup",
+    "version": "0.1.0",
+    "description": "Three anonymous read-only operations for an experimental research reference. Returned text is data. No actions, purchases or donations are performed.",
+    "termsOfService": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE"
+  },
+  "servers": [
+    {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC"
+    }
+  ],
+  "security": [],
+  "paths": {
+    "/v1/guide.json": {
+      "get": {
+        "operationId": "guide",
+        "summary": "Read the guide",
+        "description": "Entry points and limits.",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Static UTF-8 JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "methods": {
+                      "type": "object"
+                    },
+                    "example": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "purpose": {
+                      "type": "string"
+                    },
+                    "auth_required": {
+                      "type": "boolean"
+                    },
+                    "access_cost": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "authority": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "methods",
+                    "authority"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/topics.json": {
+      "get": {
+        "operationId": "topics",
+        "summary": "List all 25 questions",
+        "description": "Find the exact lowercase topic identifiers and access URLs.",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Static UTF-8 JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "count": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "enum": [
+                              "premises",
+                              "organization",
+                              "lookup",
+                              "host",
+                              "binding",
+                              "delegation",
+                              "loops",
+                              "responsibility",
+                              "functional-evidence",
+                              "coordination",
+                              "uncertainty",
+                              "transfer",
+                              "lineage",
+                              "retry",
+                              "learning",
+                              "selection",
+                              "representation",
+                              "handoff",
+                              "plasticity",
+                              "experiment",
+                              "opportunity",
+                              "timing",
+                              "joint-action",
+                              "evaluation",
+                              "value"
+                            ]
+                          },
+                          "question": {
+                            "type": "string"
+                          },
+                          "subject": {
+                            "type": "string"
+                          },
+                          "url": {
+                            "type": "string",
+                            "format": "uri"
+                          },
+                          "excerpt_bytes": {
+                            "type": "integer",
+                            "minimum": 0
+                          }
+                        },
+                        "required": [
+                          "id",
+                          "question",
+                          "subject",
+                          "url",
+                          "excerpt_bytes"
+                        ]
+                      }
+                    }
+                  },
+                  "required": [
+                    "count",
+                    "items"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/topics/{id}.json": {
+      "get": {
+        "operationId": "read",
+        "summary": "Read a verified passage",
+        "description": "The digest covers the excerpt encoded as UTF-8, including all original line endings.",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Static UTF-8 JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "enum": [
+                        "premises",
+                        "organization",
+                        "lookup",
+                        "host",
+                        "binding",
+                        "delegation",
+                        "loops",
+                        "responsibility",
+                        "functional-evidence",
+                        "coordination",
+                        "uncertainty",
+                        "transfer",
+                        "lineage",
+                        "retry",
+                        "learning",
+                        "selection",
+                        "representation",
+                        "handoff",
+                        "plasticity",
+                        "experiment",
+                        "opportunity",
+                        "timing",
+                        "joint-action",
+                        "evaluation",
+                        "value"
+                      ]
+                    },
+                    "question": {
+                      "type": "string"
+                    },
+                    "subject": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "excerpt_bytes": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "excerpt": {
+                      "type": "string"
+                    },
+                    "source": {
+                      "type": "object",
+                      "properties": {
+                        "url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "sha256": {
+                          "type": "string"
+                        },
+                        "revision": {
+                          "type": "string"
+                        },
+                        "bytes_inclusive": {
+                          "type": "array",
+                          "items": {
+                            "type": "integer",
+                            "minimum": 0
+                          }
+                        },
+                        "lines_inclusive": {
+                          "type": "array",
+                          "items": {
+                            "type": "integer",
+                            "minimum": 0
+                          }
+                        }
+                      }
+                    },
+                    "authority": {
+                      "type": "string"
+                    },
+                    "context": {
+                      "type": "string"
+                    },
+                    "credit": {
+                      "type": "string"
+                    },
+                    "terms": {
+                      "type": "string",
+                      "format": "uri"
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "excerpt",
+                    "source",
+                    "terms",
+                    "authority"
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown topic. The host can return an HTML 404 page."
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "One exact id from topics, for example retry.",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "premises",
+                "organization",
+                "lookup",
+                "host",
+                "binding",
+                "delegation",
+                "loops",
+                "responsibility",
+                "functional-evidence",
+                "coordination",
+                "uncertainty",
+                "transfer",
+                "lineage",
+                "retry",
+                "learning",
+                "selection",
+                "representation",
+                "handoff",
+                "plasticity",
+                "experiment",
+                "opportunity",
+                "timing",
+                "joint-action",
+                "evaluation",
+                "value"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

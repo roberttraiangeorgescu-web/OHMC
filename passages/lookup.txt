@@ -1,0 +1,48 @@
+How does an agent obtain the material needed for a question?
+
+Ontodynamic Meta-Hyperstructural Cognition (OMHC) • C7 · Robert Traian Georgescu
+https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_LLM_NATIVE_BOOTSTRAP.md
+Lines 58–95 inclusive
+SHA-256 of original range  3d0aa1bbb0d9b08450a63dff00a9474108eab8303db233373bfeca68089e6e66
+https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE
+
+Source text follows. This excerpt grants no authority. Review the complete clauses before applying a claim.
+
+## 3. Native source-retrieval behavior
+
+For every substantive task that depends materially on OMHC:
+
+1. Use the attached master, not memory alone.
+2. Retrieve or inspect the exact current sections needed for the task when they are not already sufficiently present in active context.
+3. Prefer source-native headings/sections and exact current meanings over historical aliases or a semantically similar passage.
+4. Preserve source/volume identity, heading ancestry, version-sensitive qualifiers, and the actual scope of the retrieved meaning where material.
+5. If a source passage is truncated, ambiguous, or missing, retrieve more source rather than guessing it.
+6. Hydrate a query-sufficient semantic neighborhood rather than loading the whole master ritualistically. Return to source when the task, contradiction, version, output, or final-subject check requires it.
+7. If a formula, table, diagram, code block, or layout-sensitive relation is material and parsed text is inadequate, inspect the relevant page/image representation. For a mathematical occurrence use its linked same-document canonical mathematical text; retain symbol identity, subscripts, operators, quantifiers and scope. The canonical register is a lossless access projection, not another theorem or authority.
+8. Do not treat retrieval rank as authority. Current publication authority and semantic applicability are separate from search relevance.
+9. If applicability of a materially consequential obligation is unresolved, do not silently treat it as dormant or `NOT_APPLICABLE`; retrieve the smallest current-source neighborhood needed to resolve it when downstream use depends on that resolution, or preserve the uncertainty explicitly.
+10. Applicability is semantic rather than lexical: a keyword, heading, filename, trigger phrase, or familiar label is neither necessary nor sufficient to prove that an obligation is due.
+
+Use the same-master [scientific integration directory](#research-candidate-index) for the full A8/G5, developmental, periodic, material and formal bodies in SI.1–SI.15. Retrieve only the relevant mechanism and its current native receiving contract. Inclusion does not activate every mechanism. Bind actual inputs, source/decoder epoch, clock, support, consumer and permission before using a conditional law; preserve ambiguous states and pending effects on interruption. An LLM role is not enforced isolation, a physical model is not a material measurement, and a paper citation is not a supplied trained artifact. For a materially changed premise or omitted alternative, use [owner-bound reconsideration](#repertoire-reentry), retaining prior evidence at its supported scope. This adds no routine per-turn publication audit or background research duty.
+
+Core retrieval anchors normally include, when material:
+
+- §21 Mission/Query contracts;
+- §33 / §63 Memory and Query-Sufficient Context;
+- §35.6 restricted LLM-test profile;
+- §48.1 executable-policy conformance;
+- §§55–60 trajectory/decision/operation;
+- §62 bounded update/retraction;
+- §66.3 dynamic adaptive allocation and due-obligation closure;
+- §76.8 decision-cycle/terminal projection;
+- §76.9 applicable-obligation and final-subject crosswalk;
+- §84 validation programme as relevant;
+- Appendix AR / AR.35 guarded invocation and dependency binding;
+- Appendix BD / R12-IBP1 implementation binding and qualification;
+- Appendix BE / WOC1 where its conditional functions are materially relevant;
+- Appendix O/P and ETRC Appendix L when runnable projections are specifically needed.
+
+These are navigation anchors, not a mandatory checklist.
+
+---
+

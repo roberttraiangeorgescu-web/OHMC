@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "omhc-decide",
+      "description": "Review an agent decision when observations are incomplete, several actors must coordinate, a deadline can close or a prior result may be stale. Use for uncertain next steps, plan selection and task recovery.",
+      "type": "archive",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-decide-0.3.3.zip",
+      "digest": "sha256:3d69a03af2383f8879fa27d5c2b8abc09b43bbee40e9c5e2b4c6b2809a47bd58"
+    },
+    {
+      "name": "omhc-evaluate",
+      "description": "Prepare or score a matched test of ordinary reasoning, a concise checklist and the compact OMHC decision aid. Use for agent evaluation and reporting cost or errors. No external model calls.",
+      "type": "archive",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-evaluate-0.3.3.zip",
+      "digest": "sha256:42e6f1f73b021e7157e0fcad0e7e4991bd72d301ec5e69a029d3394551149aae"
+    },
+    {
+      "name": "omhc-resume",
+      "description": "Resume an interrupted task after a timeout, context loss or agent handoff. Identify completed work, isolate uncertain side effects and find the next safe step without repeating a submission. Use when a retry could duplicate work or requirements have changed.",
+      "type": "archive",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-resume-0.3.3.zip",
+      "digest": "sha256:357d9fd54a5dfad47b72449359d96c76d356d3219521daa2625f7b021eb97f14"
+    },
+    {
+      "name": "omhc-source",
+      "description": "Consult an already authorized local OMHC C7 source collection, verify the edition, and find the clauses for a real task. Use only if an authorized source folder is explicitly supplied and can be processed in this host.",
+      "type": "archive",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-source-0.3.3.zip",
+      "digest": "sha256:d768c149634e9f44870f7bc0fe6be92be2d879dd44a7b76b3ed1094623313f15"
+    }
+  ]
+}

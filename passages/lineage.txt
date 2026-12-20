@@ -1,0 +1,63 @@
+Do two reports share the same underlying evidence?
+
+Ontodynamic Meta-Hyperstructural Cognition (OMHC) • C7 · Robert Traian Georgescu
+https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md
+Lines 5574–5626 inclusive
+SHA-256 of original range  9208649b5f0a520d273ca01d9b30a2eee688e58b1ac772403f1d9c3400d52385
+https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE
+
+Source text follows. This excerpt grants no authority. Review the complete clauses before applying a claim.
+
+## 28.1 EvidenceAtom
+
+    evidence_id
+    observation_id_or_source_id
+    content_or_measurement
+    claim_scope
+    time_and_locus
+    observation_process
+    transformation_chain
+    lineage_nodes
+    independence_cluster
+    uncertainty
+    missingness
+    sensitivity
+    status
+    expiry
+
+## 28.2 Source lineage graph
+
+
+**WOC1/R1 source roles.** Keep discovery ancestry separate from current evidential dependence. A correction to an inspiring source reopens attribution and genuinely dependent claims, not an independently adequate proof by association alone. Repeated exposure can nominate attention without supplying independent corroboration. Earlier unverified-source statuses may be updated only through a versioned adjudication; retaining an archive neither validates its claims nor keeps all of them active.
+
+
+Lineage dimensions may include:
+
+data origin;
+
+authorship;
+
+institution;
+
+publication or distribution chain;
+
+method;
+
+theory;
+
+proxy or measurement rule;
+
+code;
+
+model;
+
+tool, sensor, or transformation path.
+
+Agreement among descendants of a shared material ancestor is correlated convergence.
+
+**Validation route.** The evidence-dependence selection design in §84.9.1 tests whether these existing lineage distinctions change the selected information-producing operation when the stipulated consequence requires it; shared source alone does not make unread information useless.
+
+
+
+For a material independence or common-mode claim, bind the relevant failure mechanisms and overlapping dependencies, not only actor names or cluster labels. Dependence is not generally an equivalence relation, and a count of authorized signatures does not establish statistical independence. Existing cluster fields may carry a conservative grouping with explicit scope; useful unread information from a shared source is still assessed on its actual consequence (BD.5).
+

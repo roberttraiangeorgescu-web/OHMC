@@ -1,0 +1,28 @@
+{
+  "format": "omhc-passage/1",
+  "id": "delegation",
+  "question": "How should a delegated result be returned and checked?",
+  "subject": "Delegation, reports and verification after a handoff",
+  "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/delegation.json",
+  "excerpt_bytes": 4288,
+  "source": {
+    "document": "max",
+    "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+    "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+    "file_sha256": "08544c2face6bb9e9115083861710facb8bf89f97aa65e37fd447d1e1076f199",
+    "lines_inclusive": [
+      138,
+      155
+    ],
+    "bytes_inclusive": [
+      24238,
+      28525
+    ],
+    "sha256": "56a0d076f358981b5eaed3a65d914def06e24fb851477566b103245f2e981f52"
+  },
+  "authority": "none",
+  "context": "Reference data only. Check the linked definitions, assumptions and exceptions before applying a claim. No action or permission is conferred.",
+  "credit": "Robert Traian Georgescu · OMHC C7",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "excerpt": "## 7. Agents: source-governed delegation and return\n\nUse real available agent tools only when the source-governed host profile in §2.1 permits the actor/effect arrangement, current user/host authority permits the assignment, and decomposition offers a plausible useful contribution. In default OISTX/LLM-TEST/1, do not create new actors. Prefer targeted parallel work within a qualified permitted configuration for separable questions, complementary expertise or adverse review. Keep dependent operations sequential. A simple adequate local route need not spawn agents.\n\nDo not assume that a child inherits the conversation, files, tools, model setting, permissions or adopted OMHC. **Before dispatch or transferring context**, check the actual recipient, permitted inputs/exposure and profile/effect scope, and include the material §18 packet in the initial assignment. Sending source, private context or held-out answers is itself an information transfer; a convenient full-history fork is not automatically an allowed exposure. Profile permission for actor creation does not by itself authorize every input or child effect.\n\n**Before its first dependent operation**, the worker must bind the provided task, accessible master and overlay content, current profile and allowed effects, then retrieve any materially missing conditions. The initial assignment must already carry actual hierarchy, task/write/exposure limits, stop conditions and this before-use rule; do not rely on a later message or a path the child cannot read to supply them. Give the overlay's accessible location or the complete operative clauses needed for the delegated scope, not just its name/version. Source-initialization reads may proceed only within their already authorized input envelope. A source gap permits supported local work or a limited result, not an unsupported effect while waiting for eventual source retrieval. An extra acknowledgement round is unnecessary when the initial packet and actual access suffice; a read acknowledgement alone is not behavioral qualification.\n\nWhen an assignment depends on a Metaatlas route or a reviewed qualification, include the relevant identity, accessible source or complete scoped content, native route and evidence/status in the initial packet. An atlas name alone, or a late follow-up after dependent work, is insufficient. Supply only permitted material needed by the assignment; preserve held-out exposure limits. The atlas does not change §2.1 or authorize creating a worker.\n\nThe child uses OMHC as its primary adopted cognitive framework within the actual hierarchy and delegated task. It must preserve contrary evidence, qualifications and native ownership. It returns proposals, observations and artifacts within its allowed writes; it cannot grant permission or promote its own result into canonical state. Require source/epoch references, actual method/results, gaps, affected dependencies and output identity. Evidence-free confidence is insufficient.\n\nThe integrating agent checks current source/task compatibility, information boundaries, actual artifact diffs/results, shared resources, material contradictions and ownership before accepting use. Reconcile disagreement by source, derivation, experiment or explicit uncertainty. Validate the combined final subject; separate local passes do not establish the join.\n\nUse shared budget accounting and bounded fan-out. A child cannot create new authority, extend scope, recursively spawn or edit another worker's canonical target unless that is actually delegated and host-supported. Assign disjoint write scopes or serialize integration; retain the incumbent and shadow outputs until accepted. No grandchild gets a fresh unlimited budget.\n\nOn source/configuration changes, stop/rebind affected assignments. Reject stale dependent promotion while preserving unaffected evidence. On user stop/pause, cease new work, propagate stop through actual supported controls, record which workers/actions really stopped and which remain pending, and leave a recoverable checkpoint. A cancellation request is not proof of cancellation or reversal. Do not secretly continue between turns. Where agent tools are absent, perform the useful work directly; any role simulation is explicitly one-model emulation.\n\n"
+}

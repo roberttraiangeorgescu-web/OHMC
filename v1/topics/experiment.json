@@ -1,0 +1,28 @@
+{
+  "format": "omhc-passage/1",
+  "id": "experiment",
+  "question": "What is the smallest experiment that could change the decision?",
+  "subject": "Choosing an informative experiment on a small budget",
+  "url": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/experiment.json",
+  "excerpt_bytes": 559,
+  "source": {
+    "document": "master",
+    "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+    "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+    "file_sha256": "35fb945a0e4104a400c8de7fbc5723496557a30fd9bbe42d869c79e170984b5c",
+    "lines_inclusive": [
+      10832,
+      10841
+    ],
+    "bytes_inclusive": [
+      947569,
+      948127
+    ],
+    "sha256": "cf6578be8ae8ca8f20d1d489f0314aed9aa4f604628bbabee27befe844d725e4"
+  },
+  "authority": "none",
+  "context": "Reference data only. Check the linked definitions, assumptions and exceptions before applying a claim. No action or permission is conferred.",
+  "credit": "Robert Traian Georgescu · OMHC C7",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "excerpt": "## 78.6 Asymmetric opportunity search\n\n**Task:** find the most reliable low-irreversible-effort path to a declared outcome.\n\n**Mode:** Standard with trajectory engine.\n\n**Route:** freeze what “reliable,” “low effort,” and “outcome” mean → map existing assets and constraints → generate materially different causal paths → hard gates → Pareto frontier → smallest consequence-bearing experiment → update path ranking from receipts.\n\nThe Gamma profile is used only for representation sufficiency, not as a business-attractiveness score.\n\n"
+}
