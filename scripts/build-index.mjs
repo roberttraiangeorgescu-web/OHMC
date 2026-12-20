@@ -83,6 +83,26 @@ const knowledge={
   manifest_sha256:'3ab509c051ea24f92ce30748e18a1f167048d422fa9a8adc5c2c481ff9c77b85',
   freeToRead:true,includedInToolkit:false,donationRequired:false
 }
+const site='https://roberttraiangeorgescu-web.github.io/OHMC/'
+const localRecord=path=>({path,sha256:sha(read(path))})
+const pins=JSON.parse(read('docs/lookup/pins.json'))
+if (pins.reference_commit!==revision || !/^[0-9a-f]{40}$/.test(pins.site_commit) ||
+    Object.keys(pins.responses).length!==27 ||
+    pins.responses.guide.url!==site+'v1/guide.json' || pins.responses.topics.url!==site+'v1/topics.json')
+  throw Error('Review the static research lookup pins')
+const web={
+  site,siteCommit:pins.site_commit,
+  agentGuide:site+'agents/',directory:site+'llms.txt',articles:site+'feed.json',atom:site+'feed.xml',
+  citation:site+'publication.json',skills:site+'.well-known/agent-skills/index.json',
+  lookup:{
+    documentation:'docs/lookup/README.md',readOnly:true,accountRequired:false,
+    guide:pins.responses.guide.url,topics:pins.responses.topics.url,
+    passage:site+'v1/topics/{id}.json',contract:site+'openapi.json',
+    openapi:localRecord('docs/lookup/openapi.json'),pins:localRecord('docs/lookup/pins.json'),
+    verifier:localRecord('docs/lookup/check.py'),referenceTerms:knowledge.terms,
+    authority:'none'
+  }
+}
 const index={
   format:'omhc-agent-index/2',repository:pkg.repository,license:'MIT',name:pkg.name,version:pkg.version,
   framework:'Ontodynamic Meta-Hyperstructural Cognition',scope:'OMHC is an experimental blueprint for an artificial mind. Field Test explores selected decisions locally. It does not implement the complete architecture. C7 is a free reference with its own terms on the reference-c7 branch.',
@@ -90,6 +110,7 @@ const index={
   docs:'README.md',plugin:'plugin.json',codexMarketplace:'.agents/plugins/marketplace.json',
   distribution,
   knowledge,
+  web,
   research:{path:researchPath,sha256:sha(read(researchPath))},
   skills,
   localTools:{

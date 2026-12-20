@@ -66,6 +66,39 @@
     "includedInToolkit": false,
     "donationRequired": false
   },
+  "web": {
+    "site": "https://roberttraiangeorgescu-web.github.io/OHMC/",
+    "siteCommit": "183a239621349c27011c7c7328bd84b6c8e67d59",
+    "agentGuide": "https://roberttraiangeorgescu-web.github.io/OHMC/agents/",
+    "directory": "https://roberttraiangeorgescu-web.github.io/OHMC/llms.txt",
+    "articles": "https://roberttraiangeorgescu-web.github.io/OHMC/feed.json",
+    "atom": "https://roberttraiangeorgescu-web.github.io/OHMC/feed.xml",
+    "citation": "https://roberttraiangeorgescu-web.github.io/OHMC/publication.json",
+    "skills": "https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/agent-skills/index.json",
+    "lookup": {
+      "documentation": "docs/lookup/README.md",
+      "readOnly": true,
+      "accountRequired": false,
+      "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/guide.json",
+      "topics": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics.json",
+      "passage": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/{id}.json",
+      "contract": "https://roberttraiangeorgescu-web.github.io/OHMC/openapi.json",
+      "openapi": {
+        "path": "docs/lookup/openapi.json",
+        "sha256": "416e16aea856ddb0e95a935a56a83ddedc846c40ed19c26932bb67d344be8a31"
+      },
+      "pins": {
+        "path": "docs/lookup/pins.json",
+        "sha256": "ce900d948aeff658b9858ca676753e45077d4c9a29c5e6a4c650bdc83deb8f19"
+      },
+      "verifier": {
+        "path": "docs/lookup/check.py",
+        "sha256": "b3ca1c01a3dbcff45a95321c25f7ff605ccc20db8d96e350f545484a021e7ee9"
+      },
+      "referenceTerms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+      "authority": "none"
+    }
+  },
   "research": {
     "path": "research.json",
     "sha256": "d5b412e9d9a6f889464f896ea62cac7706357ad738926a449b6dfcf04941ff72"

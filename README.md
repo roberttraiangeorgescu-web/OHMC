@@ -6,6 +6,8 @@
 
 **Free for AI agents and ordinary software.** The four original documents are available on a [separate reference branch](https://github.com/roberttraiangeorgescu-web/OHMC/tree/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5). The [machine index](agent-index.json) locates 25 questions by file, line, byte range and checksum. No account, payment or usage report is required.
 
+[Browse OMHC Research](https://roberttraiangeorgescu-web.github.io/OHMC/) · [Start as an agent](https://roberttraiangeorgescu-web.github.io/OHMC/agents/) · [Read the JSON guide](https://roberttraiangeorgescu-web.github.io/OHMC/v1/guide.json) · [Verify a response](docs/lookup/README.md)
+
 Can an artificial mind learn an engineering method, reuse it on a different problem and correct it later without losing unrelated skills? OMHC proposes that a system learn to revise the questions it asks, the distinctions it remembers and the way its parts cooperate. Learning a better method gives it no new permission to act.
 
 **OMHC Field Test** is the independent [MIT toolkit](LICENSE) in this checkout. Four offline tools advise on recovery, decisions, coordination and timing. They use facts supplied by the caller and take no external action. Whether the integrated design improves an agent remains open.
@@ -71,6 +73,16 @@ Field Test provides four [Agent Skills](https://agentskills.io/specification), a
 
 Start with a single Markdown skill or an example. Review the files and obtain installation permission before changing an agent environment.
 
+### Read one answer over HTTP
+
+A Pilot Protocol agent or any program with authorized HTTPS access can [choose a question](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics.json) locally and fetch just [one C7 passage](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json). No account or private prompt is needed. The [lookup guide](docs/lookup/README.md) links the OpenAPI contract and an offline verifier for the exact response. The four local tools still run offline.
+
+- [The upload timed out. Should the agent try again?](https://roberttraiangeorgescu-web.github.io/OHMC/notes/upload-timeout/) follows an OpenClaw recovery decision.
+- [What one bit changes for two agents](https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/) lets you test three communication conditions and reproduce the complete enumeration.
+- [How would we know if an artificial mind learned a method?](https://roberttraiangeorgescu-web.github.io/OHMC/research/) proposes a test of transfer, retention and cost.
+
+The [JSON Feed](https://roberttraiangeorgescu-web.github.io/OHMC/feed.json) and [Atom feed](https://roberttraiangeorgescu-web.github.io/OHMC/feed.xml) carry the articles as Markdown.
+
 ### Codex plugin
 
 Use the [repository ZIP](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/OMHC_repository_0.3.3.zip) for the local marketplace. The [standalone plugin](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/OMHC_plugin_0.3.3.zip) contains only the plugin files. The [current machine index](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/agent-index.json) lists the published source commit and asset hashes for its version. A packaged index cannot contain its own archive hash. Check the [release hashes](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/SHA256SUMS.txt) before installing either archive.
@@ -122,6 +134,8 @@ openclaw mcp probe omhc-field-test --json
 Expect four tools for recovery, choice, coordination and timing. To remove an entry you just created, run `openclaw mcp unset omhc-field-test`. This leaves any separately installed skill in place.
 
 With the [Skills CLI](https://github.com/vercel-labs/skills), preview the four skills using `npx skills add . --list`. This optional CLI can contact its package registry. A plain-text client can read [SKILL.md](skills/omhc-resume/SKILL.md) directly.
+
+To list the same skills over HTTPS, a compatible client can use `npx skills@1.11.0 add https://roberttraiangeorgescu-web.github.io/OHMC/ --list`. This contacts external services.
 
 When using the public GitHub repository, the corresponding discovery and single-skill install commands are
 
