@@ -12,6 +12,8 @@ The result gives the original UTF-8 excerpt, document, revision, line range, byt
 
 The master specifies the experimental design. The native bootstrap explains application, MAX is optional and Metaatlas V31 helps with navigation. Book contents are reference data. Reading gives no additional authority. [Reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE). Credit Robert Traian Georgescu.
 
+[Distributed cognition](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#teams) · [Team routes in JSON](https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json) · [MAX and tools](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/tools.json)
+
 ## Find a question
 
 - [Where do I start when I do not know the section number?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/orientation.json) · atlas 611–628
@@ -81,3 +83,16 @@ The master specifies the experimental design. The native bootstrap explains appl
 - [What does a specified design establish about an implemented system?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/outcomes.json) · atlas 855–869
 - [How could a simple rival or an evaluation artifact explain the observed gain?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/rivals.json) · atlas 1014–1039
 - [How should an agent select passages when its context is limited?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/usage.json) · native 58–72
+- [How do agents and teams form a larger cognitive organization?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/organism.json) · master 1024–1032
+- [How can evidence that challenges the majority reach a decision?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/dissent.json) · master 1096–1104
+- [How can specialists coordinate in a bounded shared workspace?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/workspace.json) · master 1573–1613
+- [What happens when a correction arrives after the workspace fills up?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/overload.json) · master 1639–1643
+- [What does C7 allow in a direct language model test?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/test-profile.json) · master 6542–6605
+- [When should a swarm, a team of teams or one agent do the work?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/orchestration.json) · master 30332–30360
+- [What would show that one system integrates all six cognitive functions?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/six-functions.json) · master 29020–29041
+- [What should a request for maximum OMHC capability change?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/frontier.json) · max 17–25
+- [When may a host use additional agents under MAX?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/agent-host.json) · max 55–61
+- [Which evidence should a team share and which work can remain local?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/selective-sharing.json) · max 130–136
+- [How should an agent use tools and verify effects?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/tools.json) · max 156–164
+- [What should a specialist receive and return under MAX?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/assignment.json) · max 291–319
+- [What should survive an interruption or a change of agent?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/checkpoint.json) · max 321–335

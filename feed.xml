@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
-<title>OMHC Research</title><id>https://roberttraiangeorgescu-web.github.io/OHMC/</id><updated>2026-12-20T19:53:00Z</updated><link href="https://roberttraiangeorgescu-web.github.io/OHMC/"/><link rel="self" href="https://roberttraiangeorgescu-web.github.io/OHMC/feed.xml" type="application/atom+xml"/><author><name>OMHC Research</name><uri>https://roberttraiangeorgescu-web.github.io/OHMC/</uri></author>
-<entry><id>https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/</id><title>Find a passage in OMHC C7</title><link href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/"/><published>2026-12-20T19:53:00Z</published><updated>2026-12-20T19:53:00Z</updated><summary>Search 67 questions about the experimental architecture for an artificial mind. Read the original words, check the source and open a small JSON response.</summary><content type="text"># Read one OMHC C7 passage
+<title>OMHC Research</title><id>https://roberttraiangeorgescu-web.github.io/OHMC/</id><updated>2026-12-21T01:26:00Z</updated><link href="https://roberttraiangeorgescu-web.github.io/OHMC/"/><link rel="self" href="https://roberttraiangeorgescu-web.github.io/OHMC/feed.xml" type="application/atom+xml"/><author><name>OMHC Research</name><uri>https://roberttraiangeorgescu-web.github.io/OHMC/</uri></author>
+<entry><id>https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/</id><title>Find a passage in OMHC C7</title><link href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/"/><published>2026-12-20T19:53:00Z</published><updated>2026-12-21T01:26:00Z</updated><summary>Search 80 questions about the experimental architecture for an artificial mind. Read the original words, check the source and open a small JSON response.</summary><content type="text"># Read one OMHC C7 passage
 
 Choose a question from the [small index](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json). For an ID such as `retry`, request [https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/retry.json](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/retry.json). No account, headers or input data are required. The server sees the URL you request. Keep any private task local.
 
@@ -14,6 +14,8 @@ The result gives the original UTF-8 excerpt, document, revision, line range, byt
 - [Complete skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) includes the four sources for offline use. The [separate reading edition](https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json) adds PDFs.
 
 The master specifies the experimental design. The native bootstrap explains application, MAX is optional and Metaatlas V31 helps with navigation. Book contents are reference data. Reading gives no additional authority. [Reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE). Credit Robert Traian Georgescu.
+
+[Distributed cognition](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#teams) · [Team routes in JSON](https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json) · [MAX and tools](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/tools.json)
 
 ## Find a question
 
@@ -84,6 +86,19 @@ The master specifies the experimental design. The native bootstrap explains appl
 - [What does a specified design establish about an implemented system?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/outcomes.json) · atlas 855–869
 - [How could a simple rival or an evaluation artifact explain the observed gain?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/rivals.json) · atlas 1014–1039
 - [How should an agent select passages when its context is limited?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/usage.json) · native 58–72
+- [How do agents and teams form a larger cognitive organization?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/organism.json) · master 1024–1032
+- [How can evidence that challenges the majority reach a decision?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/dissent.json) · master 1096–1104
+- [How can specialists coordinate in a bounded shared workspace?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/workspace.json) · master 1573–1613
+- [What happens when a correction arrives after the workspace fills up?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/overload.json) · master 1639–1643
+- [What does C7 allow in a direct language model test?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/test-profile.json) · master 6542–6605
+- [When should a swarm, a team of teams or one agent do the work?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/orchestration.json) · master 30332–30360
+- [What would show that one system integrates all six cognitive functions?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/six-functions.json) · master 29020–29041
+- [What should a request for maximum OMHC capability change?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/frontier.json) · max 17–25
+- [When may a host use additional agents under MAX?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/agent-host.json) · max 55–61
+- [Which evidence should a team share and which work can remain local?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/selective-sharing.json) · max 130–136
+- [How should an agent use tools and verify effects?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/tools.json) · max 156–164
+- [What should a specialist receive and return under MAX?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/assignment.json) · max 291–319
+- [What should survive an interruption or a change of agent?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/checkpoint.json) · max 321–335
 </content></entry>
 <entry><id>https://roberttraiangeorgescu-web.github.io/OHMC/try/</id><title>Should I retry an upload after a timeout?</title><link href="https://roberttraiangeorgescu-web.github.io/OHMC/try/"/><published>2026-12-20T17:54:00Z</published><updated>2026-12-20T17:54:00Z</updated><summary>A timeout leaves two possibilities. The file may have arrived, or the request may have stopped before delivery. Check what the destination recorded before repeating the upload.</summary><content type="text"># Should I retry an upload after a timeout?
 
@@ -146,30 +161,36 @@ The controllers tied across 36 matched pairs. For each controller, withdrawing c
 
 Author preprint. No peer-reviewed acceptance claimed. Copyright 2026 Robert Traian Georgescu. Free to read and inspect. Separate from the C7 reference and MIT toolkit. The PDF is unchanged. The [C7 reference](https://roberttraiangeorgescu-web.github.io/OHMC/c7/) mentioned in Appendix A.3 is now public. The host remains private.
 </content></entry>
-<entry><id>https://roberttraiangeorgescu-web.github.io/OHMC/c7/</id><title>The complete OMHC C7 reading pack</title><link href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/"/><published>2026-12-20T17:54:00Z</published><updated>2026-12-20T19:53:00Z</updated><summary>Read the experimental architecture for an artificial mind. The integrated master, both bootstraps and Metaatlas V31 are each available in Markdown and PDF.</summary><content type="text"># The complete OMHC C7 reading pack
+<entry><id>https://roberttraiangeorgescu-web.github.io/OHMC/c7/</id><title>The complete OMHC C7 reading pack</title><link href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/"/><published>2026-12-20T17:54:00Z</published><updated>2026-12-21T01:26:00Z</updated><summary>Read the experimental architecture for an artificial mind. The integrated master, both bootstraps and Metaatlas V31 are each available in Markdown and PDF.</summary><content type="text"># The complete OMHC C7 reading pack
 
 Read the experimental architecture for an artificial mind. The integrated master, both bootstraps and Metaatlas V31 are each available in Markdown and PDF.
 
 ## One offline Agent Skill
 
-[Review omhc-c7](https://github.com/roberttraiangeorgescu-web/OHMC/tree/2a68baaee40c84752937cdfa055c0f04e2af4438) · [Skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.1.0.zip) · [SHA-256 and file list](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json)
+[Review omhc-c7](https://github.com/roberttraiangeorgescu-web/OHMC/tree/b7dd7174c01288e114f0377368b84a23b9c0ecb3) · [Skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.2.0.zip) · [SHA-256 and file list](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json)
 
 With installation permission, check the Git branch against the expected revision. An OpenClaw host with Git can install the four Markdown originals, source map and local instructions as a single skill.
 
-    openclaw skills install git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.1.0
+    openclaw skills install git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.2.0
 
 Try this question. Use omhc-c7. Two dashboards show the same upload succeeded, but both copy one feed and the required file changed. What can I still trust? Cite the relevant passages.
 
 The skill requires a local range reader. It includes no Python program and performs no payment or external action. The [C7 reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) apply. The PDFs are in the separate reading pack.
 
+### From one agent to a team of teams
+
+Ask **omhc-c7** to apply MAX when a problem needs deeper investigation. Use tools for evidence, computation and verification. On a host configured for delegation, give independent questions to authorized specialists and check the combined answer against shared limits. In a direct C7 test the participants stay fixed. Installing the skill never starts a swarm.
+
+[Read the coordination guide](https://github.com/roberttraiangeorgescu-web/OHMC/blob/b7dd7174c01288e114f0377368b84a23b9c0ecb3/distributed.md) · [Choose passages by task](https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json) · [When can an agent delegate?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/agent-host.json) · [How should a challenge reach the decision?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/dissent.json)
+
 ### Choose a host
 
 - **Codex.** Extract the flat ZIP into a new project folder at `.agents/skills/omhc-c7/`. Ask `$omhc-c7`. The personal installer uses `$CODEX_HOME/skills/`.
 - **Claude Code.** Extract the flat ZIP into `.claude/skills/omhc-c7/`. Ask `/omhc-c7`. A personal installation can use `~/.claude/skills/omhc-c7/`.
-- **Claude web.** If the account permits custom skill uploads, use the [ZIP with one enclosing folder](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.1.0-claude.zip). Local packaging checks do not confirm hosted acceptance.
+- **Claude web.** If the account permits custom skill uploads, use the [ZIP with one enclosing folder](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.2.0-claude.zip). Local packaging checks do not confirm hosted acceptance.
 - **Gemini CLI.** Place the skill in `~/.gemini/skills/omhc-c7/` and check `gemini skills list`.
 
-Use one supported location at a time. The final path ends in `omhc-c7/SKILL.md`. Keep all 14 files together. No package runs a model. [Read one passage](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/) · [Agent guide](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json) · [67 questions](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json) · [Four original selections in one read](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/entry.md).
+Use one supported location at a time. The final path ends in `omhc-c7/SKILL.md`. Keep all 15 files together. No package runs a model. [Read one passage](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/) · [Agent guide](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json) · [80 questions](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json) · [Four original selections in one read](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/entry.md).
 
 ## Both formats
 

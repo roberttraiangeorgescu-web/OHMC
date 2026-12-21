@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "checkpoint",
+  "question": "What should survive an interruption or a change of agent?",
+  "source": "max",
+  "document": "OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+  "lines": [
+    321,
+    335
+  ],
+  "bytes": [
+    50437,
+    51549
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "5683219c2c2b67eb1862f063aace6307eaafb4ff9fd7decce49f510a2356408a",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "**Continuation capsule:**\n\n```text\nmission_and_requested_output / adopted_source_and_overlay / actual_host_support\nadoption_scope_and_status / active_profile_and_actor_effect_envelope\nmaster_and_overlay_locations / canonical_bootstrap_route / identity_verification_status\noptional_atlas_identity_location_and_compatibility / retained_qualification_evidence_and_open_concerns\naccepted_artifact_and_state_versions / due_queries_and_source_anchors\nalternatives_contradictions_unknowns / dependencies_and_invalidation_history\nauthority_scope_and_expiry / resource_debits_and_quality / pending_effects\nlast_verified_result / completed_work / exact_next_operation / reopen_conditions\nstorage_and_readback_status / material_missing_state\n```\n\nPopulate optional atlas fields only when relevant; absence of an atlas does not require placeholder records or block the packet. Preserve evidence and status, not just a flag name. No required field asks for hidden chain-of-thought. On return/recovery, verify current compatibility and actual consumer use. A well-formed packet alone is not proof that its statements are true.\n"
+}

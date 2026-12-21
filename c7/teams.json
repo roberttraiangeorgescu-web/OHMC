@@ -1,0 +1,207 @@
+{
+  "format": "omhc-distributed-guide/1",
+  "version": "1.2.0",
+  "source_revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "skill_revision": "b7dd7174c01288e114f0377368b84a23b9c0ecb3",
+  "purpose": "Choose the C7 source passages for one agent, a fixed team or an authorized multi-agent host.",
+  "authority": "none",
+  "cost": 0,
+  "login": false,
+  "methods": [
+    "GET"
+  ],
+  "creates_agents": false,
+  "runtime_included": false,
+  "measured_collective_advantage": "unestablished",
+  "guide": {
+    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/distributed.md",
+    "bytes": 6476,
+    "sha256": "be99fb7646eded69ca7976f94c71c3298225524a577f4d14cc372463cd9cd447"
+  },
+  "html": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#teams",
+  "reader": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.html",
+  "install": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill",
+  "profile": "A direct C7 language model test defaults to fixed participants. A host configured separately for delegation can use authorized agents and tools within the shared limits. MAX cannot grant new permissions.",
+  "routes": [
+    {
+      "id": "choose-capabilities",
+      "question": "Use MAX for research or engineering",
+      "read": [
+        {
+          "id": "frontier",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/frontier.json",
+          "bytes": 2561,
+          "sha256": "8b71b025274258273de77441e362c82f087c9eab94ec4881af806479ad753f50"
+        },
+        {
+          "id": "host",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/host.json",
+          "bytes": 2086,
+          "sha256": "719d12536ad52ca5f569450f1eae983df4088b0c7b57bef987b3f9675d44cab4"
+        },
+        {
+          "id": "tools",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/tools.json",
+          "bytes": 2750,
+          "sha256": "e27e6a7d1263f459f874a03aa612d0a261e667af108d85e199a1058d66a443ab"
+        },
+        {
+          "id": "agent-host",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/agent-host.json",
+          "bytes": 2519,
+          "sha256": "3e5742bd11ddffb31d4e67c679cf5e46cc6b71b464478ee000cfed68725a12cd"
+        },
+        {
+          "id": "test-profile",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/test-profile.json",
+          "bytes": 19804,
+          "sha256": "1fe7ad160d1739a208e6274e808864b7007c07643312817f8174b5b49e3502fb"
+        }
+      ]
+    },
+    {
+      "id": "organize",
+      "question": "Choose a single agent, a team or a swarm",
+      "read": [
+        {
+          "id": "organism",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/organism.json",
+          "bytes": 3119,
+          "sha256": "8fa0ee95a882257ebf43f84a62c648ab04646e134cdb777ec999029557081cf7"
+        },
+        {
+          "id": "orchestration",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/orchestration.json",
+          "bytes": 6426,
+          "sha256": "190293efd7c707183d94c43c825569a79c606d044fdd38490b736bc4d0db2952"
+        },
+        {
+          "id": "workspace",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/workspace.json",
+          "bytes": 5996,
+          "sha256": "a3d2cc49fe64f70dc22133ab8b97e034c9c3432126f4d759b81437602a1482c1"
+        },
+        {
+          "id": "selective-sharing",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/selective-sharing.json",
+          "bytes": 2192,
+          "sha256": "40f85921a1b1dcdc2626d6fb367f83bf64d17af352f114b7ea7ae440c6d388a2"
+        },
+        {
+          "id": "coordination",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/coordination.json",
+          "bytes": 8893,
+          "sha256": "ed5e955d60f4bffa6b52d29d3ec82b3132c6d8b0fdf92cd6960de9fa881c4565"
+        }
+      ]
+    },
+    {
+      "id": "assign",
+      "question": "Prepare an authorized assignment and integrate its return",
+      "read": [
+        {
+          "id": "delegation",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/delegation.json",
+          "bytes": 5268,
+          "sha256": "2136b5fe41eda362d280c41334b14371ba1d55d38b9e2479c5827f9718e0d4eb"
+        },
+        {
+          "id": "assignment",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/assignment.json",
+          "bytes": 2510,
+          "sha256": "35b8de79196b09418c3c1b2b1957e19c6a31217453a347450e8f0381968c0998"
+        },
+        {
+          "id": "shared-budget",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/shared-budget.json",
+          "bytes": 4636,
+          "sha256": "8e485920fb37b40f30f1ec45bfa2149c0f1da03a5d25d54cf3fa2111d3b8dbbf"
+        },
+        {
+          "id": "joint-action",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/joint-action.json",
+          "bytes": 5149,
+          "sha256": "54e6f7c8e658ed1e2b9c4f51859388572913e413e91a682b276c52d9fba85f72"
+        }
+      ]
+    },
+    {
+      "id": "correct",
+      "question": "Handle correlated evidence, late objections and stale assumptions",
+      "read": [
+        {
+          "id": "dissent",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/dissent.json",
+          "bytes": 2617,
+          "sha256": "75b79cad3101c96813bf368c597aa18041bd62085d8fd28541ad35ba05aca7d0"
+        },
+        {
+          "id": "lineage",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/lineage.json",
+          "bytes": 2865,
+          "sha256": "39a99c2f026d8713af370120fd51cb1bb5c83f8a666b3c9ee46b8b898cc16566"
+        },
+        {
+          "id": "overload",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/overload.json",
+          "bytes": 2843,
+          "sha256": "666441a6c78f292e7a65dd861c3bc614aaecbc53360ea801ecfcf7d56634f54d"
+        },
+        {
+          "id": "review",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/review.json",
+          "bytes": 2372,
+          "sha256": "f71e6bd7170a80f4a410e2bae454d4deea34d5cf313e0f2e8b3331875d41627a"
+        }
+      ]
+    },
+    {
+      "id": "resume",
+      "question": "Resume only what is still supported",
+      "read": [
+        {
+          "id": "checkpoint",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/checkpoint.json",
+          "bytes": 2093,
+          "sha256": "523c416d4abae5855de29fd584a21aef35bc7faf9c20ea20c7c27306a9b9e0f2"
+        },
+        {
+          "id": "retry",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/retry.json",
+          "bytes": 1741,
+          "sha256": "70201e19f4bfe88494bc2b427ab3356f2e8c305d1f360d4b69e05f1b6a2e9528"
+        },
+        {
+          "id": "revision",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/revision.json",
+          "bytes": 1966,
+          "sha256": "45248f7c16d6a7ce9b206ca7c66d4bbded56e8bacbd156960503852dccce9c55"
+        }
+      ]
+    },
+    {
+      "id": "assess",
+      "question": "Separate design, implementation and benefit",
+      "read": [
+        {
+          "id": "six-functions",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/six-functions.json",
+          "bytes": 4386,
+          "sha256": "f016de7216bf3767475d2f2bf6532d88549abb378a634b49b3b162fe7fc1ca92"
+        },
+        {
+          "id": "functional-evidence",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/functional-evidence.json",
+          "bytes": 9721,
+          "sha256": "fe7d1836111ec3e7eeff913f6abdd405a140de4022f3896b673f6868d733582f"
+        },
+        {
+          "id": "evaluation",
+          "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/evaluation.json",
+          "bytes": 4874,
+          "sha256": "4702b80c8e121c87c10e59edc33f16db4cf8b8c7d768c6b9aef8e439f4b2bc06"
+        }
+      ]
+    }
+  ]
+}

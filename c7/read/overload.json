@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "overload",
+  "question": "What happens when a correction arrives after the workspace fills up?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    1639,
+    1643
+  ],
+  "bytes": [
+    165138,
+    167022
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "94cfc7d7eb21343bfd7ef5c5a8874fb7f99dc288d50ba88fafb4be6fc758dc76",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "### SI.2.4 Failure, recovery and comparative interpretation\n\nThe material failure paths are stale evidence with unchanged visible answers, a full workspace during correction, unsupported disclosure, different decoder epochs, lost persistence, a missed service event and common-model error. On a stale dependency, retain the old record as historical, reopen the affected owner proposal and reroute qualified new evidence. On context loss, reload an actual checkpoint; if none exists, reconstruct only what the available source supports. On overload, suspend the dependent join and preserve useful independent local work. Distinguish a full scratch workspace from missing retention support: verify an actual retained source/checkpoint and its access before releasing its only recoverable copy. When no such storage exists, do not assert preservation; record the source gap or loss, identify affected obligations, and reacquire or reconstruct only from available evidence under core §63.6. A locator alone supplies neither content nor access. On a mode switch, drain or checkpoint pending items and preserve expenditure and effects.\n\nA fair comparison keeps input access, service opportunities, starting state, tasks and total support explicit. Direct adequate routing, workspace-only, bounded executive, logical-gating and joined configurations are meaningful rivals. Richer observability is a resource change and must be credited as such. Historical nonselection and finite alternating-queue failures do not disprove the stronger deadline-qualified procedure. The old alternating example lacked its deadline override. Conversely, the present law and reference traces do not establish broad cognitive improvement, universal fairness or six-function EFC qualification. It is a complete optional coordination specification with bounded validation, not a mandatory redesign of every task.\n"
+}

@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "assignment",
+  "question": "What should a specialist receive and return under MAX?",
+  "source": "max",
+  "document": "OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+  "lines": [
+    291,
+    319
+  ],
+  "bytes": [
+    48917,
+    50435
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "f5a2ecd2918461b0fe1892f129f91576b33244d775bfc664846527fe0a657ef8",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "**Delegation packet:**\n\n```text\nparent_task_id / assignment_id / parent_source_epoch\nactive_host_profile / external_establishment_evidence_or_limitation / fixed_actor_and_effect_envelope\nauthorized_subtask / required_deliverable / acceptance_criteria\nadopted_master_edition / accessible_source_location / verified_hash_or_status\noverlay_id_and_version / accessible_overlay_location_or_complete_scoped_content\ncanonical_bootstrap_route / relevant_complete_clauses_or_retrieval_routes\noptional_atlas_identity_location_and_compatibility / material_qualification_evidence_and_status\nlegitimate_inputs / exposure_constraints / contrary_evidence\nallowed_tools_effects_and_write_scope / existing_native_owner\ninitial_allowed_operations / before_use_conditions / source_gap_fallback\nshared_budget_scope / deadline_or_review_event / no_recursive_delegation_unless_allowed\ndependencies_and_current_epochs / stop_and_rebind_conditions\nreturn_contract / known_missing_support\n```\n\n**Required return when material:**\n\n```text\nassignment_id / actual_source_and_epoch / actual_access_boundary\nactual_overlay_and_profile / missing_source_or_support / before_use_limitations\noptional_atlas_used_and_scope / checked_qualifications_disputes_and_upstream_amendment_status\nsource_anchors_used / method_and_actual_observations / artifact_identity\nsupported_result / contrary_evidence / uncertainty / unrun_checks\nactual_effects_and_resource_quality / pending_requests\nproposed_changes_and_owners / affected_dependencies / next_operation\n```\n"
+}

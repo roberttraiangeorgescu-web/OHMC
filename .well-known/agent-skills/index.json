@@ -31,10 +31,10 @@
     },
     {
       "name": "omhc-c7",
-      "description": "Consult or apply OMHC C7 (also called OHMC), an experimental blueprint for an artificial mind. Use for OMHC source questions, the Metaatlas, the native or MAX bootstrap, or when the user asks for an OMHC analysis of another problem.",
+      "description": "Consult or apply OMHC C7 (OHMC), an experimental blueprint for an artificial mind. Use for OMHC source questions, Metaatlas, native or MAX work, and OMHC coordination of tools, AI agents, swarms or teams of teams.",
       "type": "archive",
-      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.1.0.zip",
-      "digest": "sha256:9345a75a7d13f7e4928104c49353458172da6ce78653952d6c189e5f1b90ece9"
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.2.0.zip",
+      "digest": "sha256:c1c08aaad8cc694b9ee21ea0617e1dbf3dc2836db116d319babeadaa9211e6f6"
     }
   ]
 }

@@ -4,11 +4,15 @@ OMHC stands for Ontodynamic Meta-Hyperstructural Cognition. This is an experimen
 
 **Start with [SKILL.md](SKILL.md).** For a first application [entry.md](entry.md) puts four verbatim selections in one small read. On a specific question go directly to the applicable source. For example, an operation can have succeeded even if the caller received no answer. Check [the actual terms for a retry](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json).
 
+## Use MAX with tools or a team
+
+[Distributed cognition and agent coordination](distributed.md) explains how one agent, a fixed team or a host configured for delegation can apply OMHC. Search the local map for `frontier`, `agent-host`, `orchestration` or `assignment`. [Browse the source passages online](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.html#q-organism).
+
 ## Find a passage
 
 | Question | File | How to use it |
 | --- | --- | --- |
-| What kind of question do I have? | [routes.json](routes.json) | Look up one of 67 questions. Each has a document key, exact lines, bytes and a SHA-256 digest. The first 25 retain the [original map](reference.json). |
+| What kind of question do I have? | [routes.json](routes.json) | Look up one of 80 questions. Each has a document key, exact lines, bytes and a SHA-256 digest. The first 25 retain the [original map](reference.json). |
 | I have a section number or phrase | [headings.tsv](headings.tsv) | Search a single line by title, key or number. It lists 2,306 heading-like lines. The fence column flags a Markdown code fence. A match, even outside a fence, might be a repetition, example or notice. Check the surrounding text. |
 | I have a line or an offset | [blocks.jsonl](blocks.jsonl) | Stream one JSON object per line. The 963 non-overlapping windows cover every byte of the four sources, usually up to 8,192 bytes each. A single longer line stays intact, up to 15,104 bytes. Join neighbors to recover an entire clause. |
 | Which file is authoritative? | [reference.json](reference.json) | Map keys to original paths and whole-file digests. The master governs the design. Native explains application. MAX is optional. The atlas aids navigation. |

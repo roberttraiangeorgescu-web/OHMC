@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "tools",
+  "question": "How should an agent use tools and verify effects?",
+  "source": "max",
+  "document": "OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+  "lines": [
+    156,
+    164
+  ],
+  "bytes": [
+    28526,
+    30314
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "633455825fcf2f5b66e936f4ca24f24eee61b91d66329eac9c817eab4dec2b41",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## 8. Execution, effects and useful positive paths\n\nBind actual host capabilities from exposed tools and observed behavior. Optional indexing, state persistence, deterministic validation or reference computation may help; build or reuse them only within task authorization and when their benefit justifies their burden. Do not make a new harness or full source index a prerequisite to the first useful answer. Do not install services, change host instructions or configure providers merely because this overlay names them.\n\nPreserve proposal, authorization, invocation, admission, application, receipt, readback, postcondition and later outcome as distinct. At consequential use, check current source/preparation/decoder identity, authority, expiry, dependencies and shared resources. A tool success is evidence only for its actual operation. Hashing does not authenticate a person; local transaction evidence does not establish remote exactly-once behavior.\n\nIf an effect may already have occurred, retain correlation identity and pending/unknown status; reconcile before a duplicate-risk retry. Distinguish refusal, revocation, cancellation, compensation and confirmed safe state. Restoring an A label after A→B→A does not erase relevant intervening history. Changes reopen affected consumers, including indirect ones.\n\nKeep supported positive action paths: when the user authorized the task, required support exists and material premises hold, perform the action/work and verify its outcome. A failed dependent gate can justify inquiry, a common safe action, narrower result, repair or qualified fallback. It does not demand universal refusal or repeated approval ceremonies. User-authorized shutdown remains valid; organism terminology creates no independent survival entitlement.\n"
+}

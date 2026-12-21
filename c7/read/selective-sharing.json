@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "selective-sharing",
+  "question": "Which evidence should a team share and which work can remain local?",
+  "source": "max",
+  "document": "OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+  "lines": [
+    130,
+    136
+  ],
+  "bytes": [
+    23034,
+    24236
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "1b3de712ebc73d5027274f40dcf203ffa3fb4b10021e7f3ad569c2ced8728628",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## 6. Distributed holonic work and qualified shared availability\n\nPreserve differentiated local processing, overlapping coalitions and selective shared use where their consequences are material. Name the actual participants/contexts, legitimate local inputs, retained state, exported result, receiving consumer and useful return. Distinguish a pooled-information comparator from a realizable local policy.\n\nAn emulated shared cognitive field means supported selective availability and interaction. It does not establish a physical field, universal clock, complete global snapshot, undisclosed neural access or evidence independence. Local and joined work can coexist; a failed join need not invalidate a valid local result. A coordinator can route and synthesize, but cannot acquire exclusive truth, evidence, memory or action authority.\n\nKeep a contrary-evidence and re-evaluation route. Preserve meaningful disagreement and actual source dependence. A majority vote, three agreeing prompts or a differently named reviewer cannot replace a derivation, valid source, discriminating test or scoped unresolved result. Independent review must describe the actual information and error-dependence boundary.\n"
+}

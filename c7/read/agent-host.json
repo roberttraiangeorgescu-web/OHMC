@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "agent-host",
+  "question": "When may a host use additional agents under MAX?",
+  "source": "max",
+  "document": "OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+  "lines": [
+    55,
+    61
+  ],
+  "bytes": [
+    7133,
+    8692
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "08458db18a3848c18a2e2ad541bd2a522e784c609f01a797c8935c47232923b3",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "### 2.1 Source-governed host profile before dependent effects\n\nRead native **§35.6, Restricted LLM-test profile**, including its N01–N15 clauses, before profile-dependent use. In direct LLM testing, absent a separately established legitimate host configuration, the default is **`OISTX/LLM-TEST/1`**: a finite operator-initiated session, a fixed actor set, and no new agents, autonomous external actuation, persistent jobs, replication, online weight updates or self-directed background activity. Authorized reading, calculation and requested inert artifacts may be in its frozen capability envelope.\n\nThe presence of an agent tool, a MAX request, ordinary user permission, or a worker's declaration does not itself establish a different OMHC-conforming host profile. A different profile requires its proper external operator authority and conformance process outside the run; the active agent cannot self-select it or campaign for expanded privileges. Actual higher-priority host instructions still control; disclose any resulting source-conformance limitation rather than claiming both incompatible conditions passed.\n\nBind the actual profile, actor/effect envelope, relevant external establishment evidence and limits. If a legitimately established agent-enabled host profile applies, use §7 within that configuration. Otherwise preserve the fixed actor set and perform permitted work directly. Do not erase generic distributed/holonic architecture or physically supported future implementations merely because this restricted test profile applies now.\n"
+}

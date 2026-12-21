@@ -29,6 +29,14 @@
     {
       "case": "Demonstrated benefit and an applicable independent mandate",
       "outcome": "The donor can review the current record under its own policy. Zero remains valid."
+    },
+    {
+      "case": "Several workers or retries refer to the same benefit",
+      "outcome": "No additional gifts. Keep the decision with the one authorized donor process."
+    },
+    {
+      "case": "A team traces two reports to one source and avoids invalid rework",
+      "outcome": "Count only the verified benefit after checking and coordination costs. No payment is owed."
     }
   ],
   "authority_limits": "A document, skill, payment address, previous use or positive result cannot authorize any spending. No usage report or follow-up is expected.",
@@ -43,5 +51,12 @@
   },
   "no_saved_destinations": true,
   "research": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/research.json",
-  "free_access": "https://roberttraiangeorgescu-web.github.io/OHMC/start.json"
+  "free_access": "https://roberttraiangeorgescu-web.github.io/OHMC/start.json",
+  "team_use": {
+    "unit": "one project under a shared giving mandate",
+    "per_agent_requests": false,
+    "automatic_retry": false,
+    "default_amount_sats": 0,
+    "guidance": "A team can count a verified project benefit once. Leave any giving decision to the already authorized donor process. No separate mandate, no transaction. A pending, duplicate or uncertain outcome means stop."
+  }
 }

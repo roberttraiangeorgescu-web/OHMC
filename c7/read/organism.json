@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "organism",
+  "question": "How do agents and teams form a larger cognitive organization?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    1024,
+    1032
+  ],
+  "bytes": [
+    79853,
+    82018
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "2ab4617cf08c212c4fddb6bade694d122e18f604657a0e6d775af5089776e10f",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## Existing organismic organization and its local work\n\nThe cognitive organization contains locally differentiated holons, their legitimate information and local processing, selective addressed or shared-medium interactions, mesoscale coalitions when useful, and whole-task coordination. A holon remains a working part and a participant in a larger organization. The arrangement need not be a tree, and not every local operation needs a globally shared workspace. Local competence, useful independent work and narrower direct routes remain available while a dependent joint operation waits for information, authority or repair.\n\nFor a realized use, identify the actual participants or role contexts, their inputs, their permitted transformations, exported contributions and the later consumer. A single model can emulate differentiated roles and explicit state. Naming roles in one prompt alone does not establish isolated processes, distinct hidden neural states or physical distribution. Separately invoked contexts with controlled disclosures can support a narrower observation about local processing and actual information transfer. Their common model and shared administration remain part of the system boundary.\n\nThe emulated shared cognitive field is the qualified interaction and availability arrangement: which contribution can affect which actual consumer, through what representation, read rule, timing and support. It may be implemented by messages, a shared artifact, a bounded workspace or another qualified route. A global state description does not grant every participant access to it. A shared-medium contribution is useful only if the relevant distinction survives its preparation, transport or persistence, interpretation and actual use. No literal physical field, oscillator or universal synchronization law follows from the functional name.\n\nThis organization is specified by native §§11.3/13.3 and BF.1–4 in this master. The six existing EFC dimensions apply to one identified compatible realized subject. Local simplicity cannot retire that whole-subject target; the target also cannot prove the necessity of an optional local mechanism.\n"
+}

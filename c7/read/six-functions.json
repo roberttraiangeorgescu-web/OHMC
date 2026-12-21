@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "six-functions",
+  "question": "What would show that one system integrates all six cognitive functions?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    29020,
+    29041
+  ],
+  "bytes": [
+    2744157,
+    2747555
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "7a6d3c3ffb3bc7877bbca26d8f66de1c631b62f46251aa97da779a474361fc2f",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## BF.6 Joint EFC qualification and theory-relative research\n\n### BF.6.1 Qualification subject\n\nThe project target treats the six existing EFC functions as constitutive, cross-cutting properties of its intended cognition. This does not make every trivial task activate six explicit modules, or imply that other useful systems cannot exist. A qualified implementation may be distributed, implicit, sequential or multi-rate. The profile is not a phenomenal-consciousness certificate.\n\nBefore an assessment, bind system boundary, actual host/build/model/configuration, allowed within-interval adaptation, task family, information access, instruments, interval and outcome horizon. Freeze operationalizations and meaningful success/failure/inconclusive criteria before confirmation. Preserve actual version changes and their dependency consequences. An assessment can use earlier suitable execution evidence if its subject and relevance remain qualified; source adoption itself is not such evidence.\n\n| Canonical dimension | Required functional evidence | Essential alternative or failure control |\n|---|---|---|\n| Selective availability | Relevant content reaches permitted consumers with consequential use | Mere shared storage, indiscriminate broadcast and unauthorized recipients. |\n| Flexible cross-process use | Supported content influences distinct relevant operations | Repeated narration, duplicated evidence roots and added context/compute. |\n| Operational self-model | Actual self/capability variation changes supported prediction or control | Equally informed direct estimator, confabulated telemetry and report-only mechanism. |\n| Metacognitive regulation | Supported signals appropriately regulate inquiry, verification, allocation or stopping | Bad calibration, generic throttling, no-change successes and controller substitutes. |\n| Temporal integration | Needed history, commitments and delayed consequences persist through the claimed interval/transitions | Unconsumed memory, stale versions, reset environmental state and backdated predictions. |\n| Recurrent adaptive coordination | Qualified feedback affects later relevant cognition across the supported routes | Ignored/stale feedback, redundant pathways, generic damage from ablation and unauthorized updates. |\n\nJoint assessment is not a sum of separate demonstrations from incompatible systems. Examine shared resources, common evidence, conflicting clocks, switching, loss of a supporting route and the actual receiving joins. A single intervention may inform several dimensions without becoming several independent replications. Mechanism deletion, temporary corruption, sham deletion, replacement and learning without a route address different hypotheses. Useful redundancy can preserve a function after one route is removed.\n\n### BF.6.2 Realization qualifiers\n\nPersistence tests storage, restoration, continuity and expired obligations over the claimed interval. Distribution tests actual participants, information partitions and communication/common-root failures. Multi-rate qualification tests declared sampling/update rates, age, latency, shared burden and phase/transition effects. Embodiment tests actual action–observation contingencies, geometry, transduction, support and effect limits. Each qualifier may pass, fail or remain unassessed independently of the other qualifiers, and none is an extra EFC dimension.\n"
+}

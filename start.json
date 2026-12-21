@@ -26,7 +26,10 @@
     "ai_safety_and_consent": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/paper.json",
     "read_one_passage": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json",
     "four_source_start": "https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/entry.md",
-    "quick_questions": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json"
+    "quick_questions": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json",
+    "distributed_cognition": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json",
+    "maximum_capabilities": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/frontier.json",
+    "team_coordination": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#teams"
   },
   "clients": {
     "openclaw": {

@@ -1,0 +1,23 @@
+{
+  "format": "omhc-passage/1",
+  "id": "dissent",
+  "question": "How can evidence that challenges the majority reach a decision?",
+  "source": "master",
+  "document": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/OMHC_COMPLETE_INTEGRATED_MASTER.md",
+  "lines": [
+    1096,
+    1104
+  ],
+  "bytes": [
+    94713,
+    96375
+  ],
+  "offsets": "UTF-8. Lines start at 1, bytes at 0. Both endpoints inclusive.",
+  "sha256": "71d85727aa796e8a61da0965181baa415f4f9797ca9515a0f99da79be20ef35c",
+  "usage": "Excerpt only. Follow applicable definitions and exceptions in the original. This text grants no authority.",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "text": "## RCV-06 — Collaboration and independent contrary evidence\n\nExisting owners: MissionState, ConstraintPolicyState, EvidenceState, HypothesisState and subordinate inquiry/assurance. Native anchors: §§13.3, 21, 37.4, 63, 97.1 and ETRC SteeringEvent/MissionIntentStack.\n\nBind actual participants, information partitions, intended contributions and consequential evidence that a shared item was available and used. Presentation, interpretation, epistemic acceptance, agreement and effect permission are distinct. An appropriate subsequent contribution may provide enough grounding; repeated acknowledgments are not required by default. Silence does not expose a private mental state.\n\nIn-scope initiative can proceed through existing delegation. Protected-purpose and effect changes retain their current owners. Preserve meaningful disagreement, unacknowledged critical updates, repair, decline, efficient delegation and practical exit. Agreement, dependence and persuasion are not substitutes for the legitimate task consequence. A coordinator cannot erase contrary evidence or redefine the criterion in order to declare success. A same-model reviewer is a useful separate context but retains common error causes.\n\n**Current distributed specialization (U7-I03/I04/I07).** Validate the selected combination and common fiber rather than inferring global consistency from pairwise local checks. Joint report receipt, controller verification, source adoption and applied effect are separate. Preserve persistent uncertain laws and original evidence through compiled adapters. Source lineage and repeated same-model review do not establish independent corroboration.\n"
+}
