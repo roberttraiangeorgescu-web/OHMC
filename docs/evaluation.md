@@ -2,6 +2,8 @@
 
 The answer is **unmeasured** until an independent comparison shows what changes. There are two different experiments.
 
+For one real project, see [the optional private review](project-review.md). It can preserve a baseline across sessions and describe a trade-off. An observation in that format cannot replace a controlled comparison.
+
 ## 1. Check what the software computes
 
 Run these commands from the repository root with Node.js 20+ and Python 3.10+.

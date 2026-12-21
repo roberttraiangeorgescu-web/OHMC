@@ -83,20 +83,20 @@
     },
     "referenceSkill": {
       "name": "omhc-c7",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "manifest": {
         "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
-        "sha256": "6416136112562100e62441c00b471ebe9ad57eada568fd3a669adf164fb41e81",
-        "bytes": 6531
+        "sha256": "71009abe27f9c0e839464c0ac67b2c3d79445b813b7ecbc15474c6d534d716ca",
+        "bytes": 7267
       },
-      "scope": "Four original C7 Markdown works with MAX v2.2.0, the native bootstrap and Metaatlas V31. Includes guidance on tools, individual work and distributed cognition. The host provides all execution and permissions.",
+      "scope": "Four original C7 Markdown works with MAX v2.2.0, native bootstrap and V31 Metaatlas. Guidance covers tools, teams and optional project reviews. Hosts supply execution, state and permissions.",
       "authority": "none",
-      "review": "https://github.com/roberttraiangeorgescu-web/OHMC/tree/b7dd7174c01288e114f0377368b84a23b9c0ecb3",
+      "review": "https://github.com/roberttraiangeorgescu-web/OHMC/tree/e3cf19c5c835a0f14ddf9929e3ba06bcea492ec2",
       "license": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
       "archive": {
-        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.2.0.zip",
-        "bytes": 2006036,
-        "sha256": "c1c08aaad8cc694b9ee21ea0617e1dbf3dc2836db116d319babeadaa9211e6f6",
+        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.3.0.zip",
+        "bytes": 2010145,
+        "sha256": "8913d4eceac131f6e1cb12247477703a6224aded4ff7b2303c7bf04d6b104b46",
         "root": "SKILL.md",
         "folder": "omhc-c7"
       },
@@ -106,24 +106,24 @@
           "openclaw",
           "skills",
           "install",
-          "git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.2.0"
+          "git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.3.0"
         ],
-        "expectedCommit": "b7dd7174c01288e114f0377368b84a23b9c0ecb3",
+        "expectedCommit": "e3cf19c5c835a0f14ddf9929e3ba06bcea492ec2",
         "clawhubListed": false
       },
       "includedInToolkit": false,
       "donationRequired": false,
       "claudeUpload": {
-        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.2.0-claude.zip",
-        "bytes": 2006276,
-        "sha256": "e26b167b8636be5533273ab96b28db2e5673d3ad3cef61e04e6ca74c279633d7",
+        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.3.0-claude.zip",
+        "bytes": 2010433,
+        "sha256": "a89fe970c4fe1b5316cc2e9e9f99d5703d91858474a941d61328417ebf2a312a",
         "root": "omhc-c7/SKILL.md",
         "upload": "Use only where custom skill uploads are enabled. Folder layout checked locally."
       },
       "reader": {
         "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json",
-        "bytes": 4449,
-        "sha256": "f9a850823b7e50bebbc24598273004176a2a69067101ee5422d4d0c73f8901cb"
+        "bytes": 4654,
+        "sha256": "43c295a112dd707d2bd22dec6b867ec403f927edd0d61b38d758aeb22cc23adb"
       },
       "questionCount": 80,
       "questions": {
@@ -134,22 +134,27 @@
       "distributed": {
         "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json",
         "bytes": 8094,
-        "sha256": "eff98f6c97fdb1d7c3e5faa3062dd0b4f5b3b1e7084f9b62108665746fcaf710"
+        "sha256": "5594212512727acc63fbed0b7ab53da746121351d7d3ed5d9ed069c76fd74db2"
       },
-      "guide": "docs/distributed-cognition.md"
+      "guide": "docs/distributed-cognition.md",
+      "projectReview": {
+        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/review.json",
+        "bytes": 2734,
+        "sha256": "183400f4cfc06e2199e05b7513e6a4fe36d05498ce40edb9da537c8132923d5e"
+      }
     }
   },
   "web": {
     "site": "https://roberttraiangeorgescu-web.github.io/OHMC/",
-    "siteCommit": "7530ecf73a56c346b32929d57a053b7a7795a6f2",
+    "siteCommit": "078d6bf9da822fee58e712bd25f1097394478560",
     "editions": {
       "path": "docs/lookup/editions.json",
-      "sha256": "517172cf2e7000563afed6cd1b7369057234d7bdb725e9f054142a016fe3c850"
+      "sha256": "c1489e89e509a7262d91252e2b7512fed28934a4c5d36b32629932b529b860b7"
     },
     "start": {
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/start.json",
-      "sha256": "bcf9586621761ea805b8f18858cefaf67ac23edff7781131a02d7d8f45b838f7",
-      "bytes": 3758
+      "sha256": "43e63e34a57075990ba0116db58c4f8ac24c16b9e2e99d7c00196c9913d38215",
+      "bytes": 3999
     },
     "firstUse": {
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json",
@@ -182,8 +187,8 @@
     },
     "supportGuide": {
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/support/policy.json",
-      "sha256": "120abc0053c261b96f64d58ed2de4995c861789a63e656b9c65ebed0bd838952",
-      "bytes": 3076
+      "sha256": "369b13c3b555a8c44643c76c0ad33d477b4bac66751d9a61c450c5fb93c871ae",
+      "bytes": 5940
     },
     "agentGuide": "https://roberttraiangeorgescu-web.github.io/OHMC/agents/",
     "directory": "https://roberttraiangeorgescu-web.github.io/OHMC/llms.txt",
@@ -214,7 +219,7 @@
       "count": 80,
       "pins": {
         "path": "docs/lookup/reader-pins.json",
-        "sha256": "e44ff3729d8b5f6eb6834e90874c635c8d55e0f401dd1f22c5e3c8dc6391c951"
+        "sha256": "e191b200561fc944742d7ff6665bc6f15467d9d90aed67b1915f24eb01a5470f"
       },
       "verifier": {
         "path": "docs/lookup/check.py",
@@ -242,7 +247,7 @@
       },
       "pins": {
         "path": "docs/lookup/pins.json",
-        "sha256": "d04baa38f5efc98e1bafb8d9a065dbfbbc7d40a544bd1ac35e2b7169cb262069"
+        "sha256": "7a0a40ccf9a0f36c2bbb670bbec352cb0889bd6424e660a35abe72d7de360418"
       },
       "verifier": {
         "path": "docs/lookup/check.py",
@@ -252,9 +257,44 @@
       "authority": "none"
     }
   },
+  "projectReview": {
+    "format": "omhc-project-review/1",
+    "enabledByDefault": false,
+    "transmitsData": false,
+    "authority": "none",
+    "guide": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/review.json",
+      "bytes": 2734,
+      "sha256": "183400f4cfc06e2199e05b7513e6a4fe36d05498ce40edb9da537c8132923d5e"
+    },
+    "docs": {
+      "path": "docs/project-review.md",
+      "sha256": "f2e0796b244148a879474182122a2223a0dbb298630fb30216e77577fdea2873"
+    },
+    "helper": {
+      "path": "scripts/project_review.py",
+      "sha256": "43d2b7a3403f6ce4d0e68a132a07aa956f88601e464017c2c183ac57a4eedc2e"
+    },
+    "schema": {
+      "path": "docs/project-review.schema.json",
+      "sha256": "8eb7ff9a0493bd68a02b8f4fd02f1dd57607e7e4660a15c4b52a78014e9a20b6"
+    },
+    "before": {
+      "path": "docs/review/project-before.json",
+      "sha256": "8baa3d0d58c5da1b6920c052a86d017f6df66b9a27712be217b14297b8212f66"
+    },
+    "after": {
+      "path": "docs/review/project-after.json",
+      "sha256": "73f208c18a96878f0548ecb61d11973da83ca0ae465e21e54b630bf410171749"
+    },
+    "example": {
+      "path": "docs/review/project-review.json",
+      "sha256": "478e1ca29d5e03900962770e2e4e1484686a6f3c89d3c91fd1b222a2e57d7e9e"
+    }
+  },
   "research": {
     "path": "research.json",
-    "sha256": "d5b412e9d9a6f889464f896ea62cac7706357ad738926a449b6dfcf04941ff72"
+    "sha256": "f405f8ec69219b429fc154d442dd5127c3a1ac5edac62e945d676bb6db0a5661"
   },
   "skills": [
     {

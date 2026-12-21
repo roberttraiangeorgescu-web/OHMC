@@ -1,0 +1,15 @@
+{
+  "project": "demo-17",
+  "conditions": "batch-A-v1",
+  "metric": "verified_errors",
+  "direction": "lower",
+  "cost_unit": "seconds",
+  "budget": 600,
+  "baseline": {
+    "method": "usual-review",
+    "kind": "observed",
+    "value": 2,
+    "cost": 300,
+    "evidence": "check-A"
+  }
+}

@@ -16,7 +16,7 @@ test('the C7 text skill, reading pack and manifesto are distinct from the toolki
   assert.equal(edition.referenceRevision,idx.knowledge.revision)
   assert.equal(createHash('sha256').update(read(idx.web.editions.path)).digest('hex'),idx.web.editions.sha256)
   assert.equal(skill.name,'omhc-c7')
-  assert.equal(skill.version,'1.2.0')
+  assert.equal(skill.version,'1.3.0')
   assert.equal(skill.questionCount,80)
   assert.equal(skill.distributed.url,site+'c7/teams.json')
   assert.match(skill.distributed.sha256,/^[a-f0-9]{64}$/)
@@ -25,7 +25,7 @@ test('the C7 text skill, reading pack and manifesto are distinct from the toolki
   assert.ok(read(skill.guide).length>0)
   assert.equal(skill.archive.root,'SKILL.md')
   assert.equal(skill.claudeUpload.root,'omhc-c7/SKILL.md')
-  assert.equal(skill.claudeUpload.sha256,'e26b167b8636be5533273ab96b28db2e5673d3ad3cef61e04e6ca74c279633d7')
+  assert.equal(skill.claudeUpload.sha256,'a89fe970c4fe1b5316cc2e9e9f99d5703d91858474a941d61328417ebf2a312a')
   assert.deepEqual(idx.web.reader.methods,['GET'])
   assert.deepEqual(idx.web.reader.argv,['python','docs/lookup/check.py','--reader','{id}'])
   assert.equal(idx.web.reader.passage,site+'c7/read/{id}.json')
@@ -42,10 +42,10 @@ test('the C7 text skill, reading pack and manifesto are distinct from the toolki
   assert.equal(skill.installRequiresPermission,true)
   assert.equal(skill.donationRequired,false)
   assert.equal(skill.authority,'none')
-  assert.deepEqual(skill.openclaw.argv,['openclaw','skills','install','git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.2.0'])
-  assert.equal(skill.openclaw.expectedCommit,'b7dd7174c01288e114f0377368b84a23b9c0ecb3')
+  assert.deepEqual(skill.openclaw.argv,['openclaw','skills','install','git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.3.0'])
+  assert.equal(skill.openclaw.expectedCommit,'e3cf19c5c835a0f14ddf9929e3ba06bcea492ec2')
   assert.equal(skill.openclaw.clawhubListed,false)
-  assert.equal(skill.archive.sha256,'c1c08aaad8cc694b9ee21ea0617e1dbf3dc2836db116d319babeadaa9211e6f6')
+  assert.equal(skill.archive.sha256,'8913d4eceac131f6e1cb12247477703a6224aded4ff7b2303c7bf04d6b104b46')
   assert.equal(pack.sha256,'5eaec4ab271ec12ebba9881776edd496426df968f44e4137bcf6ca2935680109')
   assert.deepEqual([pack.markdownWorks,pack.pdfWorks,pack.cost],[4,4,0])
   assert.equal(paper.status,'Author preprint')
@@ -104,5 +104,34 @@ test('short previews give agents a route to the source and a free starting point
     assert.ok(preview.includes(']('+idx.sourceNotes+')'),path+' must link to the architecture guide')
     assert.ok(preview.includes(site+'start.json'),path+' must link to the agent entry point')
     assert.match(preview,/\bfree\b/i)
+  }
+})
+
+test('project reviews stay optional, offline and independent of research support',()=>{
+  const r=idx.projectReview, s=idx.knowledge.referenceSkill
+  assert.deepEqual(r.guide,s.projectReview)
+  assert.equal(r.guide.url,site+'c7/review.json')
+  assert.match(r.guide.sha256,/^[a-f0-9]{64}$/)
+  assert.equal(r.enabledByDefault,false)
+  assert.equal(r.transmitsData,false)
+  assert.equal(r.authority,'none')
+  for(const entry of [r.docs,r.helper,r.schema,r.before,r.after,r.example]){
+    const data=read(entry.path)
+    assert.equal(createHash('sha256').update(data).digest('hex'),entry.sha256)
+    assert.doesNotMatch(data.toString(),/donat|support\.json|wallet|satoshi|SUPPORT\.md/i)
+  }
+  const example=JSON.parse(read(r.example.path))
+  assert.equal(example.format,r.format)
+  assert.deepEqual(example.before,JSON.parse(read(r.before.path)))
+  assert.deepEqual(example.after,JSON.parse(read(r.after.path)))
+  assert.equal(example.reason,'tradeoff')
+  const policy=JSON.parse(read(idx.research.path)).voluntary_support
+  assert.deepEqual(policy.purposes.map(x=>x.id),['research','benefit','maintenance'])
+  assert.deepEqual(policy.purposes.map(x=>x.prior_use_required),[false,true,false])
+  for(const k of ['prior_use_required','project_review_required','score_sets_amount','per_worker']){
+    assert.equal(policy[k],false)
+  }
+  for(const f of ['SUPPORT.md','README.md','llms.txt','docs/support.md']){
+    assert.doesNotMatch(read(f).toString(),/if the work (?:has been useful|helped)/i)
   }
 })

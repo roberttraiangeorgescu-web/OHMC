@@ -142,6 +142,13 @@ const index={
   distribution,
   knowledge,
   web,
+  projectReview:{
+    format:'omhc-project-review/1',enabledByDefault:false,transmitsData:false,authority:'none',
+    guide:refSkill.projectReview,docs:localRecord('docs/project-review.md'),
+    helper:localRecord('scripts/project_review.py'),schema:localRecord('docs/project-review.schema.json'),
+    before:localRecord('docs/review/project-before.json'),after:localRecord('docs/review/project-after.json'),
+    example:localRecord('docs/review/project-review.json')
+  },
   research:{path:researchPath,sha256:sha(read(researchPath))},
   skills,
   localTools:{

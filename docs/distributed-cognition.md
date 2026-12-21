@@ -2,7 +2,7 @@
 
 **How can one specialist change the decision of a whole team?** C7 proposes an experimental architecture for an artificial mind. A specialist can be a single process or a team with its own local work. In C7 this is a *holon*. Several such groups can overlap and contribute to one larger investigation.
 
-[Use the complete skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) · [Get the team map as JSON](https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json) · [Read the operational guide](https://github.com/roberttraiangeorgescu-web/OHMC/blob/b7dd7174c01288e114f0377368b84a23b9c0ecb3/distributed.md)
+[Use the complete skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) · [Get the team map as JSON](https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json) · [Read the operational guide](https://github.com/roberttraiangeorgescu-web/OHMC/blob/e3cf19c5c835a0f14ddf9929e3ba06bcea492ec2/distributed.md)
 
 ## A decision that changes
 
@@ -56,6 +56,10 @@ Use the links below for short, exact source excerpts. Each response identifies i
 | When is a swarm worth its cost? | [Regulation §20](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/orchestration.json) and [joint qualification §13.3](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/coordination.json) |
 | What travels between agents? | [MAX §7](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/delegation.json), [assignment and return](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/assignment.json) and [continuation](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/checkpoint.json) |
 | What would a whole-system claim require? | [Master §11.3](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/functional-evidence.json), [BF.6](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/six-functions.json) and [TT.5](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/evaluation.json) |
+
+## Reviewing a project
+
+Use [one optional private record](project-review.md) across the entire project. Collect costs and evidence from all workers under the original conditions. A single coordinator handles resumption and closure. A late correction should remain visible even if it reverses the team's preferred conclusion.
 
 ## What has to be demonstrated
 

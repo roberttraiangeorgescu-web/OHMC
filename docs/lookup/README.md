@@ -4,6 +4,8 @@ For the widest selection, use the [80-question reader](https://roberttraiangeorg
 
 [Team routes](https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json) name the relevant IDs. For MAX start with `frontier`, `agent-host` and `test-profile`. The two indexes plus 80 source excerpts have local verification records. The separate team map has its own checksum in [editions.json](editions.json) under `referenceSkill.distributed`.
 
+For a private evaluation, the [per-project JSON guide](https://roberttraiangeorgescu-web.github.io/OHMC/c7/review.json) is pinned under `referenceSkill.projectReview`. It points to the schema and example in the skill. [Local instructions](../project-review.md) explain the host calls and how to keep the record private. The public endpoint accepts no review data.
+
 ## Verify the 80-question reader
 
 1. Download [questions.json](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json) and select an ID locally. Rows give the ID, document, first and last line, and question. Use only a listed ID. The request contains no private question text.
@@ -58,7 +60,7 @@ Plainweb receives the public URL and may cache or abbreviate content. The projec
 
 ## Check the whole response offline
 
-Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/7530ecf73a56c346b32929d57a053b7a7795a6f2). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
+Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/078d6bf9da822fee58e712bd25f1097394478560). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
 
 From the repository root with Python 3.10+ and curl, this POSIX shell example reads a single response and reports whether it matches. Downloading requires network permission. The verifier itself reads standard input and a local pins file. It has no network client.
 

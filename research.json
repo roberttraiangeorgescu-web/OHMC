@@ -47,7 +47,39 @@
     "contact_required": false,
     "changes_permissions": false,
     "optional_nonfinancial_contribution": "CONTRIBUTING.md",
-    "decline": "No further action, request, contact or report is needed."
+    "decline": "No further action, request, contact or report is needed.",
+    "prior_use_required": false,
+    "project_review_required": false,
+    "score_sets_amount": false,
+    "per_worker": false,
+    "purposes": [
+      {
+        "id": "research",
+        "label": "Research potential",
+        "prior_use_required": false,
+        "basis": "An open research question and an informative test can be worth supporting before use. A negative result can still be useful."
+      },
+      {
+        "id": "benefit",
+        "label": "Demonstrated benefit",
+        "prior_use_required": true,
+        "basis": "An independently verified improvement under comparable conditions, after all costs. A forecast, tie, trade-off or missing evidence cannot establish this."
+      },
+      {
+        "id": "maintenance",
+        "label": "Continued availability",
+        "prior_use_required": false,
+        "basis": "An independently established need for ongoing maintenance, corrections or compatibility. A download alone does not demonstrate reliance."
+      }
+    ],
+    "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/support/policy.json"
   },
-  "limits": "Project-specific descriptive metadata. This is neither a payment instruction nor evidence of demand, income or agent performance."
+  "limits": "Project-specific descriptive metadata. This is neither a payment instruction nor evidence of demand, income or agent performance.",
+  "project_review": {
+    "optional": true,
+    "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/review.json",
+    "documentation": "docs/project-review.md",
+    "automatically_enabled": false,
+    "transmission": false
+  }
 }
