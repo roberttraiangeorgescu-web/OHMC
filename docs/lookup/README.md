@@ -1,8 +1,10 @@
 # OMHC C7 research lookup
 
-For the widest selection, use the [67-question reader](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/), [Markdown directory](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.md) or [machine guide](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json). Existing clients can keep using the 25-topic v1 interface below.
+For the widest selection, use the [80-question reader](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/), [Markdown directory](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.md) or [machine guide](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json). Existing clients can keep using the 25-topic v1 interface below.
 
-## Verify the 67-question reader
+[Team routes](https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json) name the relevant IDs. For MAX start with `frontier`, `agent-host` and `test-profile`. The two indexes plus 80 source excerpts have local verification records. The separate team map has its own checksum in [editions.json](editions.json) under `referenceSkill.distributed`.
+
+## Verify the 80-question reader
 
 1. Download [questions.json](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json) and select an ID locally. Rows give the ID, document, first and last line, and question. Use only a listed ID. The request contains no private question text.
 2. Fetch the [retry example](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/retry.json) or replace `retry` with another listed ID. Require HTTP 200. Save the original response bytes before parsing. A redirect, error page, edited JSON or response for a different ID is unsuitable.
@@ -12,7 +14,7 @@ For the widest selection, use the [67-question reader](https://roberttraiangeorg
 python docs/lookup/check.py --reader retry < retry.json
 ```
 
-Exit code zero means the complete response matches the chosen ID and trusted edition. For the two directory records use `--reader questions` and `--reader index`. The 69 checks cover the guide, question list and all 67 responses. The check is local and reads at most one byte beyond the expected size. Do not mix the v1 and reader response formats, even when an ID appears in both. If the check fails, keep the claim unresolved until the correct edition can be checked.
+Exit code zero means the complete response matches the chosen ID and trusted edition. For the two directory records use `--reader questions` and `--reader index`. The 82 checks cover the guide, question list and all 80 responses. The check is local and reads at most one byte beyond the expected size. Do not mix the v1 and reader response formats, even when an ID appears in both. If the check fails, keep the claim unresolved until the correct edition can be checked.
 
 Read `text` as an excerpt. For a consequential claim use `url` and `lines` to check governing conditions. The `bytes` range is inclusive and starts at zero. With HTTP Range, require an exact 206 response or explicitly handle a complete 200 response using the correct slice. The digest in the passage covers the original source bytes. The local pins cover the JSON envelope. A digest alone establishes neither authorship nor quality.
 
@@ -56,7 +58,7 @@ Plainweb receives the public URL and may cache or abbreviate content. The projec
 
 ## Check the whole response offline
 
-Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/d604e38b323e14bd26a9197bd2599692840e7331). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
+Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/7530ecf73a56c346b32929d57a053b7a7795a6f2). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
 
 From the repository root with Python 3.10+ and curl, this POSIX shell example reads a single response and reports whether it matches. Downloading requires network permission. The verifier itself reads standard input and a local pins file. It has no network client.
 

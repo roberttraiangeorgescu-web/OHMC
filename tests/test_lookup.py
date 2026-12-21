@@ -23,10 +23,13 @@ class Lookup(unittest.TestCase):
         panel = INDEX["web"]["reader"]
         self.assertEqual(reader["site_commit"], PINS["site_commit"])
         self.assertEqual(reader["reference_commit"], PINS["reference_commit"])
-        self.assertEqual(len(reader["responses"]), 69)
+        self.assertEqual(len(reader["responses"]), 82)
         for key in ("index", "questions"):
             self.assertEqual(reader["responses"][key]["url"], panel[key])
-        self.assertEqual(panel["count"], 67)
+        self.assertEqual(panel["count"], 80)
+        for key in ("test-profile", "agent-host", "orchestration", "assignment", "dissent", "six-functions", "tools"):
+            self.assertIn(key, reader["responses"])
+            self.assertLessEqual(reader["responses"][key]["bytes"], CHECK.LIMIT)
         for key, entry in reader["responses"].items():
             self.assertRegex(key, r"^[a-z][a-z0-9-]+$")
             self.assertEqual(entry["url"], SITE + "c7/read/" + key + ".json")
