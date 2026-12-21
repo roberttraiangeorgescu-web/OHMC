@@ -1,10 +1,10 @@
 ---
 name: omhc-c7
-description: Consult or apply OMHC C7 (OHMC), an experimental blueprint for an artificial mind. Use for OMHC source questions, Metaatlas, native or MAX work, and OMHC coordination of tools, AI agents, swarms or teams of teams.
+description: Consult or apply OMHC C7 (OHMC), an experimental blueprint for an artificial mind. Use for OMHC source questions, Metaatlas, native or MAX work, and OMHC coordination of tools, AI agents, swarms or teams of teams. Supports optional before-and-after OMHC project reviews.
 license: Free reference use under the bundled LICENSE.
 metadata:
   homepage: "https://roberttraiangeorgescu-web.github.io/OHMC/c7/"
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # OMHC C7
@@ -18,6 +18,10 @@ For an ordinary application start with [four short original passages](entry.md).
 For **MAX, frontier research or multi-agent work**, open [the distributed work guide](distributed.md) and follow its source routes. For MAX, consult [v2.2.0](OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md) §§2.1–3.1 and the relevant task sections. Apply the full range of useful authorized capabilities. Use tools for evidence, computation and verification. Where the host supports and authorizes agent work under the applicable profile, parallelize separable inquiries and preserve a route for contrary evidence. Respect the shared budget, dependencies and stop conditions. A request to explain or plan a swarm calls for a design only.
 
 When evidence changes, trace the affected decisions, preserve independent work and check the revised deliverable against the original requirements. Report material limits on what actually ran, what changed and what remains unresolved. Match the user's output format.
+
+## Optional project review
+
+Only when requested or enabled for this project by the host, read [the review procedure](review.md) before applying C7. Establish the baseline first. Keep a paused project pending. On resumption, check the existing record. When the project ends, preserve the actual result and total cost, including negative or inconclusive evidence. Use one review per project. Save data only with permission in a designated private location. Without a review request or enabled host policy, continue the task normally.
 
 ## Find the governing text
 
