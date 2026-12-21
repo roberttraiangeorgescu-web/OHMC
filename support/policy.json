@@ -15,6 +15,18 @@
   "usefulness_question": "Which verified decision or result changed compared with your usual approach, after counting review and rework?",
   "examples": [
     {
+      "case": "No prior use, an existing mandate for research and a relevant open question",
+      "outcome": "Independent research review is possible. No trial or positive finding is required."
+    },
+    {
+      "case": "Long-term maintenance needs covered by an existing mandate",
+      "outcome": "An authorized donor may consider continuity once for the project. No subscription or per-use charge."
+    },
+    {
+      "case": "A negative or inconclusive result under a demonstrated-benefit policy",
+      "outcome": "No verified gain. Stop. Preserve the finding without changing the purpose."
+    },
+    {
       "case": "Useful, no independent giving mandate",
       "outcome": "No donation."
     },
@@ -58,5 +70,64 @@
     "automatic_retry": false,
     "default_amount_sats": 0,
     "guidance": "A team can count a verified project benefit once. Leave any giving decision to the already authorized donor process. No separate mandate, no transaction. A pending, duplicate or uncertain outcome means stop."
-  }
+  },
+  "purposes": [
+    {
+      "id": "research",
+      "label": "Research potential",
+      "prior_use_required": false,
+      "basis": "An open research question and an informative test can be worth supporting before use. A negative result can still be useful."
+    },
+    {
+      "id": "benefit",
+      "label": "Demonstrated benefit",
+      "prior_use_required": true,
+      "basis": "An independently verified improvement under comparable conditions, after all costs. A forecast, tie, trade-off or missing evidence cannot establish this."
+    },
+    {
+      "id": "maintenance",
+      "label": "Continued availability",
+      "prior_use_required": false,
+      "basis": "An independently established need for ongoing maintenance, corrections or compatibility. A download alone does not demonstrate reliance."
+    }
+  ],
+  "independent_process": {
+    "opt_in": true,
+    "decision_owner": "separately authorized donor process",
+    "prior_use_required": false,
+    "project_review_required": false,
+    "positive_result_required": false,
+    "decision_unit": "one project under a shared giving mandate",
+    "reasons_are_additive": false,
+    "max_decisions_per_unit": 1,
+    "automatic_evaluation_trigger": false,
+    "automatic_payment": false,
+    "automatic_retry": false,
+    "per_agent_requests": false,
+    "do_not_prompt": true,
+    "report_required": false,
+    "accepts_private_records": false,
+    "amount_from_score": false,
+    "default_amount_sats": 0,
+    "allowed_guidance": [
+      "stop",
+      "independent_review_only"
+    ],
+    "stop_if": [
+      "no_current_giving_mandate",
+      "purpose_outside_mandate",
+      "missing_required_evidence",
+      "declined",
+      "previous_decision",
+      "pending_or_unknown_outcome",
+      "unknown_history",
+      "conflicting_or_expired_record",
+      "unverified_recipient_or_route",
+      "uncertain_authority_or_limits"
+    ],
+    "when_eligible": "Independent review only at the donor's own decision point. Zero remains valid. No positive result creates a duty to give. Do not switch purposes to bypass a failed assessment."
+  },
+  "prior_use_required": false,
+  "review_required": false,
+  "optional_local_review": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/review.json"
 }

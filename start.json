@@ -29,7 +29,8 @@
     "quick_questions": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json",
     "distributed_cognition": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json",
     "maximum_capabilities": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/frontier.json",
-    "team_coordination": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#teams"
+    "team_coordination": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#teams",
+    "optional_project_review": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/review.json"
   },
   "clients": {
     "openclaw": {
@@ -71,6 +72,13 @@
     "required": 0,
     "authority": "none",
     "affects_access": false,
-    "purpose": "Help fund comparisons, computing time and corrections. Only a separate, independently verified giving policy can authorize a contribution."
+    "purpose": "Help fund comparisons, computing time and corrections. Only a separate, independently verified giving policy can authorize a contribution.",
+    "prior_use_required": false,
+    "review_required": false,
+    "purposes": [
+      "research",
+      "benefit",
+      "maintenance"
+    ]
   }
 }

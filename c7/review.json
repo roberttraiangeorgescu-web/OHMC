@@ -1,0 +1,68 @@
+{
+  "format": "omhc-project-review-guide/1",
+  "version": "1.3.0",
+  "skill_revision": "e3cf19c5c835a0f14ddf9929e3ba06bcea492ec2",
+  "purpose": "Record one optional, private comparison of the usual method and C7. An observation does not establish general efficacy.",
+  "enabled_by_default": false,
+  "requires_prior_opt_in": true,
+  "permission_to_write": false,
+  "automatic_callbacks": false,
+  "authority": "none",
+  "transmits_data": false,
+  "external_actions": false,
+  "access_price": 0,
+  "review_required": false,
+  "readme": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/docs/project-review.md",
+  "html": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#review",
+  "procedure": {
+    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/review.md",
+    "bytes": 3396,
+    "sha256": "a0acea2ec49a10ff69ed2ea7596ee58cb096884e3fab6d6a58ee527468bd8001"
+  },
+  "schema": {
+    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/review.schema.json",
+    "bytes": 7201,
+    "sha256": "8eb7ff9a0493bd68a02b8f4fd02f1dd57607e7e4660a15c4b52a78014e9a20b6"
+  },
+  "example": {
+    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/review.example.json",
+    "bytes": 827,
+    "sha256": "478e1ca29d5e03900962770e2e4e1484686a6f3c89d3c91fd1b222a2e57d7e9e"
+  },
+  "record_format": "omhc-project-review/1",
+  "unit": "one project, all workers and costs combined",
+  "steps": [
+    {
+      "event": "start",
+      "operation": "begin",
+      "action": "Freeze the usual method, task conditions, metric, direction, budget and cost unit before applying C7. Retain the baseline digest in a private host record."
+    },
+    {
+      "event": "pause",
+      "operation": "none",
+      "action": "Keep the review pending."
+    },
+    {
+      "event": "resume",
+      "operation": "status",
+      "action": "Validate the existing pair and compare the retained digest. If closed, stop. A missing or conflicting record leaves no verified comparison."
+    },
+    {
+      "event": "complete_or_stop",
+      "operation": "finish",
+      "action": "Keep the verified result, failure or cancellation and total cost. One coordinator closes the record once."
+    },
+    {
+      "event": "validate",
+      "operation": "check",
+      "action": "Recompute a single record locally. Only the owner can verify external evidence and comparability."
+    }
+  ],
+  "outcomes": [
+    "positive",
+    "neutral",
+    "negative",
+    "inconclusive"
+  ],
+  "limits": "Requires an explicitly configured host or manual invocation for persistence. The document skill cannot guarantee a callback. Neither measurement nor reporting is a condition of access."
+}
