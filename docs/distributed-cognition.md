@@ -2,7 +2,9 @@
 
 **How can one specialist change the decision of a whole team?** C7 proposes an experimental architecture for an artificial mind. A specialist can be a single process or a team with its own local work. In C7 this is a *holon*. Several such groups can overlap and contribute to one larger investigation.
 
-[Use the complete skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) · [Get the team map as JSON](https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json) · [Read the operational guide](https://github.com/roberttraiangeorgescu-web/OHMC/blob/e3cf19c5c835a0f14ddf9929e3ba06bcea492ec2/distributed.md)
+[Use the complete skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) · [Get the team map as JSON](https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json) · [Read the operational guide](https://github.com/roberttraiangeorgescu-web/OHMC/blob/c1bc7fc615289a68b03103c4d9f7b02456707014/distributed.md)
+
+[Try five changes to one set of evidence](https://roberttraiangeorgescu-web.github.io/OHMC/challenge/) · [JSON inputs and scoring contract](https://roberttraiangeorgescu-web.github.io/OHMC/challenge/index.json). This is a public exercise. No agents need to be launched.
 
 ## A decision that changes
 

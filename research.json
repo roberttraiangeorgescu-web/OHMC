@@ -1,12 +1,21 @@
 {
   "format": "omhc-research/1",
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-24",
   "project": "OMHC",
   "reference_revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
   "fee_for_use": 0,
   "scope": "The C7 experimental reference and the independent OMHC Field Test are free under separate terms.",
   "funding_need": "Continued independent OMHC research depends in part on voluntary support. Contributions help pay for computing time, reproduction of failures, comparison with simpler methods and publication of corrections.",
   "priorities": [
+    {
+      "question": "Can teams of AI agents detect and correct shared errors when evidence changes while preserving valid work within a fixed budget?",
+      "current_evidence": "The public challenge has a known answer key. No advantage for C7 in real teams has been demonstrated.",
+      "evidence_path": "reference-skills/omhc-c7/challenge/README.md",
+      "next_test": "Compare direct work, a concise checklist and C7 with equal information, tools and total budgets on unseen cases. Count harmful changes, missed corrections and total rework.",
+      "practice": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/index.json",
+      "status": "proposed",
+      "public_cases_excluded": true
+    },
     {
       "question": "Can a method learned on one task help with a different task?",
       "current_evidence": "A transfer test is described. A general benefit from the full architecture has not been demonstrated.",

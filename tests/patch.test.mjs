@@ -77,7 +77,12 @@ test('current manifests, source guide, skills, study and server agree on the edi
   const idx=JSON.parse(read('agent-index.json'))
   assert.ok(read('docs/source.md').includes('Field Test '+rev+' '))
   assert.ok(read('skills/omhc-evaluate/scripts/trial.py').includes("VERSION = '"+rev+"'"))
-  for(const s of idx.skills)assert.ok(read(s.path).includes('version: "'+rev+'"'))
+  assert.equal(rev,'0.3.3')
+  for(const s of idx.skills) {
+    assert.equal(s.version,'0.3.4')
+    assert.ok(read(s.path).includes('version: "'+s.version+'"'))
+    assert.equal(read(s.path),read('plugins/omhc-field-test/'+s.path))
+  }
   const [discovery]=stream('{"jsonrpc":"2.0","method":"server/discover","id":9}')
   assert.equal(discovery.result._meta['io.modelcontextprotocol/serverInfo'].version,rev)
 })
@@ -108,7 +113,9 @@ test('release links, direct skill files and optional completed hashes identify t
   assert.ok(read('README.md').includes(idx.repository+'/commit/'+d.openclaw.expectedCommit+')'))
   assert.equal(d.openclaw.argv.at(-1),'git:roberttraiangeorgescu-web/OHMC@openclaw-'+idx.version)
   const skill=idx.skills.find(s=>s.name==='omhc-resume')
-  assert.equal(d.openclaw.files['SKILL.md'],skill.sha256)
+  assert.equal(d.openclaw.expectedCommit,'3fba2dd80610b2ceee11445b147c22d2ba7b44e3')
+  assert.equal(d.openclaw.files['SKILL.md'],'7cea68f2e04de462c9db2d11b00c55148d887a6794bc51790bf75175590d5128')
+  assert.notEqual(d.openclaw.files['SKILL.md'],skill.sha256)
   assert.equal(d.openclaw.files.LICENSE,skill.resources.find(r=>r.path.endsWith('/LICENSE')).sha256)
   for(const a of d.assets){
     assert.equal(a.url,base+a.name)

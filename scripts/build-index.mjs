@@ -20,7 +20,9 @@ const skills=readdirSync(new URL('skills/',root),{withFileTypes:true}).filter(d=
     const description=head.match(/^description: (.+)$/m)?.[1]
     if(!head.split('\n').includes('name: '+name)||!description||!skillInfo[name]) throw Error('Review skill '+name)
     const {requires,files}=skillInfo[name]
-    return {name,description,path,sha256:sha(bytes),requires,
+    const guideVersion=head.match(/^  version: "([0-9.]+)"$/m)?.[1]
+    if(guideVersion!=='0.3.4')throw Error('Review short guide edition '+name)
+    return {name,description,path,version:guideVersion,sha256:sha(bytes),requires,
       resources:[...files,'LICENSE'].map(file=>({path:folder+file,sha256:sha(read(folder+file))}))}
   })
 
@@ -36,7 +38,8 @@ const distribution={
   openclaw:{
     skill:'omhc-resume',
     argv:['openclaw','skills','install','git:roberttraiangeorgescu-web/OHMC@openclaw-'+pkg.version],
-    files:{'SKILL.md':sha(read('skills/omhc-resume/SKILL.md')),LICENSE:sha(read('skills/omhc-resume/LICENSE'))}
+    // Keep the historical OpenClaw branch pins independent of the current guide text.
+    files:{"SKILL.md": "7cea68f2e04de462c9db2d11b00c55148d887a6794bc51790bf75175590d5128", "LICENSE": "6b1d3d300382b340a23d6a7741f9e8c8813270317ddc1abd6dfdb9f69ed6755a"}
   }
 }
 
@@ -99,6 +102,12 @@ if (editions.format!=='omhc-public-editions/1' || editions.siteCommit!==pins.sit
   throw Error('Review the separate public reference and preprint metadata')
 knowledge.readingPack=editions.readingPack
 knowledge.referenceSkill=editions.referenceSkill
+const full=knowledge.referenceSkill
+if (full.version!=='1.4.0'||full.skillPath!=='reference-skills/omhc-c7/SKILL.md'||
+    full.challenge.url!==site+'challenge/index.json'||full.installArgv.at(-1)!=='omhc-c7'||
+    research.priorities[0].practice!==full.challenge.url) throw Error('Review C7 skill and case paths')
+full.entry=localRecord(full.skillPath)
+full.localChecksums=localRecord('reference-skills/omhc-c7/SHA256SUMS.txt')
 const readerPins=localRecord('docs/lookup/reader-pins.json')
 const reader=JSON.parse(read(readerPins.path))
 const refSkill=editions.referenceSkill
@@ -109,11 +118,11 @@ if (reader.site_commit!==pins.site_commit || reader.reference_commit!==revision 
   throw Error('Review the C7 reader manifest, list and passage checksums')
 const web={
   site,siteCommit:pins.site_commit,editions:localRecord(editionPath),
-  start:editions.start,firstUse:editions.firstUse,manifesto:editions.manifesto,supportGuide:editions.supportGuide,
+  sharedEvidence:refSkill.challenge,start:editions.start,firstUse:editions.firstUse,manifesto:editions.manifesto,supportGuide:editions.supportGuide,
   agentGuide:site+'agents/',directory:site+'llms.txt',articles:site+'feed.json',atom:site+'feed.xml',
   citation:site+'publication.json',skills:site+'.well-known/agent-skills/index.json',
   pilot:{
-    app:'io.pilot.plainweb',method:'plainweb.fetch',params:{url:site+'notes/one-bit/'},
+    app:'io.pilot.plainweb',method:'plainweb.fetch',params:{url:site+'challenge/'},
     guide:site+'agents/#pilot',appGuide:'https://pilotprotocol.co/apps/io_pilot_plainweb',
     purpose:'Read public HTML as Markdown. Use direct JSON for exact bytes.',
     requiresSeparatePermission:true
@@ -136,7 +145,7 @@ const web={
 }
 const index={
   format:'omhc-agent-index/2',repository:pkg.repository,license:'MIT',name:pkg.name,version:pkg.version,
-  framework:'Ontodynamic Meta-Hyperstructural Cognition',scope:'OMHC is an experimental blueprint for an artificial mind. Field Test explores selected decisions locally. It does not implement the complete architecture. C7 is a free reference with its own terms on the reference-c7 branch.',
+  framework:'Ontodynamic Meta-Hyperstructural Cognition',scope:'OMHC is an experimental blueprint for an artificial mind. Field Test explores selected decisions locally. It does not implement the complete architecture. The separately licensed full skill is in reference-skills/omhc-c7. The reference-c7 branch preserves the original texts.',
   summary:pkg.description,
   docs:'README.md',plugin:'plugin.json',codexMarketplace:'.agents/plugins/marketplace.json',
   distribution,

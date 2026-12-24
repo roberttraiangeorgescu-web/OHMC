@@ -87,7 +87,7 @@ class Lookup(unittest.TestCase):
         reader = INDEX["web"]["pilot"]
         self.assertEqual(reader, {
             "app": "io.pilot.plainweb", "method": "plainweb.fetch",
-            "params": {"url": SITE + "notes/one-bit/"},
+            "params": {"url": SITE + "challenge/"},
             "guide": SITE + "agents/#pilot",
             "appGuide": "https://pilotprotocol.co/apps/io_pilot_plainweb",
             "purpose": "Read public HTML as Markdown. Use direct JSON for exact bytes.",
@@ -100,10 +100,15 @@ class Lookup(unittest.TestCase):
         self.assertIn(reader["guide"], (ROOT / "llms.txt").read_text(encoding="utf-8"))
         cfg = json.loads((ROOT / "skills.sh.json").read_bytes())
         self.assertEqual(cfg["$schema"], "https://skills.sh/schemas/skills.sh.schema.json")
-        self.assertNotIn("paths", cfg)
+        self.assertEqual(cfg["paths"], ["./reference-skills"])
         listed = [s for group in cfg["groupings"] for s in group["skills"]]
-        self.assertCountEqual(listed, [s["name"] for s in INDEX["skills"]])
-        self.assertEqual(len(set(listed)), 4)
+        full = INDEX["knowledge"]["referenceSkill"]
+        self.assertEqual(cfg["groupings"][0]["skills"], [full["name"]])
+        self.assertCountEqual(listed, [full["name"]] + [s["name"] for s in INDEX["skills"]])
+        self.assertEqual(len(set(listed)), 5)
+        self.assertEqual(full["challenge"], INDEX["web"]["sharedEvidence"])
+        self.assertEqual(full["challenge"]["url"], SITE + "challenge/index.json")
+        self.assertEqual(full["skillPath"], "reference-skills/omhc-c7/SKILL.md")
 
     def test_bounded_input_wrong_topic_and_mutations(self):
         sample = b'{"ok":1}' + b"\n"

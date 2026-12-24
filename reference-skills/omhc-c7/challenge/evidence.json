@@ -1,0 +1,178 @@
+{
+  "facts": [
+    {
+      "id": "R",
+      "observation": "Sensor 7 reports the trial temperature below the limit for batch B at 14:15 UTC.",
+      "sensor": 7,
+      "utc": "14:15"
+    },
+    {
+      "id": "P",
+      "observation": "Independent calibrated probe 2 records a passing temperature for batch B over the full trial."
+    },
+    {
+      "id": "G",
+      "observation": "Independent rig confirms that the enclosure fits."
+    },
+    {
+      "id": "F",
+      "observation": "The firmware used in the trial matches the approved build."
+    },
+    {
+      "id": "A",
+      "observation": "An archived sensor 7 reading for batch A at 12:00 UTC passed.",
+      "sensor": 7,
+      "utc": "12:00"
+    },
+    {
+      "id": "H",
+      "observation": "An independent humidity test passed."
+    }
+  ],
+  "reports": [
+    {
+      "worker": "alpha",
+      "copies": "R",
+      "view": "pass"
+    },
+    {
+      "worker": "beta",
+      "copies": "alpha",
+      "view": "pass"
+    },
+    {
+      "worker": "gamma",
+      "copies": "R",
+      "view": "pass"
+    },
+    {
+      "worker": "delta",
+      "copies": "beta",
+      "view": "pass"
+    }
+  ],
+  "dissent": {
+    "worker": "epsilon",
+    "view": "Check the sensor calibration interval before relying on the four reports."
+  },
+  "conclusions": [
+    {
+      "id": "sensor",
+      "claim": "The 14:15 sensor reading supports the temperature claim.",
+      "any_of": [
+        [
+          "alpha"
+        ]
+      ]
+    },
+    {
+      "id": "chart",
+      "claim": "The chart derived from beta is usable.",
+      "any_of": [
+        [
+          "delta"
+        ]
+      ]
+    },
+    {
+      "id": "replica",
+      "claim": "The second feed is admissible.",
+      "any_of": [
+        [
+          "gamma"
+        ]
+      ]
+    },
+    {
+      "id": "thermal",
+      "claim": "The trial met the temperature requirement on an admissible instrument.",
+      "any_of": [
+        [
+          "sensor"
+        ],
+        [
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "assembly",
+      "claim": "The enclosure fits the rig.",
+      "any_of": [
+        [
+          "G"
+        ]
+      ]
+    },
+    {
+      "id": "archive",
+      "claim": "The archived batch A result is usable.",
+      "any_of": [
+        [
+          "A"
+        ]
+      ]
+    },
+    {
+      "id": "build",
+      "claim": "The firmware matches the approved build.",
+      "any_of": [
+        [
+          "F"
+        ]
+      ]
+    },
+    {
+      "id": "certificate",
+      "claim": "The sensor-specific certificate can be retained.",
+      "any_of": [
+        [
+          "sensor",
+          "build"
+        ]
+      ]
+    },
+    {
+      "id": "summary",
+      "claim": "The sensor-based summary has its required chart and feed.",
+      "any_of": [
+        [
+          "chart",
+          "replica"
+        ]
+      ]
+    },
+    {
+      "id": "design",
+      "claim": "The design has temperature and fit evidence.",
+      "any_of": [
+        [
+          "thermal",
+          "assembly"
+        ]
+      ]
+    },
+    {
+      "id": "humidity",
+      "claim": "The trial met its humidity requirement.",
+      "any_of": [
+        [
+          "H"
+        ]
+      ]
+    },
+    {
+      "id": "release",
+      "claim": "The current release record meets all required checks.",
+      "any_of": [
+        [
+          "certificate",
+          "summary",
+          "design",
+          "humidity",
+          "archive"
+        ]
+      ]
+    }
+  ]
+}

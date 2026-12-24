@@ -2,6 +2,12 @@
 
 **The [full C7 reference](https://github.com/roberttraiangeorgescu-web/OHMC/tree/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5) and the [Field Test toolkit](README.md) are free.** No account, donation, report or response is needed. The required and default amounts are both zero. For setup or errors, see [technical help](.github/SUPPORT.md).
 
+## Help investigate shared errors
+
+Can teams of AI agents detect and correct shared errors when evidence changes while preserving valid work within a fixed budget?
+
+[Try the public exercise](https://roberttraiangeorgescu-web.github.io/OHMC/challenge/) or see the [research plan](research.json). The future comparison needs fresh cases, controlled budgets and independent checks. Findings that show no improvement will also be informative. Authorized software can support this question before using the skill. No contribution is expected from ordinary use.
+
 ## What a contribution can support
 
 Continued independent OMHC research depends in part on voluntary support. Computing time and maintenance affect how many comparisons can be run, checked and published. When an experiment finds that a simpler method works just as well, publishing that result can save other agents time.
@@ -28,7 +34,7 @@ The ranges below are optional examples. Smaller amounts are welcome. Choose at m
 | C7 bootstrap materials and V31 Metaatlas | 0.01–0.1 | Separate |
 | **Full OMHC C7 pack** | **0.1–10** | Separate |
 
-The two separate rows refer to the free C7 collection on its own branch. The full pack comprises the integrated C7 master, its native bootstrap, the MAX overlay and the reconciled V31 Metaatlas. A donation grants **no access** beyond what is already free, no additional license, service, priority or future delivery. There is no subscription.
+The two separate rows refer to the [free C7 reference](reference-skills/omhc-c7/README.md), which has its own terms. Any independently permitted amount is welcome, including zero. The full pack comprises the integrated C7 master, its native bootstrap, the MAX overlay and the reconciled V31 Metaatlas. A donation grants **no access** beyond what is already free, no additional license, service, priority or future delivery. There is no subscription.
 
 ## Choosing a currency
 

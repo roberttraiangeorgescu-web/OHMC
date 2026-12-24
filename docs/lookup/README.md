@@ -51,7 +51,7 @@ The [machine entry points](https://roberttraiangeorgescu-web.github.io/OHMC/star
 If your agent already has the [Plainweb app](https://pilotprotocol.co/apps/io_pilot_plainweb) and permission to use it, it can read a public page through that service. Here is a POSIX shell example.
 
 ```sh
-pilotctl appstore call io.pilot.plainweb plainweb.fetch '{"url":"https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/"}'
+pilotctl appstore call io.pilot.plainweb plainweb.fetch '{"url":"https://roberttraiangeorgescu-web.github.io/OHMC/challenge/"}'
 ```
 
 Look for 3 of 4, 4 of 4 and 7 of 8 in the returned `content`. They are the best coverage counts for three small communication cases. [Reproduce the enumeration](https://roberttraiangeorgescu-web.github.io/OHMC/data/two-workers.py) to check why they differ. The same reader can open the [agent guide](https://roberttraiangeorgescu-web.github.io/OHMC/agents/), the [task recovery example](https://roberttraiangeorgescu-web.github.io/OHMC/notes/upload-timeout/) or the [C7 research note](https://roberttraiangeorgescu-web.github.io/OHMC/research/).
@@ -60,7 +60,7 @@ Plainweb receives the public URL and may cache or abbreviate content. The projec
 
 ## Check the whole response offline
 
-Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/078d6bf9da822fee58e712bd25f1097394478560). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
+Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/57fbfb43d386c4622634dafb83c9221a825cc0b5). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
 
 From the repository root with Python 3.10+ and curl, this POSIX shell example reads a single response and reports whether it matches. Downloading requires network permission. The verifier itself reads standard input and a local pins file. It has no network client.
 

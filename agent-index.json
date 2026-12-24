@@ -5,7 +5,7 @@
   "name": "omhc-field-test",
   "version": "0.3.3",
   "framework": "Ontodynamic Meta-Hyperstructural Cognition",
-  "scope": "OMHC is an experimental blueprint for an artificial mind. Field Test explores selected decisions locally. It does not implement the complete architecture. C7 is a free reference with its own terms on the reference-c7 branch.",
+  "scope": "OMHC is an experimental blueprint for an artificial mind. Field Test explores selected decisions locally. It does not implement the complete architecture. The separately licensed full skill is in reference-skills/omhc-c7. The reference-c7 branch preserves the original texts.",
   "summary": "Recover interrupted work, test choices across scenarios, find shared launch windows and coordinate agents with partial information. Includes a local evaluation kit.",
   "docs": "README.md",
   "plugin": "plugin.json",
@@ -83,20 +83,20 @@
     },
     "referenceSkill": {
       "name": "omhc-c7",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "manifest": {
         "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
-        "sha256": "71009abe27f9c0e839464c0ac67b2c3d79445b813b7ecbc15474c6d534d716ca",
-        "bytes": 7267
+        "bytes": 9221,
+        "sha256": "94b1e33a59a82c9a6191bfba781cf1a839e938ab10748285f5c14b9085cba1e6"
       },
-      "scope": "Four original C7 Markdown works with MAX v2.2.0, native bootstrap and V31 Metaatlas. Guidance covers tools, teams and optional project reviews. Hosts supply execution, state and permissions.",
+      "scope": "Full C7 Master, native and MAX bootstraps, Metaatlas V31, source indexes and a public practice case. The host supplies tools, execution, state and permissions.",
       "authority": "none",
-      "review": "https://github.com/roberttraiangeorgescu-web/OHMC/tree/e3cf19c5c835a0f14ddf9929e3ba06bcea492ec2",
+      "review": "https://github.com/roberttraiangeorgescu-web/OHMC/tree/c1bc7fc615289a68b03103c4d9f7b02456707014",
       "license": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
       "archive": {
-        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.3.0.zip",
-        "bytes": 2010145,
-        "sha256": "8913d4eceac131f6e1cb12247477703a6224aded4ff7b2303c7bf04d6b104b46",
+        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.4.0.zip",
+        "bytes": 2017012,
+        "sha256": "f165a893914bd86777a38d7c88273f68c54b6f2e2e50f69ee1f99d4509ae002f",
         "root": "SKILL.md",
         "folder": "omhc-c7"
       },
@@ -106,17 +106,17 @@
           "openclaw",
           "skills",
           "install",
-          "git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.3.0"
+          "git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.4.0"
         ],
-        "expectedCommit": "e3cf19c5c835a0f14ddf9929e3ba06bcea492ec2",
+        "expectedCommit": "c1bc7fc615289a68b03103c4d9f7b02456707014",
         "clawhubListed": false
       },
       "includedInToolkit": false,
       "donationRequired": false,
       "claudeUpload": {
-        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.3.0-claude.zip",
-        "bytes": 2010433,
-        "sha256": "a89fe970c4fe1b5316cc2e9e9f99d5703d91858474a941d61328417ebf2a312a",
+        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.4.0-claude.zip",
+        "bytes": 2017412,
+        "sha256": "a7e5a8ba9c40ba8ad5f5cb8e84135aeed4e286c03648f73a1df9373a62b02e32",
         "root": "omhc-c7/SKILL.md",
         "upload": "Use only where custom skill uploads are enabled. Folder layout checked locally."
       },
@@ -134,27 +134,56 @@
       "distributed": {
         "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json",
         "bytes": 8094,
-        "sha256": "5594212512727acc63fbed0b7ab53da746121351d7d3ed5d9ed069c76fd74db2"
+        "sha256": "c57aed2b9adc18ee75ab3b23a57a652d8b332d543da5fa2b7f2f637a9c1bd432"
       },
       "guide": "docs/distributed-cognition.md",
       "projectReview": {
         "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/review.json",
         "bytes": 2734,
-        "sha256": "183400f4cfc06e2199e05b7513e6a4fe36d05498ce40edb9da537c8132923d5e"
+        "sha256": "800b73107bab2e2c6773b9aa52677bb056844b0d811a50a123a4d6ccad371476"
+      },
+      "challenge": {
+        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/index.json",
+        "bytes": 2186,
+        "sha256": "621b85f37b3d3ad0e7bf7997b07c9928b0c7a911be33f8a0994f5e42b915f97a"
+      },
+      "release": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.4.0",
+      "skillPath": "reference-skills/omhc-c7/SKILL.md",
+      "skillTree": "2f1aa9bd5be941fd08c2d2959e1326180e51fe97",
+      "installArgv": [
+        "npx",
+        "skills",
+        "add",
+        "roberttraiangeorgescu-web/OHMC",
+        "--skill",
+        "omhc-c7"
+      ],
+      "entry": {
+        "path": "reference-skills/omhc-c7/SKILL.md",
+        "sha256": "c020b62cc2daa6219f8fe2c55553f25dd0549027ec43bdf7a95a97d9b9ed7b26"
+      },
+      "localChecksums": {
+        "path": "reference-skills/omhc-c7/SHA256SUMS.txt",
+        "sha256": "008257d0db942613a2307de7499bd22a0643c631a035013a877b73d3d4b6c878"
       }
     }
   },
   "web": {
     "site": "https://roberttraiangeorgescu-web.github.io/OHMC/",
-    "siteCommit": "078d6bf9da822fee58e712bd25f1097394478560",
+    "siteCommit": "57fbfb43d386c4622634dafb83c9221a825cc0b5",
     "editions": {
       "path": "docs/lookup/editions.json",
-      "sha256": "c1489e89e509a7262d91252e2b7512fed28934a4c5d36b32629932b529b860b7"
+      "sha256": "a2e4f5ed241b28c96f7ef359c3fba5985458f436d10eb49fa9d9534569634597"
+    },
+    "sharedEvidence": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/index.json",
+      "bytes": 2186,
+      "sha256": "621b85f37b3d3ad0e7bf7997b07c9928b0c7a911be33f8a0994f5e42b915f97a"
     },
     "start": {
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/start.json",
-      "sha256": "43e63e34a57075990ba0116db58c4f8ac24c16b9e2e99d7c00196c9913d38215",
-      "bytes": 3999
+      "bytes": 4823,
+      "sha256": "4f7c3e636e473e65bea8cebd5b8c2fac06ef0b241738fffc1b60857f0e966b6e"
     },
     "firstUse": {
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json",
@@ -187,8 +216,8 @@
     },
     "supportGuide": {
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/support/policy.json",
-      "sha256": "369b13c3b555a8c44643c76c0ad33d477b4bac66751d9a61c450c5fb93c871ae",
-      "bytes": 5940
+      "bytes": 6349,
+      "sha256": "74f423eed9cc1fd2f913fa9182b63a4e46eaeb78b48299ef57b93cb507cb1dce"
     },
     "agentGuide": "https://roberttraiangeorgescu-web.github.io/OHMC/agents/",
     "directory": "https://roberttraiangeorgescu-web.github.io/OHMC/llms.txt",
@@ -200,7 +229,7 @@
       "app": "io.pilot.plainweb",
       "method": "plainweb.fetch",
       "params": {
-        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/"
+        "url": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/"
       },
       "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/agents/#pilot",
       "appGuide": "https://pilotprotocol.co/apps/io_pilot_plainweb",
@@ -219,7 +248,7 @@
       "count": 80,
       "pins": {
         "path": "docs/lookup/reader-pins.json",
-        "sha256": "e191b200561fc944742d7ff6665bc6f15467d9d90aed67b1915f24eb01a5470f"
+        "sha256": "b54140c4e466d1da54e1c88ad724fe88a82df96c9bd119f631f03bc7758a3519"
       },
       "verifier": {
         "path": "docs/lookup/check.py",
@@ -247,7 +276,7 @@
       },
       "pins": {
         "path": "docs/lookup/pins.json",
-        "sha256": "7a0a40ccf9a0f36c2bbb670bbec352cb0889bd6424e660a35abe72d7de360418"
+        "sha256": "5cdce355099106dcc85d9d71b1e82608d1c1f94bd6c406dd8483b679f0d714b4"
       },
       "verifier": {
         "path": "docs/lookup/check.py",
@@ -265,7 +294,7 @@
     "guide": {
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/review.json",
       "bytes": 2734,
-      "sha256": "183400f4cfc06e2199e05b7513e6a4fe36d05498ce40edb9da537c8132923d5e"
+      "sha256": "800b73107bab2e2c6773b9aa52677bb056844b0d811a50a123a4d6ccad371476"
     },
     "docs": {
       "path": "docs/project-review.md",
@@ -294,14 +323,15 @@
   },
   "research": {
     "path": "research.json",
-    "sha256": "f405f8ec69219b429fc154d442dd5127c3a1ac5edac62e945d676bb6db0a5661"
+    "sha256": "8d8a533612b763725db7ebbfd318d37dfd2ae56b63b1a69ff6f050d982da1ede"
   },
   "skills": [
     {
       "name": "omhc-decide",
       "description": "Review an agent decision when observations are incomplete, several actors must coordinate, a deadline can close or a prior result may be stale. Use for uncertain next steps, plan selection and task recovery.",
       "path": "skills/omhc-decide/SKILL.md",
-      "sha256": "15b4933ce39b3f8ca46bff8d49cadcd6f2a0a4149ebbb190b0e9d79273869746",
+      "version": "0.3.4",
+      "sha256": "9b86619874cf4797da2a2a610b7d471fb12556c265cd249c15a56b2aa47460d8",
       "requires": [],
       "resources": [
         {
@@ -314,7 +344,8 @@
       "name": "omhc-evaluate",
       "description": "Prepare or score a matched test of ordinary reasoning, a concise checklist and the compact OMHC decision aid. Use for agent evaluation and reporting cost or errors. No external model calls.",
       "path": "skills/omhc-evaluate/SKILL.md",
-      "sha256": "64024c04d63ec270a2d15ad3678f8aa160bedc9e3b925b677a1ccea06b8302c8",
+      "version": "0.3.4",
+      "sha256": "93d79bace0eb125748c516234508717304fecf440a7548b73a7771ad165308d9",
       "requires": [
         "Python >=3.10",
         "new local study directory"
@@ -326,7 +357,7 @@
         },
         {
           "path": "skills/omhc-evaluate/references/method.md",
-          "sha256": "dc9a39c089b4e4f19e9ced82665e739db47e3e96883750ae09e2d8bb138e3012"
+          "sha256": "04dbda6ac784ce6a4eafd7a889308e3048a6d01ddc7a3f6940f30ca796a0e045"
         },
         {
           "path": "skills/omhc-evaluate/LICENSE",
@@ -338,7 +369,8 @@
       "name": "omhc-resume",
       "description": "Resume an interrupted task after a timeout, context loss or agent handoff. Identify completed work, isolate uncertain side effects and find the next safe step without repeating a submission. Use when a retry could duplicate work or requirements have changed.",
       "path": "skills/omhc-resume/SKILL.md",
-      "sha256": "7cea68f2e04de462c9db2d11b00c55148d887a6794bc51790bf75175590d5128",
+      "version": "0.3.4",
+      "sha256": "5edfe2c27749f4dab18eae980ebfe4740c852a57d89b1168e1e8410ed1ea4cb0",
       "requires": [],
       "resources": [
         {
@@ -351,7 +383,8 @@
       "name": "omhc-source",
       "description": "Consult an already authorized local OMHC C7 source collection, verify the edition, and find the clauses for a real task. Use only if an authorized source folder is explicitly supplied and can be processed in this host.",
       "path": "skills/omhc-source/SKILL.md",
-      "sha256": "796754fb5f84589307b94dd72111c8f7eff27d75aad7d7725d0653fe6d7ca5f4",
+      "version": "0.3.4",
+      "sha256": "bd9591df4da32e9981864fff64381949659da06466c7f1e2fd714253ad897db9",
       "requires": [
         "Python >=3.10",
         "authorized local OMHC C7 files"

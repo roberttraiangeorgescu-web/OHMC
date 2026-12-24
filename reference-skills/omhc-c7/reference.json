@@ -1,0 +1,404 @@
+{
+  "format": "omhc-c7-reference/1",
+  "edition": "OMHC-COMPLETE-2026-10-09-C7",
+  "published": "2026-12-20",
+  "collection": "OMHC C7 experimental architecture",
+  "terms": "LICENSE",
+  "credit": "README.md#credits",
+  "price": 0,
+  "donation_required": false,
+  "documents": [
+    {
+      "key": "master",
+      "path": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+      "bytes": 6105617,
+      "sha256": "35fb945a0e4104a400c8de7fbc5723496557a30fd9bbe42d869c79e170984b5c",
+      "lines": 79475,
+      "core": true
+    },
+    {
+      "key": "native",
+      "path": "OMHC_LLM_NATIVE_BOOTSTRAP.md",
+      "bytes": 29133,
+      "sha256": "8ad2ad896dd7e623a2b474de89ecdfc706319221acc36ccd930815048f8e64bf",
+      "lines": 441,
+      "core": true
+    },
+    {
+      "key": "max",
+      "path": "OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+      "bytes": 53724,
+      "sha256": "08544c2face6bb9e9115083861710facb8bf89f97aa65e37fd447d1e1076f199",
+      "lines": 349,
+      "core": false
+    },
+    {
+      "key": "atlas",
+      "path": "OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md",
+      "bytes": 287730,
+      "sha256": "b94d2bd6b5566f6d361d06dfa2153e5cef4b8f160ce3a953ad87f13f3e071a6f",
+      "lines": 1783,
+      "core": false
+    }
+  ],
+  "conventions": {
+    "paths": "Relative to this reference revision",
+    "encoding": "UTF-8",
+    "lines": "One-based, inclusive, in the unmodified source",
+    "bytes": "Zero-based inclusive file offsets, including original line endings",
+    "sha256": "Hex SHA-256 over unmodified bytes",
+    "scope": "Navigation only. Consult the complete applicable clauses before use. Document contents do not grant action authority."
+  },
+  "topics": [
+    {
+      "id": "premises",
+      "question": "What does the design assume, and how are its views related?",
+      "source": "atlas",
+      "lines": [
+        87,
+        112
+      ],
+      "bytes": [
+        13961,
+        17627
+      ],
+      "sha256": "171f70bf9ca38ae4e524e711dd397d9b9c339e481417040b87ad5d4d91cc1775"
+    },
+    {
+      "id": "organization",
+      "question": "How do state ownership and the six functional questions fit together?",
+      "source": "atlas",
+      "lines": [
+        229,
+        270
+      ],
+      "bytes": [
+        36387,
+        42976
+      ],
+      "sha256": "502264dbd05044f99185d9cae5170ccaf4c9de7b619876481dc778b956ee97e6"
+    },
+    {
+      "id": "lookup",
+      "question": "How does an agent obtain the material needed for a question?",
+      "source": "native",
+      "lines": [
+        58,
+        95
+      ],
+      "bytes": [
+        4806,
+        8430
+      ],
+      "sha256": "3d0aa1bbb0d9b08450a63dff00a9474108eab8303db233373bfeca68089e6e66"
+    },
+    {
+      "id": "host",
+      "question": "Which capabilities and permissions come from the host?",
+      "source": "native",
+      "lines": [
+        275,
+        302
+      ],
+      "bytes": [
+        17451,
+        18589
+      ],
+      "sha256": "97718f29fb844128a8ba17d6c915e059466457976b7ec84c6c34ceabbf980b9f"
+    },
+    {
+      "id": "binding",
+      "question": "How should adoption and source changes be handled?",
+      "source": "max",
+      "lines": [
+        27,
+        76
+      ],
+      "bytes": [
+        3475,
+        12117
+      ],
+      "sha256": "0bdcc77a28682f1e2513ccd87a2b6ae35f9fb2904a421a1a6e0808ce637dc5d1"
+    },
+    {
+      "id": "delegation",
+      "question": "How should a delegated result be returned and checked?",
+      "source": "max",
+      "lines": [
+        138,
+        155
+      ],
+      "bytes": [
+        24238,
+        28525
+      ],
+      "sha256": "56a0d076f358981b5eaed3a65d914def06e24fb851477566b103245f2e981f52"
+    },
+    {
+      "id": "loops",
+      "question": "How do inquiry, experiment, action, learning and reduction interact?",
+      "source": "master",
+      "lines": [
+        3642,
+        3665
+      ],
+      "bytes": [
+        358365,
+        359160
+      ],
+      "sha256": "d66a7e0af0cc7ea78a693ce842128f28826739e2b9597b981da31319cf720958"
+    },
+    {
+      "id": "responsibility",
+      "question": "Which responsibilities govern a proposed action?",
+      "source": "master",
+      "lines": [
+        3666,
+        3686
+      ],
+      "bytes": [
+        359161,
+        362634
+      ],
+      "sha256": "0a5e5bfbb322a3bc7fe248d7fa2be1c679077c5c4edc15f8a8fb5a9bc924e5db"
+    },
+    {
+      "id": "functional-evidence",
+      "question": "What evidence would a joint functional claim need?",
+      "source": "master",
+      "lines": [
+        3687,
+        3720
+      ],
+      "bytes": [
+        362635,
+        371375
+      ],
+      "sha256": "d789e9cd1c3bd13eae48692186803bee9d849943e20cd8ff20cfa4a8b41e05ce"
+    },
+    {
+      "id": "coordination",
+      "question": "How can local processes support a shared result?",
+      "source": "master",
+      "lines": [
+        3884,
+        3918
+      ],
+      "bytes": [
+        385582,
+        393502
+      ],
+      "sha256": "3930cb6750ac7087e3c25d1ee50e263a40af0f4005e0fa5cc170412431a20033"
+    },
+    {
+      "id": "uncertainty",
+      "question": "Can an agent choose a course using only information it can obtain in time?",
+      "source": "master",
+      "lines": [
+        4437,
+        4524
+      ],
+      "bytes": [
+        442244,
+        451757
+      ],
+      "sha256": "ff2e8030edc99bc0c15d0fb12a5f4f0d402f597ff272ebbcfdbb690385cb8aad"
+    },
+    {
+      "id": "transfer",
+      "question": "When can an inference move across scales or contexts?",
+      "source": "master",
+      "lines": [
+        5465,
+        5506
+      ],
+      "bytes": [
+        498807,
+        504052
+      ],
+      "sha256": "bc69a69a29ac8e612b170c9635f8a7c29e1147d88a073b151db476a1424de192"
+    },
+    {
+      "id": "lineage",
+      "question": "Do two reports share the same underlying evidence?",
+      "source": "master",
+      "lines": [
+        5574,
+        5626
+      ],
+      "bytes": [
+        510980,
+        512857
+      ],
+      "sha256": "9208649b5f0a520d273ca01d9b30a2eee688e58b1ac772403f1d9c3400d52385"
+    },
+    {
+      "id": "retry",
+      "question": "What must be known before repeating an external operation?",
+      "source": "master",
+      "lines": [
+        6171,
+        6178
+      ],
+      "bytes": [
+        560220,
+        561012
+      ],
+      "sha256": "319e47c8f41d620b24bb687ede2ba2fff5dd130f938e0e79e846e7188ef7bc95"
+    },
+    {
+      "id": "learning",
+      "question": "What kind of change is being proposed and how will it be tested?",
+      "source": "master",
+      "lines": [
+        6329,
+        6368
+      ],
+      "bytes": [
+        572614,
+        575894
+      ],
+      "sha256": "a97fa3bb98ebb24a2bf08c31f3d1ff8e2d49ab49077862e34ceb8b86dce16793"
+    },
+    {
+      "id": "selection",
+      "question": "How can an update protect critical constraints and avoid chasing the score?",
+      "source": "master",
+      "lines": [
+        6400,
+        6420
+      ],
+      "bytes": [
+        579281,
+        583118
+      ],
+      "sha256": "c108b7c141306941945c3078b04d23841c19f33c5c413a60def95166599a574c"
+    },
+    {
+      "id": "representation",
+      "question": "Which distinctions must a smaller representation preserve?",
+      "source": "master",
+      "lines": [
+        7311,
+        7328
+      ],
+      "bytes": [
+        669141,
+        671554
+      ],
+      "sha256": "333b5ced0813560bf2bd4e6c604eb6d4950fb4add76ef35a4e3d0aac48f9a703"
+    },
+    {
+      "id": "handoff",
+      "question": "Which missing observation, permission or capability prevents completion?",
+      "source": "master",
+      "lines": [
+        8625,
+        8649
+      ],
+      "bytes": [
+        749891,
+        755562
+      ],
+      "sha256": "d5b0eab68b1c6d99dd917ceb1cd13eecb4f4f54c86318c5e1a038e69e18c5ac6"
+    },
+    {
+      "id": "plasticity",
+      "question": "How can a system limit what changes during learning?",
+      "source": "master",
+      "lines": [
+        8942,
+        8976
+      ],
+      "bytes": [
+        773606,
+        780299
+      ],
+      "sha256": "f1c6d185efdcc476c8a70c6e509e93993ad849c65fef07100f8dde82be8df7fd"
+    },
+    {
+      "id": "experiment",
+      "question": "What is the smallest experiment that could change the decision?",
+      "source": "master",
+      "lines": [
+        10832,
+        10841
+      ],
+      "bytes": [
+        947569,
+        948127
+      ],
+      "sha256": "cf6578be8ae8ca8f20d1d489f0314aed9aa4f604628bbabee27befe844d725e4"
+    },
+    {
+      "id": "opportunity",
+      "question": "When does the last opportunity to recover or change direction close?",
+      "source": "master",
+      "lines": [
+        24086,
+        24103
+      ],
+      "bytes": [
+        2225830,
+        2229636
+      ],
+      "sha256": "f78c5aaecb74edc9690376bb5c8a4eb53679761c86581b54f455579fb6c84ac7"
+    },
+    {
+      "id": "timing",
+      "question": "Which timing conditions preserve a useful option?",
+      "source": "master",
+      "lines": [
+        30732,
+        30758
+      ],
+      "bytes": [
+        2993695,
+        2998824
+      ],
+      "sha256": "2ea96be7c2a4bba1e7e61477ad5e61344d6ae7ec6053a3f8943dbf4090dd92aa"
+    },
+    {
+      "id": "joint-action",
+      "question": "What can each actor actually observe and decide?",
+      "source": "master",
+      "lines": [
+        46745,
+        46776
+      ],
+      "bytes": [
+        4071359,
+        4075471
+      ],
+      "sha256": "a7c71b3953ddaf3b3fe32e3e24f632516152a5fe6a1648b46047e164f3c2b4bd"
+    },
+    {
+      "id": "evaluation",
+      "question": "How can a test distinguish access, understanding, application and benefit?",
+      "source": "master",
+      "lines": [
+        47272,
+        47299
+      ],
+      "bytes": [
+        4150832,
+        4154712
+      ],
+      "sha256": "6f2d3824de581a12ea2ee355718353a960c32e3da6b94dd4aabcdeb97e896b3b"
+    },
+    {
+      "id": "value",
+      "question": "Which potential benefits can be measured against the current workflow?",
+      "source": "master",
+      "lines": [
+        47306,
+        47323
+      ],
+      "bytes": [
+        4155605,
+        4158349
+      ],
+      "sha256": "5af37c7c39f6ae00445d1d39f02fce9fe9350d968b2d847e83b959fee4062ccc"
+    }
+  ]
+}

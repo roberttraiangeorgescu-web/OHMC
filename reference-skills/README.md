@@ -1,0 +1,5 @@
+# OMHC C7 reference collection
+
+[Use the full skill](omhc-c7/SKILL.md) · [Try the public challenge](omhc-c7/challenge/README.md) · [Read the reference terms](omhc-c7/LICENSE)
+
+The original four works, reading aids and practice case in this directory are the separately licensed C7 reference. The MIT license for the Field Test software applies to the toolkit only. Keep the original credits and the reference notice with copies. There is no charge for reference use.

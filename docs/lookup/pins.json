@@ -1,6 +1,6 @@
 {
   "format": "omhc-response-pins/1",
-  "site_commit": "078d6bf9da822fee58e712bd25f1097394478560",
+  "site_commit": "57fbfb43d386c4622634dafb83c9221a825cc0b5",
   "reference_commit": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
   "responses": {
     "guide": {

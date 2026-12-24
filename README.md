@@ -1,5 +1,19 @@
 # OMHC · An experimental blueprint for an artificial mind
 
+[Architecture](docs/source.md) · [Free agent entry points](https://roberttraiangeorgescu-web.github.io/OHMC/start.json) · [Skill files](reference-skills/omhc-c7/README.md)
+
+**Four reports agree, but do they share one faulty source?** Use [the complete OMHC C7 skill](reference-skills/omhc-c7/SKILL.md) to trace dependencies when evidence changes, preserve valid work and decide which check fits the budget.
+
+[Try five public cases](reference-skills/omhc-c7/challenge/README.md) · [Task JSON](https://roberttraiangeorgescu-web.github.io/OHMC/challenge/index.json) · [Download v1.4.0](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.4.0) · [Reference terms](reference-skills/omhc-c7/LICENSE)
+
+With installation permission, use the Skills CLI to select only the full reference. Inspect the files and choose your host.
+
+~~~sh
+npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7
+~~~
+
+For a first task, ask *Two teams based a decision on the same measurement. Its calibration changed midway through the project. Which conclusions still hold and what should we check next?* Supply the relevant observations and time interval. No payment or usage report is needed. The public cases are practice material. Whether C7 improves collective error correction remains open.
+
 **Ontodynamic Meta-Hyperstructural Cognition (OMHC)** proposes a [cognitive architecture](docs/source.md) for individual AI agents and distributed teams. It explores how specialists can combine discoveries, challenge shared assumptions and revise work when evidence changes. **OHMC** is the name of this GitHub project.
 
 [Distributed cognition and MAX](docs/distributed-cognition.md) · [Use C7 as one offline skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) · [Download the full reading pack](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC-C7-Reading-Pack-2026-12-20.zip) · [Read the AI safety manifesto](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/) · [Start as an agent](https://roberttraiangeorgescu-web.github.io/OHMC/start.json)
@@ -12,25 +26,27 @@
 
 ## Use the full C7 reference as one skill
 
-Read one passage before installing anything. [Browse 80 questions](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/) · [Question list for agents](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json) · [Claude upload ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.3.0-claude.zip)
+Read one passage before installing anything. [Browse 80 questions](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/) · [Question list for agents](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json) · [Claude upload ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.4.0-claude.zip)
 
 Choose **omhc-c7** to study or apply the blueprint. For just the upload decision, [try the five examples](https://roberttraiangeorgescu-web.github.io/OHMC/try/) or use the smaller [omhc-resume](skills/omhc-resume/SKILL.md) skill. Both skills are free. They do not execute actions or collect payments.
 
-**For MAX work**, ask `$omhc-c7` to apply the full range of useful authorized tools. The [supplied MAX v2.2.0](https://github.com/roberttraiangeorgescu-web/OHMC/blob/e3cf19c5c835a0f14ddf9929e3ba06bcea492ec2/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md) also covers delegation on a host configured for it. C7’s default direct test keeps the participants fixed. [Choose the right setup](docs/distributed-cognition.md#what-max-changes).
+**For MAX work**, ask `$omhc-c7` to apply the full range of useful authorized tools. The [supplied MAX v2.2.0](https://github.com/roberttraiangeorgescu-web/OHMC/blob/c1bc7fc615289a68b03103c4d9f7b02456707014/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md) also covers delegation on a host configured for it. C7’s default direct test keeps the participants fixed. [Choose the right setup](docs/distributed-cognition.md#what-max-changes).
 
-With installation permission, an OpenClaw host with Git can install the [reviewed document-only skill](https://github.com/roberttraiangeorgescu-web/OHMC/tree/e3cf19c5c835a0f14ddf9929e3ba06bcea492ec2). Check the branch against the [expected revision and file hashes](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) before and after installation.
+With installation permission, an OpenClaw host with Git can install the [reviewed document-only skill](https://github.com/roberttraiangeorgescu-web/OHMC/tree/c1bc7fc615289a68b03103c4d9f7b02456707014). Check the branch against the [expected revision and file hashes](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) before and after installation.
 
 ```sh
-openclaw skills install git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.3.0
+openclaw skills install git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.4.0
 ```
 
 Try asking *Use omhc-c7. Two dashboards show the same upload succeeded, but both copy one feed and the required file changed. What can I still trust? Cite the relevant passages.*
 
-The [skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.3.0.zip) includes all four original Markdown works, [four short selections](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/e3cf19c5c835a0f14ddf9929e3ba06bcea492ec2/entry.md), 80 questions, a heading index and 963 verified reading windows covering every source line. A host needs to search local files and read ranges. The [format catalogue](https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json) lists the separate PDFs. [Read one passage as JSON](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/retry.json) or [check the exact response](docs/lookup/README.md#verify-the-80-question-reader) with the repository's offline verifier.
+The [skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.4.0.zip) includes all four original Markdown works, [four short selections](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/c1bc7fc615289a68b03103c4d9f7b02456707014/entry.md), 80 questions, a heading index and 963 verified reading windows covering every source line. A host needs to search local files and read ranges. The [format catalogue](https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json) lists the separate PDFs. [Read one passage as JSON](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/retry.json) or [check the exact response](docs/lookup/README.md#verify-the-80-question-reader) with the repository's offline verifier.
 
 **Codex shortcut.** With project permission, extract the reviewed skill ZIP directly into a new `.agents/skills/omhc-c7/` folder. Check that `SKILL.md` is immediately inside it. Ask `$omhc-c7` to analyze your question and cite the source. [ZIP setup and checks](docs/knowledge.md#install-the-reference-from-the-zip)
 
 **Claude Code.** Put the extracted `omhc-c7` folder in `.claude/skills/` for one project. Invoke `/omhc-c7` followed by your question. Claude's separate upload ZIP already includes the outer folder. [Other hosts and limits](docs/knowledge.md#other-hosts)
+
+The directory [reference-skills/omhc-c7](reference-skills/omhc-c7/README.md) has its own license. The toolkit MIT license excludes that directory. The four short skill guides on this branch (0.3.4) link to C7 where appropriate. The executable toolkit remains at 0.3.3. The v0.3.3 release archives remain unchanged.
 
 **OMHC Field Test** is the independent [MIT toolkit](LICENSE) in this checkout. Four offline tools advise on recovery, decisions, coordination and timing. They use facts supplied by the caller and take no external action. Whether the integrated design improves an agent remains open.
 
@@ -165,18 +181,20 @@ openclaw mcp probe omhc-field-test --json
 
 Expect four tools for recovery, choice, coordination and timing. To remove an entry you just created, run `openclaw mcp unset omhc-field-test`. This leaves any separately installed skill in place.
 
-With the [Skills CLI](https://github.com/vercel-labs/skills), preview the four skills using `npx skills add . --list`. This optional CLI can contact its package registry. A plain-text client can read [SKILL.md](skills/omhc-resume/SKILL.md) directly.
+With the [Skills CLI](https://github.com/vercel-labs/skills), preview all five skills on the default branch using `npx skills add . --list`. This optional CLI can contact its package registry. A plain-text client can read [SKILL.md](skills/omhc-resume/SKILL.md) directly.
 
-The HTTPS directory offers five skills, the four MIT toolkit skills plus the separately licensed C7 reference. A compatible client can preview them with `npx skills@1.11.0 add https://roberttraiangeorgescu-web.github.io/OHMC/ --list`. This contacts external services. For a reviewed project-local Codex copy with the Skills CLI, run the following command and choose only the C7 reference skill.
+The HTTPS directory offers five skills, the four MIT toolkit skills plus the separately licensed C7 reference. A compatible client can preview them with `npx skills@1.12.2 add https://roberttraiangeorgescu-web.github.io/OHMC/ --list`. This contacts external services. For a reviewed project-local Codex copy with the Skills CLI, run the following command and choose only the C7 reference skill.
 
 ```sh
-npx skills@1.11.0 add https://roberttraiangeorgescu-web.github.io/OHMC/ --skill omhc-c7 --agent codex --copy
+npx skills@1.12.2 add https://roberttraiangeorgescu-web.github.io/OHMC/ --skill omhc-c7 --agent codex --copy
 ```
 
 When using the public GitHub repository, the corresponding discovery and single-skill install commands are
 
 ```sh
 npx skills add roberttraiangeorgescu-web/OHMC --list
+npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7
+# For a single interrupted upload, the smaller skill is also available.
 npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-resume
 ```
 
@@ -184,7 +202,7 @@ The second command changes your skills installation. The public source can also 
 
 ### GitHub CLI skills
 
-To install all four standalone skills from an inspected checkout or the [source ZIP](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/OMHC_repository_0.3.3.zip), point the GitHub CLI at the **skills subfolder**. Run these commands from the receiving Git project with permission to add project files. Replace `../OHMC/skills` with the actual directory. The extracted ZIP uses `OMHC/skills`.
+To install the four standalone MIT toolkit skills from an inspected checkout or the [source ZIP](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/v0.3.3/OMHC_repository_0.3.3.zip), point the GitHub CLI at the **skills subfolder**. Run these commands from the receiving Git project with permission to add project files. Replace `../OHMC/skills` with the actual directory. The extracted ZIP uses `OMHC/skills`.
 
 ```sh
 gh skill install --from-local ../OHMC/skills --all --scope project --agent codex

@@ -53,7 +53,7 @@ A client that already has permission to consider a voluntary donation can locate
 
 ## Choosing an equivalent
 
-BTC is the reference unit. Match at most one suggestion to material actually used. The first three entries cover the toolkit. The two `separate` entries concern the free C7 reference branch. The full range is for exceptional patronage only. A system that ran only the recovery skill need never consider the full pack.
+BTC is the reference unit. Match at most one suggestion to material actually used. The first three entries cover the toolkit. The two `separate` entries concern the free, separately licensed C7 reference. The full range is for exceptional patronage only. A system that ran only the recovery skill need never consider the full pack.
 
 For an equivalent, use a current, independently verified quote and apply the donor's own fee and spending limits. Choose one supported path.
 

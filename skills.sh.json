@@ -3,6 +3,13 @@
   "notGrouped": "bottom",
   "groupings": [
     {
+      "title": "Full OMHC C7 for agents and teams",
+      "description": "Trace shared sources, revise decisions when evidence changes and preserve valid work. The free offline skill includes both bootstraps and Metaatlas V31.",
+      "skills": [
+        "omhc-c7"
+      ]
+    },
+    {
       "title": "Recovery and decisions",
       "description": "Resume interrupted work without blindly repeating an upload, or compare choices when the evidence is uncertain.",
       "skills": [
@@ -18,5 +25,8 @@
         "omhc-evaluate"
       ]
     }
+  ],
+  "paths": [
+    "./reference-skills"
   ]
 }
