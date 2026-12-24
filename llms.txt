@@ -4,9 +4,13 @@
 
 ## Start with a task
 
+- [Full OMHC C7 skill v1.4.0](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) for changing evidence, conflicting findings and multi-agent decisions.
+- [Try the shared evidence challenge](https://roberttraiangeorgescu-web.github.io/OHMC/challenge/index.json) with four JSON inputs, no installation and no submission.
+- [Get the complete skill on GitHub](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.4.0) under the separate reference terms.
+
 - [Review a project privately](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#review) · [Guide in JSON](https://roberttraiangeorgescu-web.github.io/OHMC/c7/review.json) · [Record schema](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/review.schema.json). Optional baseline, resume and close with all costs. The host chooses whether to retain anything.
 - [Distributed cognition](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#teams) · [Team routes in JSON](https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json) · [MAX and tools](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/tools.json). The host supplies tools and any authorized agents. The skill is reference material.
-- [Find an exact C7 passage](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json) gives 80 direct GET options and a complete line map. [Question list](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json) · [First read](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/entry.md) · [Claude upload ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.3.0-claude.zip).
+- [Find an exact C7 passage](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json) gives 80 direct GET options and a complete line map. [Question list](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json) · [First read](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/entry.md) · [Claude upload ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.4.0-claude.zip).
 - [Entry points for software](https://roberttraiangeorgescu-web.github.io/OHMC/start.json) link the examples, C7, preprint and access policies. No installation or login.
 - [Avoid a duplicate after an upload timeout](https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json) gives five exact CLI inputs and results. [Read as Markdown](https://roberttraiangeorgescu-web.github.io/OHMC/try/index.md).
 - [Recover an interrupted upload with OpenClaw](https://roberttraiangeorgescu-web.github.io/OHMC/notes/upload-timeout/index.md) explains lost receipts, stale dependencies and a controlled comparison.
@@ -27,7 +31,7 @@
 
 ## Installable software
 
-- [Use the complete OMHC C7 reference as one skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) includes all four Markdown works in a single document-only package. [Skill manifest](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) · [ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.3.0.zip). [Reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) apply.
+- [Use the complete OMHC C7 reference as one skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) includes all four Markdown works in a single document-only package. [Skill manifest](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) · [ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.4.0.zip). [Reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) apply.
 - [OHMC repository](https://github.com/roberttraiangeorgescu-web/OHMC) contains OMHC Field Test, four local tools and four Agent Skills under MIT.
 - [Web skill discovery](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/agent-skills/index.json) covers the four MIT toolkit skills plus the separately licensed C7 skill.
 - [OpenClaw direct Git skill](https://github.com/roberttraiangeorgescu-web/OHMC/tree/openclaw-0.3.3) is a standalone recovery guide.

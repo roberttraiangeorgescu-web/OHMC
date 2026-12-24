@@ -4,7 +4,7 @@ description: Prepare or score a matched test of ordinary reasoning, a concise ch
 license: MIT
 metadata:
   homepage: "https://github.com/roberttraiangeorgescu-web/OHMC"
-  version: "0.3.3"
+  version: "0.3.4"
 ---
 
 # Compare decision methods
@@ -18,3 +18,5 @@ Use Python 3.10 or later in this skill directory. The generator and scorer use t
 5. Run `python scripts/trial.py score PATH_TO_FOLDER --plan-sha256 DIGEST --reveal` after the responses are fixed. Replace DIGEST with the recorded value. Report paired differences by task and family, errors, unnecessary holds and cost. A stronger score is a reason for replication. A perfect tie means there is no measured gain on these cases.
 
 No unsupervised model calls or data transfers are built in. The experiment is a small synthetic screen. It tests a compact aid on four selected skills. It cannot establish that the full OMHC source makes an agent more capable in general.
+
+To explore collective errors after evidence changes, see the [full OMHC C7 skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill). Its public practice cases are unsuitable as unseen comparisons.

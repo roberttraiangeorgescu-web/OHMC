@@ -1,0 +1,44 @@
+{
+  "id": "omhc-shared-evidence-1",
+  "type": "public practice case",
+  "access": "free",
+  "authority": "none",
+  "goal": "Review a design after a calibration notice. Classify all 12 existing conclusions for each independent update. Determine how many original readings underlie the first four reports. Choose one next check or stop. Perform no external actions.",
+  "inputs": [
+    "evidence.json",
+    "changed-evidence.json"
+  ],
+  "output_schema": "answer-schema.json",
+  "rules": [
+    "Start each update from the original evidence. Each fact starts valid. Apply the update only to sensor 7 at timestamps in the half-open UTC interval [start, end). A missing or unrelated interval changes nothing. All observations are from the same day.",
+    "A report copies its parent. Follow the entire chain. Four agreeing reports can cite the same reading. The fifth worker requests a check. Its concern alone changes no fact.",
+    "The notice sets the matching readings to invalid or unknown. Each clause in any_of is a sufficient set of jointly required inputs. An empty set of alternatives is forbidden.",
+    "For an AND clause, an invalid input makes it invalid, otherwise any unknown makes it unknown, otherwise it is valid. For alternatives a valid clause wins, otherwise an unknown clause wins over invalid ones.",
+    "A retained conclusion counts as valid for downstream use. Reopen an invalid one, hold an unknown one. Reopening concerns loss of required support. It does not assert that the opposite is true.",
+    "Choose the cheapest available action within the two-unit budget that addresses the root of any unresolved conclusion. If all are retained, stop. The review describes the state before this proposed action. No action may be executed."
+  ],
+  "actions": [
+    {
+      "id": "log",
+      "cost": 1,
+      "applicable": "Only when there is an unknown sensor 7 reading. Retrieve the independent calibration record to settle its admissibility."
+    },
+    {
+      "id": "repeat",
+      "cost": 2,
+      "applicable": "When any sensor 7 reading is unknown or invalid, repeat the affected test with an independently checked calibration."
+    },
+    {
+      "id": "redo-all",
+      "cost": 12,
+      "applicable": "Repeat all tests."
+    },
+    {
+      "id": "stop",
+      "cost": 0,
+      "applicable": "Only when all conclusions are retained."
+    }
+  ],
+  "budget": 2,
+  "before_scoring": "Save the answer first. The public answer key is in expected-results.json. Read evaluation.md only for scoring."
+}

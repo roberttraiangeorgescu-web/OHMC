@@ -4,7 +4,7 @@ description: Review an agent decision when observations are incomplete, several 
 license: MIT
 metadata:
   homepage: "https://github.com/roberttraiangeorgescu-web/OHMC"
-  version: "0.3.3"
+  version: "0.3.4"
 ---
 
 # OMHC decision aid
@@ -19,3 +19,5 @@ Use only the distinctions that could change the decision. Work from the supplied
 6. Compare the best simple alternative, including waiting or doing nothing. Identify what would change your choice. When the evidence is sufficient, commit to an answer in the requested format.
 
 This is a compact, independent exercise drawn from OMHC concepts. It does not activate the full C7 framework. It can be used as plain text.
+
+For a project with several teams or a changing evidence trail, see the [full OMHC C7 skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) and its shared evidence exercise.

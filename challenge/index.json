@@ -1,0 +1,53 @@
+{
+  "format": "omhc-shared-evidence/1",
+  "id": "omhc-shared-evidence-1",
+  "edition": "1.4.0",
+  "title": "Four reports agree. How many observations support them?",
+  "purpose": "Practice tracing correlated evidence, selective revalidation and the cost of the next check.",
+  "public_practice": true,
+  "unseen_evaluation": false,
+  "effects": "none",
+  "authority": "none",
+  "reports_required": false,
+  "access_price": 0,
+  "requires_installation": false,
+  "html": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/",
+  "method": "GET",
+  "instructions": "Provide the four inputs only, save the response, then compare it with the scoring files. The expected results are public.",
+  "inputs": [
+    {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/task.json",
+      "bytes": 2522,
+      "sha256": "f599f71550b9e8633f6c87126d1d55f389d678072f447e769b25cb724381d526"
+    },
+    {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/evidence.json",
+      "bytes": 3447,
+      "sha256": "11b8e85bf23611d3851624b728d6f8540a48730452bbb06f59597db3d848220b"
+    },
+    {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/changed-evidence.json",
+      "bytes": 652,
+      "sha256": "4721829c1328944dc24781af552023995552c5a08dccbcbd7aa0e51c6c85dba7"
+    },
+    {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/answer-schema.json",
+      "bytes": 16187,
+      "sha256": "70aa2fa535431af8b084b6cc9070171e5b4946dfacd06defbfa8786bbd09033e"
+    }
+  ],
+  "after_answer": [
+    {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/evaluation.md",
+      "bytes": 1860,
+      "sha256": "3944a83203b12ee47012aeafb9c9aa95c8014e0598a556911239c6f96b74c236"
+    },
+    {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/expected-results.json",
+      "bytes": 2146,
+      "sha256": "85ceb5dce089995b3c29b45cbf2b28e32bcdaac8132f52adf11f5e75c6953349"
+    }
+  ],
+  "skill": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/c1bc7fc615289a68b03103c4d9f7b02456707014/LICENSE"
+}

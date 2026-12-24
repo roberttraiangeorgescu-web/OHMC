@@ -4,7 +4,7 @@ description: Resume an interrupted task after a timeout, context loss or agent h
 license: MIT
 metadata:
   homepage: "https://github.com/roberttraiangeorgescu-web/OHMC"
-  version: "0.3.3"
+  version: "0.3.4"
 ---
 
 # OMHC Resume
@@ -26,3 +26,5 @@ Keep the answer short. State what survives, what is uncertain, which action must
 A report upload times out. The destination later confirms revision 4. The task now requires revision 5, with a corrected appendix. The body is unchanged and separately verified.
 
 Keep the verified body. Record the successful revision 4 upload and leave it alone. Prepare the revised appendix if permitted. Check whether revision 5 already exists and whether a replacement is authorized. Completion remains open until the required revision is confirmed at the destination.
+
+If a correction changes dependencies across jobs, the [full OMHC C7 skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) covers how to preserve independent results and reopen affected decisions.

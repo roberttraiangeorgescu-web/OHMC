@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="342" viewBox="0 0 530 342" role="img" aria-labelledby="t d">
+<title id="t">Agreement and evidence</title><desc id="d">Four approval reports and one request to check calibration timing before release.</desc>
+<rect x="1" y="1" width="528" height="340" rx="14" fill="#fffefa" stroke="#c9d1c6"/>
+<g font-family="ui-monospace,Consolas,monospace" fill="#355b50" font-size="13">
+<text x="26" y="37" letter-spacing="2">DESIGN REVIEW</text><text x="502" y="37" text-anchor="end">BATCH B  /  14:15 UTC</text></g>
+<path d="M25 54H505" stroke="#c9d1c6"/>
+<g fill="#eaf3e9" stroke="#c0d8c8"><rect x="26" y="77" width="108" height="82" rx="7"/><rect x="149" y="77" width="108" height="82" rx="7"/><rect x="272" y="77" width="108" height="82" rx="7"/><rect x="395" y="77" width="108" height="82" rx="7"/></g>
+<g text-anchor="middle" fill="#124b3b" font-family="Arial,sans-serif"><text x="80" y="103" font-size="14">Report 1</text><text x="80" y="136" font-weight="bold" font-size="20">Pass</text><text x="203" y="103" font-size="14">Report 2</text><text x="203" y="136" font-weight="bold" font-size="20">Pass</text><text x="326" y="103" font-size="14">Report 3</text><text x="326" y="136" font-weight="bold" font-size="20">Pass</text><text x="449" y="103" font-size="14">Report 4</text><text x="449" y="136" font-weight="bold" font-size="20">Pass</text></g>
+<path d="M80 159V185H449V159M203 159V185M326 159V185M265 185V204" fill="none" stroke="#588376" stroke-width="1.6"/>
+<circle cx="265" cy="210" r="6" fill="#b4401b"/>
+<rect x="26" y="226" width="478" height="91" rx="7" fill="#0b4b3b"/>
+<text x="49" y="254" font-family="ui-monospace,Consolas,monospace" letter-spacing="1.8" font-size="13" fill="#d6f691">REVIEWER 05</text>
+<text x="49" y="290" font-family="Georgia,serif" font-size="23" fill="white">When did the calibration change?</text></svg>

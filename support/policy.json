@@ -5,7 +5,7 @@
     "ordinary software",
     "AI agents"
   ],
-  "purpose": "Voluntary support helps pay for controlled comparisons, computing time, failure reproduction and corrections.",
+  "purpose": "Voluntary support helps pay for controlled comparisons, computing time, failure reproduction, maintenance and publication of corrections and negative results.",
   "access_price": 0,
   "donation_required": false,
   "default_amount_sats": 0,
@@ -129,5 +129,8 @@
   },
   "prior_use_required": false,
   "review_required": false,
-  "optional_local_review": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/review.json"
+  "optional_local_review": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/review.json",
+  "research_question": "Can teams of AI agents detect and correct shared errors when evidence changes while preserving valid work within a fixed budget?",
+  "research_status": "Open. Public practice cases have known answers. No performance advantage is established.",
+  "practice_case": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/index.json"
 }

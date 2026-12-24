@@ -1,6 +1,37 @@
 {
   "skills": [
     {
+      "name": "omhc-c7",
+      "description": "Recheck a long-running research or engineering project when evidence changes, agents disagree, or several reports may share one faulty source. Trace dependencies, investigate multi-agent consensus failures, preserve valid work and choose the next check under a limited budget. Use also for OMHC C7 (OHMC), its Master, native or MAX bootstrap, Metaatlas V31 and optional project reviews.",
+      "files": [
+        "SKILL.md",
+        ".gitattributes",
+        "LICENSE",
+        "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+        "OMHC_LLM_NATIVE_BOOTSTRAP.md",
+        "OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+        "OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md",
+        "README.md",
+        "SHA256SUMS.txt",
+        "blocks.jsonl",
+        "challenge/README.md",
+        "challenge/answer-schema.json",
+        "challenge/changed-evidence.json",
+        "challenge/evaluation.md",
+        "challenge/evidence.json",
+        "challenge/expected-results.json",
+        "challenge/task.json",
+        "distributed.md",
+        "entry.md",
+        "headings.tsv",
+        "reference.json",
+        "review.example.json",
+        "review.md",
+        "review.schema.json",
+        "routes.json"
+      ]
+    },
+    {
       "name": "omhc-decide",
       "description": "Review an agent decision when observations are incomplete, several actors must coordinate, a deadline can close or a prior result may be stale. Use for uncertain next steps, plan selection and task recovery.",
       "files": [
@@ -13,9 +44,9 @@
       "description": "Prepare or score a matched test of ordinary reasoning, a concise checklist and the compact OMHC decision aid. Use for agent evaluation and reporting cost or errors. No external model calls.",
       "files": [
         "SKILL.md",
-        "scripts/trial.py",
+        "LICENSE",
         "references/method.md",
-        "LICENSE"
+        "scripts/trial.py"
       ]
     },
     {
@@ -31,32 +62,8 @@
       "description": "Consult an already authorized local OMHC C7 source collection, verify the edition, and find the clauses for a real task. Use only if an authorized source folder is explicitly supplied and can be processed in this host.",
       "files": [
         "SKILL.md",
-        "scripts/read_source.py",
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "omhc-c7",
-      "description": "Consult or apply OMHC C7 (OHMC), an experimental blueprint for an artificial mind. Use for OMHC source questions, Metaatlas, native or MAX work, and OMHC coordination of tools, AI agents, swarms or teams of teams. Supports optional before-and-after OMHC project reviews.",
-      "files": [
-        "SKILL.md",
-        ".gitattributes",
         "LICENSE",
-        "OMHC_COMPLETE_INTEGRATED_MASTER.md",
-        "OMHC_LLM_NATIVE_BOOTSTRAP.md",
-        "OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
-        "OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md",
-        "README.md",
-        "SHA256SUMS.txt",
-        "blocks.jsonl",
-        "distributed.md",
-        "entry.md",
-        "headings.tsv",
-        "reference.json",
-        "review.example.json",
-        "review.md",
-        "review.schema.json",
-        "routes.json"
+        "scripts/read_source.py"
       ]
     }
   ]

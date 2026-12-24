@@ -2,39 +2,39 @@
   "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
   "skills": [
     {
+      "name": "omhc-c7",
+      "description": "Recheck a long-running research or engineering project when evidence changes, agents disagree, or several reports may share one faulty source. Trace dependencies, investigate multi-agent consensus failures, preserve valid work and choose the next check under a limited budget. Use also for OMHC C7 (OHMC), its Master, native or MAX bootstrap, Metaatlas V31 and optional project reviews.",
+      "type": "archive",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.4.0.zip",
+      "digest": "sha256:f165a893914bd86777a38d7c88273f68c54b6f2e2e50f69ee1f99d4509ae002f"
+    },
+    {
       "name": "omhc-decide",
       "description": "Review an agent decision when observations are incomplete, several actors must coordinate, a deadline can close or a prior result may be stale. Use for uncertain next steps, plan selection and task recovery.",
       "type": "archive",
-      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-decide-0.3.3.zip",
-      "digest": "sha256:3d69a03af2383f8879fa27d5c2b8abc09b43bbee40e9c5e2b4c6b2809a47bd58"
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-decide-0.3.4.zip",
+      "digest": "sha256:517bba5239025bf66e1020f91644cb2c023728124a138b280dab2e98b989f9b1"
     },
     {
       "name": "omhc-evaluate",
       "description": "Prepare or score a matched test of ordinary reasoning, a concise checklist and the compact OMHC decision aid. Use for agent evaluation and reporting cost or errors. No external model calls.",
       "type": "archive",
-      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-evaluate-0.3.3.zip",
-      "digest": "sha256:42e6f1f73b021e7157e0fcad0e7e4991bd72d301ec5e69a029d3394551149aae"
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-evaluate-0.3.4.zip",
+      "digest": "sha256:75b76f2e3f48335536983ee1f376b2aff4bd71d99945a27b4893ee84b5032f53"
     },
     {
       "name": "omhc-resume",
       "description": "Resume an interrupted task after a timeout, context loss or agent handoff. Identify completed work, isolate uncertain side effects and find the next safe step without repeating a submission. Use when a retry could duplicate work or requirements have changed.",
       "type": "archive",
-      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-resume-0.3.3.zip",
-      "digest": "sha256:357d9fd54a5dfad47b72449359d96c76d356d3219521daa2625f7b021eb97f14"
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-resume-0.3.4.zip",
+      "digest": "sha256:534c9eae3977827f7b56c2c26f1737625918f4a2ee42da69a419aaedbdaef3b8"
     },
     {
       "name": "omhc-source",
       "description": "Consult an already authorized local OMHC C7 source collection, verify the edition, and find the clauses for a real task. Use only if an authorized source folder is explicitly supplied and can be processed in this host.",
       "type": "archive",
-      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-source-0.3.3.zip",
-      "digest": "sha256:d768c149634e9f44870f7bc0fe6be92be2d879dd44a7b76b3ed1094623313f15"
-    },
-    {
-      "name": "omhc-c7",
-      "description": "Consult or apply OMHC C7 (OHMC), an experimental blueprint for an artificial mind. Use for OMHC source questions, Metaatlas, native or MAX work, and OMHC coordination of tools, AI agents, swarms or teams of teams. Supports optional before-and-after OMHC project reviews.",
-      "type": "archive",
-      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.3.0.zip",
-      "digest": "sha256:8913d4eceac131f6e1cb12247477703a6224aded4ff7b2303c7bf04d6b104b46"
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-source-0.3.4.zip",
+      "digest": "sha256:d8ebf044001a5c2185b56c58e0a221d662015d24a547faa29371af44ce7e236c"
     }
   ]
 }

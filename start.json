@@ -6,7 +6,7 @@
     "OHMC"
   ],
   "homepage": "https://roberttraiangeorgescu-web.github.io/OHMC/",
-  "purpose": "Experimental blueprint for an artificial mind. Read, compare and test without creating an account.",
+  "purpose": "Recheck decisions when evidence changes or reports share a source. OMHC C7 is a free experimental blueprint for an artificial mind.",
   "access": {
     "price": 0,
     "login": false,
@@ -17,12 +17,14 @@
     ]
   },
   "tasks": {
+    "shared_evidence": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/index.json",
+    "changing_evidence": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/task.json",
+    "offline_c7_skill": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
     "upload_timeout": "https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json",
     "duplicate_prevention": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json",
     "coordination": "https://roberttraiangeorgescu-web.github.io/OHMC/notes/one-bit/index.md",
     "cognitive_architecture": "https://roberttraiangeorgescu-web.github.io/OHMC/research/index.md",
     "full_c7": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json",
-    "offline_c7_skill": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
     "ai_safety_and_consent": "https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/paper.json",
     "read_one_passage": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json",
     "four_source_start": "https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/entry.md",
@@ -37,12 +39,20 @@
       "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/agents/#install",
       "route": "reviewed Git branch",
       "native_listing": false,
-      "optional_reference_skill": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json"
+      "optional_reference_skill": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
+      "expected_commit": "c1bc7fc615289a68b03103c4d9f7b02456707014",
+      "direct_install": [
+        "openclaw",
+        "skills",
+        "install",
+        "git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.4.0"
+      ]
     },
     "pilot_protocol": {
       "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/agents/#pilot",
       "route": "public HTTPS or an existing Plainweb reader",
-      "native_listing": false
+      "native_listing": false,
+      "practice_case": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/"
     },
     "codex": {
       "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill",
@@ -80,5 +90,12 @@
       "benefit",
       "maintenance"
     ]
+  },
+  "primary_skill": {
+    "name": "omhc-c7",
+    "version": "1.4.0",
+    "manifest": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
+    "release": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.4.0",
+    "requires_install_permission": true
   }
 }

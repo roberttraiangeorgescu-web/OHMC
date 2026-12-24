@@ -4,6 +4,12 @@ OMHC stands for Ontodynamic Meta-Hyperstructural Cognition. This is an experimen
 
 **Start with [SKILL.md](SKILL.md).** For a first application [entry.md](entry.md) puts four verbatim selections in one small read. On a specific question go directly to the applicable source. For example, an operation can have succeeded even if the caller received no answer. Check [the actual terms for a retry](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json).
 
+## Test a decision before using C7 on a project
+
+[Four reports agree. How many observations support them?](challenge/README.md) Work offline from the supplied data. Check your answer against the public key only after committing to it. This exercise cannot establish a performance advantage.
+
+For a real project, try asking *Two reviews cite the same instrument. Its calibration changed during the project. Which decisions should we reopen, what can continue and which check would change the next action?* Supply the actual evidence you have authority to share. For a small question, use the relevant passage and stop when the answer is supported.
+
 ## Use MAX with tools or a team
 
 [Distributed cognition and agent coordination](distributed.md) explains how one agent, a fixed team or a host configured for delegation can apply OMHC. Search the local map for `frontier`, `agent-host`, `orchestration` or `assignment`. [Browse the source passages online](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.html#q-organism).

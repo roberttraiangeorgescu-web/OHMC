@@ -1,0 +1,39 @@
+{
+  "updates": [
+    {
+      "id": "trial",
+      "sensor": 7,
+      "start": "14:00",
+      "end": "15:00",
+      "status": "invalid"
+    },
+    {
+      "id": "boundary",
+      "sensor": 7,
+      "start": "13:00",
+      "end": "14:15",
+      "status": "invalid"
+    },
+    {
+      "id": "pending",
+      "sensor": 7,
+      "start": "14:00",
+      "end": "14:30",
+      "status": "unknown"
+    },
+    {
+      "id": "early",
+      "sensor": 7,
+      "start": "11:30",
+      "end": "12:30",
+      "status": "invalid"
+    },
+    {
+      "id": "cleared",
+      "sensor": 7,
+      "start": "14:00",
+      "end": "14:30",
+      "status": "valid"
+    }
+  ]
+}
