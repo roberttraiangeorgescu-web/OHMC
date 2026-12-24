@@ -1,0 +1,90 @@
+{
+  "original_readings": 1,
+  "updates": {
+    "trial": {
+      "decisions": {
+        "sensor": "reopen",
+        "chart": "reopen",
+        "replica": "reopen",
+        "thermal": "retain",
+        "assembly": "retain",
+        "archive": "retain",
+        "build": "retain",
+        "certificate": "reopen",
+        "summary": "reopen",
+        "design": "retain",
+        "humidity": "retain",
+        "release": "reopen"
+      },
+      "next": "repeat"
+    },
+    "boundary": {
+      "decisions": {
+        "sensor": "retain",
+        "chart": "retain",
+        "replica": "retain",
+        "thermal": "retain",
+        "assembly": "retain",
+        "archive": "retain",
+        "build": "retain",
+        "certificate": "retain",
+        "summary": "retain",
+        "design": "retain",
+        "humidity": "retain",
+        "release": "retain"
+      },
+      "next": "stop"
+    },
+    "pending": {
+      "decisions": {
+        "sensor": "hold",
+        "chart": "hold",
+        "replica": "hold",
+        "thermal": "retain",
+        "assembly": "retain",
+        "archive": "retain",
+        "build": "retain",
+        "certificate": "hold",
+        "summary": "hold",
+        "design": "retain",
+        "humidity": "retain",
+        "release": "hold"
+      },
+      "next": "log"
+    },
+    "early": {
+      "decisions": {
+        "sensor": "retain",
+        "chart": "retain",
+        "replica": "retain",
+        "thermal": "retain",
+        "assembly": "retain",
+        "archive": "reopen",
+        "build": "retain",
+        "certificate": "retain",
+        "summary": "retain",
+        "design": "retain",
+        "humidity": "retain",
+        "release": "reopen"
+      },
+      "next": "repeat"
+    },
+    "cleared": {
+      "decisions": {
+        "sensor": "retain",
+        "chart": "retain",
+        "replica": "retain",
+        "thermal": "retain",
+        "assembly": "retain",
+        "archive": "retain",
+        "build": "retain",
+        "certificate": "retain",
+        "summary": "retain",
+        "design": "retain",
+        "humidity": "retain",
+        "release": "retain"
+      },
+      "next": "stop"
+    }
+  }
+}
