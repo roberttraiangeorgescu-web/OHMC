@@ -189,7 +189,7 @@ The HTTPS directory offers five skills, the four MIT toolkit skills plus the sep
 npx skills@1.12.2 add https://roberttraiangeorgescu-web.github.io/OHMC/ --skill omhc-c7 --agent codex --copy
 ```
 
-When using the public GitHub repository, the corresponding discovery and single-skill install commands are
+Preview the five skills on GitHub, then choose one installation command for your task.
 
 ```sh
 npx skills add roberttraiangeorgescu-web/OHMC --list
@@ -198,7 +198,7 @@ npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7
 npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-resume
 ```
 
-The second command changes your skills installation. The public source can also be cloned with `git clone https://github.com/roberttraiangeorgescu-web/OHMC.git`. Change into the `OHMC` folder to run the examples. For a reproducible evaluation, review and retain a specific commit and use its local files.
+Only the first command lists skills. Each command with `--skill` installs the selected skill with your permission. The public source can also be cloned with `git clone https://github.com/roberttraiangeorgescu-web/OHMC.git`. Change into the `OHMC` folder to run the examples. For a reproducible evaluation, review and retain a specific commit and use its local files.
 
 ### GitHub CLI skills
 

@@ -60,7 +60,9 @@ Plainweb receives the public URL and may cache or abbreviate content. The projec
 
 ## Check the whole response offline
 
-Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/57fbfb43d386c4622634dafb83c9221a825cc0b5). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
+Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/d35f28c66d28d8713d789bd57ad54e5b76ef90ee). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
+
+The [skill manifest](skill-manifest.json) and [reader index](reader-index.json) preserve the exact public responses. The repository tests check the version, skill revision, all bundled file hashes and links to the reader, team and review guides. Both snapshots are reference data.
 
 From the repository root with Python 3.10+ and curl, this POSIX shell example reads a single response and reports whether it matches. Downloading requires network permission. The verifier itself reads standard input and a local pins file. It has no network client.
 

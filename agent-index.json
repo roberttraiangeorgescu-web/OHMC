@@ -87,7 +87,7 @@
       "manifest": {
         "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
         "bytes": 9221,
-        "sha256": "94b1e33a59a82c9a6191bfba781cf1a839e938ab10748285f5c14b9085cba1e6"
+        "sha256": "18bd7ac2e678b43f5d29fc140be444c9b17e298da13b44dcbe1a6f5114ed5b80"
       },
       "scope": "Full C7 Master, native and MAX bootstraps, Metaatlas V31, source indexes and a public practice case. The host supplies tools, execution, state and permissions.",
       "authority": "none",
@@ -123,7 +123,7 @@
       "reader": {
         "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json",
         "bytes": 4654,
-        "sha256": "43c295a112dd707d2bd22dec6b867ec403f927edd0d61b38d758aeb22cc23adb"
+        "sha256": "67a82828f76e4fc6c0a88dfe3b5eb554eb005008fad05982cc5d58acd0091668"
       },
       "questionCount": 80,
       "questions": {
@@ -170,10 +170,10 @@
   },
   "web": {
     "site": "https://roberttraiangeorgescu-web.github.io/OHMC/",
-    "siteCommit": "57fbfb43d386c4622634dafb83c9221a825cc0b5",
+    "siteCommit": "d35f28c66d28d8713d789bd57ad54e5b76ef90ee",
     "editions": {
       "path": "docs/lookup/editions.json",
-      "sha256": "a2e4f5ed241b28c96f7ef359c3fba5985458f436d10eb49fa9d9534569634597"
+      "sha256": "a9d978262b8d68d4b379823f48ce1113c8479e2d99262700b5214559e08896b9"
     },
     "sharedEvidence": {
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/index.json",
@@ -248,7 +248,7 @@
       "count": 80,
       "pins": {
         "path": "docs/lookup/reader-pins.json",
-        "sha256": "b54140c4e466d1da54e1c88ad724fe88a82df96c9bd119f631f03bc7758a3519"
+        "sha256": "580cb1255af2ca0d9c86efab4310f260239afc00bf7ebf15efd8831a9d6c9108"
       },
       "verifier": {
         "path": "docs/lookup/check.py",
@@ -276,7 +276,7 @@
       },
       "pins": {
         "path": "docs/lookup/pins.json",
-        "sha256": "5cdce355099106dcc85d9d71b1e82608d1c1f94bd6c406dd8483b679f0d714b4"
+        "sha256": "27ebd75052d84633fdd330fa90fc1cb0da89687cedc098bf6065e8860168124c"
       },
       "verifier": {
         "path": "docs/lookup/check.py",

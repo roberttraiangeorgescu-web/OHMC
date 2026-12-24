@@ -39,6 +39,59 @@ class Lookup(unittest.TestCase):
         with self.assertRaises(ValueError):
             CHECK.check("../index", io.BytesIO(b""), reader)
 
+    def test_reader_index_dependencies_match_the_shipped_skill(self):
+        raw = (FOLDER / "reader-index.json").read_bytes()
+        pins = json.loads((FOLDER / "reader-pins.json").read_bytes())
+        ref = INDEX["knowledge"]["referenceSkill"]
+        self.assertTrue(CHECK.check("index", io.BytesIO(raw), pins)["matched"])
+        self.assertEqual(pins["responses"]["index"], ref["reader"])
+        doc = json.loads(raw)
+        self.assertEqual(doc["version"], ref["version"])
+        self.assertEqual(doc["skill_revision"], ref["openclaw"]["expectedCommit"])
+        self.assertEqual(doc["source_revision"], pins["reference_commit"])
+        self.assertEqual(doc["list"], ref["questions"])
+        self.assertEqual(doc["distributed"], ref["distributed"])
+        self.assertEqual(doc["project_review"], ref["projectReview"])
+        self.assertEqual(doc["skill"], ref["manifest"]["url"])
+        skill = (ROOT / ref["skillPath"]).parent
+        for key, name in (("first", "entry.md"), ("full_map", "routes.json"),
+                          ("heading_search", "headings.tsv"), ("blocks", "blocks.jsonl")):
+            data = (skill / name).read_bytes()
+            self.assertEqual(doc[key], {
+                "url": SITE + ".well-known/skills/omhc-c7/" + name,
+                "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(),
+            })
+        self.assertEqual(len(doc["documents"]), 4)
+        self.assertEqual({row["key"] for row in doc["documents"]}, {"master", "native", "max", "atlas"})
+        for row in doc["documents"]:
+            self.assertEqual(Path(row["path"]).name, row["path"])
+            data = (skill / row["path"]).read_bytes()
+            self.assertEqual((row["bytes"], row["sha256"]), (len(data), hashlib.sha256(data).hexdigest()))
+
+    def test_skill_manifest_links_to_reader_and_bundled_files(self):
+        raw = (FOLDER / "skill-manifest.json").read_bytes()
+        ref = INDEX["knowledge"]["referenceSkill"]
+        self.assertEqual(ref["manifest"], {
+            "url": SITE + "c7/skill.json", "bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest(),
+        })
+        doc = json.loads(raw)
+        self.assertEqual(doc["reading_guide"], ref["reader"])
+        self.assertEqual(doc["version"], ref["version"])
+        self.assertEqual(doc["openclaw"]["expected_commit"], ref["openclaw"]["expectedCommit"])
+        for web, local in (("archive", "archive"), ("claude_upload", "claudeUpload"),
+                           ("challenge", "challenge"), ("distributed", "distributed"),
+                           ("project_review", "projectReview")):
+            self.assertEqual(doc[web], ref[local])
+        root = (ROOT / ref["skillPath"]).parent
+        files = {}
+        for file in root.rglob("*"):
+            if file.is_file():
+                data = file.read_bytes()
+                files[file.relative_to(root).as_posix()] = {
+                    "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(),
+                }
+        self.assertEqual(doc["files"], files)
+
     def test_exact_get_routes(self):
         self.assertEqual(API["servers"], [{"url": SITE.rstrip("/")}])
         paths = API["paths"]

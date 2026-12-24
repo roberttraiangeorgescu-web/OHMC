@@ -1,6 +1,6 @@
 {
   "format": "omhc-public-editions/1",
-  "siteCommit": "57fbfb43d386c4622634dafb83c9221a825cc0b5",
+  "siteCommit": "d35f28c66d28d8713d789bd57ad54e5b76ef90ee",
   "referenceRevision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
   "readingPack": {
     "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/",
@@ -24,7 +24,7 @@
     "manifest": {
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
       "bytes": 9221,
-      "sha256": "94b1e33a59a82c9a6191bfba781cf1a839e938ab10748285f5c14b9085cba1e6"
+      "sha256": "18bd7ac2e678b43f5d29fc140be444c9b17e298da13b44dcbe1a6f5114ed5b80"
     },
     "scope": "Full C7 Master, native and MAX bootstraps, Metaatlas V31, source indexes and a public practice case. The host supplies tools, execution, state and permissions.",
     "authority": "none",
@@ -60,7 +60,7 @@
     "reader": {
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json",
       "bytes": 4654,
-      "sha256": "43c295a112dd707d2bd22dec6b867ec403f927edd0d61b38d758aeb22cc23adb"
+      "sha256": "67a82828f76e4fc6c0a88dfe3b5eb554eb005008fad05982cc5d58acd0091668"
     },
     "questionCount": 80,
     "questions": {

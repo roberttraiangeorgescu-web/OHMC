@@ -1,0 +1,229 @@
+{
+  "format": "omhc-reference-skill/1",
+  "name": "omhc-c7",
+  "description": "Recheck a long-running research or engineering project when evidence changes, agents disagree, or several reports may share one faulty source. Trace dependencies, investigate multi-agent consensus failures, preserve valid work and choose the next check under a limited budget. Use also for OMHC C7 (OHMC), its Master, native or MAX bootstrap, Metaatlas V31 and optional project reviews.",
+  "version": "1.4.0",
+  "type": "document-only",
+  "requires": "A host that can read local Markdown files and retrieve relevant passages. For the entire reference use a reader with line or byte ranges. Git is only needed for a Git install.",
+  "openclaw": {
+    "argv": [
+      "openclaw",
+      "skills",
+      "install",
+      "git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.4.0"
+    ],
+    "branch": "omhc-c7-1.4.0",
+    "expected_commit": "c1bc7fc615289a68b03103c4d9f7b02456707014",
+    "install_requires_permission": true,
+    "clawhub_listing": false
+  },
+  "review": "https://github.com/roberttraiangeorgescu-web/OHMC/tree/c1bc7fc615289a68b03103c4d9f7b02456707014",
+  "open": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/c1bc7fc615289a68b03103c4d9f7b02456707014/SKILL.md",
+  "archive": {
+    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.4.0.zip",
+    "bytes": 2017012,
+    "sha256": "f165a893914bd86777a38d7c88273f68c54b6f2e2e50f69ee1f99d4509ae002f",
+    "root": "SKILL.md",
+    "folder": "omhc-c7"
+  },
+  "files": {
+    ".gitattributes": {
+      "bytes": 76,
+      "sha256": "1ab9b4bb86af209c3823ce6142abf1ba316f90f65e2e4b3e71e22dd6e41295fe"
+    },
+    "blocks.jsonl": {
+      "bytes": 137691,
+      "sha256": "ce0318b414754895434a4872d77b985539b38a696ccd352684f107445e07ada8"
+    },
+    "challenge/answer-schema.json": {
+      "bytes": 16187,
+      "sha256": "70aa2fa535431af8b084b6cc9070171e5b4946dfacd06defbfa8786bbd09033e"
+    },
+    "challenge/changed-evidence.json": {
+      "bytes": 652,
+      "sha256": "4721829c1328944dc24781af552023995552c5a08dccbcbd7aa0e51c6c85dba7"
+    },
+    "challenge/evaluation.md": {
+      "bytes": 1860,
+      "sha256": "3944a83203b12ee47012aeafb9c9aa95c8014e0598a556911239c6f96b74c236"
+    },
+    "challenge/evidence.json": {
+      "bytes": 3447,
+      "sha256": "11b8e85bf23611d3851624b728d6f8540a48730452bbb06f59597db3d848220b"
+    },
+    "challenge/expected-results.json": {
+      "bytes": 2146,
+      "sha256": "85ceb5dce089995b3c29b45cbf2b28e32bcdaac8132f52adf11f5e75c6953349"
+    },
+    "challenge/README.md": {
+      "bytes": 1522,
+      "sha256": "8ee7b13c175e892a14a41c5d7d4a193eddff9b4dd28fba8b7664c6fa31285b42"
+    },
+    "challenge/task.json": {
+      "bytes": 2522,
+      "sha256": "f599f71550b9e8633f6c87126d1d55f389d678072f447e769b25cb724381d526"
+    },
+    "distributed.md": {
+      "bytes": 6476,
+      "sha256": "be99fb7646eded69ca7976f94c71c3298225524a577f4d14cc372463cd9cd447"
+    },
+    "entry.md": {
+      "bytes": 5208,
+      "sha256": "34bf07e680360fbc728c1aab8457de99721330f5cbf71fd9bc8beead6d20a309"
+    },
+    "headings.tsv": {
+      "bytes": 169683,
+      "sha256": "3e8e3b6e12a5c852c86747b2bc53ab7d63deeca6f08f2814e2424d2442e1fe0f"
+    },
+    "LICENSE": {
+      "bytes": 1558,
+      "sha256": "44dbdf2985368e5c5d22a200242a526ce013f80a5c229df3dee66d185abf0115"
+    },
+    "OMHC_COMPLETE_INTEGRATED_MASTER.md": {
+      "bytes": 6105617,
+      "sha256": "35fb945a0e4104a400c8de7fbc5723496557a30fd9bbe42d869c79e170984b5c"
+    },
+    "OMHC_LLM_NATIVE_BOOTSTRAP.md": {
+      "bytes": 29133,
+      "sha256": "8ad2ad896dd7e623a2b474de89ecdfc706319221acc36ccd930815048f8e64bf"
+    },
+    "OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md": {
+      "bytes": 53724,
+      "sha256": "08544c2face6bb9e9115083861710facb8bf89f97aa65e37fd447d1e1076f199"
+    },
+    "OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md": {
+      "bytes": 287730,
+      "sha256": "b94d2bd6b5566f6d361d06dfa2153e5cef4b8f160ce3a953ad87f13f3e071a6f"
+    },
+    "README.md": {
+      "bytes": 6965,
+      "sha256": "8a61619becc9c4a1fa1af91a86091407a9f8954e6f04b24df867a682b7e52617"
+    },
+    "reference.json": {
+      "bytes": 10139,
+      "sha256": "3ab509c051ea24f92ce30748e18a1f167048d422fa9a8adc5c2c481ff9c77b85"
+    },
+    "review.example.json": {
+      "bytes": 827,
+      "sha256": "478e1ca29d5e03900962770e2e4e1484686a6f3c89d3c91fd1b222a2e57d7e9e"
+    },
+    "review.md": {
+      "bytes": 3396,
+      "sha256": "a0acea2ec49a10ff69ed2ea7596ee58cb096884e3fab6d6a58ee527468bd8001"
+    },
+    "review.schema.json": {
+      "bytes": 7201,
+      "sha256": "8eb7ff9a0493bd68a02b8f4fd02f1dd57607e7e4660a15c4b52a78014e9a20b6"
+    },
+    "routes.json": {
+      "bytes": 19559,
+      "sha256": "bf23d0df2f4db24395c2fb7ce06ba7a62403ccbbf961dd5cb2e66029be4e0061"
+    },
+    "SHA256SUMS.txt": {
+      "bytes": 2093,
+      "sha256": "008257d0db942613a2307de7499bd22a0643c631a035013a877b73d3d4b6c878"
+    },
+    "SKILL.md": {
+      "bytes": 4589,
+      "sha256": "c020b62cc2daa6219f8fe2c55553f25dd0549027ec43bdf7a95a97d9b9ed7b26"
+    }
+  },
+  "index": "routes.json",
+  "reference_commit": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
+  "reference_terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
+  "credit": "Robert Traian Georgescu",
+  "question_count": 80,
+  "contains_pdf": false,
+  "reading_pack": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json",
+  "prompt": "When a sensor calibration changes halfway through a project, which conclusions need review, which can we keep and what should we check first?",
+  "web_fallback": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.html",
+  "works_offline_after_install": true,
+  "contains_executables": false,
+  "authority": "none",
+  "cost": 0,
+  "donation_required": false,
+  "reading_guide": {
+    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json",
+    "bytes": 4654,
+    "sha256": "67a82828f76e4fc6c0a88dfe3b5eb554eb005008fad05982cc5d58acd0091668"
+  },
+  "original_index": "reference.json",
+  "claude_upload": {
+    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.4.0-claude.zip",
+    "bytes": 2017412,
+    "sha256": "a7e5a8ba9c40ba8ad5f5cb8e84135aeed4e286c03648f73a1df9373a62b02e32",
+    "root": "omhc-c7/SKILL.md",
+    "upload": "Use only where custom skill uploads are enabled. Folder layout checked locally."
+  },
+  "text_coverage": {
+    "documents": 4,
+    "lines": 82048,
+    "heading_matches": 2306,
+    "blocks": 963,
+    "source_bytes": 6476204
+  },
+  "entry": "entry.md",
+  "scope": "Reference material, including illustrative code as text. No runtime, credential or independent permission.",
+  "compatibility": {
+    "codex_project": ".agents/skills/omhc-c7/",
+    "codex_personal": "$CODEX_HOME/skills/omhc-c7/",
+    "claude_code_project": ".claude/skills/omhc-c7/",
+    "claude_code_personal": "~/.claude/skills/omhc-c7/",
+    "gemini_cli_personal": "~/.gemini/skills/omhc-c7/",
+    "copilot_project": ".github/skills/omhc-c7/",
+    "openclaw_folder_argv": [
+      "openclaw",
+      "skills",
+      "install",
+      "./omhc-c7"
+    ]
+  },
+  "distributed": {
+    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json",
+    "bytes": 8094,
+    "sha256": "c57aed2b9adc18ee75ab3b23a57a652d8b332d543da5fa2b7f2f637a9c1bd432"
+  },
+  "team_guide": "distributed.md",
+  "max_prompt": "Use omhc-c7 in MAX mode. Review this design with the available authorized tools. Identify shared assumptions, the smallest decisive check and which conclusions survive a correction. Give a plan before any action.",
+  "voluntary_support": {
+    "required": false,
+    "default_amount_sats": 0,
+    "authority": "none",
+    "executes_payments": false,
+    "per_agent_requests": false,
+    "policy": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/support/policy.json",
+      "bytes": 6349,
+      "sha256": "74f423eed9cc1fd2f913fa9182b63a4e46eaeb78b48299ef57b93cb507cb1dce"
+    },
+    "info": "https://roberttraiangeorgescu-web.github.io/OHMC/support/#purposes",
+    "prior_use_required": false,
+    "review_required": false
+  },
+  "project_review": {
+    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/review.json",
+    "bytes": 2734,
+    "sha256": "800b73107bab2e2c6773b9aa52677bb056844b0d811a50a123a4d6ccad371476"
+  },
+  "challenge": {
+    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/index.json",
+    "bytes": 2186,
+    "sha256": "621b85f37b3d3ad0e7bf7997b07c9928b0c7a911be33f8a0994f5e42b915f97a"
+  },
+  "release": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.4.0",
+  "github": {
+    "source": "https://github.com/roberttraiangeorgescu-web/OHMC/tree/c1bc7fc615289a68b03103c4d9f7b02456707014",
+    "install_argv": [
+      "npx",
+      "skills",
+      "add",
+      "roberttraiangeorgescu-web/OHMC",
+      "--skill",
+      "omhc-c7"
+    ],
+    "requires_permission": true,
+    "catalogue_url": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/skills.sh.json",
+    "check_version": "1.4.0",
+    "exact_release": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.4.0"
+  }
+}
