@@ -18,6 +18,19 @@ C7 §35.6 sets a **fixed population for the default direct LLM test**. It allows
 
 Sources · [Master](OMHC_COMPLETE_INTEGRATED_MASTER.md) §35.6 N01–N15 and BD.12 · [Native](OMHC_LLM_NATIVE_BOOTSTRAP.md) §§2, 10, 15 · [MAX](OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md) §§2.1–3.1, 7–8. Routes `frontier`, `host`, `agent-host`, `test-profile`, `tools`.
 
+## Before dispatch and on return
+
+For any profile-dependent decision read [Master §35.6](OMHC_COMPLETE_INTEGRATED_MASTER.md) lines 6542–6605, including N01–N15, and [MAX](OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md) §§2.1, 7 and 18. The default direct test keeps the actor set fixed. A tool, a request to reason at maximum depth or a worker's assurance cannot establish a different profile. If configuration evidence is absent, do the permitted work with the current actors. Where a host separately performs an authorized operation outside that test, describe the actual arrangement and its limits.
+
+For a qualified host, check the recipient and exposure **before** sending anything, including conversation history. Use the following compact assignment to carry the applicable §18 conditions. Fill in the actual values and leave out unrelated private material.
+
+- Task, decision, version, acceptance test, role and return destination.
+- Governing instructions, profile, permitted inputs, tools, writes and transfers, excluded evidence, budget share, deadline, cancellation and stopping rules.
+- Readable Master, native and applicable MAX clauses, atlas qualifications or complete relevant material. Require the recipient to establish access and binding before dependent work, flag gaps and avoid any unsupported effect.
+- Return the specific finding, original observation IDs, shared dependencies, strongest objection, uncertainty, costs, artifact version, attempted actions and confirmed or pending effects.
+
+At integration, compare the actual source and task versions, reconcile outstanding effects and check whether apparently separate observations came from a common instrument, data collection or report. Preserve dissent until its scope is resolved. Recheck the affected decision and any delivered document. A worker return supplies evidence within scope. The recipient remains responsible for accepting it.
+
 ## Coordinate across levels
 
 A **holon** can do local work and contribute to a larger whole. A research team can serve as one specialist for a wider project. Preserve the evidence and uncertainty needed by the receiving decision. Teams may overlap. They do not all need the same data or a common clock.
