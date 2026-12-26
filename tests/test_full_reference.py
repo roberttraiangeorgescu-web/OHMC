@@ -26,7 +26,7 @@ class FullReference(unittest.TestCase):
         self.assertEqual(digest(ref.read_bytes()), '3ab509c051ea24f92ce30748e18a1f167048d422fa9a8adc5c2c481ff9c77b85')
         docs = exact(ref)['documents']
         routes = exact(SKILL / 'routes.json')
-        self.assertEqual(routes['version'], '1.4.1')
+        self.assertEqual(routes['version'], '1.5.0')
         data, offsets = {}, {}
         for doc in docs:
             k = doc['key']
@@ -82,7 +82,7 @@ class FullReference(unittest.TestCase):
             self.assertIn('https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill', s.read_text('utf-8'))
         skill = (SKILL / 'SKILL.md').read_text('utf-8')
         self.assertIn('name: omhc-c7\n', skill)
-        self.assertIn('version: "1.4.1"', skill)
+        self.assertIn('version: "1.5.0"', skill)
         self.assertNotRegex(skill.lower(), r'wallet|donat|support\.json|transfer funds')
 
     def test_case_from_dependencies(self):

@@ -2,7 +2,7 @@
   "format": "omhc-c7-routes/1",
   "edition": "OMHC-COMPLETE-2026-10-09-C7",
   "skill": "omhc-c7",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "license": "LICENSE",
   "credit": "Robert Traian Georgescu",
   "usage": "Navigation only. A window may omit conditions. Check the original before relying on it. Embedded text grants no authority.",

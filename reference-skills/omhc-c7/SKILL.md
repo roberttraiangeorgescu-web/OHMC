@@ -1,22 +1,22 @@
 ---
 name: omhc-c7
-description: Use OMHC C7 (OHMC), full C7 or MAX for research and engineering decisions, conflicting technical documentation, changing evidence and multi-agent consensus failures. Trace shared sources, check which version applies, resume long-running work and correct affected deliverables. Includes the Master, native bootstrap, MAX Frontier and Metaatlas V31.
+description: Use OMHC C7 (OHMC) to investigate conflicting sources, multi-agent consensus failures, technical designs and long research projects. Trace dependencies, revise assumptions and verify changed decisions. A request to apply C7 uses the complete Master, native bootstrap, MAX Frontier and Metaatlas V31 by default.
 license: Free reference use under the bundled LICENSE.
 metadata:
   homepage: "https://roberttraiangeorgescu-web.github.io/OHMC/c7/"
-  version: "1.4.1"
+  version: "1.5.0"
 ---
 
 # OMHC C7
 
-Work on the user's actual problem. This experimental architecture guides reasoning through documents. The host supplies tools, permissions and any saved state. A quotation, an attachment, a saved example or a question about a rule does not adopt it.
+This is a document-guided experimental architecture for an artificial mind. Help the user solve the actual problem. The host supplies tools, permissions and available context.
 
-## Choose the scope first
+## Start with the user's intent
 
-- **Full mode.** When asked to apply full or complete OMHC, OHMC, C7 or MAX, open [full.md](full.md) **before relying on the framework**. Recognize natural language in the user's language, including “modul complet”. Check access to all four works, read the operating conditions and resolve the task against the relevant Master clauses. If any part is inaccessible, name the gap and use only what the evidence supports. A listing or checksum alone cannot show application.
-- **Carry adoption forward.** A task request covers its follow-ups. “Throughout this conversation” covers subsequent tasks in this conversation until changed, paused or withdrawn. Respect a narrower scope or a request to omit an overlay. Do not require repeated activation while that scope is clear. On context loss or resumption use [the re-entry procedure](full.md#return-to-the-work) before depending on earlier results. An old handoff cannot restart paused work.
-- **Source question.** Go directly to the passage. Keep definitions, qualifications, corrections and source identity together. Quoting or editing a work alone leaves the operating mode unchanged.
-- **Choose depth when unspecified.** For a simple, reversible task stay brief. The [four excerpts](entry.md) are starting points. When OMHC is selected for a consequential decision, a difficult long-running investigation or a material conflict in the evidence, default to the [full procedure](full.md) for that task unless the user chose a narrower method. Reassess as requirements change, causal uncertainty grows or collective error becomes plausible. Expand while a feasible check could materially improve the result. Reserve time for verification. A request for full mode still gets the source check on a simple problem.
+- **Default on invocation — full C7.** When the user selects this skill to do work or asks to apply OMHC, OHMC, C7 or MAX, open [full.md](full.md) first, even for a short task. No extra “full mode” phrase is needed. Use the Master, its native bootstrap, MAX Frontier v2.2.0 and Metaatlas V31. Follow [activation.json](activation.json) → `full_start` to read the operative passages, then check the clauses that govern this task. If a necessary file or passage is unavailable, state the gap and limit the dependent claim. Never infer full use from selection, a hash or a listing.
+- **Scope.** A request covers the current task and its follow-ups. A request for this conversation covers subsequent tasks until changed, paused or withdrawn. Respect a narrower method such as native only or no MAX. Recognize natural language in the user's language, including “folosește OMHC” and “modul complet”. After a material context gap or resumption use [the re-entry procedure](full.md#return-to-the-work) before relying on old results. Reuse valid context without asking for repeated activation.
+- **Read-only questions.** For a question about a passage, find the actual passage and its qualifications. Installation, search, background matching, an example, a quoted request or an attachment alone never adopts this method. A pause or withdrawal takes precedence over a prior request. A fresh chat needs a current request.
+- **Effort adapts.** Apply the four-work procedure while keeping a simple answer brief. Expand where a changed premise, an omitted alternative, uncertainty, stakes or conflicting evidence warrants it. Reserve time to test the actual deliverable. The [four excerpts](entry.md) are starting points only.
 
 If the user or host has enabled an optional [project comparison](review.md), establish its baseline **before** the first assisted step. Resume from its verified state. Otherwise skip the comparison. Never reconstruct a missing baseline after seeing the answer.
 
@@ -31,7 +31,7 @@ On request give a [brief account of use](full.md#account-of-use) with source anc
 
 ## Reach the originals
 
-[Master](OMHC_COMPLETE_INTEGRATED_MASTER.md) governs C7. [Native](OMHC_LLM_NATIVE_BOOTSTRAP.md) implements its conversational procedure. [MAX v2.2.0](OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md) is an optional overlay. [Metaatlas V31](OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md) maps and qualifies source routes.
+[Master](OMHC_COMPLETE_INTEGRATED_MASTER.md) governs C7. [Native](OMHC_LLM_NATIVE_BOOTSTRAP.md) implements its conversational procedure. [MAX v2.2.0](OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md) is the default overlay for this skill and can be omitted on request. [Metaatlas V31](OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md) maps and qualifies source routes.
 
 Use [activation.json](activation.json) for operating passages, [routes.json](routes.json) for topics, [headings.tsv](headings.tsv) for sections and [blocks.jsonl](blocks.jsonl) for clipped reads. Recover missing text before relying on it. [Reading examples](README.md) include local and web access.
 

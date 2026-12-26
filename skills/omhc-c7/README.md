@@ -2,11 +2,17 @@
 
 OMHC stands for Ontodynamic Meta-Hyperstructural Cognition. This is an experimental blueprint for an artificial mind. The skill is a reading and reasoning aid. It includes the complete four Markdown works and no program, model, wallet or tracking code. No API key, account or payment is required to use the files locally.
 
-**Start with [SKILL.md](SKILL.md).** For a first application [entry.md](entry.md) puts four verbatim selections in one small read. On a specific question go directly to the applicable source. For example, an operation can have succeeded even if the caller received no answer. Check [the actual terms for a retry](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json).
+**Start with [SKILL.md](SKILL.md).** For an overview [entry.md](entry.md) puts four verbatim selections in one small read. To apply C7 follow [full.md](full.md). On a specific question go directly to the applicable source. For example, an operation can have succeeded even if the caller received no answer. Check [the actual terms for a retry](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json).
 
 ## Use full mode
 
-Choose the skill and add your question to either prompt.
+Select the skill once and ask it to work on a task. **“Use OMHC C7” starts the full procedure by default**, including MAX Frontier v2.2.0. No second switch is needed. Installation by itself starts no work. A simple question can still get a short answer. The agent retrieves relevant passages from the four complete local texts. PDF reading copies are [available separately](https://roberttraiangeorgescu-web.github.io/OHMC/c7/).
+
+[Install the plugin or the standalone skill](https://roberttraiangeorgescu-web.github.io/OHMC/install/) · [First-use check](full.md#check-a-first-invocation). Choose one installation in each host so you can identify the selected version.
+
+**Client names.** From the GitHub marketplace the plugin is `omhc-c7@omhc-local` and the skill appears as `omhc-c7:omhc-c7`. Select it from the Codex picker or invoke `/omhc-c7:omhc-c7` in Claude Code. The standalone skill uses `$omhc-c7` in Codex or `/omhc-c7` in Claude Code. When in doubt, pick the installed entry and add the request in normal language.
+
+To cover later tasks as well, add your question to either prompt.
 
 > Use $omhc-c7 in full mode throughout this conversation. Recheck the evidence when it changes and verify the final result.
 

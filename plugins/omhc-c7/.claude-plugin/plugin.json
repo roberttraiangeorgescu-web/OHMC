@@ -1,0 +1,24 @@
+{
+  "name": "omhc-c7",
+  "version": "1.5.0",
+  "description": "Investigate a changing research or engineering problem. Trace shared sources, test alternative explanations and update the decisions that depend on the result.",
+  "author": {
+    "name": "Robert Traian Georgescu",
+    "url": "https://github.com/roberttraiangeorgescu-web/OHMC"
+  },
+  "homepage": "https://roberttraiangeorgescu-web.github.io/OHMC/install/",
+  "repository": "https://github.com/roberttraiangeorgescu-web/OHMC",
+  "license": "LicenseRef-OMHC-C7",
+  "keywords": [
+    "omhc",
+    "ohmc",
+    "c7",
+    "cognitive-architecture",
+    "research",
+    "reasoning",
+    "evidence",
+    "engineering",
+    "multi-agent"
+  ],
+  "icon": "./assets/omhc.png"
+}

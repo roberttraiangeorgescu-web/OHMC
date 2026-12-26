@@ -1,0 +1,132 @@
+{
+  "format": "omhc-install/1",
+  "version": "1.5.0",
+  "repository": "https://github.com/roberttraiangeorgescu-web/OHMC",
+  "skill": "omhc-c7",
+  "plugin": "omhc-c7@omhc-local",
+  "plugin_skill": "omhc-c7:omhc-c7",
+  "site": "https://roberttraiangeorgescu-web.github.io/OHMC/install/",
+  "source_revision": "19cb204e006ac21b2967f73eb23e024d868b8082",
+  "full_reference": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
+  "plugin_source": "https://github.com/roberttraiangeorgescu-web/OHMC/tree/main/plugins/omhc-c7",
+  "official_directory_submission": false,
+  "hosted_upload_verified": false,
+  "install_requires_permission": true,
+  "choose_one_installation": true,
+  "codex": {
+    "argv": [
+      [
+        "codex",
+        "plugin",
+        "marketplace",
+        "add",
+        "roberttraiangeorgescu-web/OHMC"
+      ],
+      [
+        "codex",
+        "plugin",
+        "add",
+        "omhc-c7@omhc-local"
+      ]
+    ],
+    "after_marketplace_registration": "codex://plugins/install/omhc-c7?marketplace=omhc-local"
+  },
+  "claude_code": {
+    "argv": [
+      [
+        "claude",
+        "plugin",
+        "marketplace",
+        "add",
+        "roberttraiangeorgescu-web/OHMC"
+      ],
+      [
+        "claude",
+        "plugin",
+        "install",
+        "omhc-c7@omhc-local"
+      ]
+    ],
+    "interactive": "/plugin install omhc-c7 --marketplace roberttraiangeorgescu-web/OHMC"
+  },
+  "openclaw": {
+    "argv": [
+      "openclaw",
+      "skills",
+      "install",
+      "git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.5.0"
+    ]
+  },
+  "skills_cli": {
+    "argv": [
+      "npx",
+      "skills",
+      "add",
+      "roberttraiangeorgescu-web/OHMC",
+      "--skill",
+      "omhc-c7"
+    ]
+  },
+  "hosted": {
+    "chatgpt": "Use the single-folder skill where ZIP upload is supported. Requires an eligible workspace.",
+    "claude": "Use the single-folder skill where custom upload is enabled."
+  },
+  "archives": {
+    "flat_skill": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.0.zip",
+      "bytes": 2028687,
+      "sha256": "5ab7bb3930283cc9b711b8ee3a5344d5c51bb9629cf79971233e17d1cabe9916"
+    },
+    "single_folder_skill": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.0-claude.zip",
+      "bytes": 2029151,
+      "sha256": "9c73207f5110cbd0213d8e94c4545818d99adad7f8e4c8a9854086c07c441d9c"
+    },
+    "openai_plugin": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.0-openai-plugin.zip",
+      "bytes": 2055485,
+      "sha256": "9663b58ef1712f9d20812e3288a8833383f9c95992c20f9c8d5fdb164868fb3f"
+    },
+    "claude_plugin": {
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.0-claude-plugin.zip",
+      "bytes": 2054462,
+      "sha256": "0321853035032d7ba6e5e0425fc264bf63e77b87698ef86b0be84f6d65680b08"
+    }
+  },
+  "activation": {
+    "default_on_user_request": "full",
+    "applies_to": "task_and_followups",
+    "conversation": "when_requested",
+    "overlay": "MAX Frontier v2.2.0",
+    "guide": "full.md",
+    "start": "full_start",
+    "narrower_request_controls": true,
+    "installation_activates": false,
+    "mention_activates": false,
+    "quotation_activates": false,
+    "pause_suspends": true,
+    "withdrawal_ends": true,
+    "requires_current_intent_after_context_loss": true,
+    "grants_authority": false,
+    "starts_workers": false,
+    "automatic_payment": false
+  },
+  "examples": {
+    "check": "Use OMHC C7 for this task. Check which of the four works you can read. Open MAX §0 and Master §66.3. What determines how much effort to use?",
+    "conversation": "Use OMHC C7 throughout this conversation. Recheck the relevant sources when assumptions change and verify the actual result."
+  },
+  "guidance": "https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/full.md",
+  "verifier": {
+    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/install/verify_c7.py",
+    "bytes": 8651,
+    "sha256": "cc5f5e7d83e56c9ca080cfeb0bf773ec638589c072acedbc300bc5ff57381371"
+  },
+  "cost": 0,
+  "donation_required": false,
+  "payment_executor": false,
+  "voluntary_support_policy": "https://roberttraiangeorgescu-web.github.io/OHMC/support/policy.json",
+  "authority": "none",
+  "help": "https://roberttraiangeorgescu-web.github.io/OHMC/install/help/",
+  "privacy": "https://roberttraiangeorgescu-web.github.io/OHMC/install/privacy/",
+  "terms": "https://roberttraiangeorgescu-web.github.io/OHMC/install/terms/"
+}

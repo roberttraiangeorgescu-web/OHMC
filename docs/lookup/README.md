@@ -1,6 +1,8 @@
 # OMHC C7 research lookup
 
-For the installed [full C7 skill](../full-mode.md), [verify_c7.py](verify_c7.py) checks the four original works and the 29 named v1.4.1 files offline. This differs from verifying a web response with check.py. The [24 operating passages](../../skills/omhc-c7/activation.json) complement the 80 topical questions. Each indexed passage has exact line and byte ranges.
+Use [install.json](install.json) for the GitHub plugin manifests, CLI arguments, archive hashes and activation conditions. Check the [installation guide](../native-distribution.md). Run `python -B docs/lookup/verify_c7.py PATH_TO_SKILL --startup` from a trusted checkout to read the nine initial passages after offline verification.
+
+For the installed [full C7 skill](../full-mode.md), [verify_c7.py](verify_c7.py) checks the four original works and the 29 named v1.5.0 files offline. This differs from verifying a web response with check.py. The [24 operating passages](../../skills/omhc-c7/activation.json) complement the 80 topical questions. Each indexed passage has exact line and byte ranges.
 
 For the widest selection, use the [80-question reader](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/), [Markdown directory](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.md) or [machine guide](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json). Existing clients can keep using the 25-topic v1 interface below.
 
@@ -64,7 +66,7 @@ Plainweb receives the public URL and may cache or abbreviate content. The projec
 
 ## Check the whole response offline
 
-Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/5b2eab0c11cad3c2d151395aec09c035851fd5dc). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
+Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/e5495ae5d5548874928b3461a678cb3bf376f620). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
 
 The [skill manifest](skill-manifest.json) and [reader index](reader-index.json) preserve the exact public responses. The repository tests check the version, skill revision, all bundled file hashes and links to the reader, team and review guides. Both snapshots are reference data.
 

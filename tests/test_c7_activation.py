@@ -19,7 +19,7 @@ SPEC.loader.exec_module(MODULE)
 class Activation(unittest.TestCase):
     def test_all_works_and_routes(self):
         info, sources, indexes = MODULE.verify(C7)
-        self.assertEqual(info["version"], "1.4.1")
+        self.assertEqual(info["version"], "1.5.0")
         self.assertEqual((info["release_files_verified"], info["source_lines"],
                           info["source_bytes"]), (29, 82048, 6476204))
         self.assertEqual((info["operating_ranges"], info["indexed_blocks"],

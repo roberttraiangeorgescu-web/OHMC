@@ -1,0 +1,28 @@
+{
+  "name": "omhc-local",
+  "owner": {
+    "name": "Robert Traian Georgescu"
+  },
+  "metadata": {
+    "description": "OMHC research and engineering skills."
+  },
+  "plugins": [
+    {
+      "name": "omhc-c7",
+      "source": "./plugins/omhc-c7",
+      "description": "Investigate a changing research or engineering problem. Trace shared sources, test alternative explanations and update the decisions that depend on the result.",
+      "version": "1.5.0",
+      "keywords": [
+        "omhc",
+        "ohmc",
+        "c7",
+        "cognitive-architecture",
+        "research",
+        "reasoning",
+        "evidence",
+        "engineering",
+        "multi-agent"
+      ]
+    }
+  ]
+}

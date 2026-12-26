@@ -103,12 +103,30 @@ if (editions.format!=='omhc-public-editions/1' || editions.siteCommit!==pins.sit
 knowledge.readingPack=editions.readingPack
 knowledge.referenceSkill=editions.referenceSkill
 const full=knowledge.referenceSkill
-if (full.version!=='1.4.1'||full.skillPath!=='skills/omhc-c7/SKILL.md'||full.compatibilityPath!=='reference-skills/omhc-c7/SKILL.md'||
+if (full.version!=='1.5.0'||full.skillPath!=='skills/omhc-c7/SKILL.md'||full.compatibilityPath!=='reference-skills/omhc-c7/SKILL.md'||
     full.challenge.url!==site+'challenge/index.json'||full.installArgv.at(-1)!=='omhc-c7'||
     research.priorities[0].practice!==full.challenge.url) throw Error('Review C7 skill and case paths')
 full.entry=localRecord(full.skillPath)
 full.localChecksums=localRecord('skills/omhc-c7/SHA256SUMS.txt')
 full.localGuide=localRecord('docs/full-mode.md')
+const installPath='docs/lookup/install.json'
+const delivery=JSON.parse(read(installPath))
+if (sha(read(installPath))!==full.nativeInstallation.sha256 ||
+    delivery.version!==full.version || delivery.skill!==full.name ||
+    delivery.activation.default_on_user_request!=='full' ||
+    delivery.activation.installation_activates!==false ||
+    delivery.donation_required!==false || delivery.payment_executor!==false)
+  throw Error('Review C7 installation, authority and release records')
+full.nativePlugin={
+  name:delivery.plugin,skill:delivery.plugin_skill,activation:delivery.activation,
+  guide:localRecord('docs/native-distribution.md'),install:localRecord(installPath),
+  manifest:localRecord('plugins/omhc-c7/plugin.json'),
+  claudeManifest:localRecord('plugins/omhc-c7/.claude-plugin/plugin.json'),
+  codexMarketplace:localRecord('.agents/plugins/marketplace.json'),
+  claudeMarketplace:localRecord('.claude-plugin/marketplace.json'),
+  codex:delivery.codex,claudeCode:delivery.claude_code,hosted:delivery.hosted,
+  directorySubmission:delivery.official_directory_submission,archives:delivery.archives
+}
 full.localVerifier=localRecord('docs/lookup/verify_c7.py')
 const c7Manifest=JSON.parse(read('docs/lookup/skill-manifest.json'))
 if(c7Manifest.version!==full.version ||

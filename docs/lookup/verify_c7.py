@@ -1,4 +1,4 @@
-"""Verify or read a local OMHC C7 v1.4.1 release. Python 3.10+, standard library.
+"""Verify or read a local OMHC C7 v1.5.0 release. Python 3.10+, standard library.
 
 Pass the directory containing SKILL.md. The optional --sources-only check
 needs just the four original works. No downloads, writes, imports from the
@@ -10,9 +10,9 @@ import json
 from pathlib import Path
 import sys
 
-VERSION = "1.4.1"
+VERSION = "1.5.0"
 EDITION = "OMHC-COMPLETE-2026-10-09-C7"
-SUMS = "3a00ca370f28e5780bb284544365d4bfe5d279d7dd896d289bf2f22571af056f"
+SUMS = "71ea9629a2c0e4c775ee688b6014bc9854f93f8f64caff47265ed5f63101f321"
 REFERENCE = "3ab509c051ea24f92ce30748e18a1f167048d422fa9a8adc5c2c481ff9c77b85"
 # Independently pinned originals also allow checking a four-file reading pack.
 ORIGINALS = {
@@ -119,6 +119,10 @@ def verify(folder, sources_only=False):
         require(group and set(group) <= set(indexes["route"]), "Broken operating route")
     require({indexes["route"][k]["source"] for k in act["full_start"]} == set(sources),
             "Incomplete full mode map")
+    require(act["invocation"]["default_on_user_request"] == "full" and
+            not act["invocation"]["installation_activates"] and
+            not act["invocation"]["grants_authority"], "Invalid invocation contract")
+    indexes["startup"] = act["full_start"]
     info.update(version=VERSION, release_files_verified=len(pins) + 1,
                 scope="All named release files. Unlisted local files are outside this check.",
                 package_checked=True, indexed_blocks=len(blocks), named_passages=80, operating_ranges=24)
@@ -129,6 +133,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", type=Path, help="Local folder with the adopted files")
     options = parser.add_mutually_exclusive_group()
+    options.add_argument("--startup", action="store_true",
+                         help="Read the verified first-use passages from all four works in order")
     options.add_argument("--sources-only", action="store_true", help="Check just the four original works")
     options.add_argument("--read", nargs=3, metavar=("SOURCE", "FIRST", "LAST"))
     options.add_argument("--topic", metavar="ID", help="Read a topical passage")
@@ -136,7 +142,14 @@ def main():
     options.add_argument("--list", choices=("topic", "route"))
     args = parser.parse_args()
     info, sources, indexes = verify(args.folder, args.sources_only)
-    if args.list:
+    if args.startup:
+        for key in indexes["startup"]:
+            row = indexes["route"][key]
+            name = row["source"]
+            i, j = row["bytes"]
+            print("---", key, ORIGINALS[name][0], *row["lines"], "---")
+            print(sources[name][i:j + 1].decode("utf-8"))
+    elif args.list:
         for key, row in indexes[args.list].items():
             print(key, row["source"], *row["lines"], row.get("question", ""))
     elif args.topic is not None or args.route is not None or args.read:

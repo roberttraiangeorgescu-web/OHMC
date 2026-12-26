@@ -3,8 +3,8 @@
   "notGrouped": "bottom",
   "groupings": [
     {
-      "title": "Full OMHC C7 · Research and engineering",
-      "description": "Check conflicting manuals, shared evidence and changed assumptions across turns. Use npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7 for the complete free reference. Then ask for full mode.",
+      "title": "Full OMHC C7 · An experimental architecture for an artificial mind",
+      "description": "Investigate a changing problem, trace common sources and correct dependent work. Use npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7 and select OMHC C7 for your task. All four works are included.",
       "skills": [
         "omhc-c7"
       ]

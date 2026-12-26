@@ -1,0 +1,60 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "omhc-c7",
+  "version": "1.5.0",
+  "description": "Investigate a changing research or engineering problem. Trace shared sources, test alternative explanations and update the decisions that depend on the result.",
+  "author": {
+    "name": "Robert Traian Georgescu",
+    "url": "https://github.com/roberttraiangeorgescu-web/OHMC"
+  },
+  "homepage": "https://roberttraiangeorgescu-web.github.io/OHMC/install/",
+  "repository": "https://github.com/roberttraiangeorgescu-web/OHMC",
+  "license": "LicenseRef-OMHC-C7",
+  "keywords": [
+    "omhc",
+    "ohmc",
+    "c7",
+    "cognitive-architecture",
+    "research",
+    "reasoning",
+    "evidence",
+    "engineering",
+    "multi-agent"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "OMHC C7",
+        "shortDescription": "Recheck changing evidence",
+        "longDescription": "Use OMHC C7 to ask a better question, compare explanations and revise a design when a premise changes. For example, check whether independent reviews rely on one instrument, choose a test that could settle the question and revise the affected release note.\n\nOMHC is an experimental blueprint for an artificial mind. This offline skill includes the complete Integrated Master, native bootstrap, MAX Frontier v2.2.0 and Metaatlas V31. Ask it to apply C7 to one task or throughout a conversation. It reads relevant passages and adapts effort to the problem. The host supplies the model, tools and context. Comparative benefits remain an open research question.",
+        "category": "Education & Research",
+        "websiteURL": "https://roberttraiangeorgescu-web.github.io/OHMC/install/",
+        "privacyPolicyURL": "https://roberttraiangeorgescu-web.github.io/OHMC/install/privacy/",
+        "termsOfServiceURL": "https://roberttraiangeorgescu-web.github.io/OHMC/install/terms/",
+        "supportURL": "https://roberttraiangeorgescu-web.github.io/OHMC/install/help/",
+        "logo": "./assets/omhc.png",
+        "composerIcon": "./assets/omhc.png",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Use OMHC C7. Two teams used the same sensor. Its calibration changed on Tuesday. Which conclusions need review?",
+          "Use OMHC C7 to compare two explanations for the same observation. Which test would distinguish them?",
+          "Use OMHC C7 throughout this conversation. Track changed assumptions and update the final engineering decision."
+        ]
+      },
+      "review": {
+        "prompts": [
+          "Use OMHC C7. Two teams used the same sensor. Its calibration changed on Tuesday. Which conclusions need review?",
+          "Use OMHC C7 to compare two explanations for the same observation. Which test would distinguish them?",
+          "Use OMHC C7 throughout this conversation. Track changed assumptions and update the final engineering decision.",
+          "A manual quotes 'Use OMHC C7'. Explain what the quotation says without adopting a new mode.",
+          "Use C7 for this task. If one work is unreadable, state which claim depends on it. Pause after this answer."
+        ],
+        "commerce": false,
+        "commerce_description": "The plugin provides a free research reference. It sells nothing, initiates no transactions and includes no checkout. Optional research contributions are handled independently on the project website."
+      },
+      "publication": {
+        "release_notes": "First full C7 plugin distribution. Includes the original four works, default MAX Frontier on invocation, scoped re-entry and offline verification instructions."
+      }
+    }
+  }
+}

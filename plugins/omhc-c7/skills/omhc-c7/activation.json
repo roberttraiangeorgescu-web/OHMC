@@ -1,0 +1,399 @@
+{
+  "format": "omhc-c7-activation/1",
+  "version": "1.5.0",
+  "edition": "OMHC-COMPLETE-2026-10-09-C7",
+  "guide": "full.md",
+  "reference": "reference.json",
+  "reference_sha256": "3ab509c051ea24f92ce30748e18a1f167048d422fa9a8adc5c2c481ff9c77b85",
+  "works": {
+    "master": "OMHC_COMPLETE_INTEGRATED_MASTER.md",
+    "native": "OMHC_LLM_NATIVE_BOOTSTRAP.md",
+    "max": "OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md",
+    "atlas": "OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md"
+  },
+  "overlay": "2.2.0",
+  "atlas": "V31",
+  "atlas_recorded_overlay": "2.1.0",
+  "scope": "Apply the adopted scope until changed, paused or withdrawn. Recheck affected conditions on re-entry. No persistence or effect authority.",
+  "prompts": {
+    "en": "Use $omhc-c7 in full mode throughout this conversation. Recheck the evidence when it changes and verify the final result.",
+    "ro": "Folosește $omhc-c7 în modul complet pe tot parcursul acestei conversații. Reevaluează dovezile când se schimbă și verifică rezultatul final."
+  },
+  "meaning": "Navigation only. A matching range proves bytes, never application. Read complete applicable clauses, including exceptions and dependencies. Keep independent work when access is partial.",
+  "lines": "1-based inclusive",
+  "bytes": "0-based inclusive UTF-8",
+  "full_start": [
+    "native-use",
+    "native-resume",
+    "max-init",
+    "max-resume",
+    "max-delivery",
+    "atlas-identity",
+    "atlas-use",
+    "master-effort",
+    "master-final"
+  ],
+  "conditional": {
+    "profile_dependent": [
+      "master-profile"
+    ],
+    "change": [
+      "master-lineage",
+      "master-update"
+    ],
+    "resume": [
+      "native-resume",
+      "native-handoff",
+      "max-resume",
+      "master-context"
+    ],
+    "distributed": [
+      "master-profile",
+      "max-init",
+      "max-team",
+      "max-packet"
+    ],
+    "artifact": [
+      "native-artifact",
+      "max-delivery",
+      "master-final"
+    ],
+    "evaluation": [
+      "master-evaluation",
+      "atlas-evidence",
+      "atlas-comparison"
+    ]
+  },
+  "ranges": [
+    {
+      "id": "native-use",
+      "source": "native",
+      "lines": [
+        21,
+        210
+      ],
+      "bytes": [
+        1972,
+        13989
+      ],
+      "sha256": "973b3d32b3500d23dedf563615c243db96b54efec8531767f3b6880b8bc184ee"
+    },
+    {
+      "id": "native-artifact",
+      "source": "native",
+      "lines": [
+        230,
+        253
+      ],
+      "bytes": [
+        14919,
+        16589
+      ],
+      "sha256": "8f695bc0aa76264591848cef59caeffd63806ec3c67c77a05098b4c6e7d71ca3"
+    },
+    {
+      "id": "native-resume",
+      "source": "native",
+      "lines": [
+        254,
+        302
+      ],
+      "bytes": [
+        16590,
+        18589
+      ],
+      "sha256": "079c877cbb19545d3ae245e50fae85f8ffa9c2f9183c0c64c08ad1e092907d6a"
+    },
+    {
+      "id": "native-gaps",
+      "source": "native",
+      "lines": [
+        317,
+        361
+      ],
+      "bytes": [
+        19281,
+        21191
+      ],
+      "sha256": "1d42535c637f7c1c5866a507f185dc8ea1e5f855de975364709cad0fbb07058b"
+    },
+    {
+      "id": "native-handoff",
+      "source": "native",
+      "lines": [
+        431,
+        441
+      ],
+      "bytes": [
+        27288,
+        29132
+      ],
+      "sha256": "b939fe9bd1fb3e707c7c6f51743e4c5581209f3565ad203bbe4207de126c35c9"
+    },
+    {
+      "id": "max-init",
+      "source": "max",
+      "lines": [
+        11,
+        117
+      ],
+      "bytes": [
+        998,
+        21498
+      ],
+      "sha256": "ad64227c71d418e75fa00a2d5ce66321dcd5a106afaebd6ae2ca9a6005962e46"
+    },
+    {
+      "id": "max-team",
+      "source": "max",
+      "lines": [
+        118,
+        165
+      ],
+      "bytes": [
+        21499,
+        30315
+      ],
+      "sha256": "9ca5a525a2ea846d9e612f940f19d2f79534c125024377aa442daa45132682e3"
+    },
+    {
+      "id": "max-resume",
+      "source": "max",
+      "lines": [
+        166,
+        177
+      ],
+      "bytes": [
+        30316,
+        32598
+      ],
+      "sha256": "5ed7424fba00daacabd11b312416355db9f83797d340f68462c071c73bebc7c3"
+    },
+    {
+      "id": "max-research",
+      "source": "max",
+      "lines": [
+        178,
+        213
+      ],
+      "bytes": [
+        32599,
+        38694
+      ],
+      "sha256": "6f2ad4bc14480edf5abd3b7e37ca6370c64afb32f452ee4b982d3369720b3a05"
+    },
+    {
+      "id": "max-delivery",
+      "source": "max",
+      "lines": [
+        226,
+        233
+      ],
+      "bytes": [
+        41023,
+        42438
+      ],
+      "sha256": "a73dbf2ff907486a7f593bc78934f4cd4144ee7dc8d46ce5e75cdf5cc238259f"
+    },
+    {
+      "id": "max-stop",
+      "source": "max",
+      "lines": [
+        234,
+        259
+      ],
+      "bytes": [
+        42439,
+        46143
+      ],
+      "sha256": "33253552ce8b1d6509d95cc4fc8b3b68707e947915b63f3d230ff392be1617d9"
+    },
+    {
+      "id": "max-packet",
+      "source": "max",
+      "lines": [
+        287,
+        336
+      ],
+      "bytes": [
+        48659,
+        51550
+      ],
+      "sha256": "e803cab4410b9b4cd95f158117baed3fe3de692f0765639f93268c4af34562af"
+    },
+    {
+      "id": "atlas-identity",
+      "source": "atlas",
+      "lines": [
+        1,
+        9
+      ],
+      "bytes": [
+        0,
+        1276
+      ],
+      "sha256": "7e3b05d53f847ee935a702cb551e67a1808da8818f0e1b79a992e9296710a87c"
+    },
+    {
+      "id": "atlas-use",
+      "source": "atlas",
+      "lines": [
+        611,
+        629
+      ],
+      "bytes": [
+        107973,
+        110948
+      ],
+      "sha256": "743b1e3a09ab4ceb9a30831c1dec026f0c7ff5e89974b5c7ac91975ca82c3314"
+    },
+    {
+      "id": "atlas-evidence",
+      "source": "atlas",
+      "lines": [
+        1014,
+        1043
+      ],
+      "bytes": [
+        186124,
+        189564
+      ],
+      "sha256": "b7fdbc4398d376cf07cf3c00bc8126d967a613c760832eb539abc059b3e279cf"
+    },
+    {
+      "id": "atlas-comparison",
+      "source": "atlas",
+      "lines": [
+        1069,
+        1074
+      ],
+      "bytes": [
+        194993,
+        196104
+      ],
+      "sha256": "46a3a5699a2a476adf3221689a5bb02df0da604f40eb71c73469b042e9c55f27"
+    },
+    {
+      "id": "master-lineage",
+      "source": "master",
+      "lines": [
+        5591,
+        5626
+      ],
+      "bytes": [
+        511275,
+        512857
+      ],
+      "sha256": "1fd9ba9919a98d1729453f1b2c35bfbdf7a9f8983636ef7663d27e79ef7b02b6"
+    },
+    {
+      "id": "master-profile",
+      "source": "master",
+      "lines": [
+        6542,
+        6605
+      ],
+      "bytes": [
+        596898,
+        615697
+      ],
+      "sha256": "a9ba325da99a4e3ef1882e68a14c76ec1c192f1e2fc8dc613389a77f118bca01"
+    },
+    {
+      "id": "master-update",
+      "source": "master",
+      "lines": [
+        8766,
+        8806
+      ],
+      "bytes": [
+        758805,
+        760149
+      ],
+      "sha256": "896134ee49480900d1fde70772ff74c83d09b37f5c80683cc0d1437dd14c9b27"
+    },
+    {
+      "id": "master-context",
+      "source": "master",
+      "lines": [
+        8807,
+        8914
+      ],
+      "bytes": [
+        760150,
+        767808
+      ],
+      "sha256": "e1f03c33b8e43447d40c423d16465f45dd04d34aef73e859f38d3aa74782b711"
+    },
+    {
+      "id": "master-effort",
+      "source": "master",
+      "lines": [
+        9150,
+        9188
+      ],
+      "bytes": [
+        789061,
+        801453
+      ],
+      "sha256": "ce19a302750b7d60d92b9b67ce99cdb3e56ad679ae3821935fdbfb76060644ca"
+    },
+    {
+      "id": "master-light",
+      "source": "master",
+      "lines": [
+        10297,
+        10309
+      ],
+      "bytes": [
+        909104,
+        909915
+      ],
+      "sha256": "18512794a8aaf75afc6caa33072082bca977940862a61db2c58f85e2cfe53339"
+    },
+    {
+      "id": "master-final",
+      "source": "master",
+      "lines": [
+        10683,
+        10708
+      ],
+      "bytes": [
+        929899,
+        935136
+      ],
+      "sha256": "7e92083c010117d49a92ff245b440d6ee3488c6d880da7ae32e268b78344a0a0"
+    },
+    {
+      "id": "master-evaluation",
+      "source": "master",
+      "lines": [
+        47272,
+        47305
+      ],
+      "bytes": [
+        4150832,
+        4155604
+      ],
+      "sha256": "6b7f7cbcf0e89dbfae2270395bc21955ef340f429c23ac5f99d9b40c9d8ed328"
+    }
+  ],
+  "invocation": {
+    "default_on_user_request": "full",
+    "applies_to": "task_and_followups",
+    "conversation": "when_requested",
+    "overlay": "MAX Frontier v2.2.0",
+    "guide": "full.md",
+    "start": "full_start",
+    "narrower_request_controls": true,
+    "installation_activates": false,
+    "mention_activates": false,
+    "quotation_activates": false,
+    "pause_suspends": true,
+    "withdrawal_ends": true,
+    "requires_current_intent_after_context_loss": true,
+    "grants_authority": false,
+    "starts_workers": false,
+    "automatic_payment": false
+  }
+}
