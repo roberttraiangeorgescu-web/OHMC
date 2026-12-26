@@ -89,13 +89,34 @@
       "research",
       "benefit",
       "maintenance"
-    ]
+    ],
+    "verification": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/docs/support/lookup.json",
+    "receiving_page": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/SUPPORT.md#public-receiving-details"
   },
   "primary_skill": {
     "name": "omhc-c7",
     "version": "1.4.0",
     "manifest": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
     "release": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.4.0",
-    "requires_install_permission": true
+    "requires_install_permission": true,
+    "directory": {
+      "query": "multi-agent consensus failure",
+      "find_argv": [
+        "npx",
+        "skills",
+        "find",
+        "multi-agent consensus failure"
+      ],
+      "result": "roberttraiangeorgescu-web/ohmc@omhc-c7",
+      "install_argv": [
+        "npx",
+        "skills",
+        "add",
+        "roberttraiangeorgescu-web/ohmc@omhc-c7"
+      ],
+      "fallback": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill",
+      "inspect_before_install": true,
+      "requires_permission": true
+    }
   }
 }

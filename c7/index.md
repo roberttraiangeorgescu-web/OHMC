@@ -1,5 +1,9 @@
 # The complete OMHC C7 reading pack
 
+- [Find C7 by problem on skills.sh](https://www.skills.sh/?q=multi-agent+consensus+failure). Select roberttraiangeorgescu-web/ohmc@omhc-c7. If a directory preview is unavailable, the [reviewed installation paths](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) include the complete GitHub source and offline ZIP.
+- [Optional support](https://roberttraiangeorgescu-web.github.io/OHMC/support/) · [Read-only verification for independently authorized donors](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/docs/support/lookup.json). Free use and a zero contribution require no report.
+
+
 Read the experimental architecture for an artificial mind. The integrated master, both bootstraps and Metaatlas V31 are each available in Markdown and PDF.
 
 ## One offline Agent Skill
