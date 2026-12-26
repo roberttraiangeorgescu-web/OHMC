@@ -153,7 +153,8 @@ class Lookup(unittest.TestCase):
         self.assertIn(reader["guide"], (ROOT / "llms.txt").read_text(encoding="utf-8"))
         cfg = json.loads((ROOT / "skills.sh.json").read_bytes())
         self.assertEqual(cfg["$schema"], "https://skills.sh/schemas/skills.sh.schema.json")
-        self.assertEqual(cfg["paths"], ["./reference-skills"])
+        self.assertEqual(cfg.get("paths", []), [])
+        self.assertTrue((ROOT / "skills/omhc-c7/SKILL.md").is_file())
         listed = [s for group in cfg["groupings"] for s in group["skills"]]
         full = INDEX["knowledge"]["referenceSkill"]
         self.assertEqual(cfg["groupings"][0]["skills"], [full["name"]])
@@ -164,7 +165,8 @@ class Lookup(unittest.TestCase):
         self.assertEqual(len(set(listed)), 5)
         self.assertEqual(full["challenge"], INDEX["web"]["sharedEvidence"])
         self.assertEqual(full["challenge"]["url"], SITE + "challenge/index.json")
-        self.assertEqual(full["skillPath"], "reference-skills/omhc-c7/SKILL.md")
+        self.assertEqual(full["skillPath"], "skills/omhc-c7/SKILL.md")
+        self.assertEqual(full["compatibilityPath"], "reference-skills/omhc-c7/SKILL.md")
 
     def test_bounded_input_wrong_topic_and_mutations(self):
         sample = b'{"ok":1}' + b"\n"

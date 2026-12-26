@@ -3,8 +3,8 @@
   "notGrouped": "bottom",
   "groupings": [
     {
-      "title": "Full OMHC C7 for changing evidence",
-      "description": "Trace shared sources and recheck multi-agent decisions. One free offline reference under its own terms, with both bootstraps, Metaatlas V31 and five practice cases.",
+      "title": "Full OMHC C7 · Research and engineering",
+      "description": "Check conflicting manuals, shared evidence and changed assumptions across turns. Use npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7 for the complete free reference. Then ask for full mode.",
       "skills": [
         "omhc-c7"
       ]
@@ -31,8 +31,5 @@
         "omhc-evaluate"
       ]
     }
-  ],
-  "paths": [
-    "./reference-skills"
   ]
 }

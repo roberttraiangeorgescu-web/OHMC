@@ -1,8 +1,12 @@
 # Distributed cognition in OMHC C7
 
+[Full activation and recovery](full-mode.md) · [Initial assignment and return instructions](../skills/omhc-c7/distributed.md#before-dispatch-and-on-return)
+
+Before profile-dependent work consult all of Master §35.6 N01–N15. Default direct testing keeps the actor set fixed. A separate externally established and authorized configuration is needed for additional agents. Before any transfer check exposure, accessible instructions and stop conditions. At return check shared observations and pending effects. Recheck the integrated result.
+
 **How can one specialist change the decision of a whole team?** C7 proposes an experimental architecture for an artificial mind. A specialist can be a single process or a team with its own local work. In C7 this is a *holon*. Several such groups can overlap and contribute to one larger investigation.
 
-[Use the complete skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) · [Get the team map as JSON](https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json) · [Read the operational guide](https://github.com/roberttraiangeorgescu-web/OHMC/blob/c1bc7fc615289a68b03103c4d9f7b02456707014/distributed.md)
+[Use the complete skill](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) · [Get the team map as JSON](https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json) · [Read the operational guide](https://github.com/roberttraiangeorgescu-web/OHMC/blob/426f038f50c9ab528758ba8303b5f02aa3ae68af/distributed.md)
 
 [Try five changes to one set of evidence](https://roberttraiangeorgescu-web.github.io/OHMC/challenge/) · [JSON inputs and scoring contract](https://roberttraiangeorgescu-web.github.io/OHMC/challenge/index.json). This is a public exercise. No agents need to be launched.
 

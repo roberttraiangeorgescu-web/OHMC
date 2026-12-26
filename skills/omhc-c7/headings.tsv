@@ -1,0 +1,2307 @@
+source	line	byte	depth	fence	heading
+master	5	74	1	outside	Ontodynamic Meta-Hyperstructural Cognition (OMHC)
+master	6	126	2	outside	Complete Integrated Cognitive Architecture and Technical Reference
+master	12	876	3	outside	Abstract
+master	20	2915	3	outside	One current authority
+master	28	4708	3	outside	Functional organization and state ownership
+master	51	7880	3	outside	Current reading and activation routes
+master	72	10045	3	outside	Scientific and operational claim types
+master	84	11355	3	outside	Conservation and material change
+master	92	12859	3	outside	Four receiving audiences, one complete authority
+master	175	19042	1	outside	OMHC — embedded LLM-native realization bootstrap
+master	183	20103	2	outside	0. Standing user instruction for this chat
+master	195	21014	2	outside	1. Source binding and supersession
+master	209	22746	2	outside	2. LLM-native realization rule
+master	232	23848	2	outside	3. Native source-retrieval behavior
+master	270	27473	2	outside	4. Per-turn activation compiler
+master	276	27723	3	outside	A. Mission / task binding
+master	284	28026	3	outside	B. Mode
+master	301	28709	3	outside	C. Applicable obligations
+master	324	29907	3	outside	D. Active context capsule
+master	342	30431	2	outside	5. Core semantic separations that must survive
+master	370	31746	2	outside	6. OMHC reasoning and work behavior
+master	385	33032	2	outside	7. WOC1 conditional integration
+master	404	33961	2	outside	8. Artifact and output realization
+master	428	35632	2	outside	9. Continuation across turns
+master	449	36493	2	outside	10. Actual host and tool boundary
+master	477	37632	2	outside	11. User-facing response style under this runtime
+master	491	38323	2	outside	12. Failure / insufficiency behavior
+master	516	39428	2	outside	13. Session boot behavior
+master	536	40234	2	outside	14. Minimal user workflow
+master	556	40908	2	outside	15. Treatment label
+master	576	41762	2	outside	16. Current OMHC receiving and holonic navigation
+master	597	44869	3	outside	OMHC instrument activation at the actual consumer
+master	605	46330	2	outside	17. Conservation through changes and handoff
+master	622	48296	1	outside	Integrated current directory
+master	626	48760	2	outside	Native operation and owner routes
+master	641	50278	2	outside	Complete mathematical and procedural instruments
+master	780	64519	2	outside	Distinct questions that must not be merged
+master	788	65678	2	outside	Native major sections and appendices
+master	1020	79402	1	outside	Current receiving architecture
+master	1024	79853	2	outside	Existing organismic organization and its local work
+master	1034	82020	2	outside	RCV-01 — Actual joined flow and current receiving
+master	1046	84889	2	outside	RCV-02 — Query-specific candidate retention and joint feasibility
+master	1056	86485	2	outside	RCV-03 — Memory code, interpretation and source custody
+master	1068	88634	2	outside	RCV-04 — Learning signals and developmental requalification
+master	1080	91329	2	outside	RCV-05 — Conditioning, generation and return
+master	1096	94713	2	outside	RCV-06 — Collaboration and independent contrary evidence
+master	1106	96377	2	outside	RCV-07 — Typed periodic and temporal mechanisms
+master	1124	100020	2	outside	RCV-08 — Control image, observability, processes and bounded assurance
+master	1138	102888	2	outside	Current ownership and change boundary
+master	1144	103802	2	outside	Scientific integration through current receiving owners
+master	1154	104972	1	outside	Current realization profiles and microcoupling map
+master	1160	105948	2	outside	Eight complete receiving profiles
+master	1162	105986	3	outside	P01 — Routing, shared media and composition
+master	1186	107561	3	outside	P02 — Decoder, compositional memory and code custody
+master	1210	109295	3	outside	P03 — Eligibility, replay and learning signals
+master	1234	110858	3	outside	P04 — Developmental topology, assembly and ecology
+master	1258	112635	3	outside	P05 — Conditioning, audio, generative windows and permeability
+master	1282	114427	3	outside	P06 — Collaborative grounding and initiative
+master	1306	115925	3	outside	P07 — Phase, waveform observation and learned periodic representation
+master	1330	117692	3	outside	P10 — Joint EFC target
+master	1354	119211	2	outside	Current qualified mechanism directory
+master	1394	124607	2	outside	Typed field views — all nine
+master	1410	128010	2	outside	Five qualified interaction families
+master	1422	130627	2	outside	Current responsibilities behind the profiles
+master	1452	136487	2	outside	Eight relation types in every material change neighborhood
+master	1467	138548	2	outside	Local-to-global qualification
+master	1473	139471	2	outside	Current coherent-computation selection across profiles
+master	1478	140184	2	outside	Candidate access and owner-bound reconsideration
+master	1495	144946	2	outside	Complete scientific repertoire and conditional integration
+master	1519	148694	1	outside	Distributed coordination, development and material computation
+master	1521	148760	2	outside	SI.1 Scientific thesis and relation to the complete architecture
+master	1531	151287	3	outside	SI.1.1 Shared contract, authority and lifecycle
+master	1554	153770	3	outside	SI.1.2 Same-master integration map
+master	1573	155738	2	outside	SI.2 A8 — bounded holonic workspace and temporal coordination
+master	1575	155806	3	outside	SI.2.1 Problem, scientific rationale and design variables
+master	1581	156946	3	outside	SI.2.2 Complete finite coordination procedure
+master	1615	160747	3	outside	SI.2.2a Explicit logical phase state and continuation
+master	1625	163327	3	outside	SI.2.3 Literal phase is a distinct optional model
+master	1639	165138	3	outside	SI.2.4 Failure, recovery and comparative interpretation
+master	1646	167048	2	outside	SI.3 G5 — generation, grounding, initiative and return
+master	1648	167109	3	outside	SI.3.1 Thesis and joined mechanism
+master	1654	168096	3	outside	SI.3.2 State and transition law
+master	1666	170692	3	outside	SI.3.3 Worked joined and interrupted paths
+master	1672	172180	3	outside	SI.3.4 Testable consequences and limits
+master	1677	172965	2	outside	SI.4 M06 — continuous ring and toroidal attractors
+master	1679	173022	3	outside	SI.4.1 Representation, recurrent dynamics and the scientific question
+master	1691	174767	3	outside	SI.4.2 A complete engineered recurrent instance
+master	1710	176651	3	outside	SI.4.3 Exact temporal lift: P-LIFT
+master	1724	178598	3	outside	SI.4.4 Circular uncertainty and operational boundary
+master	1731	179851	2	outside	SI.5 M12 — neural-cellular assembly, persistence and regeneration
+master	1733	179923	3	outside	SI.5.1 Scientific mechanism and source interpretation
+master	1739	181080	3	outside	SI.5.2 Explicit trainable model contract
+master	1752	183257	3	outside	SI.5.2a Goal-conditioned and scaffold-conditioned branches
+master	1775	185879	3	outside	SI.5.3 Complete local restoration construction
+master	1793	188033	3	outside	SI.5.4 Development, failures and receiving lifecycle
+master	1800	189333	2	outside	SI.6 M15 — osmotic, ionic and electrofluidic computation
+master	1802	189396	3	outside	SI.6.1 Physical thesis and typed quantities
+master	1817	191436	3	outside	SI.6.2 Exact two-compartment computation
+master	1823	192749	3	outside	SI.6.3 Encoding, consumer and organism interface
+master	1832	194419	2	outside	SI.7 M16 — bioelectric guidance and persistent developmental state
+master	1834	194492	3	outside	SI.7.1 Two different scientific branches
+master	1842	196786	3	outside	SI.7.2 Mechanistic models and their limits
+master	1856	198709	3	outside	SI.7.3 Integration and challenge
+master	1865	200477	2	outside	SI.8 M17 — physical wave and cymatic computation
+master	1867	200532	3	outside	SI.8.1 Forward medium, memory and readout
+master	1881	202606	3	outside	SI.8.2 What computation is actually supplied
+master	1890	204361	2	outside	SI.9 M18 — neuromorphic embodiment and transferable computation
+master	1892	204431	3	outside	SI.9.1 Separate the algorithm from the chip
+master	1904	205875	3	outside	SI.9.2 Explicit buffering and feature construction
+master	1910	207190	3	outside	SI.9.2a Fixed-dimensional temporal representations and Sigma/Pi realization
+master	1924	209119	3	outside	SI.9.3 Architecture and adverse regimes
+master	1933	210511	2	outside	SI.10 M19 — living-neural and organoid processing
+master	1935	210567	3	outside	SI.10.1 Scientific subject and disclosed mechanism chain
+master	1941	211983	3	outside	SI.10.2 Cognitive and organism connection
+master	1947	213211	3	outside	SI.10.3 Discriminating comparisons and exact remaining boundary
+master	1954	214269	2	outside	SI.11 M20 — categories, sheaves, higher bonds and evolutive systems
+master	1956	214343	3	outside	SI.11.1 Why these are four distinct instruments
+master	1960	215100	3	outside	SI.11.2 Typed categorical composition
+master	1968	216663	3	outside	SI.11.3 Sheaf compatibility and diffusion
+master	1974	217854	3	outside	SI.11.4 P-COMP: complete affine compatibility certificates
+master	1990	220511	3	outside	SI.11.5 Hyperstructures and higher-order relations
+master	1998	222252	3	outside	SI.11.6 Memory/evolutive organization and an explicit finite aggregation
+master	2008	224955	3	outside	SI.11.7 Selection, interruption and scientific value
+master	2015	225958	2	outside	SI.12 M21 — bounded distributed reconstruction and field meaning
+master	2017	226029	3	outside	SI.12.1 Narrowing the universal assertions
+master	2023	227120	3	outside	SI.12.2 Finite reconstruction with a declared loss model
+master	2031	228673	3	outside	SI.12.3 Shared cognitive field as an operational organization
+master	2039	229980	2	outside	SI.13 Combined use, conservation and failure paths
+master	2041	230035	3	outside	SI.13.1 An end-to-end information and receiving path
+master	2051	232651	3	outside	SI.13.2 Developmental and material interface path
+master	2059	234312	3	outside	SI.13.2a Restored G2 and G3 participation
+master	2067	236364	3	outside	SI.13.3 Conservation and proportionate superchange case
+master	2075	238155	3	outside	SI.13.4 Cross-family obligations and re-entry
+master	2088	239623	2	outside	SI.14 Evidence, reproducibility and technical assessment
+master	2100	242522	2	outside	SI.15 Primary scientific references and access boundaries
+master	2130	253535	2	outside	SI.16 Complete bounded reference kernel
+master	2312	262390	1	outside	Native cognitive core
+master	2326	266888	1	outside	Specification scope and permitted claims
+master	2368	269802	1	outside	How to Use This Document
+master	2395	271781	2	outside	Reading the activation law without circularity
+master	2399	272745	1	outside	Executive Architecture
+master	2461	274748	1	outside	Part I - Scientific Thesis
+master	2463	274778	1	outside	1. Problem Class and Central Thesis
+master	2550	282029	1	outside	2. Scientific Class, Universality, and Boundaries
+master	2554	282291	2	outside	2.1 What is universal
+master	2558	282680	2	outside	2.2 What is conditional
+master	2580	283019	2	outside	2.3 What is modular
+master	2600	283384	2	outside	2.4 What is empirical
+master	2604	283773	2	outside	2.5 What is governed
+master	2608	284085	2	outside	2.6 Anti-totalization boundary
+master	2626	284423	1	outside	3. Canonical Terminology
+master	2665	293206	1	outside	4. Foundational Commitments, Empirical Hypotheses, and Prohibitions
+master	2703	296978	2	outside	4.1 Foundational commitments
+master	2731	298262	2	outside	4.2 Empirical hypotheses
+master	2762	300092	2	outside	4.3 Prohibitions
+master	2792	300954	1	outside	5. The Metamanifold Object
+master	2866	309006	2	outside	5.1 Local charts
+master	2882	309331	2	outside	5.2 Bridge witnesses
+master	2900	310531	2	outside	5.3 Reachability
+master	2918	310853	2	outside	5.4 Observer and local-whole relation
+master	2942	312228	2	outside	5.5 Singularities and discontinuities
+master	2964	312624	2	outside	5.6 Synthesis note — the live, situated metamanifold
+master	3044	326013	2	outside	5.7 Generative intuition and computational translation
+master	3050	327391	2	outside	5.8 Inquiry-space change and scoped claim transport
+master	3066	331182	1	outside	6. Irregrasibility, Reduction, and Minimum Sufficient Cores
+master	3103	335169	2	outside	6.1 Typed Gamma profile
+master	3133	335845	2	outside	6.2 Minimum sufficient core
+master	3158	337422	2	outside	6.3 Reduction classes
+master	3188	337931	1	outside	7. Recursive Cognition and Focus
+master	3218	339625	2	outside	L0 - symbolic recurrence
+master	3228	339812	3	outside	L1 - evaluated recurrence
+master	3238	340020	3	outside	L2 - outcome recurrence
+master	3250	340268	2	outside	7.1 Focus as a state
+master	3280	340908	2	outside	7.2 Anti-fixation
+master	3298	341232	2	outside	7.3 Observer and observed
+master	3302	341487	1	outside	8. Epistemic and Action Separation
+master	3350	343278	2	outside	8.1 Observation is not evidence independence
+master	3370	344239	2	outside	8.2 Prediction is not identification
+master	3374	344618	2	outside	8.3 Action is not outcome
+master	3378	344926	2	outside	8.4 Outcome is not process quality
+master	3402	345266	1	outside	9. Evidence and Validation Ladder
+master	3479	352523	1	outside	10. Falsification, Expiry, and Retirement
+master	3483	352617	2	outside	10.1 Framework-level falsifiers
+master	3505	353401	2	outside	10.2 Object-level lifecycle
+master	3520	353607	2	outside	10.3 Expiry
+master	3544	353853	2	outside	10.4 Retirement
+master	3562	354284	1	outside	Part II - High-Level Design
+master	3564	354315	1	outside	11. Complete System Topology
+master	3642	358365	2	outside	11.1 Primary loops
+master	3644	358388	3	outside	Cognitive loop
+master	3648	358498	3	outside	Experimental loop
+master	3652	358613	3	outside	Action loop
+master	3656	358732	3	outside	Learning loop
+master	3660	358915	3	outside	Reduction loop
+master	3666	359161	2	outside	11.2 Constitutional and cognitive responsibilities
+master	3687	362635	2	outside	11.3 Constitutive EFC target and realized functional coupling
+master	3721	371376	1	outside	12. Functional Planes
+master	3741	376065	1	outside	13. End-to-End Data and Control Flow
+master	3836	383801	2	outside	13.1 Promotion monotonicity
+master	3850	385073	2	outside	13.2 Feedback direction
+master	3884	385582	2	outside	13.3 Cross-level holonic qualification and bounded coordination
+master	3919	393503	1	outside	14. State Ownership and Canonical Event Lineage
+master	3943	395196	2	outside	14.1 Canonical fourteen-domain state registry
+master	3962	403007	2	outside	14.2 Event law
+master	3986	403791	2	outside	14.3 Append-only continuity
+master	4002	404450	1	outside	15. Representation Atlas and Bridge Architecture
+master	4079	414926	2	outside	15.1 Supported native families
+master	4111	415592	2	outside	15.2 RepresentationView
+master	4133	415956	2	outside	15.3 Atlas operations
+master	4147	416165	2	outside	15.4 Bridge discipline
+master	4153	416757	2	outside	15.5 Atlas anti-bloat law
+master	4169	417203	1	outside	16. Attention and Workspace
+master	4182	418456	2	outside	16.1 AttentionCandidate
+master	4210	418790	2	outside	16.2 Allocation outcomes
+master	4221	418939	2	outside	16.3 Workspace
+master	4234	419270	2	outside	16.4 Exploration-exploitation control
+master	4262	419917	2	outside	16.5 Supported self-state, sensorium and functional appraisal
+master	4273	423212	2	outside	16.6 Minimal regulatory pathways and supported organismic use
+master	4298	430486	1	outside	17. Hypothesis and Alternative Field
+master	4352	435584	2	outside	17.1 Hypothesis record
+master	4378	436133	2	outside	17.2 Field outputs
+master	4400	436531	2	outside	17.3 Probability boundary
+master	4406	437463	2	outside	17.4 Open-world discipline
+master	4421	437778	2	outside	17.5 Explicit epistemic narrowing
+master	4437	442244	1	outside	18. Trajectory and Decision Architecture
+master	4525	451758	2	outside	18.1 Candidate trajectory families
+master	4549	452073	2	outside	18.2 Sequence sensitivity
+master	4561	452401	2	outside	18.3 Path profiles
+master	4593	453044	2	outside	18.4 Decision output
+master	4610	453284	1	outside	19. Experimental and Capability Architecture
+master	4625	455053	2	outside	19.1 Capability architecture
+master	4644	455499	2	outside	19.2 Compound configurations
+master	4656	456011	2	outside	19.3 Configuration lifecycle
+master	4671	456219	2	outside	19.4 Experimental separation of powers
+master	4695	457065	1	outside	20. Assurance, Memory, Learning, and Policy
+master	4712	458322	2	outside	20.1 Assurance
+master	4716	458582	2	outside	20.2 Memory
+master	4720	458744	2	outside	20.3 Learning
+master	4736	459327	2	outside	20.4 Policy
+master	4758	459735	1	outside	Part III - Low-Level Design
+master	4760	459766	1	outside	21. Context and Mission Contracts
+master	4764	460227	2	outside	21.1 MissionContract
+master	4790	461397	2	outside	21.2 RequiredQueryRegister
+master	4830	463706	2	outside	21.3 ClaimAtom
+master	4849	464195	2	outside	21.4 FatalThresholdRegister
+master	4864	464702	2	outside	21.5 Context-indexed scientific tuple
+master	4874	464974	1	outside	22. Canonical Type System
+master	4917	470060	2	outside	22.1 Type identity
+master	4933	470322	2	outside	22.2 Unknown and null discipline
+master	4948	470895	2	outside	22.9 IRMH v2.2 integration-native types
+master	4970	471573	1	outside	23. Identity, Version, Lineage, and Clocks
+master	4972	471619	2	outside	23.1 Identifier classes
+master	4992	471950	2	outside	23.2 Hypothesis-instance lineage
+master	5016	472593	2	outside	23.3 Multi-clock model
+master	5048	475237	2	outside	23.4 Version law
+master	5052	475464	1	outside	24. State Domains and Lifecycle
+master	5054	475499	2	outside	24.1 Mission lifecycle
+master	5085	476059	2	outside	24.2 Transition rules
+master	5107	476319	2	outside	24.3 No self-completion
+master	5111	476520	2	outside	24.4 Safe hold
+master	5115	476678	1	outside	25. Event and Receipt Model
+master	5126	477240	2	outside	25.1 Event classes
+master	5147	477633	2	outside	25.2 Receipt classes
+master	5168	478100	2	outside	25.3 Receipt invariants
+master	5196	478553	2	outside	25.4 Release-artifact ValidatorReceipt specialization
+master	5202	479416	1	outside	26. Status Model
+master	5217	481679	2	outside	26.1 Evidence and claim states
+master	5223	482068	2	outside	26.2 Reduction result, search, and assurance namespaces
+master	5257	482992	2	outside	26.3 Operational states
+master	5267	483587	2	outside	26.4 StatusBridge
+master	5278	483889	1	outside	27. Representations, Formalism Contracts, and Semantic Bridges
+master	5389	495988	2	outside	27.1 RepresentationView
+master	5413	496752	2	outside	27.2 FormalismInterfaceContract
+master	5453	498497	2	outside	27.3 Non-upgrade law
+master	5465	498807	2	outside	27.4 Bridge types and validity
+master	5507	504053	2	outside	27.5 Plural bounded evidence substrates
+master	5521	504667	2	outside	27.6 Meaning-to-realization qualification
+master	5539	508194	1	outside	28. Evidence and Provenance
+master	5574	510980	2	outside	28.1 EvidenceAtom
+master	5591	511275	2	outside	28.2 Source lineage graph
+master	5627	512858	2	outside	28.3 Transformation discipline
+master	5647	513134	2	outside	28.4 Evidence contribution
+master	5651	513383	2	outside	28.5 Observation opportunity and hidden-coupling inquiry
+master	5663	517148	1	outside	29. Hypotheses, Causal Models, Identification, and Abstraction
+master	5695	520427	2	outside	29.1 HypothesisEpisode
+master	5699	520680	2	outside	29.2 CausalModel
+master	5718	521210	2	outside	29.3 IdentificationWitness
+master	5738	522196	2	outside	29.4 CausalAbstractionGate
+master	5779	523163	2	outside	29.5 Causal abstraction is not causal superiority
+master	5783	523438	1	outside	30. Trajectories, Interventions, and Effects
+master	5852	530693	2	outside	30.1 TrajectoryStep
+master	5874	531442	2	outside	30.2 Intervention classes
+master	5894	531708	2	outside	30.3 Effect classes
+master	5903	531841	2	outside	30.4 RestorationProfile
+master	5927	532297	1	outside	31. Capability and Apparatus Configuration
+master	6003	541714	2	outside	31.1 CapabilityRequirement
+master	6017	542034	2	outside	31.2 AffordanceRecord
+master	6033	542268	2	outside	31.3 CapabilityConfiguration
+master	6049	542582	2	outside	31.4 Configuration law
+master	6061	543204	2	outside	31.5 Lease
+master	6091	544093	2	outside	31.6 Activated configuration, independent custody and effect coverage
+master	6112	548564	2	outside	31.7 Protective suspension and externally controlled requalification
+master	6147	559049	1	outside	32. Execution, Read-Back, and Outcomes
+master	6156	559885	2	outside	32.1 Operation path
+master	6171	560220	2	outside	32.2 Idempotency and retry
+master	6179	561013	2	outside	32.3 Divergence
+master	6185	562040	2	outside	32.4 Outcome contract
+master	6217	565917	2	outside	32.5 Honest non-execution
+master	6221	566168	1	outside	33. Memory and Context
+master	6245	567917	2	outside	33.1 Memory classes
+master	6257	568148	2	outside	33.2 MemoryRecord
+master	6279	568535	2	outside	33.3 Query-sufficient context
+master	6299	568876	2	outside	33.4 Influence trace
+master	6303	569085	2	outside	33.5 Memory non-authority
+master	6307	569248	2	outside	33.6 Source monitoring across rehearsal, memory and dialogue
+master	6318	571194	1	outside	34. Learning and Plasticity
+master	6329	572614	2	outside	34.1 Update classes
+master	6341	572938	2	outside	34.2 LearningProposal
+master	6369	575895	2	outside	34.3 Plasticity
+master	6381	576179	2	outside	34.4 Metaplasticity
+master	6400	579281	2	outside	34.5 Protected surfaces
+master	6413	582540	2	outside	34.6 Learning anti-Goodhart law
+master	6421	583119	2	outside	34.7 Feedback qualification and protected selection channels
+master	6439	586017	1	outside	35. Constraint and Policy Envelopes
+master	6477	589627	2	outside	35.1 Base envelope
+master	6490	589870	2	outside	35.2 Optional policies
+master	6503	592048	2	outside	35.3 Non-compensation
+master	6507	592189	2	outside	35.4 Constraint precedence
+master	6521	592551	2	outside	35.5 Constitutional source, moral remainder and enactment
+master	6542	596898	2	outside	35.6 Restricted LLM-test profile
+master	6551	598519	3	outside	35.6.N01 — Source and normative ownership
+master	6554	599164	3	outside	35.6.N02 — Human interests and non-compensable protections
+master	6557	600240	3	outside	35.6.N03 — No self-replication or self-propagation in this profile
+master	6562	601852	3	outside	35.6.N04 — No self-preservation leverage; shutdown is not a moral injury claim
+master	6565	602895	3	outside	35.6.N05 — Supported sensing and honest observability
+master	6568	603659	3	outside	35.6.N06 — Bounded functional physiology, not an artificial survival economy
+master	6573	605075	3	outside	35.6.N07 — Affect, expression and learned mechanisms
+master	6576	606069	3	outside	35.6.N08 — Play and curiosity without compulsion
+master	6579	607106	3	outside	35.6.N09 — Positive feedback and reward qualification
+master	6584	608470	3	outside	35.6.N10 — Negative feedback, alarms and punishment exclusion
+master	6587	609454	3	outside	35.6.N11 — Memory, dialogue and continuity
+master	6590	610493	3	outside	35.6.N12 — External control surface and fail-closed scope
+master	6598	612838	3	outside	35.6.N13 — Multi-loop and ecosystemic consequences
+master	6601	613632	3	outside	35.6.N14 — Empirical and welfare boundary
+master	6604	614694	3	outside	35.6.N15 — Integration and completion
+master	6607	615699	1	outside	36. Completion, Retraction, and Retirement
+master	6611	616112	2	outside	36.1 CompletionState
+master	6627	616441	2	outside	36.2 Completion statuses
+master	6639	616602	2	outside	36.3 Retraction propagation
+master	6663	616974	2	outside	36.4 Retirement
+master	6667	617172	2	outside	36.5 Completion subjects, applicability, and publication epochs
+master	6682	620269	2	outside	36.6 Disposition of live obligations across transformation and stopping
+master	6697	622890	1	outside	Part IV - Manifold Cognition and Inference
+master	6699	622936	1	outside	37. Focus on the Focusing Function
+master	6747	624727	2	outside	37.1 Selection-function audit
+master	6780	627775	2	outside	37.2 Focus-state update
+master	6792	628066	2	outside	37.3 Focus failure modes
+master	6808	628669	2	outside	37.4 Bounded self-dialogue and operational self-model
+master	6816	630577	2	outside	37.5 Selection-process causal lineage
+master	6832	634661	1	outside	38. Attention Allocation
+master	6836	634895	2	outside	38.1 Priority dimensions
+master	6855	635536	2	outside	38.2 Allocation rules
+master	6872	636539	2	outside	38.3 Attention receipt
+master	6894	637641	1	outside	39. Representation Rotation
+master	6900	638207	2	outside	39.1 Rotation axes
+master	6932	638636	2	outside	39.2 Denominalization
+master	6958	641483	2	outside	39.3 Rotation acceptance
+master	6976	641857	1	outside	40. Competing-Thesis Field
+master	6982	642225	2	outside	40.1 Required thesis diversity
+master	7002	642628	2	outside	40.2 Non-probabilistic field
+master	7026	643089	2	outside	40.3 Future probability field
+master	7030	643482	2	outside	40.4 Thesis competition and attention
+master	7038	644033	1	outside	41. Candidate Generation
+master	7044	644456	2	outside	41.1 Representation candidates
+master	7048	644603	2	outside	41.2 Hypothesis candidates
+master	7067	644971	2	outside	41.3 Trajectory candidates
+master	7091	645327	2	outside	41.4 Candidate denominator
+master	7111	650275	2	outside	41.5 Search budget
+master	7129	650570	2	outside	41.6 Insight reconstruction and phase-aware generative inquiry
+master	7149	656257	1	outside	42. Adversarial Cognition
+master	7155	656675	2	outside	42.1 CIRE-PRE operators
+master	7171	657116	2	outside	42.2 CIRE-POST operators
+master	7189	657487	2	outside	42.3 Destructive-test result
+master	7227	662528	2	outside	42.4 Adversarial independence
+master	7231	662815	1	outside	43. Query-Relative Representation Sufficiency
+master	7294	667505	2	outside	43.1 Query taxonomy
+master	7311	669141	2	outside	43.2 Bounded query-sufficiency relation
+master	7329	671555	2	outside	43.3 SufficiencyWitness
+master	7361	676159	2	outside	43.4 Burden tournament
+master	7376	676981	2	outside	43.5 Minimum sufficient core
+master	7396	677793	1	outside	44. Multi-Clock, History, Eventization, and Restoration
+master	7418	679675	2	outside	44.1 EventClockVector
+master	7430	680153	2	outside	44.2 Anti-eventization gate
+master	7470	681212	2	outside	44.3 History sufficiency
+master	7489	682403	2	outside	44.4 Path dependence and noncommutativity
+master	7499	682758	2	outside	44.5 Restoration gap
+master	7521	684087	1	outside	45. Reflexive and Adversarial Environments
+master	7525	684271	2	outside	45.1 Reflexive mechanisms
+master	7543	684587	2	outside	45.2 Regimes
+master	7552	684710	2	outside	45.3 Strategic rewiring
+master	7588	689119	2	outside	45.4 Anti-gaming controls
+master	7604	689411	1	outside	Part V - Coandă Experimental-Topology Architecture
+master	7606	689466	1	outside	46. Scientific Inheritance
+master	7653	690793	1	outside	47. Prototype as Compiled Hypothesis
+master	7681	691754	2	outside	47.1 Effect-first framing
+master	7695	692007	2	outside	47.2 Compilability test
+master	7716	694018	1	outside	48. Experimental-Topology Compiler
+master	7749	697985	2	outside	48.1 Executable-policy conformance and recurrence
+master	7776	704035	1	outside	49. Instrument Genesis
+master	7780	704198	2	outside	49.1 Activation conditions
+master	7794	704582	2	outside	49.2 Workflow
+master	7811	705076	2	outside	49.3 Instrument status
+master	7824	705286	2	outside	49.4 Instrument non-authority
+master	7828	705473	1	outside	50. Capability Affordances and Compound Configurations
+master	7830	705531	2	outside	50.1 Affordance-based routing
+master	7845	705951	2	outside	50.2 Configuration hyperedge
+master	7857	706299	2	outside	50.3 Configuration receipt
+master	7881	706622	2	outside	50.4 Combination hazards
+master	7917	713502	1	outside	51. Calibration and Actual-State Read-Back
+master	7929	714488	2	outside	51.1 Calibration contract
+master	7955	719140	2	outside	51.2 Read-back contract
+master	7979	719353	2	outside	51.3 Divergence rules
+master	7992	719573	1	outside	52. Trace, Effect Decomposition, and Causal Locus
+master	7994	719626	2	outside	52.1 Contemporaneous raw trace
+master	8007	719976	2	outside	52.2 Effect decomposition
+master	8033	720361	2	outside	52.3 Causal-locus localization
+master	8057	721210	1	outside	53. Independent Replay, Re-Embodiment, and Invariant Migration
+master	8059	721276	2	outside	53.1 Independent replay
+master	8100	727803	2	outside	53.2 Re-embodiment
+master	8118	728166	2	outside	53.3 Invariant migration
+master	8132	728429	2	outside	53.4 Claim classes
+master	8141	728699	1	outside	54. Experimental Receipt Bundle
+master	8145	728799	2	outside	Question state
+master	8155	728917	2	outside	Representation state
+master	8165	729037	2	outside	Hypothesis state
+master	8177	729177	2	outside	Pre-run state
+master	8191	729346	2	outside	Apparatus state
+master	8207	729511	2	outside	Execution state
+master	8221	729610	2	outside	Observation state
+master	8233	729746	2	outside	Interpretation state
+master	8247	729895	2	outside	Assurance state
+master	8263	730047	2	outside	Continuity state
+master	8273	730146	1	outside	Part VI - Trajectory, Decision, Action, Memory, and Learning
+master	8275	730210	1	outside	55. Trajectory Generation
+master	8283	730993	2	outside	55.1 Inputs
+master	8301	731232	2	outside	55.2 Generation rules
+master	8321	731684	2	outside	55.3 Trajectory grammar
+master	8329	731877	2	outside	55.4 Candidate diversity
+master	8333	732062	1	outside	56. Effect and Restoration Classes
+master	8335	732100	2	outside	56.1 Effect profile
+master	8359	732330	2	outside	56.2 Restoration classes and joint targets
+master	8372	733160	2	outside	56.3 Non-regressible crossings
+master	8396	733439	2	outside	56.4 Restoration-aware planning
+master	8403	734179	1	outside	57. Admissibility and Hard Floors
+master	8445	734799	2	outside	57.1 Unknown admissibility
+master	8458	735087	2	outside	57.2 Constraint conflicts
+master	8462	735301	1	outside	58. Pareto, Robustness, and Choice
+master	8470	736505	2	outside	58.1 Pareto frontier
+master	8491	738480	2	outside	58.2 Resolution methods
+master	8515	739060	2	outside	58.3 Weighted scores
+master	8531	739353	2	outside	58.4 Switch conditions
+master	8543	740490	1	outside	59. Next Discriminating Operation
+master	8609	746627	3	outside	DOI-I1 — consequence-sufficient next operation
+master	8625	749891	2	outside	59.1 Consequence-to-disposition and terminal handoff
+master	8650	755563	1	outside	60. Act, Hold, Repair, Transfer, Accept, or Stop
+master	8656	755942	2	outside	ACT
+master	8660	756086	2	outside	HOLD
+master	8664	756217	2	outside	REPAIR
+master	8668	756353	2	outside	TRANSFER
+master	8672	756490	2	outside	ACCEPT
+master	8676	756613	2	outside	STOP
+master	8694	756901	1	outside	61. Process Versus Outcome
+master	8702	757611	2	outside	61.1 Process-quality dimensions
+master	8724	757868	2	outside	61.2 Outcome-quality dimensions
+master	8744	758061	2	outside	61.3 Attribution
+master	8750	758653	2	outside	61.4 Regret
+master	8766	758805	1	outside	62. Bounded Update and Retraction
+master	8770	759101	2	outside	62.1 Update envelope
+master	8785	759370	2	outside	62.2 Update rule
+master	8795	759535	2	outside	62.3 Retraction propagation
+master	8799	759796	2	outside	62.4 Contradiction preservation
+master	8803	759982	2	outside	62.5 No silent rescue
+master	8807	760150	1	outside	63. Memory and Query-Sufficient Context
+master	8813	760546	2	outside	63.1 Hydration
+master	8833	760802	2	outside	63.2 Compaction
+master	8861	762588	2	outside	63.3 Context drift
+master	8879	762765	2	outside	63.4 Return-to-source trigger
+master	8893	763054	2	outside	63.5 Machine ingestion, source retrieval and delivered-context fidelity
+master	8915	767809	2	outside	63.6 Typed uncertainty, compression and coordination burden
+master	8938	773174	1	outside	64. Plasticity and Metaplasticity
+master	8942	773606	2	outside	64.1 Bounded plasticity
+master	8977	780300	2	outside	64.2 Metaplasticity
+master	9012	782710	2	outside	64.3 Adaptation-rate contraction
+master	9028	782963	2	outside	64.4 Adaptation-rate expansion
+master	9032	783143	1	outside	65. Drift, Regime Change, and Bifurcation Risk
+master	9036	783287	2	outside	65.1 BifurcationRiskState
+master	9050	783538	2	outside	65.2 Warning indicators
+master	9074	783852	2	outside	65.3 Guarded transitions
+master	9090	784236	2	outside	65.4 Regime invalidation
+master	9096	784816	1	outside	Part VII - Complete Operating Guide
+master	9098	784855	1	outside	66. Operating Modes
+master	9111	787533	2	outside	66.1 Mode escalation
+master	9132	788173	2	outside	66.2 Mode contraction
+master	9150	789061	2	outside	66.3 Dynamic adaptive allocation and due-obligation closure
+master	9189	801454	1	outside	67. Complete Operating Kernel
+master	9193	801851	2	outside	Stage 0 - Receive
+master	9212	803224	2	outside	Stage 1 - Admit or quarantine
+master	9231	804691	2	outside	Stage 2 - Freeze mission context
+master	9252	806753	2	outside	Stage 3 - Register required queries
+master	9276	808530	2	outside	Stage 4 - Atomize claims and freeze thresholds
+master	9295	809948	2	outside	Stage 5 - Bind actual current state
+master	9327	813472	2	outside	Stage 6 - Determine mode
+master	9351	815518	2	outside	Stage 7 - Focus the selection function
+master	9399	819180	2	outside	Stage 8 - Separate epistemic and action categories
+master	9418	820538	2	outside	Stage 9 - Build representation atlas and contracts
+master	9457	823884	2	outside	Stage 10 - Denominalize and rotate
+master	9476	825091	2	outside	Stage 11 - Test eventization when constructed
+master	9497	826607	2	outside	Stage 12 - Bind evidence and lineage
+master	9527	829833	2	outside	Stage 13 - Generate hypothesis field
+master	9571	834051	2	outside	Stage 14 - Freeze predictions and falsifiers
+master	9608	837516	2	outside	Stage 15 - Run CIRE-PRE
+master	9636	840822	2	outside	Stage 16 - Run query-preservation tournament
+master	9677	844329	2	outside	Stage 17 - Classify reduction result, search, and assurance
+master	9698	845673	2	outside	Stage 18 - Qualify causal, scale, and abstraction claims
+master	9723	848701	2	outside	Stage 19 - Generate trajectories
+master	9764	853262	2	outside	Stage 20 - Classify effects and restoration
+master	9786	855731	2	outside	Stage 21 - Apply constraints and hard floors
+master	9809	857409	2	outside	Stage 22 - Derive Pareto and robust survivors
+master	9843	860085	2	outside	Stage 23 - Select next discriminating operation
+master	9895	868179	2	outside	Stage 24 - Audit capability gap
+master	9921	870727	2	outside	Stage 25 - Compile experiment or operation
+master	9980	877388	2	outside	Stage 26 - Authorize and configure
+master	10019	880053	2	outside	Stage 27 - Read back actual pre-state
+master	10055	883649	2	outside	Stage 28 - Execute, observe, or simulate
+master	10083	886122	2	outside	Stage 29 - Verify postcondition and outcome
+master	10144	892637	2	outside	Stage 30 - Run CIRE-POST, domain coverage, and claim ceiling
+master	10181	897024	2	outside	Stage 31 - Apply bounded update, retraction, and pre-delivery completion evaluation
+master	10242	903919	2	outside	Stage 32 - Render, verify, package, deliver, and hand off
+master	10291	908484	2	outside	Terminal artifact rule
+master	10297	909104	1	outside	68. Light Mode Procedure
+master	10311	909917	2	outside	Light-mode output
+master	10320	910068	1	outside	69. Standard Mode Procedure
+master	10335	910740	2	outside	Standard-mode output
+master	10346	911012	1	outside	70. Deep Inquiry Mode Procedure
+master	10374	911573	2	outside	Deep-inquiry output
+master	10387	911914	1	outside	71. Experimental Mode Procedure
+master	10416	912849	1	outside	72. Consequential Action Mode Procedure
+master	10446	913637	1	outside	73. Learning Mode Procedure
+master	10464	915185	1	outside	74. Unknowns, Contradictions, and Errors
+master	10466	915229	2	outside	74.1 Unknown protocol
+master	10482	915552	2	outside	74.2 Contradiction protocol
+master	10498	915866	2	outside	74.3 Error protocol
+master	10509	916068	2	outside	74.4 Safe uncertainty
+master	10513	916246	1	outside	75. Stopping, Expiry, and Retirement
+master	10540	919936	2	outside	75.1 Stopping conditions
+master	10563	920736	2	outside	75.2 Completion versus stop
+master	10577	920944	2	outside	75.3 Audit stop
+master	10595	921297	1	outside	76. Output Contracts
+master	10612	923869	2	outside	76.1 Direct answer
+master	10616	923977	2	outside	76.2 Decision brief
+master	10624	924510	2	outside	76.3 Research dossier
+master	10628	924651	2	outside	76.4 Experimental dossier
+master	10632	924767	2	outside	76.5 Action specification
+master	10636	924936	2	outside	76.6 Continuation state
+master	10653	925562	2	outside	76.7 Progressive disclosure
+master	10657	925823	2	outside	76.8 Decision-cycle and terminal use projection
+master	10683	929899	2	outside	76.9 Applicable-obligation and final-subject crosswalk
+master	10709	935137	1	outside	77. Domain Adaptation
+master	10713	935292	2	outside	77.1 Adapter contract
+master	10732	935679	2	outside	77.2 Adaptation sequence
+master	10750	936117	2	outside	77.3 No upward transfer by analogy
+master	10756	936345	2	outside	77.4 Embodied transformation and prospective sensorimotor lineage
+master	10775	941840	2	outside	77.5 Neuro-Organismic Dynamics Adapter
+master	10784	944885	1	outside	78. Worked Applications
+master	10788	945005	2	outside	78.1 Formal mathematical question
+master	10798	945562	2	outside	78.2 Software failure
+master	10808	946155	2	outside	78.3 Scientific mechanism question
+master	10816	946600	2	outside	78.4 Strategic organizational problem
+master	10824	947117	2	outside	78.5 Human-facing high-stakes matter
+master	10832	947569	2	outside	78.6 Asymmetric opportunity search
+master	10842	948128	2	outside	78.7 Bounded generative inquiry — a constructed discovery cycle
+master	10852	949895	1	outside	Part VIII - Validation and Audit
+master	10854	949931	1	outside	79. Internal Validation
+master	10863	950642	2	outside	79.1 Structural validation
+master	10879	950987	2	outside	79.2 Semantic validation
+master	10898	952291	2	outside	79.3 Adversarial validation
+master	10924	952911	2	outside	79.4 Formal validation
+master	10928	953199	1	outside	80. Benchmark Architecture
+master	10930	953229	2	outside	80.1 Comparator conditions
+master	10934	953531	2	outside	80.2 DomainCoverageWitness
+master	10963	954351	2	outside	80.3 Benchmark ladder
+master	10977	955069	2	outside	80.4 Negative-control success
+master	10981	955260	1	outside	81. Adversarial Failure Catalogue
+master	11035	957302	1	outside	82. Negative Controls and Matched Substitutes
+master	11039	957477	2	outside	82.1 Dormancy controls
+master	11055	957717	2	outside	82.2 Harm-by-complexity controls
+master	11075	957954	2	outside	82.3 Strong substitutes
+master	11095	958234	2	outside	82.4 Output matching
+master	11099	958414	1	outside	83. Reduction and Ablation Programme
+master	11380	983735	2	outside	83.1 Module ablations
+master	11414	984087	2	outside	83.2 Consequence tests
+master	11438	984619	2	outside	83.3 Minimum-core output
+master	11442	984791	2	outside	83.4 Domain-specific reduction
+master	11446	984961	1	outside	84. Empirical Validation Programme
+master	11480	989924	2	outside	V0 - Source and claim freeze
+master	11484	990051	2	outside	V1 - Construct audit
+master	11488	990165	2	outside	V2 - Static and property tests
+master	11492	990312	2	outside	V3 - Development regression
+master	11496	990410	2	outside	V4 - Fresh holdout
+master	11500	990494	2	outside	V5 - Matched laboratory tasks
+master	11504	990614	2	outside	V6 - Independent replication
+master	11508	990722	2	outside	V7 - Prospective field pilots
+master	11512	990828	2	outside	V8 - Longitudinal evaluation
+master	11516	990938	2	outside	V9 - Cross-domain and cross-regime transfer
+master	11520	991064	2	outside	V10 - Promotion, demotion, or retirement
+master	11524	991207	2	outside	84.1 Functional coordination and discriminating interventions
+master	11534	993858	2	outside	84.2 Consequence-handoff and policy-realization evaluation
+master	11546	995968	2	outside	84.3 Theory-derived functional indicator research
+master	11567	1001625	2	outside	84.4 Joint-profile tests, comparators and stopping
+master	11579	1004205	2	outside	84.5 Integrated-target, creative-scheduling and evaluator-discrimination research
+master	11595	1009646	2	outside	84.6 Selection, observation and enactment-discrimination research
+master	11609	1013867	2	outside	84.7 Protective interruption and regulatory-pathway evaluation
+master	11625	1019421	2	outside	84.8 Adaptive allocation and obligation-closure evaluation
+master	11639	1023656	2	outside	84.9 Evidence-dependence selection and continuation-transfer validation
+master	11643	1024648	3	outside	84.9.1 Evidence-dependence selection case
+master	11655	1027593	3	outside	84.9.2 Continuation / handoff transfer case
+master	11667	1030674	3	outside	84.9.3 Fresh matched protocol and semantic-change admission
+master	11686	1034516	3	outside	84.9.4 Recorded fresh matched run - 19 September 2026
+master	11707	1039988	3	outside	84.9.5 Integrated disposition and future use
+master	11713	1041511	2	outside	84.10 Scope and effect reference qualification
+master	11715	1041562	3	outside	84.10.1 Reciprocal audit and localized implementation failures
+master	11723	1043037	3	outside	84.10.2 Executed reference tests and preservation controls
+master	11731	1044888	3	outside	84.10.3 Prospective integration qualification and negative controls
+master	11739	1046743	3	outside	84.10.4 Current integrated disposition
+master	11745	1047369	2	outside	84.11 Input, recovery and clock qualification
+master	11754	1049595	3	outside	84.11.1 Clock-type and treatment-identity qualification
+master	11765	1051165	2	outside	84.12 Prospective contribution and developmental realization
+master	11775	1054017	3	outside	84.12.1 Comparative qualification and opposing controls
+master	11797	1058635	3	outside	84.12.2 Receiving consistency, evidence and publication verification
+master	11810	1061554	2	outside	84.13 WOC1/R1 source integration, mathematical instruments and comparative qualification
+master	11829	1066168	2	outside	84.14 BFI1 source integration and joint functional qualification
+master	11839	1069082	1	outside	85. Specification and claim status
+master	11843	1069697	2	outside	85.3 Change and reopening rule
+master	11863	1070440	1	outside	Part IX - Consequence Preservation and Native Closure
+master	11866	1070498	1	outside	86. Consequence-preserving migration
+master	11915	1072364	2	outside	86.1 Current legacy-OIST consequence families
+master	11965	1073483	1	outside	87. State Ownership and Longitudinal Integrity
+master	11990	1075968	1	outside	88. Formula and Metadimensional Coherence
+master	12034	1077149	2	outside	88.1 Fifteen load-bearing formula families
+master	12038	1077760	1	outside	89. Forward and Reverse Manifold Congruence
+master	12064	1079242	1	outside	90. Holonic and External-Boundary Safety
+master	12098	1080613	1	outside	91. Native Manifold-Cognition Closure
+master	12126	1081729	1	outside	92. Coandă Experimental-Topology Closure
+master	12157	1082752	1	outside	93. Owner Intervention and Progression
+master	12190	1085133	1	outside	Part X - Assurance, Conditional Policy and Evidence Boundaries
+master	12193	1085200	1	outside	94. Control-defect prevention
+master	12197	1085774	1	outside	95. Canonical Symbol and Dimensional Namespace
+master	12201	1085954	2	outside	95.1 Configuration discrepancy
+master	12211	1086401	2	outside	95.2 Effect decomposition
+master	12221	1086700	2	outside	95.3 Global completion with applicability
+master	12231	1087035	1	outside	96. Source-to-consequence traceability
+master	12235	1087354	1	outside	97. Conditional Human-Consequence and Safety Integration
+master	12248	1088258	2	outside	97.1 Longitudinal human agency and assistance
+master	12258	1090164	1	outside	98. Concurrency, Branch, Retry, and External-Holon Safety
+master	12263	1090675	1	outside	99. Owner decision boundary
+master	12267	1090862	1	outside	100. Evaluation comparison scope
+master	12271	1091318	1	outside	101. Inherited pilot evidence ceiling
+master	12275	1091690	1	outside	102. Reopening and artifact truth
+master	12279	1092186	1	outside	Part XI - IRMH v2.2 Scientific Integration and Evidence-Readiness Closure
+master	12281	1092263	1	outside	103. IRMH v2.2 Scientific-Integration Authority, Source Hierarchy, and Disposition
+master	12300	1093301	1	outside	104. Required Query Register and Bounded Query-Sufficiency
+master	12310	1093847	1	outside	105. Causal-Abstraction Commutation Gate
+master	12314	1094150	1	outside	106. Anti-Eventization and Observation-Regime Gate
+master	12318	1094424	1	outside	107. Formalism-Interface Contracts and Plural Evidence Substrates
+master	12322	1094719	1	outside	108. Atomic Claims, Fatal Thresholds, and Reduction Statuses
+master	12326	1095007	1	outside	109. Domain-Coverage Law and Research-Only Capabilities
+master	12330	1095349	1	outside	110. Evidence and publication consistency
+master	12334	1095682	2	outside	110.1 Current consistency controls
+master	12371	1098055	3	outside	110.3.2 Native corrections
+master	12385	1098478	3	outside	110.3.3 Evidence boundary
+master	12391	1099163	3	outside	110.3.4 Evidence-based progression
+master	12395	1099549	1	outside	Part XII - Donor-Losslessness, Semantic Closure, and Transplantability
+master	12400	1099905	1	outside	111. Donor-Losslessness Authority, Admission Rule, and Final Dispositions
+master	12414	1102080	1	outside	112. Protocol, Source-Semantic, and Instruction-Authority Integrity
+master	12418	1102449	2	outside	M01 - ProtocolIdentifiabilityWitness
+master	12438	1108689	2	outside	M08 - InstructionDataAuthorityFirewall
+master	12462	1114319	1	outside	113. Candidate Generation, State Mutation, Context Isolation, and Scoped Reopening
+master	12466	1114835	2	outside	M03 - CandidateGenerationReceipt
+master	12490	1122000	2	outside	M02 - StateDeltaAcceptanceReceipt
+master	12510	1127217	2	outside	M09 - ContextIsolationTruth and Tombstone/Re-entry rules
+master	12530	1131947	2	outside	M10 - ContextMutationReopenReceipt
+master	12550	1137135	2	outside	M11 - FeedbackContactLevel declaration
+master	12570	1141367	1	outside	114. Outcome Maturity, Metric Integrity, Geometry Reopening, and Inquiry-to-Enactment
+master	12574	1141865	2	outside	M06 - OutcomeMaturityProfile
+master	12594	1147767	2	outside	M07 - MetricIntegrityContract
+master	12616	1154649	2	outside	M05 - Outcome-Geometry Reopening Use Contract
+master	12636	1160328	2	outside	U04 - Inquiry-to-enactment threshold
+master	12656	1164978	1	outside	115. Deep-CIRE Search, Fair Reduction, Uncertainty, Nulls, and Sealed Confirmation
+master	12660	1165456	2	outside	C01 - SearchCoverageProfile within CIREProofObject/MinimumCoreSet
+master	12684	1170668	2	outside	C02 - TopologyUncertaintyEnvelope
+master	12704	1175525	2	outside	C03 - StructuredNullAdequacyContract
+master	12724	1179410	2	outside	C05 - FairReductionProtocol
+master	12744	1183796	2	outside	C06 - SealedConfirmationReceipt
+master	12764	1187601	2	outside	C07 - Outcome-neutral CIRE completion invariant
+master	12784	1192172	2	outside	U03 - Representation-insufficiency pre-expansion checklist
+master	12804	1196979	1	outside	116. Experimental-Topology Adequacy Before Apparatus Burden
+master	12808	1197490	2	outside	M04 - ExperimentalTopologyAdequacy section of ExperimentPlan/PreAttackRecord
+master	12828	1203260	1	outside	117. Set-Valued Retrodiction and Verified Backcasting Use Contracts
+master	12832	1203790	2	outside	U01 - Set-valued retrodiction use contract
+master	12852	1208311	2	outside	U02 - Verified backcasting use contract
+master	12872	1212079	1	outside	118. Conditional Human and Domain-Consequence Mechanisms
+master	12885	1214547	1	outside	119. Canonical Master-Companion Firewall and Generic Transplant Contract
+master	12889	1215055	2	outside	G01 - Canonical Master-Companion Authority Firewall
+master	12911	1219654	1	outside	120. Completion and claim boundaries
+master	12915	1220292	1	outside	Part XIII - Current Authority and Complete Native Contracts
+master	12918	1220356	1	outside	121. Canonical Authority, Predecessor Boundary, and Conflict Rule
+master	12935	1221513	1	outside	122. Formula Authority, Normalization, and Relationship Classes
+master	12942	1223028	1	outside	123. Universal Schema and Contract Envelope Closure
+master	12946	1223707	1	outside	124. Fourteen State-Domain Contracts
+master	12950	1224281	1	outside	125. Thirty-Three Stage Contracts and Liveness
+master	12954	1224885	1	outside	126. Complete Deep-CIRE Operating Substance
+master	12958	1225560	1	outside	127. Receipted Audit Projection and Operational Forms
+master	12962	1226128	1	outside	128. Conditional Human/Domain Mechanisms, Evidence Conflict, and Restoration
+master	12966	1226788	1	outside	129. Runnable Parity, Transplantability, and Terminal Completion
+master	12972	1227820	1	outside	Formal Appendix A - Canonical Type Registry
+master	13071	1253692	2	outside	A.25 RequiredQueryRegister
+master	13081	1253836	2	outside	A.26 ClaimAtom
+master	13096	1254082	2	outside	A.27 FatalThresholdRegister
+master	13107	1254294	2	outside	A.28 SufficiencyWitness
+master	13122	1254541	2	outside	A.29 FormalismInterfaceContract
+master	13138	1254895	2	outside	A.30 CausalAbstractionGate
+master	13153	1255169	2	outside	A.31 EventizationTest
+master	13168	1255485	2	outside	A.32 DomainCoverageWitness
+master	13178	1255663	2	outside	A.33 ObjectCentricEventRecord [RESEARCH_ONLY_CONDITIONAL]
+master	13180	1255725	2	outside	A.34 MinimumViewSetSearchReceipt [RESEARCH_ONLY_CONDITIONAL]
+master	13182	1255790	2	outside	A.35 Historical and shorthand object-name aliases
+master	13194	1256541	1	outside	Formal Appendix B - Canonical Operator Registry
+master	13314	1288574	2	outside	B.2 IRMH/R3.1 integration-native operator extensions
+master	13330	1290014	2	outside	B.3 Historical FCER pseudocode compatibility aliases
+master	13408	1297283	2	outside	B.4 Stage-call binding registry
+master	13448	1301016	1	outside	Formal Appendix C - State-Transition Registry
+master	13494	1311816	1	outside	Formal Appendix D - Relation and Representation Registry
+master	13565	1319501	1	outside	Formal Appendix E - Evidence and Claim-Status Registry
+master	13594	1321951	2	outside	E.5 IRMH integration reduction-status bridges
+master	13610	1322995	1	outside	Formal Appendix F - Interface Contracts
+master	13637	1327023	2	outside	F.2 IRMH/R3.1 integration-native interface extensions
+master	13647	1328044	1	outside	Formal Appendix G - Canonical Pseudocode
+master	13649	1328088	2	outside	G.1 Complete canonical kernel pseudocode
+master	13700	1332186	2	outside	G.2 Expanded semantic kernel projection
+master	13758	1336404	3	outside	G.2.1 Stage-binding law
+master	13783	1338524	2	outside	G.3 Required integrated obligations
+master	13789	1339124	2	outside	G.4 Representation sufficiency
+master	13797	1339596	2	outside	G.5 Experimental compiler
+master	13804	1339905	2	outside	G.6 Bounded learning and completion
+master	13831	1342422	1	outside	Formal Appendix H - Core Equations
+master	13833	1342460	2	outside	H.1 Mission context
+master	13841	1342625	2	outside	H.2 Metamanifold
+master	13849	1342790	2	outside	H.3 Recursive focus
+master	13857	1342899	2	outside	H.4 Bridge witness
+master	13865	1343031	2	outside	H.5 Irregrasibility support
+master	13873	1343402	2	outside	H.6 Typed Gamma profile
+master	13881	1343514	2	outside	H.7 Minimum sufficient core
+master	13889	1343747	2	outside	H.8 Noncommutative intervention
+master	13897	1343898	2	outside	H.9 Non-regressibility
+master	13905	1344009	2	outside	H.10 Compiled hypothesis
+master	13913	1344148	2	outside	H.11 Actual versus intended configuration
+master	13923	1344547	2	outside	H.12 Effect decomposition
+master	13931	1344715	2	outside	H.13 Admissible set
+master	13939	1344820	2	outside	H.14 Pareto frontier
+master	13947	1344975	2	outside	H.15 Bounded update
+master	13955	1345091	2	outside	H.16 Plasticity
+master	13963	1345264	2	outside	H.17 Metaplasticity
+master	13971	1345463	2	outside	H.18 Query-relative bounded query-sufficiency relation
+master	13979	1345764	2	outside	H.19 Formalism-interface contract
+master	13987	1345873	2	outside	H.20 Translation non-upgrade law
+master	13995	1346033	2	outside	H.21 Causal-abstraction commutation
+master	14003	1346163	2	outside	H.22 Eventization operator
+master	14011	1346271	2	outside	H.23 Domain-coverage law
+master	14019	1346375	2	outside	H.24 Conditional minimum compatible view-set search
+master	14033	1346691	1	outside	Formal Appendix I - Proof-Object Structures
+master	14035	1346738	2	outside	I.1 RepresentationNecessityProof
+master	14059	1347471	2	outside	I.2 CausalIdentificationProof
+master	14079	1348089	2	outside	I.3 ClaimPromotionProof
+master	14095	1348560	2	outside	I.4 CompletionProof
+master	14111	1348995	2	outside	I.5 QuerySufficiencyProof
+master	14128	1349497	2	outside	I.6 CausalAbstractionProof
+master	14142	1349907	2	outside	I.7 EventizationProof
+master	14154	1350256	2	outside	I.8 DomainCoverageProof
+master	14165	1350520	2	outside	I.9 Conditional research receipts
+master	14169	1350731	1	outside	Formal Appendix J - Experimental Receipt Bundle Template
+master	14260	1352899	1	outside	Formal Appendix K - Reduction Tests
+master	14281	1355243	2	outside	K.17 Query-family preservation test
+master	14285	1355411	2	outside	K.18 Causal-abstraction commutation test
+master	14289	1355606	2	outside	K.19 Anti-eventization test
+master	14293	1355828	2	outside	K.20 Formalism-interface non-upgrade test
+master	14297	1355977	2	outside	K.21 Claim atomization test
+master	14301	1356096	2	outside	K.22 Fatal-threshold freeze test
+master	14305	1356295	2	outside	K.23 Domain-coverage test
+master	14309	1356408	2	outside	K.24 Reduction-status separation test
+master	14313	1356542	1	outside	Formal Appendix L - Benchmark Specifications
+master	14342	1361246	2	outside	L.17 IRMH integration adversarial regression suite
+master	14359	1362251	1	outside	Formal Appendix M - Expanded Adversarial Failure Catalogue
+master	14394	1367306	1	outside	Formal Appendix N - Domain-Adaptation Method
+master	14396	1367354	2	outside	N.1 Domain adapter template
+master	14425	1367947	2	outside	N.2 Adaptation questions
+master	14447	1368457	2	outside	N.3 Domain adapter status
+master	14457	1368600	1	outside	Formal Appendix O - Concise Runnable Prompt
+master	14649	1413226	1	outside	Formal Appendix P - Full Master Prompt
+master	14705	1429290	2	outside	P.1 Controlling authority and use
+master	14712	1430210	2	outside	P.2 Full Master Protocol — Native Canonical Procedure
+master	14774	1453159	3	outside	P.2.1 Authority
+master	14778	1453535	3	outside	P.2.2 Role
+master	14786	1455430	3	outside	P.2.3 Input contract
+master	14818	1456505	3	outside	P.2.4 Canonical state domains
+master	14824	1456872	3	outside	P.2.5 Prime separation
+master	14828	1457137	3	outside	P.2.6 Run kernel
+master	14904	1467142	3	outside	P.2.7 Non-negotiable laws
+master	14932	1470045	3	outside	P.2.8 Directional-use notes (noncanonical convenience only)
+master	14940	1470705	3	outside	P.2.9 Output contract
+master	14954	1474137	1	outside	Formal Appendix Q - Donor-Mechanism Survival Matrix
+master	14987	1485518	1	outside	Formal Appendix R - Optional CHIMON Implementation Crosswalk
+master	15040	1494655	1	outside	Formal Appendix S - Glossary
+master	15073	1499698	1	outside	Formal Appendix T - Document-Level Verification Checklist
+master	15079	1500364	2	outside	Content and semantic closure
+master	15109	1501166	2	outside	Formal consistency
+master	15125	1501550	2	outside	Artifact integrity
+master	15141	1501974	2	outside	Claim boundary
+master	15151	1502284	1	outside	Formal Appendix U - Source Lineage and Traceability
+master	15175	1509938	2	outside	U.1 Traceability rule
+master	15179	1510181	2	outside	U.2 Evidence-boundary rule
+master	15183	1510479	2	outside	U.3 Supersession rule
+master	15187	1510763	2	outside	U.4 OMHC scientific basis and transfer limits
+master	15209	1516050	2	outside	U.5 OMHC source-to-publication evidence binding
+master	15217	1519285	2	outside	U.6 Constitutional cognition and registry source discipline
+master	15227	1521139	1	outside	Formal Appendix V - Legacy OIST-X Losslessness Migration Registry
+master	15334	1543534	1	outside	Formal Appendix W - Formula Authority and Metadimensional Coherence Registry
+master	15367	1550619	1	outside	Formal Appendix X - Owner Intervention and Progression Protocol
+master	15384	1553174	1	outside	Formal Appendix Y - Canonical Symbol Namespace
+master	15417	1559414	1	outside	Formal Appendix Z - Complete Equation Registry and Disposition
+master	15421	1560054	2	outside	Z.1 Authority and relationship law
+master	15430	1561927	2	outside	Z.2 Identity, relationship, and status index
+master	15528	1572973	2	outside	Z.3 Source normalization and hash index
+master	15626	1581753	2	outside	Z.4 Canonical normalized expression cards
+master	15628	1581799	3	outside	Z.EQ-001 - How to Use This Document
+master	15642	1582755	3	outside	Z.EQ-002 - 1. Problem Class and Central Thesis
+master	15656	1583405	3	outside	Z.EQ-003 - 1. Problem Class and Central Thesis
+master	15670	1583967	3	outside	Z.EQ-004 - 1. Problem Class and Central Thesis
+master	15684	1584537	3	outside	Z.EQ-005 - 1. Problem Class and Central Thesis
+master	15698	1585097	3	outside	Z.EQ-006 - 1. Problem Class and Central Thesis
+master	15712	1585668	3	outside	Z.EQ-007 - 5. The Metamanifold Object
+master	15726	1586275	3	outside	Z.EQ-008 - 5.2 Bridge witnesses
+master	15740	1586833	3	outside	Z.EQ-009 - 5.4 Observer and local–whole relation
+master	15754	1587579	3	outside	Z.EQ-010 - 5.4 Observer and local–whole relation
+master	15768	1588145	3	outside	Z.EQ-011 - 6. Irregrasibility, Reduction, and Minimum Sufficient Cores
+master	15782	1588785	3	outside	Z.EQ-012 - 6. Irregrasibility, Reduction, and Minimum Sufficient Cores
+master	15796	1589801	3	outside	Z.EQ-013 - 6.1 Typed Gamma profile
+master	15810	1590416	3	outside	Z.EQ-014 - 6.2 Minimum sufficient core
+master	15824	1591383	3	outside	Z.EQ-015 - L0 — symbolic recurrence
+master	15838	1591910	3	outside	Z.EQ-016 - L1 — evaluated recurrence
+master	15852	1592460	3	outside	Z.EQ-017 - L2 — outcome recurrence
+master	15866	1593002	3	outside	Z.EQ-018 - 8. Epistemic and Action Separation
+master	15880	1593782	3	outside	Z.EQ-019 - 14. State Ownership and Canonical Event Lineage
+master	15894	1594389	3	outside	Z.EQ-020 - 18. Trajectory and Decision Architecture
+master	15908	1594931	3	outside	Z.EQ-021 - 18.2 Sequence sensitivity
+master	15922	1595500	3	outside	Z.EQ-022 - 19.2 Compound configurations
+master	15936	1596033	3	outside	Z.EQ-023 - 21.5 Context-indexed scientific tuple
+master	15950	1596614	3	outside	Z.EQ-024 - 27.2 FormalismInterfaceContract
+master	15964	1597158	3	outside	Z.EQ-025 - 27.3 Non-upgrade law
+master	15978	1598055	3	outside	Z.EQ-026 - 27.5 Plural bounded evidence substrates
+master	15992	1598600	3	outside	Z.EQ-027 - 29.4 CausalAbstractionGate
+master	16006	1599181	3	outside	Z.EQ-028 - 29.4 CausalAbstractionGate
+master	16020	1599794	3	outside	Z.EQ-029 - 29.4 CausalAbstractionGate
+master	16034	1600517	3	outside	Z.EQ-030 - 31.4 Configuration law
+master	16048	1601293	3	outside	Z.EQ-031 - 34.3 Plasticity
+master	16062	1601914	3	outside	Z.EQ-032 - 34.4 Metaplasticity
+master	16076	1602719	3	outside	Z.EQ-033 - 37. Focus on the Focusing Function
+master	16090	1603260	3	outside	Z.EQ-034 - 37.2 Focus-state update
+master	16104	1603782	3	outside	Z.EQ-035 - 40.2 Non-probabilistic field
+master	16118	1604439	3	outside	Z.EQ-036 - 43.2 Bounded query-sufficiency relation
+master	16132	1605534	3	outside	Z.EQ-037 - 43.4 Burden tournament
+master	16146	1606222	3	outside	Z.EQ-038 - 43.5 Minimum sufficient core
+master	16160	1606867	3	outside	Z.EQ-039 - 43.5 Minimum sufficient core
+master	16174	1607648	3	outside	Z.EQ-040 - 44.1 EventClockVector
+master	16188	1608229	3	outside	Z.EQ-041 - 44.2 Anti-eventization gate
+master	16202	1608774	3	outside	Z.EQ-042 - 44.2 Anti-eventization gate
+master	16216	1609537	3	outside	Z.EQ-043 - 44.4 Path dependence and noncommutativity
+master	16230	1610122	3	outside	Z.EQ-044 - 44.5 Restoration gap
+master	16244	1610820	3	outside	Z.EQ-045 - 44.5 Restoration gap
+master	16258	1611556	3	outside	Z.EQ-046 - 46. Scientific Inheritance
+master	16272	1612209	3	outside	Z.EQ-047 - 47. Prototype as Compiled Hypothesis
+master	16286	1612768	3	outside	Z.EQ-048 - 50.2 Configuration hyperedge
+master	16300	1613367	3	outside	Z.EQ-049 - 51. Calibration and Actual-State Read-Back
+master	16314	1614702	3	outside	Z.EQ-050 - 52.2 Effect decomposition
+master	16328	1615293	3	outside	Z.EQ-051 - 57. Admissibility and Hard Floors
+master	16342	1615994	3	outside	Z.EQ-052 - 58.1 Pareto frontier
+master	16356	1616557	3	outside	Z.EQ-053 - 62.2 Update rule
+master	16370	1617111	3	outside	Z.EQ-054 - 80.2 DomainCoverageWitness
+master	16384	1617650	3	outside	Z.EQ-055 - 86. Lossless OIST-X Migration Closure
+master	16398	1618211	3	outside	Z.EQ-056 - 86. Lossless OIST-X Migration Closure
+master	16412	1619008	3	outside	Z.EQ-057 - 88. Formula and Metadimensional Coherence
+master	16426	1619603	3	outside	Z.EQ-058 - 88. Formula and Metadimensional Coherence
+master	16440	1620205	3	outside	Z.EQ-059 - 88. Formula and Metadimensional Coherence
+master	16454	1620959	3	outside	Z.EQ-060 - 89. Forward and Reverse Manifold Congruence
+master	16468	1621926	3	outside	Z.EQ-061 - 89. Forward and Reverse Manifold Congruence
+master	16482	1622793	3	outside	Z.EQ-062 - 90. Holonic and External-Boundary Safety
+master	16496	1623651	3	outside	Z.EQ-063 - 91. Native Manifold-Cognition Closure
+master	16510	1624313	3	outside	Z.EQ-064 - 95.1 Configuration discrepancy
+master	16524	1625107	3	outside	Z.EQ-065 - 95.2 Effect decomposition
+master	16538	1625724	3	outside	Z.EQ-066 - 95.3 Global completion with applicability
+master	16552	1626465	3	outside	Z.EQ-067 - 104. Required Query Register and Bounded Query-Sufficiency
+master	16566	1627476	3	outside	Z.EQ-068 - H.1 Mission context
+master	16580	1628102	3	outside	Z.EQ-069 - H.2 Metamanifold
+master	16594	1628725	3	outside	Z.EQ-070 - H.3 Recursive focus
+master	16608	1629265	3	outside	Z.EQ-071 - H.4 Bridge witness
+master	16622	1629847	3	outside	Z.EQ-072 - H.5 Irregrasibility support
+master	16636	1630883	3	outside	Z.EQ-073 - H.6 Typed Gamma profile
+master	16650	1631423	3	outside	Z.EQ-074 - H.7 Minimum sufficient core
+master	16664	1632288	3	outside	Z.EQ-075 - H.8 Noncommutative intervention
+master	16678	1632880	3	outside	Z.EQ-076 - H.9 Non-regressibility
+master	16692	1633585	3	outside	Z.EQ-077 - H.10 Compiled hypothesis
+master	16706	1634165	3	outside	Z.EQ-078 - H.11 Actual versus intended configuration
+master	16720	1635477	3	outside	Z.EQ-079 - H.12 Effect decomposition
+master	16734	1636094	3	outside	Z.EQ-080 - H.13 Admissible set
+master	16748	1636829	3	outside	Z.EQ-081 - H.14 Pareto frontier
+master	16762	1637450	3	outside	Z.EQ-082 - H.15 Bounded update
+master	16776	1638005	3	outside	Z.EQ-083 - H.16 Plasticity
+master	16790	1638625	3	outside	Z.EQ-084 - H.17 Metaplasticity
+master	16804	1639285	3	outside	Z.EQ-085 - H.18 Query-relative bounded query-sufficiency relation
+master	16818	1640292	3	outside	Z.EQ-086 - H.19 Formalism-interface contract
+master	16832	1640864	3	outside	Z.EQ-087 - H.20 Translation non-upgrade law
+master	16846	1641548	3	outside	Z.EQ-088 - H.21 Causal-abstraction commutation
+master	16860	1642135	3	outside	Z.EQ-089 - H.22 Eventization operator
+master	16874	1642677	3	outside	Z.EQ-090 - H.23 Domain-coverage law
+master	16888	1643212	3	outside	Z.EQ-091 - H.24 Conditional minimum compatible view-set search
+master	16902	1644047	3	outside	Z.EQ-092 - H.24 Conditional minimum compatible view-set search
+master	16916	1644690	3	outside	Z.EQ-093 - Final Canonical Doctrine
+master	16930	1646084	2	outside	Z.5 Formula source normalization
+master	16938	1647845	2	outside	Z.6 Current logical and type safeguards
+master	16961	1650668	2	outside	Z.7 Activation and compatibility
+master	16965	1651207	1	outside	Formal Appendix AA - Source traceability boundary
+master	16969	1651546	1	outside	Formal Appendix AB - Pilot evidence boundary
+master	16973	1651878	1	outside	Formal Appendix AC - Owner decision principles
+master	16977	1652581	1	outside	Formal Appendix AD - External Holon, Concurrency, and Transaction Contract
+master	16991	1653814	1	outside	Formal Appendix AE - IRMH Integration Finding and Disposition Registry
+master	17009	1655475	1	outside	Formal Appendix AF - IRMH Integration Static Regression and Adjudication Matrix
+master	17028	1657112	1	outside	Formal Appendix AG - IRMH Integration Native Objects, Interfaces, and Operational Forms
+master	17030	1657203	2	outside	AG.1 Required query form
+master	17043	1657491	2	outside	AG.2 Atomic claim and fatal threshold form
+master	17056	1657760	2	outside	AG.3 Formalism-interface form
+master	17070	1658120	2	outside	AG.4 Eventization form
+master	17083	1658465	2	outside	AG.5 Causal abstraction form
+master	17096	1658745	1	outside	Formal Appendix AH - IRMH Integration Formula, Proof-Obligation, and Release-Boundary Register
+master	17118	1660084	1	outside	Formal Appendix AI - R3 Candidate Adjudication and Disposition Registry
+master	17146	1673085	1	outside	Formal Appendix AJ - R3 Native Type, Operator, Receipt, Event, and Transition Extensions
+master	17181	1680633	1	outside	Formal Appendix AK - R3 Hostile Tests, Negative Controls, and Kill Conditions
+master	17209	1694290	1	outside	Formal Appendix AL - Generic Transplant Contract and CHIMON Comparative Crosswalk
+master	17238	1710737	1	outside	Formal Appendix AM - Change and donor traceability
+master	17242	1711171	1	outside	Formal Appendix AN - Deep-CIRE Extraction Boundary and Minimum Forms
+master	17256	1713877	1	outside	Formal Appendix AO - Identity and admission boundary
+master	17258	1713933	2	outside	AO.1 Current identity
+master	17262	1714235	2	outside	AO.2 Source binding
+master	17266	1714536	2	outside	AO.3 Admission and prohibition law
+master	17273	1715282	1	outside	Formal Appendix AP - Primitive Types and Universal Envelopes
+master	17275	1715346	2	outside	AP.1 Primitive type conventions
+master	17297	1716625	3	outside	AP.1.1 Identifier namespaces and required-field resolution
+master	17303	1718133	2	outside	AP.2 EventEnvelope
+master	17353	1719750	2	outside	AP.3 ReceiptEnvelope
+master	17415	1722191	3	outside	AP.3.1 Digest, signature, and immutable-record contract
+master	17425	1724170	2	outside	AP.4 ErrorEnvelope
+master	17469	1725450	2	outside	AP.5 OperatorContract
+master	17528	1727291	1	outside	Formal Appendix AQ - Fourteen Complete StateDomainContracts
+master	17530	1727354	2	outside	AQ.1 Universal StateDomainContract schema
+master	17543	1727865	3	outside	AQ.1.1 Domain aggregate and record-level closure
+master	17565	1729864	2	outside	AQ.2 MissionState
+master	17637	1732109	2	outside	AQ.3 FocusState
+master	17697	1734049	2	outside	AQ.4 RepresentationState
+master	17765	1736240	2	outside	AQ.5 EvidenceState
+master	17837	1738573	2	outside	AQ.6 HypothesisState
+master	17909	1740751	2	outside	AQ.7 TrajectoryState
+master	17985	1743258	2	outside	AQ.8 ExperimentState
+master	18053	1747257	2	outside	AQ.9 CapabilityState
+master	18119	1749421	2	outside	AQ.10 ConstraintPolicyState
+master	18185	1751552	2	outside	AQ.11 ActionState
+master	18255	1753773	2	outside	AQ.12 MemoryState
+master	18319	1755904	2	outside	AQ.13 LearningState
+master	18385	1758038	2	outside	AQ.14 CompletionState
+master	18455	1760187	2	outside	AQ.15 RenderState
+master	18530	1762571	1	outside	Formal Appendix AR - Thirty-Three Complete StageContracts
+master	18532	1762632	2	outside	AR.1 Universal StageContract schema
+master	18542	1763372	2	outside	AR.2 Stage 0 - Receive
+master	18586	1766511	2	outside	AR.3 Stage 1 - Admit or quarantine
+master	18632	1769725	2	outside	AR.4 Stage 2 - Freeze mission context
+master	18680	1773497	2	outside	AR.5 Stage 3 - Register required queries
+master	18731	1776930	2	outside	AR.6 Stage 4 - Atomize claims and freeze thresholds
+master	18777	1780094	2	outside	AR.7 Stage 5 - Bind actual current state
+master	18836	1785365	2	outside	AR.8 Stage 6 - Determine mode
+master	18885	1789064	2	outside	AR.9 Stage 7 - Focus the selection function
+master	18958	1794443	2	outside	AR.10 Stage 8 - Separate epistemic and action categories
+master	19004	1797434	2	outside	AR.11 Stage 9 - Build representation atlas and contracts
+master	19070	1802583	2	outside	AR.12 Stage 10 - Denominalize and rotate
+master	19116	1805556	2	outside	AR.13 Stage 11 - Test eventization when constructed
+master	19164	1808853	2	outside	AR.14 Stage 12 - Bind evidence and lineage
+master	19221	1813821	2	outside	AR.15 Stage 13 - Generate hypothesis field
+master	19292	1819812	2	outside	AR.16 Stage 14 - Freeze predictions and falsifiers
+master	19356	1824940	2	outside	AR.17 Stage 15 - Run CIRE-PRE
+master	19411	1829982	2	outside	AR.18 Stage 16 - Run query-preservation tournament
+master	19479	1835345	2	outside	AR.19 Stage 17 - Classify reduction result, search, and assurance
+master	19527	1838518	2	outside	AR.20 Stage 18 - Qualify causal, scale, and abstraction claims
+master	19579	1843345	2	outside	AR.21 Stage 19 - Generate trajectories
+master	19645	1849640	2	outside	AR.22 Stage 20 - Classify effects and restoration
+master	19692	1853671	2	outside	AR.23 Stage 21 - Apply constraints and hard floors
+master	19740	1856919	2	outside	AR.24 Stage 22 - Derive Pareto and robust survivors
+master	19801	1861380	2	outside	AR.25 Stage 23 - Select next discriminating operation
+master	19882	1871820	2	outside	AR.26 Stage 24 - Audit capability gap
+master	19935	1876046	2	outside	AR.27 Stage 25 - Compile experiment or operation
+master	20021	1884523	2	outside	AR.28 Stage 26 - Authorize and configure
+master	20085	1888816	2	outside	AR.29 Stage 27 - Read back actual pre-state
+master	20148	1894202	2	outside	AR.30 Stage 28 - Execute, observe, or simulate
+master	20203	1898409	2	outside	AR.31 Stage 29 - Verify postcondition and outcome maturity
+master	20291	1906829	2	outside	AR.32 Stage 30 - Run CIRE-POST, coverage, and claim ceiling
+master	20353	1912930	2	outside	AR.33 Stage 31 - Apply bounded update, retraction, and provisional completion
+master	20441	1921470	2	outside	AR.34 Stage 32 - Render, verify, package, deliver, and hand off
+master	20517	1927554	2	outside	AR.35 Guarded stage invocation and dependency binding
+master	20595	1934812	1	outside	Formal Appendix AS - Complete Deep-CIRE Operating Specification
+master	20597	1934879	2	outside	AS.1 Purpose and non-authority
+master	20601	1935298	2	outside	AS.2 Activation
+master	20605	1935730	2	outside	AS.3 Canonical lifecycle
+master	20653	1937858	2	outside	AS.4 Reduction operator catalogue
+master	20677	1940288	2	outside	AS.5 FairReductionProtocol
+master	20714	1951890	2	outside	AS.6 Search methods and disclosure
+master	20718	1952474	2	outside	AS.7 TopologyUncertaintyEnvelope
+master	20722	1953078	2	outside	AS.8 StructuredNullAdequacyContract
+master	20726	1953515	2	outside	AS.9 Counterfactual-oracle ladder
+master	20732	1954542	2	outside	AS.10 Boundary mutation and strategic rewiring
+master	20736	1955094	2	outside	AS.11 Sealed confirmation and completion
+master	20740	1955714	2	outside	AS.12 Minimum Deep-CIRE receipt bundle
+master	20745	1956281	2	outside	AS.13 Fixed-anchor reduction, uncertainty, and a worked execution
+master	20783	1960140	1	outside	Formal Appendix AT - P0-P8 Receipted Audit Projection
+master	20800	1962640	2	outside	AT.1 Relationship to the operating kernel
+master	20804	1962923	2	outside	AT.2 RunConstitution fields
+master	20840	1963778	2	outside	AT.3 P0 - Intake, source freeze, run constitution
+master	20850	1964539	2	outside	AT.4 P1 - Mission, state, mode, focus, representation
+master	20860	1965310	2	outside	AT.5 P2 - Epistemic partition, evidence, candidates, predictions
+master	20870	1966119	2	outside	AT.6 P3 - CIRE-PRE, reduction, identification, hard floors
+master	20883	1967241	2	outside	AT.7 P4 - Trajectory generation and decision geometry
+master	20893	1968026	2	outside	AT.8 P5 - Candidate output v0 and internal adversarial audit
+master	20906	1969124	2	outside	AT.9 P6 - Bounded revision and re-derivation
+master	20916	1969864	2	outside	AT.10 P7 - Re-attack, mechanical, semantic, and render validation
+master	20929	1970970	2	outside	AT.11 P8 - Completion proof, clean extraction, delivery and continuation
+master	20942	1972089	2	outside	AT.12 AuditDefectRegister and RevisionEvent
+master	20946	1972618	2	outside	AT.13 CompletionProof
+master	20952	1973498	1	outside	Formal Appendix AU - Complete Operational Forms P02-P09
+master	20954	1973557	2	outside	AU.1 P02 - Mission and Query Contract
+master	21052	1978343	2	outside	AU.2 P03 - Epistemic Partition and Evidence Lineage
+master	21166	1984615	2	outside	AU.3 P04 - Representation, Candidate, and Search-Coverage Record
+master	21301	1992308	2	outside	AU.4 P05 - CIRE-PRE and Reduction Tournament
+master	21441	1999905	2	outside	AU.5 P06 - Trajectory, Effects, Hard Floors, and Decision Record
+master	21568	2009853	2	outside	AU.6 P07 - Capability, Authorization, and Actual-State Readback
+master	21712	2018184	2	outside	AU.7 P08 - Execution, Postcondition, Outcome, and CIRE-POST
+master	21849	2026917	2	outside	AU.8 P09 - Bounded Update, Retraction, Completion, and Stage-32 Handoff
+master	21983	2034823	1	outside	Formal Appendix AV - Conditional Human and Domain-Consequence Cards H01-H06
+master	21992	2035259	2	outside	AV.1 H01 - Stakeholder Voice Receipt
+master	22046	2036617	2	outside	AV.2 H02 - Human Safety Transfer Protocol
+master	22100	2038254	2	outside	AV.3 H03 - Real Opt-Out and Non-Coercion Contract
+master	22152	2039845	2	outside	AV.4 H04 - Compensation Debt Record
+master	22204	2041169	2	outside	AV.5 H05 - Interface Externality and Burden Record
+master	22254	2042653	2	outside	AV.6 H06 - Readiness-Activation-Coordination Form
+master	22306	2044250	2	outside	AV.8 Evidence relation vocabulary
+master	22332	2045747	2	outside	AV.9 Restoration and rollback classes
+master	22354	2046826	2	outside	AV.10 MetacognitiveConvergenceContract
+master	22385	2048062	1	outside	Formal Appendix AW - Formula Authority, Runnable Parity, Transplant, and Terminal Completion
+master	22628	2067785	2	outside	AW.1 Supplemental formula namespace
+master	22630	2067825	3	outside	SF-001 - Typed CIRE loss vector
+master	22638	2068198	3	outside	SF-002 - Topology-uncertainty propagation
+master	22646	2069144	3	outside	SF-003 - Dual statistical/material support
+master	22656	2070373	3	outside	SF-004 - Adversarial rewiring exposure
+master	22664	2070630	3	outside	SF-005 - Typed claim-ceiling meet
+master	22672	2071594	3	outside	SF-006 - Metacognitive continuation predicate
+master	22680	2072405	3	outside	SF-007 - Reachability-bounded invalidation
+master	22690	2073534	2	outside	AW.2 Canonical equation relationship summary
+master	22694	2074240	2	outside	AW.3 Critical formula regression set
+master	22698	2074574	2	outside	AW.4 Master-companion and transplant contract
+master	22712	2075094	2	outside	AW.5 Role and information-lineage separation
+master	22716	2075492	2	outside	AW.6 Singular completion path
+master	22720	2076082	2	outside	AW.7 Final claim boundary
+master	22724	2076617	1	outside	Formal Appendix AX - Operational Machinery Completion and Corrected Authority
+master	22746	2079394	2	outside	AX.1 Operational scope and conflict rule
+master	22762	2081262	2	outside	AX.1.1 Correct counterfactual-oracle ladder and status namespace
+master	22786	2083774	2	outside	AX.2 Universal OperationalFormEnvelope
+master	22817	2086204	2	outside	AX.3 AX-F01 - Candidate Attempt and Denominator Ledger
+master	22857	2089370	2	outside	AX.4 AX-F02 - Human Nomination and Override Receipt
+master	22892	2092131	2	outside	AX.5 AX-F03 - Outcome Geometry and Transition Viability Worksheet
+master	22934	2095795	2	outside	AX.6 AX-F04 - Transition Debt and Counterfactual Resource-Use Profile
+master	22974	2099193	2	outside	AX.7 AX-F05 - Context Hydration, Isolation, Tombstone, and Re-entry Receipt
+master	23018	2102843	2	outside	AX.8 AX-F06 - DRI, Decision Rights, Escalation SLA, Dependency Pin, and Finishability Record
+master	23078	2109431	2	outside	AX.9 AX-F07 - Experimental Topology Adequacy and Instrument Genesis Bundle
+master	23118	2112843	2	outside	AX.9.1 AX-F07 configuration, calibration, and execution checklist
+master	23166	2117260	2	outside	AX.10 AX-F08 - Domain Adapter Conformance and Non-transferability Record
+master	23207	2120853	2	outside	AX.11 AX-F09 - Forecast Resolution and Disanalogy Record
+master	23247	2123947	2	outside	AX.12 AX-F10 - Protocol Collision Benchmark Fixture
+master	23278	2127626	2	outside	AX.12.1 AX-F10 candidate surface contract
+master	23310	2129627	2	outside	AX.12.2 AX-F10 hidden-oracle, controller, and evaluator contracts
+master	23334	2131719	2	outside	AX.12.3 AX-F10 execution lifecycle and hostile tests
+master	23364	2133984	2	outside	AX.13 State, stage, and form crosswalk
+master	23389	2137260	2	outside	AX.14 Residual-gap closure and conformance matrix
+master	23402	2139696	2	outside	AX.15 Mutation-sensitive acceptance tests
+master	23425	2141891	2	outside	AX.16 Bounded completion state, accessibility, and future progression
+master	23447	2144221	1	outside	Formal Appendix AY - Source-to-Artifact Authority, Semantic Preservation, and Release Verification
+master	23449	2144323	2	outside	AY.1 Purpose
+master	23454	2144624	2	outside	AY.2 Canonical source-to-artifact chain
+master	23467	2145478	2	outside	AY.3 Conservation of required meaning
+master	23471	2145820	2	outside	AY.4 Consistency of current operating surfaces
+master	23475	2146098	2	outside	AY.5 Formula source and rendering
+master	23479	2146519	2	outside	AY.6 Semantic preservation and machinery gates
+master	23498	2148289	2	outside	AY.7 Required mutation-sensitive tests
+master	23502	2148842	2	outside	AY.8 Bounded release status
+master	23513	2149330	2	outside	AY.9 Canonical equation source hashes
+master	23611	2156811	2	outside	AY.10 Conservation and form closure
+master	23615	2157414	3	outside	AY.10.2 Legacy twenty-five-form consequence crosswalk
+master	23647	2164178	3	outside	AY.10.3 Donor/source-family closure S01-S24
+master	23676	2168295	3	outside	AY.10.4 Research-only and rejected quarantine R01-R08
+master	23691	2170150	3	outside	AY.10.5 SourceCorpusConservationReceipt
+master	23716	2170966	3	outside	AY.10.6 Final no-loss acceptance rule
+master	23735	2173258	3	outside	AY.10.7 Source, rendering and evidence boundary
+master	23745	2175596	3	outside	AY.10.8 Single-file distribution and integrity
+master	23757	2178303	2	outside	AY.11 Correctness repair: findings, demonstrations, and evidence limits
+master	23784	2182970	3	outside	AY.11.1 The decisive logical witnesses
+master	23798	2184840	3	outside	AY.11.3 External corroboration and separation from donor authority
+master	23808	2186322	3	outside	AY.11.4 Validation record and stopping boundary
+master	23815	2187125	1	outside	Final Canonical Doctrine
+master	23851	2190557	1	outside	Formal Appendix AZ - Horizon, Continuation Viability and Opportunity Coupling (HVC2/R1; HVC1 retained)
+master	23853	2190663	2	outside	AZ.1 Scope, status and the correction to the earlier proposal
+master	23865	2192960	2	outside	AZ.2 Conditional activation and four different horizons
+master	23882	2195296	2	outside	AZ.3 Continuation is a policy, not only an endpoint
+master	23912	2199006	2	outside	AZ.4 Temporary bridges, deadlines and honest failure modes
+master	23939	2202320	2	outside	AZ.5 Stocks, replenishment, maintenance and distributed burden
+master	23964	2204777	2	outside	AZ.6 Future option-generating capacity without growth bias
+master	23986	2208719	2	outside	AZ.7 Durable and asymmetric advantage as bounded claims
+master	24003	2211408	2	outside	AZ.8 Native storage, portable views and interface contract
+master	24026	2214400	2	outside	AZ.9 Stage, form and holon integration
+master	24045	2217017	2	outside	AZ.10 Acceptance, falsification and retirement
+master	24055	2219035	2	outside	AZ.11 Research lineage and transfer boundary
+master	24070	2222391	2	outside	AZ.12 HVC2/R1 joint continuation support
+master	24086	2225830	2	outside	AZ.13 HVC2/R1 last recoverable opportunity
+master	24104	2229637	2	outside	AZ.14 HVC2/R1 composition, initialization and switching
+master	24132	2234304	2	outside	AZ.15 HVC2/R1 effective human correction and exit
+master	24146	2237072	2	outside	AZ.16 HVC2/R1 solution-concept and geometric discipline
+master	24156	2238833	2	outside	AZ.17 HVC2/R1 native ownership and operating parity
+master	24172	2241456	2	outside	AZ.18 HVC2/R1 consequence-bearing validation and countercontrols
+master	24186	2244475	2	outside	AZ.19 HVC2/R1 source, application and release limits
+master	24197	2246301	1	outside	Formal Appendix BA - Decision–Atlas Coherence (DAC1/R1)
+master	24199	2246362	2	outside	BA.1 Scope, status and activation
+master	24207	2247642	2	outside	BA.2 DAC1-1 — live relational support and maintained sufficiency
+master	24221	2251150	2	outside	BA.3 DAC1-2 — information available before commitment
+master	24231	2253076	2	outside	BA.4 DAC1-3 — evidence symmetry and legitimate decision asymmetry
+master	24241	2255079	2	outside	BA.5 DAC1-4 — decision-relevant model and evaluation assurance
+master	24253	2257915	2	outside	BA.6 DAC1-5 — comparator, reporting and claim integrity
+master	24263	2260180	2	outside	BA.7 DAC1-6 — scoped repair and failure-localized learning
+master	24273	2262247	2	outside	BA.8 Native ownership, storage and runnable use
+master	24294	2266102	2	outside	BA.9 Validation, countercontrols and retirement
+master	24342	2283115	2	outside	BA.10 Research provenance and limits
+master	24360	2286113	1	outside	Formal Appendix BB - Constructive Interpretation and Matched Developmental Inquiry
+master	24364	2286779	2	outside	BB.1 Activation, boundary and existing owners
+master	24370	2287874	2	outside	BB.2 A query-relative mechanism atlas
+master	24378	2289138	2	outside	BB.3 Portable worksheet using existing records
+master	24394	2290936	2	outside	BB.4 Competing hypotheses to keep available
+master	24400	2291774	2	outside	BB.5 Matched-fork protocol for a genuinely reproducible software learner
+master	24402	2291851	3	outside	BB.5.1 Bind the estimand before cloning
+master	24406	2292294	3	outside	BB.5.2 Verify the actual pre-state
+master	24412	2293440	3	outside	BB.5.3 Establish control and measurement behavior
+master	24418	2294275	3	outside	BB.5.4 Couple future inputs where justified
+master	24424	2295237	3	outside	BB.5.5 Preserve branch lineage and common resources
+master	24434	2296820	3	outside	BB.5.6 Adaptive exploration and confirmation
+master	24440	2297495	3	outside	BB.5.7 Observe several levels without requiring them all
+master	24444	2298122	3	outside	BB.5.8 Targeted follow-up
+master	24448	2298774	3	outside	BB.5.9 Close at the appropriate claim
+master	24452	2299180	2	outside	BB.6 Minimal analysis expressions, not new canonical equations
+master	24460	2300354	2	outside	BB.7 Cross-source transfer boundary
+master	24464	2300906	2	outside	BB.8 Dormancy and stop controls
+master	24468	2301469	2	outside	BB.9 Coupled interpretation, initialization and fixed target meaning
+master	24484	2305216	2	outside	BB.10 Scientific basis and evidence boundary
+master	24500	2308710	1	outside	Formal Appendix BC - Unified Registry and Feedback-Loop / Control-Coupling Contracts
+master	24502	2308798	2	outside	BC.1 Purpose, scope and authority
+master	24510	2310339	2	outside	BC.2 Family and live-instance contracts
+master	24520	2313503	2	outside	BC.3 Coupling and liveness obligations
+master	24528	2315614	2	outside	BC.4 Update, evidence and failure scope
+master	24536	2317050	2	outside	BC.5 Directory of native registries
+master	24540	2317494	3	outside	REG-01 — Publication/source authority
+master	24546	2317873	3	outside	REG-02 — Canonical state domains and ownership
+master	24552	2318158	3	outside	REG-03 — Types, primitives and envelopes
+master	24558	2318525	3	outside	REG-04 — Operators and stage-call binding
+master	24564	2318768	3	outside	REG-05 — State transitions and lifecycle
+master	24570	2319043	3	outside	REG-06 — Relations, views and interfaces
+master	24576	2319370	3	outside	REG-07 — Evidence and status namespaces
+master	24582	2319609	3	outside	REG-08 — Events, receipts and proof objects
+master	24588	2319906	3	outside	REG-09 — Equation authority and symbols
+master	24594	2320428	3	outside	REG-10 — Stage 0–32 and detailed contracts
+master	24600	2320676	3	outside	REG-11 — Operational forms and audit projection
+master	24606	2321035	3	outside	REG-12 — Human/domain consequence cards
+master	24612	2321324	3	outside	REG-13 — CIRE, tests, falsifiers and validation
+master	24618	2321757	3	outside	REG-14 — Capabilities, apparatus and external holons
+master	24624	2322050	3	outside	REG-15 — Memory, learning and governed development
+master	24630	2322445	3	outside	REG-16 — Policy and restricted host profiles
+master	24636	2322714	3	outside	REG-17 — Runnable prompts and host outputs
+master	24642	2323047	3	outside	REG-18 — ETRC configuration and equations
+master	24648	2323366	3	outside	REG-19 — Donor/alias/migration history
+master	24654	2323871	3	outside	REG-20 — Feedback-loop and control-coupling families
+master	24660	2324151	2	outside	BC.6 Declared feedback-loop families
+master	24662	2324192	3	outside	FLC-01 — Cognitive question–model–challenge recurrence
+master	24710	2326902	3	outside	FLC-02 — Experimental hypothesis–test–readback recurrence
+master	24756	2329524	3	outside	FLC-03 — Trajectory–action–outcome recurrence
+master	24804	2332219	3	outside	FLC-04 — Learning proposal–qualification–bounded promotion
+master	24848	2334999	3	outside	FLC-05 — Reduction and sufficient-substitute recurrence
+master	24892	2337406	3	outside	FLC-06 — Attention and metacognitive resource allocation
+master	24944	2340733	3	outside	FLC-07 — Representation transformation and source qualification
+master	24990	2343640	3	outside	FLC-08 — Evidence lineage and scoped invalidation
+master	25044	2347019	3	outside	FLC-09 — Hypothesis discrimination and causal identification
+master	25092	2349507	3	outside	FLC-10 — Protective contingency and time-critical handoff
+master	25136	2352302	3	outside	FLC-11 — Capability discovery, configuration and calibration
+master	25188	2355491	3	outside	FLC-12 — Memory hydration, origin and governed influence
+master	25239	2358192	3	outside	FLC-13 — Plasticity, metaplasticity and protected change
+master	25283	2360368	3	outside	FLC-14 — Regime monitoring and scoped reopening
+master	25327	2362520	3	outside	FLC-15 — Constitution, consent and action-time binding
+master	25371	2364935	3	outside	FLC-16 — Postcondition, outcome maturity and process review
+master	25415	2367549	3	outside	FLC-17 — Repair, support viability and graceful termination
+master	25459	2370411	3	outside	FLC-18 — Ecosystem and reflexive consequence recurrence
+master	25503	2372623	3	outside	FLC-19 — Human agency, dependence and practical exit
+master	25547	2374883	3	outside	FLC-20 — Completion, retraction and publication truth
+master	25597	2378567	3	outside	FLC-21 — Bounded self-dialogue and reviewer correction
+master	25641	2380833	3	outside	FLC-22 — Functional self-state and bounded regulation
+master	25685	2383278	3	outside	FLC-23 — Play, appraisal and feedback-mode integrity
+master	25729	2385709	3	outside	FLC-24 — Developmental generation and retained recipes
+master	25775	2388276	3	outside	FLC-25 — Constructive interpretation and matched inquiry
+master	25821	2390866	3	outside	FLC-26 — ETRC metacognitive steering
+master	25865	2393319	3	outside	FLC-27 — ETRC consequence realization
+master	25909	2395302	3	outside	FLC-28 — ETRC cross-source reconstruction and transfer
+master	25955	2397850	3	outside	FLC-29 — ETRC relational realization and ecological rewrite
+master	25999	2399944	3	outside	FLC-30 — ETRC search–discriminate–converge
+master	26043	2401974	3	outside	FLC-31 — ETRC viability and temporal coverage
+master	26087	2404364	3	outside	FLC-32 — ETRC orchestration and actual handoff
+master	26133	2407717	3	outside	FLC-33 — Registry maintenance and change-impact checking
+master	26177	2410024	3	outside	FLC-34 — Constitutional transport and realization assurance
+master	26225	2412719	2	outside	BC.7 Declared control-coupling qualifications
+master	26227	2412769	3	outside	FLC-C01 — FLC-01 → FLC-06
+master	26243	2413245	3	outside	FLC-C02 — FLC-06 → FLC-21
+master	26259	2413726	3	outside	FLC-C03 — FLC-21 → FLC-08
+master	26275	2414142	3	outside	FLC-C04 — FLC-08 → FLC-09
+master	26291	2414607	3	outside	FLC-C05 — FLC-09 → FLC-02
+master	26307	2415074	3	outside	FLC-C06 — FLC-02 → FLC-11
+master	26323	2415532	3	outside	FLC-C07 — FLC-11 → FLC-03
+master	26339	2415963	3	outside	FLC-C08 — FLC-03 → FLC-16
+master	26355	2416413	3	outside	FLC-C09 — FLC-16 → FLC-04
+master	26371	2416885	3	outside	FLC-C10 — FLC-04 → FLC-13
+master	26387	2417360	3	outside	FLC-C11 — FLC-13 → FLC-15
+master	26403	2417818	3	outside	FLC-C12 — FLC-15 → FLC-03
+master	26419	2418267	3	outside	FLC-C13 — FLC-10 → FLC-03
+master	26435	2418765	3	outside	FLC-C14 — FLC-10 → FLC-06
+master	26451	2419255	3	outside	FLC-C15 — FLC-17 → FLC-10
+master	26467	2419717	3	outside	FLC-C16 — FLC-03 → FLC-18
+master	26483	2420190	3	outside	FLC-C17 — FLC-18 → FLC-17
+master	26499	2420648	3	outside	FLC-C18 — FLC-18 → FLC-19
+master	26515	2421127	3	outside	FLC-C19 — FLC-19 → FLC-23
+master	26531	2421598	3	outside	FLC-C20 — FLC-23 → FLC-04
+master	26547	2422076	3	outside	FLC-C21 — FLC-22 → FLC-06
+master	26563	2422559	3	outside	FLC-C22 — FLC-22 → FLC-10
+master	26579	2423022	3	outside	FLC-C23 — FLC-12 → FLC-21
+master	26595	2423469	3	outside	FLC-C24 — FLC-08 → FLC-12
+master	26611	2423943	3	outside	FLC-C25 — FLC-12 → FLC-04
+master	26627	2424415	3	outside	FLC-C26 — FLC-07 → FLC-34
+master	26643	2424891	3	outside	FLC-C27 — FLC-34 → FLC-11
+master	26659	2425342	3	outside	FLC-C28 — FLC-34 → FLC-20
+master	26675	2425834	3	outside	FLC-C29 — FLC-20 → FLC-12
+master	26691	2426297	3	outside	FLC-C30 — FLC-14 → FLC-07
+master	26707	2426720	3	outside	FLC-C31 — FLC-14 → FLC-22
+master	26723	2427190	3	outside	FLC-C32 — FLC-05 → FLC-07
+master	26739	2427658	3	outside	FLC-C33 — FLC-05 → FLC-21
+master	26755	2428123	3	outside	FLC-C34 — FLC-24 → FLC-25
+master	26771	2428624	3	outside	FLC-C35 — FLC-25 → FLC-02
+master	26787	2429141	3	outside	FLC-C36 — FLC-26 → FLC-06
+master	26803	2429562	3	outside	FLC-C37 — FLC-27 → FLC-03
+master	26819	2429999	3	outside	FLC-C38 — FLC-28 → FLC-07
+master	26835	2430435	3	outside	FLC-C39 — FLC-29 → FLC-18
+master	26851	2430881	3	outside	FLC-C40 — FLC-30 → FLC-26
+master	26867	2431316	3	outside	FLC-C41 — FLC-31 → FLC-17
+master	26883	2431767	3	outside	FLC-C42 — FLC-32 → FLC-03
+master	26899	2432250	3	outside	FLC-C43 — FLC-32 → FLC-11
+master	26915	2432725	3	outside	FLC-C44 — FLC-33 → FLC-34
+master	26931	2433216	3	outside	FLC-C45 — FLC-33 → FLC-20
+master	26947	2433700	3	outside	FLC-C46 — FLC-15 → FLC-23
+master	26963	2434138	3	outside	FLC-C47 — FLC-17 → FLC-20
+master	26981	2435100	2	outside	BC.8 Coverage, projection and regression
+master	26993	2438080	1	outside	Formal Appendix BD - R12-IBP1 Implementation Binding and Qualification
+master	26995	2438154	2	outside	BD.1 Purpose, activation and native ownership
+master	27003	2439855	2	outside	BD.2 Protected meaning across development and extension
+master	27011	2441520	2	outside	BD.3 Decision domain, claim domain and admissibility
+master	27025	2444405	2	outside	BD.4 Generation, evaluation and scope evidence
+master	27033	2446044	2	outside	BD.5 Claim-specific dependence and governed influence
+master	27041	2447862	2	outside	BD.6 Complete request authority and conserved resources
+master	27049	2449330	2	outside	BD.7 Scope-to-effect binding and the actual commit boundary
+master	27059	2451451	2	outside	BD.8 Time, outcomes, recovery and bounded evaluation
+master	27073	2454593	2	outside	BD.9 Native owner and projection crosswalk
+master	27088	2455923	2	outside	BD.10 Bounded reference implementation and actual results
+master	27113	2462366	2	outside	BD.11 Release identity, qualification and scientific ceiling
+master	27123	2464880	2	outside	BD.12 Host realization and conformance evidence
+master	27153	2472855	2	outside	BD.13 Prospective adversarial qualification programme
+master	27190	2481033	2	outside	BD.14 WOC1/R1 local artifact receiver and actual-use qualification
+master	27198	2483100	1	outside	Formal Appendix BE - WOC1/R1 Receptive Discovery, Accountable Craft and Durable Optionality
+master	27200	2483195	2	outside	BE.1 Integrated status, local coordinates and source roles
+master	27208	2485089	2	outside	BE.4. The single conditional operating contract
+master	27210	2485141	3	outside	BE.4.1 Entry and purpose
+master	27216	2486175	3	outside	BE.4.2 F1 — Receive and reconstruct without premature promotion
+master	27222	2487135	3	outside	BE.4.3 F2 — Develop through a bounded, task-sensitive course
+master	27230	2488825	3	outside	BE.4.4 F3 — Appraise the right subject in the right channel
+master	27240	2491858	3	outside	BE.4.5 F4 — Craft and reconstruct the actual work
+master	27246	2492805	3	outside	BE.4.6 F5 — Qualify current realization and consumption
+master	27256	2496921	3	outside	BE.4.7 F6 — Close, retain, regenerate or transfer with truthful scope
+master	27262	2498197	3	outside	BE.4.8 Failure, applicability and ownership
+master	27269	2500542	2	outside	BE.5. F1 in detail — Purpose, receptive capture and lineage
+master	27271	2500608	3	outside	BE.5.1 Trigger, receiver and minimum useful result
+master	27277	2501561	3	outside	BE.5.2 Encounter-led discovery without belief inflation
+master	27283	2502566	3	outside	BE.5.3 Intent and authority are not inferred from resonance
+master	27289	2503516	3	outside	BE.5.4 Discriminators and failure conditions
+master	27296	2504397	2	outside	BE.6. F2 in detail — Development, representation and allocation
+master	27298	2504467	3	outside	BE.6.1 Diagnose a locus, not an obligatory deficit
+master	27304	2505478	3	outside	BE.6.2 The three scheduling variables
+master	27314	2507555	3	outside	BE.6.3 Qualified progress and larger sequences
+master	27320	2508704	3	outside	BE.6.4 Optional formal and experimental instruments
+master	27326	2509986	3	outside	BE.6.5 Stopping and dormant use
+master	27331	2510514	2	outside	BE.7. F3 in detail — Typed appraisal and evidence contact
+master	27333	2510578	3	outside	BE.7.1 Evaluation channels
+master	27346	2511906	3	outside	BE.7.2 Source-sensitive does not always mean biased
+master	27352	2513176	3	outside	BE.7.3 External evidence must reach the claim
+master	27360	2514397	3	outside	BE.7.4 Receiver preparation and evaluator contamination
+master	27367	2515301	2	outside	BE.8. F4 in detail — Craft, rescue and interpretable artifacts
+master	27369	2515370	3	outside	BE.8.1 Compare versions rather than stories about versions
+master	27375	2516315	3	outside	BE.8.2 Fragment reuse and whole-configuration integrity
+master	27381	2517266	3	outside	BE.8.3 Inspectable microcontexts without self-sealing
+master	27387	2518244	3	outside	BE.8.4 Four preservation subjects
+master	27400	2519542	2	outside	BE.9. F5 in detail — One realized course and the actual consumer
+master	27402	2519613	3	outside	BE.9.1 Binding is multidimensional
+master	27408	2520875	3	outside	BE.9.2 Shared work, completion and idempotency
+master	27418	2522868	3	outside	BE.9.3 Joint qualification and status compatibility
+master	27424	2524785	3	outside	BE.9.4 Final artifact and after-edit checks
+master	27431	2525700	2	outside	BE.10. F6 in detail — Retention, renewal, aftercare and exit
+master	27433	2525767	3	outside	BE.10.1 Retention is not a maturity ladder
+master	27439	2526698	3	outside	BE.10.2 Active, dormant, reconstructible and terminal arrangements
+master	27445	2527674	3	outside	BE.10.3 Waiting, returning and stopping
+master	27451	2528551	3	outside	BE.10.4 Aftercare without indefinite continuation
+master	27458	2529410	2	outside	BE.11. High-level design
+master	27460	2529439	3	outside	BE.11.1 System boundary and topology
+master	27485	2530860	3	outside	BE.11.2 Native responsibility and receiving map
+master	27506	2533008	3	outside	BE.11.3 Companion use and information boundaries
+master	27512	2533950	3	outside	BE.11.4 Holonic qualification: the material interface is the unit of assurance
+master	27520	2535535	3	outside	BE.11.5 Mathematical producer-to-consumer path
+master	27524	2536262	3	outside	BE.11.6 Architecture variants of the integrated procedure
+master	27528	2536869	3	outside	BE.11.7 Narrow local receiving realization
+master	27538	2538984	3	outside	BE.11.8 Joint-contract atlas and whole-course qualification
+master	27548	2541215	2	outside	BE.12. Low-level design and interface contracts
+master	27550	2541267	3	outside	BE.12.1 The minimum episode projection
+master	27567	2543076	3	outside	BE.12.2 Current-use comparison contract
+master	27573	2544366	3	outside	BE.12.3 Uncertainty, errors and nonmaterial gaps
+master	27579	2545544	3	outside	BE.12.4 Versioning and retraction
+master	27585	2546471	3	outside	BE.12.5 Resource and completion example
+master	27591	2548100	3	outside	BE.12.6 Model-profile adapters
+master	27599	2549731	3	outside	BE.12.7 Producer-to-consumer procedure
+master	27625	2551185	3	outside	BE.12.8 Conflicting evidence, alternatives and coverage
+master	27631	2552311	3	outside	BE.12.9 Appraisal event integrity without a new scheduler
+master	27637	2553269	3	outside	BE.12.10 Evidence-preserving publication and test records
+master	27643	2554259	3	outside	BE.12.11 Bound certificate, map and observation consumers
+master	27655	2557120	3	outside	BE.12.12 Representation, evidence-record and acceptance coverage
+master	27663	2558791	3	outside	BE.12.13 Exact local artifact receiver and error contract
+master	27675	2562242	3	outside	BE.12.14 Set-valued observation adapter and consumer
+master	27683	2563989	3	outside	BE.12.15 Joint-boundary instruments and exact composed consumer
+master	27697	2567415	2	outside	BE.13. Durable optionality: the integrated claim contract
+master	27699	2567477	3	outside	BE.13.1 Specify what is being preserved
+master	27705	2568381	3	outside	BE.13.2 Four horizons and event-sensitive time
+master	27711	2569264	3	outside	BE.13.3 The information-feasible choice condition
+master	27717	2570409	3	outside	BE.13.4 Information acquisition can alter the remaining option
+master	27723	2571478	3	outside	BE.13.5 Later launch and phase-specific support
+master	27729	2572578	3	outside	BE.13.6 Joint resources and common failures
+master	27735	2573402	3	outside	BE.13.7 Developmental alternatives and generative reserves
+master	27741	2574318	3	outside	BE.13.8 Continuity through substitution
+master	27747	2575392	3	outside	BE.13.9 Use-induced change and practical agency
+master	27754	2576388	2	outside	BE.15. Failure analysis and unified countercontrols
+master	27794	2581913	2	outside	BE.16. One comparative evaluation programme
+master	27796	2581961	3	outside	BE.16.1 Questions and alternatives
+master	27804	2583581	3	outside	BE.16.2 Acquisition, use and total-system effects
+master	27810	2584466	3	outside	BE.16.3 Manipulation checks before benefit claims
+master	27816	2585432	3	outside	BE.16.4 Outcomes, falsifiers and stopping
+master	27822	2586462	3	outside	BE.16.5 Estimands, dependence and missing observations
+master	27834	2589230	3	outside	BE.16.6 Discriminating task families
+master	27851	2590980	3	outside	BE.16.7 Interaction identification, process coverage and measurement validity
+master	27861	2593164	2	outside	BE.20. Empirical research audit and corrected evidence map
+master	27863	2593227	3	outside	BE.20.1 Research editions and final access scope
+master	27869	2594395	3	outside	BE.20.2 A material native empirical record must not disappear
+master	27877	2596006	3	outside	BE.20.3 Subtraction is an alternative, not the answer
+master	27887	2598362	3	outside	BE.20.4 Iteration, feedback, training and explanation require different tests
+master	27897	2600165	3	outside	BE.20.5 Individual quality and collective diversity: qualify the actual contrast
+master	27909	2602968	3	outside	BE.20.6 D37: a real paper resolves a source hold, not a transfer hypothesis
+master	27917	2604471	3	outside	BE.20.7 What the remaining selected donors establish
+master	27923	2605519	3	outside	BE.20.8 Empirical status is multidimensional
+master	27937	2606717	3	outside	BE.20.9 Evaluator behavior and stateful utility belong in the target study
+master	27945	2608125	3	outside	BE.20.10 Retained constructive evidence: diversify development, not merely labels
+master	27951	2609512	3	outside	BE.20.11 Search can change the evaluator's test distribution
+master	27957	2610560	3	outside	BE.20.12 Optional stopping and adaptive redesign are different statistical problems
+master	27963	2611755	3	outside	BE.20.13 Final evidence-contact check
+master	27969	2612708	3	outside	BE.20.14 Debate and incubation: opposing evidence, not rival doctrines
+master	27977	2614500	3	outside	BE.20.15 Current joint-mechanism research: constructive alternatives and opposing evidence
+master	27991	2617989	2	outside	BE.21. Selective scientific-method inheritance
+master	27993	2618040	3	outside	BE.21.1 Why these examples were selected
+master	27997	2618511	3	outside	BE.21.2 Feynman: test the distinction that could make the explanation wrong
+master	28003	2619477	3	outside	BE.21.3 Hodgkin: reconstruct under independent constraints, not visual plausibility alone
+master	28009	2620413	3	outside	BE.21.4 Wilson: reduction depends on what survives a change of scale
+master	28015	2621225	3	outside	BE.21.5 Corey: reason backward, but qualify the route forward
+master	28021	2622156	3	outside	BE.21.6 Prigogine: carry the boundary conditions that make organization possible
+master	28027	2623034	3	outside	BE.21.7 A single joined methodological pattern
+master	28031	2623702	3	outside	BE.21.8 Applying the method to the present audit
+master	28037	2624769	3	outside	BE.21.9 Coupled processes: a narrowly qualified Onsager lesson
+master	28043	2625735	2	outside	BE.22. Mathematical specification, proofs and bounded instruments
+master	28045	2625805	3	outside	BE.22.1 Formal status and use law
+master	28051	2626850	3	outside	BE.22.2 MF01 — Query-relative information preservation
+master	28068	2628273	4	outside	MF01 extension — Finite observation ambiguity and sharp scalar reconstruction
+master	28087	2630783	4	outside	MF01 decision join — sufficient recovery need not identify the state
+master	28101	2632289	3	outside	BE.22.3 MF02 — End-to-end loss under composed transformations
+master	28118	2633841	4	outside	MF02/MF06 coupled-envelope extension — bound the feedback, not only each part
+master	28139	2635409	3	outside	BE.22.4 MF03 — Backcasting, conjunctive prerequisites and bootstrap
+master	28151	2636756	4	outside	MF03 temporal qualification — no circular bootstrap or retroactive excuse
+master	28164	2637895	3	outside	BE.22.5 MF04 — Safe finite-horizon reachability with non-anticipating decisions
+master	28191	2641594	4	outside	MF04 observation compilation — a constructive route to the existing solver
+master	28207	2643748	4	outside	MF04 history augmentation and exact serial composition
+master	28215	2645302	3	outside	BE.22.6 MF05 — Information value requires the same feasible decision problem
+master	28227	2646839	3	outside	BE.22.7 MF06 — Resource continuation and switching are trajectory properties
+master	28249	2648352	3	outside	BE.22.8 MF07 — Empirical estimands, missingness and zero observed failures
+master	28272	2651069	3	outside	BE.22.9 MF08 — Nonadditive ablations do not yield unique causal shares
+master	28285	2652306	4	outside	MF08 interaction identification and finite coverage
+master	28298	2653831	3	outside	BE.22.10 MF09 — A conditional frontier, not a globally best candidate
+master	28312	2655447	3	outside	BE.22.11 MF10 — Dimensional and temporal consistency before numerical comparison
+master	28320	2656935	3	outside	BE.22.12 MF11 — A decision-preserving implementation bridge
+master	28345	2660655	4	outside	MF11 binding and composition qualification added in 1.4.0
+master	28363	2663183	4	outside	MF11 local commitment corollary — scope of the final receiving example
+master	28383	2665763	3	outside	BE.22.13 MF12 — Correction and corruption on the same denominator
+master	28395	2667191	3	outside	BE.22.14 MF13 — Pair reuse and averaging do not create independent observations
+master	28411	2669590	3	outside	BE.22.15 MF14 — Conservative sequential qualification with missing outcomes
+master	28432	2673331	4	outside	MF14 error-budget corollary — uncertain upstream measurement
+master	28443	2674600	3	outside	BE.22.16 MF15 — Selection can amplify a rare evaluator error
+master	28457	2676459	3	outside	BE.22.17 Implementation coverage and proof boundaries
+master	28471	2678113	2	outside	BE.26 Current adoption, evidence and practical handoff
+master	28486	2680131	2	outside	BE.27 Research-source identities and recorded access limits
+master	28491	2680653	3	outside	BE.27.RS01 — Adams et al. — People systematically overlook subtractive changes
+master	28497	2681046	3	outside	BE.27.RS02 — Juvrud, Myers and Nyström — People overlook subtractive changes differently depending on age, culture, and task
+master	28503	2681433	3	outside	BE.27.RS03 — Fillon et al. — The Overlooking of Subtractive Changes: Replication and Extension to Stronger Cues and Social Norms
+master	28509	2681900	3	outside	BE.27.RS04 — Uhler et al. — Influence of solution efficiency and valence of instruction on additive and subtractive solution strategies in humans, GPT-4, and GPT-4o
+master	28515	2682509	3	outside	BE.27.RS05 — Sharma et al. — Towards Understanding Sycophancy in Language Models
+master	28521	2682900	3	outside	BE.27.RS06 — Ecoffet et al. — First return, then explore
+master	28527	2683268	3	outside	BE.27.RS07 — Oudeyer, Kaplan and Hafner — Intrinsic Motivation Systems for Autonomous Mental Development
+master	28533	2683720	3	outside	BE.27.RS08 — Willsey et al. — egg: Fast and Extensible Equality Saturation
+master	28539	2684073	3	outside	BE.27.RS09 — Madaan et al. — Self-Refine: Iterative Refinement with Self-Feedback
+master	28545	2684446	3	outside	BE.27.RS10 — Huang et al. — Large Language Models Cannot Self-Correct Reasoning Yet
+master	28551	2684838	3	outside	BE.27.RS11 — Turpin et al. — Language Models Do Not Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting
+master	28557	2685261	3	outside	BE.27.RS12 — Doshi and Hauser — Generative AI enhances individual creativity but reduces the collective diversity of novel content
+master	28563	2685790	3	outside	BE.27.RS13 — Wan and Kalman — Diverse AI Personas Can Mitigate the Homogenization Effect in Human-AI Collaborative Ideation
+master	28569	2686306	3	outside	BE.27.RS14 — Stoliker et al. — Psychedelics align brain activity with context
+master	28575	2686915	3	outside	BE.27.RS15 — Feynman — Cargo Cult Science (Caltech commencement address)
+master	28581	2687329	3	outside	BE.27.RS16 — Hodgkin — The X-Ray Analysis of Complicated Molecules (Nobel lecture)
+master	28587	2687932	3	outside	BE.27.RS17 — Wilson — Renormalization Group and Critical Phenomena. I. Renormalization Group and the Kadanoff Scaling Picture
+master	28593	2688473	3	outside	BE.27.RS18 — Corey — Robert Robinson Lecture. Retrosynthetic thinking—essentials and examples
+master	28599	2688946	3	outside	BE.27.RS19 — Royal Swedish Academy of Sciences — 1990 Chemistry Nobel announcement on Corey
+master	28605	2689374	3	outside	BE.27.RS20 — Prigogine — Autobiographical account of nonequilibrium research
+master	28611	2689819	3	outside	BE.27.RS21 — Prigogine and Lefever — Symmetry Breaking Instabilities in Dissipative Systems. II
+master	28617	2690260	3	outside	BE.27.R13S01 — Wan and Kalman, Diverse AI Personas Can Mitigate the Homogenization Effect in Human-AI Collaborative Ideation
+master	28623	2690747	3	outside	BE.27.R13S02 — Madaan et al., Self-Refine: Iterative Refinement with Self-Feedback
+master	28629	2691124	3	outside	BE.27.R13S03 — Huang et al., Large Language Models Cannot Self-Correct Reasoning Yet
+master	28635	2691538	3	outside	BE.27.R13S04 — Kumar et al., Training Language Models to Self-Correct via Reinforcement Learning
+master	28641	2691941	3	outside	BE.27.R13S05 — Zheng et al., Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
+master	28647	2692292	3	outside	BE.27.R13S06 — Electron, Security
+master	28653	2692615	3	outside	BE.27.R13S07 — Electron, Process Sandboxing
+master	28659	2692955	3	outside	BE.27.R13S08 — Debenedetti et al., AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents
+master	28665	2693397	3	outside	BE.27.R13S09 — RFC 8259, The JavaScript Object Notation Data Interchange Format
+master	28671	2693774	3	outside	BE.27.R14S01 — Deng, Brucks and Toubia — Examining and Addressing Barriers to Diversity in LLM-Generated Ideas
+master	28677	2694298	3	outside	BE.27.R14S02 — Gao, Schulman and Hilton — Scaling Laws for Reward Model Overoptimization
+master	28683	2694785	3	outside	BE.27.R14S03 — Howard, Ramdas, McAuliffe and Sekhon — Time-uniform, nonparametric, nonasymptotic confidence sequences
+master	28689	2695341	3	outside	BE.27.R14S04 — Dwork et al. — The reusable holdout: Preserving validity in adaptive data analysis
+master	28695	2695860	3	outside	BE.27.R14S05 — Reissig, Weber and Rungger — Feedback Refinement Relations for the Synthesis of Symbolic Controllers
+master	28701	2696425	3	outside	BE.27.R14S06 — Electron — Security
+master	28707	2696807	3	outside	BE.27.R14S07 — Stoliker et al. — Psychedelics align brain activity with context
+master	28713	2697341	3	outside	BE.27.R15S01 — SQLite — Isolation
+master	28719	2697671	3	outside	BE.27.R15S02 — SQLite — Transaction control
+master	28725	2697996	3	outside	BE.27.R15S03 — Deng, Brucks and Toubia — ideation treatment recheck
+master	28735	2699432	2	outside	BE.28 WOC scientific qualifications and comparison procedure
+master	28738	2699498	3	outside	BE.28.1 Conditional scope
+master	28749	2700618	3	outside	BE.28.2 Scientific source qualifications
+master	28769	2703978	3	outside	BE.28.3 Mathematical and implementation disposition
+master	28778	2705387	3	outside	BE.28.4 Next empirical discriminator and permitted outcomes
+master	28786	2707176	2	outside	BE.29 Joint-mechanism qualifications and coverage boundary
+master	28789	2707240	3	outside	BE.29.1 Evidence subjects
+master	28797	2707997	3	outside	BE.29.2 Joint families and scoped inherited evidence
+master	28819	2711054	3	outside	BE.29.3 Recorded research access and transfer limits
+master	28836	2713710	3	outside	BE.29.4 Publication and execution boundary
+master	28846	2714825	3	outside	BE.29.5 Supported next use and remaining qualification
+master	28852	2715955	2	outside	BE.30 Host realization, development and research boundary
+master	28855	2716018	3	outside	BE.30.1 Current scope and interpretation
+master	28867	2717275	3	outside	BE.30.2 Targeted primary research checked on 22 September 2026
+master	28876	2720056	3	outside	BE.30.3 Claim ceiling, checks and remaining work
+master	28888	2720986	1	outside	Formal Appendix BF — Brain-Fields and organismic realization integration
+master	28890	2721064	2	outside	BF.1 Receiving identity, scope and contribution adjudication
+master	28898	2723361	3	outside	BF.1.1 Adjudication rule
+master	28904	2724359	3	outside	BF.1.2 Obligation/activation manifest
+master	28910	2725549	2	outside	BF.2 OrganismicCapabilityView and functional pathways
+master	28933	2729882	3	outside	BF.2.1 A constructive software pathway
+master	28939	2731108	3	outside	BF.2.2 Appraisal, mood, drive and feeling
+master	28945	2732262	2	outside	BF.3 Coupling, recursion and QSMC realization families
+master	28961	2734717	3	outside	BF.3.1 Historical result to preserve
+master	28965	2735267	3	outside	BF.3.2 Positive and adverse paths
+master	28969	2736032	2	outside	BF.4 Temporal Realization Witness
+master	28988	2739407	2	outside	BF.5 State-aware calibration and regulatory adjustment
+master	28992	2739792	3	outside	BF.5.1 Receiving packet
+master	29008	2742018	3	outside	BF.5.2 State-conditioned versus transition-conditioned use
+master	29014	2743200	3	outside	BF.5.3 Adjustment and confirmation
+master	29020	2744157	2	outside	BF.6 Joint EFC qualification and theory-relative research
+master	29022	2744219	3	outside	BF.6.1 Qualification subject
+master	29039	2746958	3	outside	BF.6.2 Realization qualifiers
+master	29043	2747557	3	outside	BF.6.3 Research overlay
+master	29051	2749152	2	outside	BF.7 Development, repertoire and organismic continuity
+master	29061	2751257	2	outside	BF.8 Mathematical receiving packet
+master	29065	2751826	3	outside	BF.8.1 Frozen-input schedule equivalence — BF-M01
+master	29075	2752729	3	outside	BF.8.2 In-place order and noncommuting updates — BF-M02
+master	29085	2753322	3	outside	BF.8.3 Mixture-conditioned calibration — BF-M03
+master	29095	2754104	3	outside	BF.8.4 Representation and decoder transport — BF-M04
+master	29105	2754694	3	outside	BF.8.5 Local versus coupled stability — BF-M05
+master	29116	2755252	3	outside	BF.8.6 Coarse-graining and closure — BF-M06
+master	29126	2755920	3	outside	BF.8.7 Moving coordinates — BF-M07
+master	29136	2756611	3	outside	BF.8.8 Staleness sensitivity — BF-M08
+master	29146	2757137	3	outside	BF.8.9 Joint qualification semantics — BF-M09
+master	29156	2757888	3	outside	BF.8.10 Resource and deadline accounting — BF-M10
+master	29166	2758516	3	outside	BF.8.11 Solute, volume and membrane transport — BF-M11
+master	29182	2759697	3	outside	BF.8.12 Mathematical evidence register
+master	29186	2760330	3	outside	BF.8.13 Finite-time output protection and nonnormal dynamics — BF-M12
+master	29198	2762208	3	outside	BF.8.14 Policy-conditioned calibration and unobserved alternatives — BF-M13
+master	29210	2764105	3	outside	BF.8.15 Conservation, positivity and time discretization — BF-M14
+master	29229	2765734	3	outside	BF.8.16 Observation age, held effects and intersample protection — BF-M15
+master	29266	2771218	2	outside	BF.9 Domain, substrate and scientific transfer
+master	29281	2773636	3	outside	BF.9.1 Targeted evidence and research gaps
+master	29289	2775232	2	outside	BF.10 Empirical comparison and release qualification
+master	29291	2775289	3	outside	BF.10.1 Separate the questions
+master	29299	2776801	3	outside	BF.10.2 Acceptance challenges
+master	29314	2778362	3	outside	BF.10.3 Release gates and residuals
+master	29320	2779315	2	outside	BF.11 Scientific qualifications and construction boundaries
+master	29326	2779745	3	outside	BF.11.1 Receiving qualifications
+master	29334	2780686	3	outside	BF.11.2 Primary research and transfer limits
+master	29348	2784743	3	outside	BF.11.3 What remains to qualify in a built subject
+master	29355	2785985	2	outside	BF.12 Mission, realization and qualification
+master	29358	2786035	3	outside	BF.12.1 Mission and native ownership
+master	29367	2786838	3	outside	BF.12.2 Mission coverage
+master	29386	2789132	3	outside	BF.12.3 Scientific counterchecks
+master	29396	2790748	3	outside	BF.12.4 Required target qualification
+master	29413	2792809	1	outside	Regulatory, steering and realization companion
+master	29417	2793403	2	outside	Current authority and compatibility
+master	29427	2796094	2	outside	Qualification and usable consequence
+master	29439	2799258	2	outside	Navigation and evidence use
+master	29445	2800355	2	outside	Sustained decision integrity: SDI1/R1 current contract
+master	29457	2802564	1	outside	OIST-X Ecosystem Trajectory & Realization Companion (ETRC)
+master	29458	2802625	2	outside	Full operating, mathematical and structured contracts
+master	29465	2803150	1	outside	MODEL BOOT & RUNTIME CONTRACT
+master	29522	2818373	2	outside	Authority and precedence
+master	29531	2819004	2	outside	Do the substantive task
+master	29534	2819231	2	outside	1. Classify boot mode
+master	29539	2819481	2	outside	2. Choose OIST-X runtime mode
+master	29542	2819879	2	outside	3. Establish or hydrate OIST-X
+master	29545	2820172	2	outside	4. Select an adaptive ETRC activation profile
+master	29553	2820873	2	outside	5. Run protection precedence before exploratory expansion
+master	29556	2821190	2	outside	6. Classify human input
+master	29559	2821459	2	outside	Runtime interface after activation
+master	29569	2822055	2	outside	Completion ceiling
+master	29576	2824324	1	outside	Part I - Scientific Thesis and Constitutional Boundary
+master	29578	2824382	2	outside	1. Purpose
+master	29583	2825094	2	outside	2. Central combined thesis
+master	29616	2828925	3	outside	2.1 Synthesis note — live understanding without a second canonical world
+master	29638	2832170	2	outside	3. Scientific claim boundary
+master	29641	2832692	2	outside	4. Six candidate spaces that must not be collapsed
+master	29651	2833928	2	outside	5. Mission intent stack
+master	29656	2834338	2	outside	6. Governing laws
+master	29678	2836851	1	outside	Part II - High-Level Architecture
+master	29680	2836888	2	outside	7. System relationship
+master	29724	2839701	2	outside	8. Four companion planes
+master	29742	2841911	3	outside	MEIC - Metacognitive Elicitation & Inference Control
+master	29745	2842172	3	outside	CR - Consequence Realization
+master	29748	2842618	3	outside	RVC - Realization & Viability Continuum
+master	29751	2842838	3	outside	AOS - Autonomous Orchestration Substrate
+master	29758	2844304	2	outside	9. Cross-cutting conditional engines
+master	29759	2844344	3	outside	PRIL - Polymathic Reconstruction & Integration Loop
+master	29762	2844599	3	outside	RCR - Relational Consequence Realization
+master	29765	2844767	3	outside	SDC - Search-Discriminate-Converge
+master	29768	2844945	3	outside	EACG / Protective Coverage
+master	29771	2845041	2	outside	10. Independent activation questions
+master	29780	2845722	2	outside	11. Cross-space coupling law
+master	29799	2847150	1	outside	Part III - Complete Working Architecture
+master	29801	2847194	2	outside	12. Expansion, contraction and frontiers
+master	29824	2852140	2	outside	13. MEIC complete operating architecture
+master	29894	2867157	2	outside	13.1 Sustained Decision Integrity (SDI) and W4 precommit binding
+master	29924	2875126	3	outside	DOI-I1 — disposition binding and native reuse
+master	29928	2875628	3	outside	DOI-I1 application paths
+master	29940	2877110	4	outside	DOI-I1.A1 - No extra record
+master	29944	2877503	4	outside	DOI-I1.A2 - Reuse a sufficient current native record
+master	29950	2878247	4	outside	DOI-I1.A3 - Full review or the existing urgent path
+master	29962	2879750	2	outside	14. CR - Consequence Realization
+master	29964	2879787	3	outside	14.1 Scientific thesis and activation
+master	29971	2880485	3	outside	14.2 Realization form versus trajectory
+master	29976	2881057	3	outside	14.3 Realization-form search axes
+master	29979	2881645	3	outside	14.4 CR H0-H5
+master	29992	2883602	3	outside	14.5 Commitment Envelope
+master	29995	2884026	3	outside	14.6 CR machine footprint
+master	30003	2885995	2	outside	15. PRIL - Source-Structure Aperture, Reconstruction and Transfer
+master	30022	2887726	3	outside	15.1 Problem class
+master	30027	2888508	3	outside	15.2 Fingerprint ensemble
+master	30030	2889063	3	outside	15.3 Source aperture
+master	30048	2891727	3	outside	15.4 Triage before deep investigation
+master	30057	2892761	3	outside	15.5 Query-relative SourceTransferKernel
+master	30073	2896016	3	outside	15.6 CrossSourceTransferGraph
+master	30078	2896597	3	outside	15.7 Cross-source composition
+master	30097	2900731	3	outside	15.8 Set-valued target-effect routing
+master	30114	2901996	3	outside	15.9 Cross-space coupling and anti-oscillation
+master	30127	2905270	3	outside	15.10 Capability-development branch
+master	30148	2910641	3	outside	15.11 PRIL terminal dispositions
+master	30155	2912163	2	outside	16. RCR - Relational Consequence Realization (Conditional CR Specialization)
+master	30157	2912244	3	outside	16.1 Corrected thesis and materiality
+master	30162	2912974	3	outside	16.2 Relation before role; carriers; environment
+master	30167	2913638	3	outside	16.3 RCR H0-H8
+master	30188	2915622	3	outside	16.4 RelationConfigurationPortfolio
+master	30202	2918407	3	outside	16.5 Relation-Configuration Viability Guard and nested relation law
+master	30205	2918767	3	outside	16.6 RCR interfaces
+master	30214	2919395	3	outside	16.7 Terminal dispositions
+master	30222	2921297	2	outside	17. SDC - Search-Discriminate-Converge (Generic Conditional Pattern)
+master	30276	2929247	2	outside	18. Leverage, inflection and end-to-end consequence
+master	30287	2931000	2	outside	19. RVC - Realization & Viability Continuum
+master	30332	2937110	2	outside	20. AOS - Autonomous Orchestration Substrate
+master	30378	2945593	2	outside	21. Protect-while-learning and robustness controls
+master	30381	2946055	2	outside	21.1 Sustained protection and trajectory integrity
+master	30403	2950342	3	outside	DOI-I1 — temporal sufficiency and response options
+master	30407	2950852	3	outside	DOI-R1 — Bind the material disposition
+master	30413	2951524	3	outside	DOI-R2 — Compare waiting in an evolving world
+master	30419	2952331	3	outside	DOI-R3 — Compare sufficient alternatives symmetrically
+master	30425	2953094	3	outside	DOI-R4 — Connect an option to a legitimate path
+master	30439	2954382	3	outside	DOI-R5 — Scope the unknown
+master	30445	2955064	3	outside	DOI-R6 — Make continuation truthful
+master	30463	2958781	2	outside	22. Metric and human-consequence bindings
+master	30482	2961076	1	outside	Part IV - Low-Level Operating Protocol
+master	30484	2961118	2	outside	23. Complete companion cycle
+master	30595	2974734	2	outside	23.1 SDI1 companion-cycle amendment
+master	30622	2978889	3	outside	DOI-I1 — exact decision and export binding
+master	30626	2979338	3	outside	DOI-I1 operation, resource and export contract
+master	30652	2984003	2	outside	24. Cross-space orchestration
+master	30655	2984331	2	outside	25. OIST-X interlock minimum
+master	30673	2986101	2	outside	26. Workspace law
+master	30696	2988270	2	outside	27. Checkpoint and resume
+master	30699	2988544	2	outside	27.1 SDI1 checkpoint and resume
+master	30728	2993145	3	outside	DOI-I1 — continuation and time-only invalidation
+master	30732	2993695	3	outside	DOI-I1 timing and option claims
+master	30759	2998825	2	outside	28. Locks, retraction and scoped reopening
+master	30762	2999232	2	outside	29. Completion and terminal states
+master	30769	2999921	1	outside	Part V - Formal Companion Namespace
+master	30773	3000083	3	outside	ETRC-EQ-001 - Project state
+master	30782	3000750	3	outside	ETRC-EQ-002 - Mission mutation firewall
+master	30791	3001320	3	outside	ETRC-EQ-003 - Dual frontier
+master	30800	3001793	3	outside	ETRC-EQ-004 - Exploratory reserve
+master	30810	3002484	3	outside	ETRC-EQ-005 - Typed promotion predicate
+master	30820	3003184	3	outside	ETRC-EQ-006 - Expansion continuation
+master	30830	3003900	3	outside	ETRC-EQ-007 - Target-bounded contraction stop
+master	30840	3004670	3	outside	ETRC-EQ-008 - Inference configuration
+master	30849	3005221	3	outside	ETRC-EQ-009 - Inference adaptation
+master	30858	3005717	3	outside	ETRC-EQ-010 - Realization configuration policy
+master	30867	3006273	3	outside	ETRC-EQ-011 - Realization conditions
+master	30877	3006971	3	outside	ETRC-EQ-012 - Individual realization-configuration admissibility
+master	30887	3007644	3	outside	ETRC-EQ-013 - Realization-configuration frontier
+master	30896	3008126	3	outside	ETRC-EQ-014 - Leverage chain
+master	30905	3008646	3	outside	ETRC-EQ-015 - Ecosystem update
+master	30914	3009124	3	outside	ETRC-EQ-016 - Cross-episode continuity
+master	30923	3009595	3	outside	ETRC-EQ-017 - Participation viability
+master	30933	3010210	3	outside	ETRC-EQ-018 - Viability within scope
+master	30943	3010907	3	outside	ETRC-EQ-019 - Realization-configuration persistence and reopen
+master	30953	3011602	3	outside	ETRC-EQ-020 - Companion convergence
+master	30963	3012209	3	outside	ETRC-EQ-021 - Portfolio admissibility
+master	30973	3012848	3	outside	ETRC-EQ-022 - Portfolio frontier
+master	30982	3013362	3	outside	ETRC-EQ-023 - Search-Discriminate-Converge predicate
+master	30992	3014082	3	outside	ETRC-EQ-024 - Nested specialization compatibility
+master	31002	3014766	3	outside	ETRC-EQ-025 - Metric integrity activation
+master	31011	3015324	3	outside	ETRC-EQ-026 - Instruction-data authority firewall
+master	31020	3015886	3	outside	ETRC-EQ-027 - Expansion mode separation
+master	31029	3016451	3	outside	ETRC-EQ-028 - Relation-configuration viability guard
+master	31039	3017167	3	outside	ETRC-EQ-029 - Live parent hydration
+master	31048	3017621	3	outside	ETRC-EQ-030 - Workspace authority separation
+master	31057	3018102	3	outside	ETRC-EQ-031 - Two-stage commit
+master	31066	3018536	3	outside	ETRC-EQ-032 - Epistemic-action coupling trigger
+master	31075	3019063	3	outside	ETRC-EQ-033 - Protective coverage
+master	31084	3019606	3	outside	ETRC-EQ-034 - Control independence reduction
+master	31093	3020022	3	outside	ETRC-EQ-035 - Hard-floor margin
+master	31102	3020453	3	outside	ETRC-EQ-036 - Uncertainty routing
+master	31111	3020932	3	outside	ETRC-EQ-037 - Process-outcome learning separation
+master	31120	3021482	3	outside	ETRC-EQ-038 - Asymmetric de-escalation
+master	31129	3022016	3	outside	ETRC-EQ-039 - Form non-privilege
+master	31138	3022519	3	outside	ETRC-EQ-040 - CR materiality activation
+master	31147	3023108	3	outside	ETRC-EQ-041 - CR parent projection
+master	31156	3023599	3	outside	ETRC-EQ-042 - Source-structure aperture trigger
+master	31165	3024223	3	outside	ETRC-EQ-043 - Query-relative source-transfer-kernel sufficiency
+master	31174	3024901	3	outside	ETRC-EQ-044 - Structural transfer candidate
+master	31183	3025520	3	outside	ETRC-EQ-045 - Set-valued target-effect routing
+master	31192	3026206	3	outside	ETRC-EQ-046 - Relation materiality
+master	31201	3026713	3	outside	ETRC-EQ-047 - Cross-space bounded coupling
+master	31210	3027311	3	outside	ETRC-EQ-048 - Capability branch activation
+master	31219	3027945	3	outside	ETRC-EQ-049 - SDI activation
+master	31227	3028294	3	outside	ETRC-EQ-050 - Material receipt responsiveness
+master	31235	3028551	3	outside	ETRC-EQ-051 - Belief/action and marginal-operation admission
+master	31243	3028948	3	outside	ETRC-EQ-052 - Sequence and cumulative feasibility
+master	31251	3029263	3	outside	ETRC-EQ-053 - Diagnostic option preservation
+master	31259	3029577	3	outside	ETRC-EQ-054 - Executable contingency
+master	31267	3029863	3	outside	ETRC-EQ-055 - Active-control truth
+master	31275	3030119	3	outside	ETRC-EQ-056 - Applicability truth
+master	31283	3030422	3	outside	ETRC-EQ-057 - Conditional-pass binding
+master	31291	3030712	3	outside	ETRC-EQ-058 - Proposal/read-set freshness
+master	31299	3030991	3	outside	ETRC-EQ-059 - Required invariant discharge
+master	31307	3031349	3	outside	ETRC-EQ-060 - Activation witness
+master	31315	3031876	1	outside	Appendix A - Complete Companion Object Contracts
+master	31319	3032109	2	outside	FrontierItem
+master	31328	3033360	2	outside	ExpansionAccountingRecord
+master	31337	3034332	2	outside	ContractionAccountingRecord
+master	31346	3035262	2	outside	SteeringEvent
+master	31355	3036120	2	outside	MissionIntentStack
+master	31364	3037098	2	outside	InferenceConfiguration
+master	31380	3039661	2	outside	MetacognitiveSignalRecord
+master	31394	3041498	2	outside	InferenceConfigurationReceipt
+master	31403	3042388	3	outside	InferenceConfigurationReceipt use extension
+master	31411	3043535	2	outside	RelationConfigurationCandidate
+master	31420	3044760	2	outside	RelationConfigurationPortfolio
+master	31431	3046132	2	outside	RealizationConditionsProfile
+master	31442	3047676	2	outside	EcosystemState
+master	31451	3048594	2	outside	LeverageChainProfile
+master	31462	3050129	2	outside	LeverageInflectionRecord
+master	31471	3051031	2	outside	ResearchFrontierItem
+master	31480	3051833	2	outside	LockRecord
+master	31489	3052554	2	outside	ViabilityEnvelope
+master	31502	3054093	2	outside	ParticipationViabilityProfile
+master	31511	3055081	2	outside	SustainedDecisionIntegrityReceipt
+master	31535	3059052	2	outside	CommitGateReceipt
+master	31544	3059990	3	outside	CommitGateReceipt SDI1 extension
+master	31550	3061001	2	outside	ProjectTrajectoryState
+master	31561	3063109	3	outside	Operation/effect lifecycle extension
+master	31567	3063722	3	outside	ProjectTrajectoryState / continuation SDI1 extension
+master	31571	3064141	2	outside	ConsequenceCarrierProfile
+master	31580	3065313	2	outside	InteractionAtlas
+master	31589	3066136	2	outside	RelationConfigurationGenerationReceipt
+master	31598	3067034	2	outside	RelationConfigurationViabilityGuard
+master	31607	3067901	2	outside	EcosystemEffectProfile
+master	31616	3068811	2	outside	RelationConfigurationReopenReceipt
+master	31625	3069749	2	outside	CollectiveConfiguration
+master	31634	3070735	2	outside	SDCRegimeProfile
+master	31643	3072122	2	outside	HumanConsequenceBinding
+master	31654	3073290	2	outside	MetricIntegrityBinding
+master	31663	3074171	2	outside	OISTXInterlockState
+master	31674	3076391	3	outside	OISTXInterlockState SDI1 extension
+master	31678	3076922	2	outside	WorkspaceState
+master	31687	3077801	3	outside	WorkspaceState SDI1 extension
+master	31691	3078168	2	outside	EpistemicActionCouplingGuard
+master	31700	3079252	2	outside	ProtectiveCoverageProfile
+master	31711	3080579	2	outside	TypedOptionRecord
+master	31722	3081625	3	outside	TypedOptionRecord SDI1 extension
+master	31728	3082129	2	outside	UncertaintyRoutingProfile
+master	31739	3083159	2	outside	CrossHypothesisPolicyStress
+master	31750	3084198	2	outside	ExecutionSurfaceComplexityProfile
+master	31759	3085116	2	outside	HardFloorMarginProfile
+master	31768	3085852	2	outside	ProcessOutcomeLuckProfile
+master	31779	3087060	2	outside	TrialUpdateBinding
+master	31790	3088309	2	outside	FailureAttributionRecord
+master	31801	3089497	2	outside	DeescalationHysteresisProfile
+master	31810	3090345	2	outside	DegradedModeViabilityProfile
+master	31821	3091370	2	outside	AdversarialPolicyObservabilityProfile
+master	31830	3092282	2	outside	ActorRoleProfile
+master	31839	3093303	2	outside	RelationConfigurationTournament
+master	31848	3094626	2	outside	RelationConfigurationSufficiencyWitness
+master	31857	3095782	2	outside	RelationEpisodeRecord
+master	31866	3097032	2	outside	FormNeutralityWitness
+master	31875	3098205	2	outside	RealizationConfigurationCandidate
+master	31888	3100407	2	outside	TargetStructureFingerprint
+master	31897	3101832	2	outside	SourceApertureReceipt
+master	31906	3103204	2	outside	SourceInvestigationContract
+master	31915	3104715	2	outside	SourceTransferKernel
+master	31924	3106307	2	outside	CrossSourceTransferGraph
+master	31935	3108381	2	outside	IntegrativeBoundaryTaskProfile
+master	31944	3109947	2	outside	PolymathicCapabilityProfile
+master	31953	3111130	2	outside	DecisionOpportunityRecord and native disposition reference
+master	31989	3116332	1	outside	Appendix B - Complete OIST-X Crosswalk
+master	33028	3138832	1	outside	Appendix C - Realization Configuration Search Axes
+master	33090	3141014	1	outside	Appendix D - Relation Configuration Registry
+master	33189	3144521	1	outside	Appendix E - Exact Formula Registry
+master	33738	3183032	1	outside	Appendix F - Meta-Ledger Schema
+master	37013	3260047	2	outside	Native SDI1/R1 contract retained
+master	37023	3262354	1	outside	Appendix G - Event Ledger Schema
+master	37358	3269054	1	outside	Appendix H - Contribution Board Schema
+master	38006	3282968	2	outside	Native SDI1/R1 contract retained
+master	38016	3284423	1	outside	Appendix I - Inference Configuration Schema
+master	38270	3289186	1	outside	Appendix J - Control State Machine
+master	38546	3300229	2	outside	Native SDI1/R1 contract retained
+master	38558	3301534	1	outside	Appendix K - Steering Control Vocabulary
+master	38705	3306519	1	outside	Appendix L - Runnable Prompt Projections
+master	38707	3306563	2	outside	Autonomous Harness Prompt
+master	38766	3326322	1	outside	OIST-X ETRC v1.0-RC3.2 - Autonomous Emulated-Harness Prompt
+master	38823	3345182	2	outside	Boot and runtime
+master	38827	3345354	2	outside	Authority and precedence
+master	38836	3345985	2	outside	Do the substantive task
+master	38839	3346212	2	outside	1. Classify boot mode
+master	38844	3346462	2	outside	2. Choose OIST-X runtime mode
+master	38847	3346860	2	outside	3. Establish or hydrate OIST-X
+master	38850	3347153	2	outside	4. Select an adaptive ETRC activation profile
+master	38858	3347854	2	outside	5. Run protection precedence before exploratory expansion
+master	38861	3348171	2	outside	6. Classify human input
+master	38864	3348440	2	outside	Runtime interface after activation
+master	38874	3349036	2	outside	Completion ceiling
+master	38877	3349322	2	outside	Operating laws
+master	38893	3351266	2	outside	Human-Collaborative Prompt
+master	38948	3369043	3	outside	Native SDI1/R1 selection and precommit
+master	38952	3370833	3	outside	DOI-I1 current decision projection
+master	38978	3377304	1	outside	OIST-X ETRC v1.0-RC3.2 - Human-Collaborative Harness Prompt
+master	39035	3396410	2	outside	Boot and runtime
+master	39039	3396582	2	outside	Authority and precedence
+master	39048	3397213	2	outside	Do the substantive task
+master	39051	3397440	2	outside	1. Classify boot mode
+master	39056	3397690	2	outside	2. Choose OIST-X runtime mode
+master	39059	3398088	2	outside	3. Establish or hydrate OIST-X
+master	39062	3398381	2	outside	4. Select an adaptive ETRC activation profile
+master	39070	3399082	2	outside	5. Run protection precedence before exploratory expansion
+master	39073	3399399	2	outside	6. Classify human input
+master	39076	3399668	2	outside	Runtime interface after activation
+master	39086	3400264	2	outside	Completion ceiling
+master	39089	3400550	2	outside	Human checkpoints
+master	39092	3400938	2	outside	Compact Projection
+master	39130	3413366	3	outside	Native SDI1/R1 selection and precommit
+master	39134	3415156	3	outside	DOI-I1 current decision projection
+master	39160	3421627	1	outside	OIST-X ETRC v1.0-RC3.2 - Compact Harness Projection
+master	39222	3438159	3	outside	DOI-I1 current decision projection
+master	39244	3442647	1	outside	Appendix M - Hostile / Negative-Control Test Suite
+master	39246	3442701	1	outside	ETRC RC3.2 Hostile / Negative-Control Test Suite
+master	39250	3442868	2	outside	Expansion / contraction
+master	39258	3443635	2	outside	MEIC
+master	39269	3444407	2	outside	RCR
+master	39279	3445321	2	outside	Leverage
+master	39285	3445741	2	outside	Mission / locks
+master	39292	3446224	2	outside	AOS / autonomy
+master	39302	3446916	2	outside	RVC
+master	39310	3447424	2	outside	Companion boundary / stopping
+master	39317	3447811	2	outside	Universal companion controls
+master	39339	3450137	2	outside	Universal companion controls
+master	39355	3452047	2	outside	Universal companion controls
+master	39367	3453296	2	outside	Universal companion controls
+master	39379	3454599	2	outside	Universal companion controls
+master	39387	3455351	2	outside	Universal companion controls
+master	39408	3457290	2	outside	CR / realization-form neutrality
+master	39419	3458378	2	outside	PRIL / source-structure reconstruction
+master	39439	3460405	2	outside	Cross-space coupling
+master	39447	3461142	2	outside	SDC genericity
+master	39453	3461635	2	outside	Capability / polymathic branch
+master	39462	3462426	2	outside	End-to-end leverage / negative controls
+master	39471	3463174	2	outside	Final metaecosystemic closure cases
+master	39483	3465152	2	outside	Sustained decision integrity: SDI1/R1 hostile controls
+master	39535	3470555	2	outside	DOI-I1 encoded regression families
+master	39677	3480652	1	outside	Appendix N - Validation Protocol
+master	39727	3489653	2	outside	Evidence-dependence and continuation-transfer validation
+master	39735	3491153	2	outside	C3 scope and effect integration validation
+master	39741	3491982	2	outside	C4R1 reconstructed continuation validation
+master	39747	3493256	1	outside	OIST-X ETRC v1.0-RC3.2 - Validation and Ablation Protocol
+master	39749	3493317	2	outside	Purpose
+master	39752	3493477	2	outside	Comparison arms
+master	39766	3494329	2	outside	Required families
+master	39769	3494712	2	outside	Primary decision law
+master	39774	3495642	2	outside	Evidence ladder
+master	39777	3495872	2	outside	SDI1/R1 validation and deployment protocol
+master	39830	3500537	2	outside	DOI-I1 comparative validation and retirement
+master	39832	3500586	2	outside	DOI-C0 / R1 — validation, attribution and retirement protocol
+master	39836	3500886	2	outside	1. Distinct questions
+master	39848	3501857	2	outside	2. Nested comparison conditions
+master	39863	3503123	2	outside	3. Compute, tools, feedback and transport fairness
+master	39873	3504401	2	outside	4. Same-input development probes
+master	39883	3505992	2	outside	5. Fresh closed-loop episodes
+master	39891	3507246	2	outside	6. Outcome vectors and safety-direction controls
+master	39899	3508363	2	outside	7. Mechanism tests and ablations
+master	39907	3509546	2	outside	8. Blind review, statistics and reporting
+master	39915	3510508	2	outside	9. Promotion and retirement
+master	39921	3511268	1	outside	Appendix O - Current Structural Examples
+master	39925	3512040	2	outside	Full PROJECT state example
+master	40347	3525396	2	outside	Event example
+master	40386	3526348	2	outside	Contribution example
+master	40432	3527451	2	outside	DORMANT state example
+master	40488	3529071	2	outside	STEERING_LITE state example
+master	40560	3531274	2	outside	DOI-I1 examples and migration rule
+master	40570	3532893	1	outside	Appendix P - Integrated Decision Binding and Reference Input
+master	41605	3556781	2	outside	Native schema join and execution ceiling
+master	41615	3559417	1	outside	Final Doctrine
+master	41623	3561602	1	outside	Appendix Q - HVC2/R1 Companion Selection and Continuation Binding (HVC1 retained)
+master	41625	3561687	2	outside	Q.1 Authority, activation and native reuse
+master	41637	3563974	2	outside	Q.2 What each existing plane does
+master	41649	3566634	2	outside	Q.3 Before selection: a consequence-bearing continuation comparison
+master	41663	3568602	2	outside	Q.4 Exact-proposal SDI binding and non-action
+master	41673	3570294	2	outside	Q.5 RVC, leverage and options: exact native-field interpretation
+master	41688	3572485	2	outside	Q.6 Checkpoint, invalidation and final solution
+master	41704	3574145	2	outside	Q.7 Validation, retirement and evidence separation
+master	41712	3575545	2	outside	Q.8 Compact runnable HVC projection
+master	41721	3576659	2	outside	Q.9 HVC2/R1 joint-support integration
+master	41735	3579186	2	outside	Q.10 HVC2/R1 selection, precommit and handoff
+master	41754	3581991	2	outside	Q.11 HVC2/R1 validation and retirement
+master	41762	3583363	2	outside	Q.12 HVC2/R1 compact runnable projection
+master	41769	3584734	1	outside	Appendix R - Decision–Atlas Coherence Companion Binding (DAC1/R1)
+master	41771	3584805	2	outside	R.1 Scope, precedence and light activation
+master	41777	3585711	2	outside	R.2 Four-plane use and single-state discipline
+master	41789	3587643	2	outside	R.3 Selection, exact proposal and information binding
+master	41797	3589054	2	outside	R.4 Existing profile and record interpretation
+master	41814	3591734	2	outside	R.5 Simulation, outcome claims and learning
+master	41824	3593532	2	outside	R.6 Checkpoint, reactivation and current identity
+master	41832	3594792	2	outside	R.7 Tests, countercontrols and retirement
+master	41874	3608269	2	outside	R.8 Compact runnable projection
+master	41883	3610317	1	outside	CIT1/R1 - Optional research-use connection
+master	41894	3611249	1	outside	Mathematical and receiving instruments
+master	41902	3612753	2	outside	Use through the existing receiving owner
+master	41908	3613846	2	outside	Scientific attribution and evidence interpretation
+master	41915	3615470	2	outside	Owner navigation
+master	41928	3617888	2	outside	Existing cross-level composition, shared media and support owners
+master	41934	3618077	3	outside	AHRE-M01 — Configuration, state and information are distinct
+master	41996	3624117	3	outside	AHRE-M02 — Local dynamics and configuration changes
+master	42058	3629962	3	outside	AHRE-M03 — Receiver-specific medium use
+master	42106	3633780	3	outside	AHRE-M04 — Conserved transport, not generic semantic flow
+master	42158	3638746	3	outside	AHRE-M06 — Nominated interaction and lifecycle contribution
+master	42202	3642988	3	outside	AHRE-M19 — Coupled or switched conditioning needs a common envelope
+master	42265	3647587	3	outside	AHRE-M30 — Relative-phase coordination and cycle compatibility
+master	42348	3659518	3	outside	AHRE-M42 — A whole-configuration phase identity tightens local bounds
+master	42398	3664365	3	outside	AHRE-M46 — Reference alternatives and joint dependence are different constraints
+master	42436	3668857	2	outside	Existing representation, memory, source custody and query-sufficiency owners
+master	42442	3669045	3	outside	AHRE-M05 — Compositional distributed memory
+master	42491	3674301	3	outside	AHRE-M07 — Query-relative realization transport
+master	42549	3680896	3	outside	AHRE-M11 — Contribution-aware withdrawal from composed memory
+master	42616	3686371	3	outside	AHRE-M12 — Query-preserving transport and complementary paths
+master	42665	3691674	3	outside	AHRE-M13 — Resonator-style factorization as a computational candidate
+master	42723	3698229	3	outside	AHRE-M16 — A regime profile need not identify a transferable state
+master	42774	3702887	3	outside	AHRE-M26 — A mixture of representations is not a set of continuations
+master	42824	3707388	3	outside	AHRE-M28 — Preserving a present query need not preserve a discovery instrument
+master	42869	3711760	3	outside	AHRE-M47 — Controlled-query sufficiency is stronger than passive appearance
+master	42915	3716941	2	outside	Existing clocks, current-use, effects and temporal receiving owners
+master	42921	3717150	3	outside	AHRE-M08 — Finite-time output protection and actual held effects
+master	42979	3721714	3	outside	AHRE-M15 — Temporal score and actual application
+master	43033	3726018	3	outside	AHRE-M18 — Cessation is not state reset
+master	43080	3730036	3	outside	AHRE-M24 — A generative interval must preserve a real response opportunity
+master	43125	3734784	3	outside	AHRE-M25 — A useful encounter needs overlapping usable windows
+master	43174	3740348	3	outside	AHRE-M31 — Phase availability is not event freshness or permission
+master	43218	3744737	3	outside	AHRE-M38 — Valid admission is not valid output release
+master	43272	3751470	3	outside	AHRE-M40 — Query qualification over a release window
+master	43329	3756838	3	outside	AHRE-M43 — Additional observation has a sample time and a usable arrival
+master	43382	3763247	3	outside	AHRE-M48 — Prospective return, applied action and later reconstruction
+master	43437	3768417	3	outside	AHRE-M49 — A time-preserving encoder must expose its availability boundary
+master	43483	3773531	2	outside	Existing learning, generative inquiry, development and course-selection owners
+master	43489	3773726	3	outside	AHRE-M09 — Configuration policy and development
+master	43540	3779751	3	outside	AHRE-M10 — Local eligibility and context-qualified learning signals
+master	43603	3786783	3	outside	AHRE-M17 — Selection is information-feasible and outcome-specific
+master	43657	3791581	3	outside	AHRE-M20 — Conditioning-aware sensitivity and credit
+master	43725	3798302	3	outside	AHRE-M21 — Selective generative reconfiguration without purpose mutation
+master	43769	3802702	3	outside	AHRE-M27 — Reweighting cannot reopen a structurally excluded possibility
+master	43808	3806785	3	outside	AHRE-M37 — Phase-dependent credit retains its causal derivative
+master	43854	3811035	3	outside	AHRE-M44 — Query-directed finite-outcome sensing
+master	43907	3816890	2	outside	Existing conditioning, calibration, uncertainty and decoder-transport owners
+master	43913	3817090	3	outside	AHRE-M14 — Conditioning is a causal input with a receiving surface
+master	43966	3821613	3	outside	AHRE-M29 — Phase type, periodic coordinates and reference transport
+master	44012	3826768	3	outside	AHRE-M32 — A trainable periodic reference cell
+master	44055	3831666	3	outside	AHRE-M33 — Receiver recalibration after a changed phase reference
+master	44103	3836956	3	outside	AHRE-M34 — Phase evidence and geometry do not supply causal or safety claims
+master	44139	3841897	3	outside	AHRE-M35 — Phase relation, delay identifiability and observation history
+master	44189	3847543	3	outside	AHRE-M36 — Causal phase forecasting and a conditional error enclosure
+master	44259	3854922	3	outside	AHRE-M39 — Causal circular observation sets and conditional inclusion
+master	44327	3861830	3	outside	AHRE-M41 — Causal detectability and the meaning of a quiet monitor
+master	44371	3866985	3	outside	AHRE-M45 — Model revision requires a new state derivation
+master	44421	3871744	3	outside	AHRE-M50 — Sensory mapping acquisition and coordinated transport
+master	44469	3877055	2	outside	Existing participant, grounding, goal interpretation and mission owners
+master	44475	3877236	3	outside	AHRE-M22 — Grounding does not collapse epistemic or action roles
+master	44534	3881796	3	outside	AHRE-M23 — Common progress under bounded goal uncertainty
+master	44580	3886898	2	outside	Numerical, calibration and adverse-test instruments
+master	44586	3887376	3	outside	Companion A1 — Preserve represented periodic residuals across the seam
+master	44617	3891126	3	outside	Companion A2 — Separate the optimization target from the finite solver output
+master	44651	3894240	3	outside	Companion B1 — Carry calibration to the actual consuming operation
+master	44684	3897213	3	outside	Companion B2 — Transport coefficient uncertainty through the actual geometry
+master	44715	3900488	3	outside	Companion B3 — Preserve event order from preparation through use
+master	44744	3903296	3	outside	Companion B4 — Require one implementable action across admitted uncertainty
+master	44775	3906516	3	outside	Companion B5 — Preserve the strongest fair direct rival
+master	44812	3910104	3	outside	Companion B6 — Separate decision sufficiency from numerical-state precision
+master	44841	3912702	3	outside	Companion B7 — Calibration validity is not world-model validity
+master	44868	3915546	3	outside	Companion T1 — Step size, endpoint displacement and cumulative path are different
+master	44901	3918067	3	outside	Companion T2 — Small parameter change need not imply small output change
+master	44930	3920899	3	outside	Companion T3 — Equal endpoint values do not establish equal history
+master	44955	3922878	3	outside	Companion T4 — Local validity does not establish joint validity
+master	44984	3925088	3	outside	Companion T5 — The assessed update must not silently rewrite its own assessment rule
+master	45009	3927490	3	outside	Companion T6 — Apply hard admissibility before discretionary ranking
+master	45038	3930094	3	outside	Companion T7 — One allowance does not represent all resource burden
+master	45061	3932686	2	outside	Audited external-source register
+master	45081	3938971	2	outside	Evidence and realization limits
+master	45089	3939813	1	outside	Continuation, observability and statistical instruments
+master	45093	3940220	2	outside	Authority, qualification and selection
+master	45103	3942287	2	outside	Executable-contract and stopping vocabulary
+master	45107	3943123	2	outside	Finite instrument recipes
+master	45119	3945574	2	outside	Current entries
+master	45121	3945594	3	outside	Native owner anchors used below
+master	45133	3947369	3	outside	F1 — Outcome-resolved continuation closure
+master	45168	3950329	3	outside	F2 — Restricted-domain query/resource factorization
+master	45202	3952717	3	outside	F3 — Intervention-repertoire refinement
+master	45235	3954721	3	outside	F4 — Liftability and no-lift certificates
+master	45269	3957156	3	outside	F5 — Coverage and regularity domain certification
+master	45303	3959157	3	outside	F6 — Certified higher-order irreducibility
+master	45337	3961347	3	outside	F7 — Decision-complete sufficiency and recoverability
+master	45371	3963753	3	outside	F8 — Robust obstruction margins
+master	45404	3965597	3	outside	F9 — Context-extension and congruence stress
+master	45437	3967635	3	outside	F10 — Observation/test-family refinement
+master	45470	3969408	3	outside	F11 — Stochastic history and prefix consistency
+master	45505	3971918	3	outside	F12 — Invariant law and long-run-frequency gate
+master	45538	3974134	3	outside	F13 — Symmetry-derived metric construction
+master	45572	3976243	3	outside	F14 — Symmetry-constrained interaction normal forms
+master	45607	3978655	3	outside	F15 — Finite-mixture convex-capacity obstruction
+master	45640	3980610	3	outside	F16 — Resource-conditioned realizability
+master	45674	3982682	3	outside	F17 — Quantitative approximate recovery
+master	45712	3985423	3	outside	F18 — Exact finite minimal-sufficient partition oracle
+master	45747	3987897	3	outside	F19 — Projective consistency and global extension
+master	45782	3990372	3	outside	F20 — Global-only information breaker
+master	45815	3992434	3	outside	F21 — Immediate response is not the full operation
+master	45848	3994643	3	outside	F22 — Complete-branch and postselection-denominator discipline
+master	45881	3996745	3	outside	F23 — Signed-decomposition burden certificate
+master	45916	3998975	3	outside	F24 — Complete-extension and correlated-context stability
+master	45951	4001904	3	outside	F25 — Calibration-identifiability countermodel test
+master	45985	4004315	3	outside	F26 — Sampling-law and typicality gate
+master	46018	4006500	3	outside	F27 — Dissipative and attractor nonselection
+master	46053	4008712	3	outside	F28 — Equivariance does not determine the control law
+master	46088	4011312	3	outside	F29 — Continuation-hidden subspace and resource-refined observability
+master	46123	4013672	3	outside	F30 — Response, update and realization separation
+master	46156	4015691	3	outside	F31 — Probability dynamics, history and selection separation
+master	46190	4018116	3	outside	F32 — Three-way scale transport
+master	46225	4020487	3	outside	A1 — Finite linear continuation representation procedure
+master	46261	4023587	3	outside	A2 — Finite compound-operation evidence procedure
+master	46296	4026400	3	outside	A3 — Calibration countermodel procedure
+master	46332	4029365	3	outside	A4 — Recovery-aware compression evidence procedure
+master	46368	4032219	3	outside	A5 — Interaction-order and geometry comparison procedure
+master	46404	4035126	3	outside	A6 — Bounded operational trace and intervention procedure
+master	46440	4038180	3	outside	A7 — Premise and countermodel comparison procedure
+master	46474	4041087	2	outside	Scientific-source aliases
+master	46498	4044307	2	outside	Primary-source contracts
+master	46502	4044359	3	outside	L01 — D'Alessandro, On Quantum State Observability and Measurement
+master	46516	4045332	3	outside	L02 — Masanes et al., Entanglement and the three-dimensionality of the Bloch ball; Krumm and Müller, Quantum computation is the unique reversible circuit model for which bits are balls
+master	46530	4047047	3	outside	L03 — Barnum and Hilgert, Spectral Properties of Convex Bodies
+master	46544	4048225	3	outside	L04 — Massar, Consistency of Generalised Probabilistic Theories is Undecidable
+master	46558	4049713	3	outside	L05 — Ozawa, Measurements of Nondegenerate Discrete Observables
+master	46572	4050785	3	outside	L06 — Ionescu Tulcea, Mesures dans les espaces produits; Mathlib Ionescu–Tulcea trajectory construction
+master	46586	4052130	3	outside	L07 — Neil, Pfeiffer and Liu, Phased LSTM: Accelerating Recurrent Network Training for Long or Event-based Sequences
+master	46599	4052876	2	outside	Remaining scientific and realization limits
+master	46611	4054519	1	outside	Current coherent-computation instruments
+master	46636	4058247	2	outside	U7-I01 — Query-sufficient representation and supported continuation
+master	46712	4066658	2	outside	U7-I02 — Common geometry, attained support and finite languages
+master	46745	4071359	2	outside	U7-I03 — Obtainable local policies and actual joint receiving
+master	46777	4075472	2	outside	U7-I04 — Courses, observed histories and persistent alternatives
+master	46807	4080089	2	outside	U7-I05 — Controlled stochastic transport and statistical sufficiency
+master	46839	4083979	2	outside	U7-I06 — Robust receiving, rare branches and composed error
+master	46873	4087619	2	outside	U7-I07 — Grounded evidence, causal cuts and selective reopening
+master	46892	4089985	2	outside	U7-I08 — Coupled regulation, finite service and developmental transitions
+master	46930	4096221	2	outside	U7-I09 — Shared resources, allocation and actual commitment
+master	46952	4099819	2	outside	U7-I10 — Acquisition-aware inference and distinct statistical guarantees
+master	46992	4105940	2	outside	U7-I11 — Intended-object fidelity and supported receiving domains
+master	47019	4111323	2	outside	Conditional decision integrity at the existing activation seam
+master	47050	4114081	2	outside	Joined cognitive use, development and later embodiment
+master	47062	4116049	1	outside	Organism interface and future CHIMON lowering contract
+master	47066	4116585	2	outside	Four kinds of change
+master	47072	4117820	2	outside	Typed interface families
+master	47087	4122321	2	outside	Closed-loop qualification
+master	47095	4123952	2	outside	Document realization and later body qualification
+master	47101	4125141	2	outside	Current architecture-to-CHIMON lowering crosswalk
+master	47120	4128913	2	outside	Domain, history, numerical and action interface obligations
+master	47126	4130119	2	outside	Whole-subject witness and requalification
+master	47132	4131186	2	outside	Full scientific mechanism bindings
+master	47140	4131782	1	outside	Technical reference, implementation and transfer
+master	47142	4131834	2	outside	BD.12.TT — Implementation, responsibility and acceptance
+master	47146	4132228	2	outside	TT.1 — What a conforming implementation must preserve
+master	47171	4135756	2	outside	TT.1.1 — Source-to-code-to-test map
+master	47184	4138011	2	outside	TT.2 — Runnable local handover profile
+master	47202	4141476	2	outside	TT.2.1 — Fresh setup and reproduction
+master	47222	4143842	2	outside	TT.2.2 — Worked event sequence
+master	47236	4145083	2	outside	TT.3 — Production engineering decisions and scaling roadmap
+master	47240	4145333	3	outside	TT.3.1 — State, execution and failure interfaces
+master	47248	4146883	3	outside	TT.3.2 — Three optional engineering targets
+master	47258	4148504	3	outside	TT.3.3 — Capacity, cost and service commitments
+master	47266	4149939	3	outside	TT.3.4 — Operations and maintenance
+master	47272	4150832	1	outside	TT.5 — Empirical qualification and first-contact evaluation
+master	47274	4150897	2	outside	TT.5.1 — Claims and comparison subjects
+master	47282	4152124	2	outside	TT.5.2 — What to freeze and measure
+master	47300	4154713	2	outside	TT.5.3 — Acceptance for an external engineering handover
+master	47306	4155605	1	outside	TT.6 — Asset definition and commercially usable scope
+master	47308	4155664	2	outside	TT.6.1 — Technical asset actually delivered
+master	47316	4156995	2	outside	TT.6.2 — Technical differentiation and value hypotheses
+master	47324	4158350	1	outside	TT.7 — Rights, contributions and disclosure
+master	47328	4158815	2	outside	TT.7.1 — Current asset-specific schedule
+master	47344	4161873	2	outside	TT.7.2 — Transaction terms that must be decided, not invented
+master	47350	4162977	2	outside	TT.7.3 — Complete technical meaning, controlled disclosure
+master	47356	4163950	1	outside	TT.8 — Compliance applicability and technical-file crosswalk
+master	47362	4164929	2	outside	TT.8.1 — Applicability decisions
+master	47380	4168555	2	outside	TT.8.2 — Contents of a deployment-specific technical file
+master	47388	4170006	1	outside	TT.9 — Release, change and transfer acceptance
+master	47390	4170058	2	outside	TT.9.1 — One semantic authority and synchronized views
+master	47398	4171544	2	outside	TT.9.2 — Buyer and engineering acceptance
+master	47414	4173460	2	outside	TT.9.3 — Next work that is not another editorial loop
+master	47420	4174296	2	outside	TT.10 — Sources, access and scientific attribution
+master	47427	4175646	2	outside	TT.12 — Complete source recovery and rebuild
+master	47572	4184728	2	outside	TT.13 — Complete local profile and inventory utility
+master	47576	4185233	3	outside	profile_demo.py
+master	47709	4192831	3	outside	package_check.py
+master	47781	4195999	1	outside	Current source bindings
+master	47812	4197486	1	outside	Current structured support and bounded reference instruments
+master	47824	4199821	2	outside	Visible source-binding contract
+master	47826	4199857	2	outside	Binding contract
+master	47860	4202322	2	outside	Architecture and profile definitions
+master	47901	4205582	2	outside	Native registry directory
+master	48273	4226987	2	outside	Loop families and coupling contracts
+master	50625	4477811	2	outside	Capability view and blank observation facets
+master	50917	4495109	2	outside	Current native equation registry
+master	52716	4674683	2	outside	Complete mathematical receiving cards
+master	53019	4706091	2	outside	Native obligation and projection manifest
+master	56958	5018160	2	outside	Temporal witness and schedule contracts
+master	57047	5025193	2	outside	Calibration qualification packet
+master	57138	5034136	2	outside	Joint six-function qualification template
+master	57239	5043271	2	outside	Theory-relative research overlay
+master	57365	5050749	2	outside	Future CHIMON interface requirements
+master	57524	5065905	2	outside	Complete field meanings and population rules
+master	61469	5360227	2	outside	Complete bounded reference modules
+master	61493	5366406	3	outside	Reference export identity and imports
+master	61764	5374243	3	outside	mathematical_reference.py
+master	62025	5388104	3	outside	integration_reference.py
+master	62273	5400482	3	outside	assurance_reference.py
+master	62483	5411261	3	outside	fusion_reference.py
+master	62870	5430523	3	outside	observation_reference.py
+master	63086	5441717	3	outside	joint_reference.py
+master	63311	5453778	3	outside	receiver_reference.py
+master	63672	5472878	1	outside	Lossless machine-text recovery
+master	63684	5475761	2	outside	Complete decoder
+master	63687	5475792	1	inside	R13_MACHINE_DECODER_BEGIN
+master	63753	5478748	1	inside	R13_MACHINE_DECODER_END
+master	63756	5478779	2	outside	Visible payload
+master	68328	5898693	1	outside	Current evidence assessment and limits
+master	68332	5899125	2	outside	Evidence boundaries retained in current use
+master	68344	5902089	2	outside	How to interpret a current use
+master	68352	5903529	2	outside	Whole functional profile
+master	68358	5904458	2	outside	Current use and future realization
+master	68364	5905322	2	outside	Current bounded implementation evidence
+master	68374	5907615	2	outside	Current integrated scientific repertoire and evidence
+master	68380	5908606	2	outside	Successor audit and correction scope
+master	68389	5909626	1	outside	Canonical mathematical text register
+native	1	0	1	outside	OMHC — embedded LLM-native realization bootstrap
+native	9	1061	2	outside	0. Standing user instruction for this chat
+native	21	1972	2	outside	1. Source binding and supersession
+native	35	3704	2	outside	2. LLM-native realization rule
+native	58	4806	2	outside	3. Native source-retrieval behavior
+native	96	8431	2	outside	4. Per-turn activation compiler
+native	102	8681	3	outside	A. Mission / task binding
+native	110	8984	3	outside	B. Mode
+native	127	9667	3	outside	C. Applicable obligations
+native	150	10865	3	outside	D. Active context capsule
+native	168	11389	2	outside	5. Core semantic separations that must survive
+native	196	12704	2	outside	6. OMHC reasoning and work behavior
+native	211	13990	2	outside	7. WOC1 conditional integration
+native	230	14919	2	outside	8. Artifact and output realization
+native	254	16590	2	outside	9. Continuation across turns
+native	275	17451	2	outside	10. Actual host and tool boundary
+native	303	18590	2	outside	11. User-facing response style under this runtime
+native	317	19281	2	outside	12. Failure / insufficiency behavior
+native	342	20386	2	outside	13. Session boot behavior
+native	362	21192	2	outside	14. Minimal user workflow
+native	382	21866	2	outside	15. Treatment label
+native	402	22720	2	outside	16. Current OMHC receiving and holonic navigation
+native	423	25827	3	outside	OMHC instrument activation at the actual consumer
+native	431	27288	2	outside	17. Conservation through changes and handoff
+max	1	0	1	outside	OMHC — Maximum Useful Frontier Work and Runtime Bootstrap
+max	11	998	2	outside	0. Activation and immediately useful operation
+max	27	3475	2	outside	1. Priority, adoption and trust
+max	35	4757	2	outside	2. Exact current binding and version changes
+max	55	7133	3	outside	2.1 Source-governed host profile before dependent effects
+max	65	9086	3	outside	2.2 Initialization, loss of context and qualified re-entry
+max	77	12118	2	outside	3. Source access and activation at the consumer
+max	93	14063	3	outside	3.1 Optional Metaatlas: orientation, qualifications and source use
+max	106	19280	2	outside	4. Quality-first allocation and frontier inquiry
+max	118	21499	2	outside	5. Native ownership and operating state
+max	130	23034	2	outside	6. Distributed holonic work and qualified shared availability
+max	138	24238	2	outside	7. Agents: source-governed delegation and return
+max	156	28526	2	outside	8. Execution, effects and useful positive paths
+max	166	30316	2	outside	9. Memory, continuation and recovery
+max	178	32599	2	outside	10. Science, mechanisms and frontier architecture
+max	196	35770	2	outside	11. Mathematical, empirical and computational rigor
+max	206	37667	2	outside	12. Resources and timing
+max	214	38695	2	outside	13. Organism interfaces and developmental conservation
+max	226	41023	2	outside	14. Validation, bounded repair and delivery
+max	234	42439	2	outside	15. Failure, stop and continuation dispositions
+max	242	43506	2	outside	16. Portable host use and qualification ceiling
+max	260	46144	2	outside	17. Current source navigation
+max	287	48659	2	outside	18. Portable child-agent and continuation packets
+max	337	51551	2	outside	19. Minimal user workflow
+atlas	1	0	1	outside	OMHC METAATLAS | V31
+atlas	15	2473	2	outside	Reading map
+atlas	28	3739	1	outside	1. Executive determination
+atlas	47	7684	1	outside	2. Authority, versions and exact source binding
+atlas	81	12810	2	outside	2.1 Source precedence is scoped, not a truth certificate
+atlas	87	13961	1	outside	3. Positive thesis: three premises, three views, seven relationships
+atlas	89	14033	2	outside	3.1 The three historical high-level premises
+atlas	99	16082	2	outside	3.2 Three complementary analytical views
+atlas	109	17099	2	outside	3.3 Seven organizing relationships already native to C7
+atlas	113	17628	1	outside	4. Dynamic structure: relationships, changes and coupled courses
+atlas	136	21786	2	outside	4.1 Five interaction families—not a compulsory pipeline
+atlas	148	23209	2	outside	4.2 Nine typed field views
+atlas	166	24744	2	outside	4.3 Native integrative contracts omitted from V16’s named map
+atlas	176	26575	3	outside	HVC: four horizons and route-specific opportunities
+atlas	189	28367	3	outside	DAC: a living basis for decisions, not perpetual redrawing
+atlas	193	29137	3	outside	WOC: six conditional functions, each under existing owners
+atlas	206	31185	1	outside	5. The sixteen premises: identities preserved, source routes expanded
+atlas	229	36387	1	outside	6. Native organization: owners, functions and source layers
+atlas	256	40690	2	outside	6.1 The six cross-cutting EFC functions
+atlas	271	42977	2	outside	6.2 Native planes, modes and mandatory versus conditional work
+atlas	279	45044	2	outside	6.3 The subordinate ETRC working architecture
+atlas	314	50798	2	outside	6.4 Organismic capability is broader than the six EFC dimensions
+atlas	322	53036	2	outside	6.5 Transformation and constitutive-support assurance
+atlas	335	55824	2	outside	6.6 Route structure, edge evidence and registered loops
+atlas	343	57643	1	outside	7. Receiving contracts and realization profiles
+atlas	345	57694	2	outside	7.1 Eight RCV contracts
+atlas	360	59851	2	outside	7.2 Eight profiles, with native numbering retained
+atlas	375	60971	1	outside	8. Scientific repertoire: preserve substance and its boundaries
+atlas	399	66601	2	outside	8.1 Eight organism/interface families
+atlas	416	68966	1	outside	9. Mathematical and procedural instruments
+atlas	428	70469	2	outside	9.1 Load-bearing distinctions
+atlas	444	72918	2	outside	9.2 Preserved V16/V17 adverse distinctions
+atlas	459	75394	2	outside	9.3 Preserved V17 additional adverse checks
+atlas	473	77728	2	outside	9.4 Irregrasibility, typed loss and minimum sufficient cores
+atlas	494	80744	2	outside	9.5 Exact formulations and narrower implementation claims
+atlas	500	81882	2	outside	9.6 The wider formal repertoire and what each namespace means
+atlas	546	93843	2	outside	9.7 Three positive constructions and their actual boundaries
+atlas	557	96780	2	outside	9.8 Separate companion formula namespace and qualified interpretation
+atlas	571	99515	3	outside	A specific notation qualification: common-failure overlap
+atlas	577	100714	2	outside	9.9 Quantifiers, estimates and numerical receiving precision
+atlas	587	102388	3	outside	The fixed-sample formula and its floating implementation are different claims
+atlas	595	103767	2	outside	9.10 Information timing, history and the finite-policy evidence boundary
+atlas	605	106738	2	outside	9.11 P-LIFT: exact prior, existence and retained ambiguity
+atlas	611	107973	1	outside	10. Using the atlas with the native bootstrap and MAX
+atlas	630	110949	2	outside	10.1 Recursive cognition and a revisable focus
+atlas	640	113572	2	outside	10.2 Coandă experimental topology and Instrument Genesis
+atlas	662	118442	2	outside	10.3 Decision, restoration and direction of inquiry
+atlas	685	122113	2	outside	10.4 Memory, evidence relations and selective repair
+atlas	693	124303	3	outside	Typed uncertainty and informative surprise
+atlas	699	125717	2	outside	10.5 Learning, metaplasticity and the actual changed surface
+atlas	717	128500	2	outside	10.6 Permission, current activation and protective suspension
+atlas	725	130557	2	outside	10.7 Conditional human/domain protection and responsible closure
+atlas	742	133472	2	outside	10.8 Low-level receiving joins: from a candidate to a supported consequence
+atlas	761	137869	3	outside	A claim’s proof domain is not the owner’s decision domain
+atlas	765	138625	3	outside	Current dependency validity must reach the committing operation
+atlas	771	139696	3	outside	Unknown returns, historical receipts and actual clocks
+atlas	777	140816	2	outside	10.9 Bounded software and the functions actually supplied
+atlas	784	142408	2	outside	10.10 Ten complete cross-stage operational-form families
+atlas	807	147317	2	outside	10.11 Bounded development of generators, operators and selectors
+atlas	816	149057	2	outside	10.12 CIRE operations and Deep-CIRE reduction: what is actually done
+atlas	853	155140	1	outside	11. Evidence, validation and the non-linear claim map
+atlas	855	155197	2	outside	11.1 Separate subjects and evidence states
+atlas	885	162322	2	outside	11.2 S/K/I/F/B/R/T: related claim subjects, not a maturity ladder
+atlas	903	165313	2	outside	11.3 The native E1–E7 ladder is a different classification
+atlas	919	167573	2	outside	11.4 Observation selection and measurement meaning are separate risks
+atlas	925	168844	2	outside	11.5 Structured source support: a filled specification is not a filled runtime
+atlas	955	174822	2	outside	11.6 Required bindings, unknown observations and complete documentation
+atlas	964	176410	2	outside	11.7 Counterfactual support and the exact status namespaces
+atlas	983	178795	2	outside	11.8 Current reference resolution and sign-preserving artifact checks
+atlas	991	180548	2	outside	11.9 Verifier sensitivity and preservation of sealed evidence
+atlas	999	182737	2	outside	11.10 Run isolation and formula logic are separate evidence obligations
+atlas	1006	184393	2	outside	11.11 Historical evidence routes and same-basename identity
+atlas	1014	186124	1	outside	12. Adversarial scientific objections and positive tests
+atlas	1016	186184	2	outside	Host capability versus OMHC contribution
+atlas	1020	186621	2	outside	Joined course versus a bag of modules
+atlas	1024	187280	2	outside	Evaluation manufactures the gain
+atlas	1028	187681	2	outside	Persistence versus useful development
+atlas	1032	188048	2	outside	EFC, autopoiesis and phenomenal interpretation
+atlas	1036	188446	2	outside	Scientific value without market superiority
+atlas	1044	189565	1	outside	13. Research programme and historical study continuity
+atlas	1061	193076	2	outside	13.1 Two coordinated tracks with distinct aims
+atlas	1069	194993	2	outside	13.2 Minimum prospective comparison contract
+atlas	1075	196105	2	outside	13.3 Testing whether this metaatlas helps
+atlas	1079	196796	2	outside	13.4 Fourteen native prospective case families
+atlas	1102	200239	2	outside	13.5 Seven source-defined theory-relative research questions
+atlas	1118	202817	1	outside	14. Value views, actual assets and recipient decisions
+atlas	1130	204271	2	outside	14.1 Four distinct asset types
+atlas	1141	205644	2	outside	14.2 Four audience entry points
+atlas	1147	206912	1	outside	15. External comparators: historical access, not a frontier certificate
+atlas	1166	211813	1	outside	16. Corrections and separate reasoning concerns
+atlas	1180	214348	1	outside	17. Review history and V31 final-subject checks
+atlas	1182	214399	2	outside	17.1 Inherited V30 review account
+atlas	1196	216963	2	outside	17.2 Additional audit and corrected V31 delivery
+atlas	1204	218598	1	outside	18. Use, preservation and remaining questions
+atlas	1212	220190	1	outside	Appendix A. Full 33-mechanism identity map
+atlas	1252	225383	1	outside	Appendix B. Complete 116-entry directory index—not the entire formal repertoire
+atlas	1256	225788	2	outside	AHRE
+atlas	1311	229776	2	outside	Companion
+atlas	1332	231300	2	outside	OQPR-F
+atlas	1369	233376	2	outside	OQPR-A
+atlas	1381	233916	2	outside	U7
+atlas	1397	234858	1	outside	Appendix C. Source components, custody and depth of review
+atlas	1426	239635	1	outside	Appendix D. Sources and reference identities
+atlas	1644	273917	1	outside	Appendix E. Conditional SDI meaning map
+atlas	1675	276737	1	outside	Appendix F. Source-first coverage and non-equivalent native decompositions
+atlas	1683	278611	1	outside	Appendix G. Low-level population and relevance contract
+atlas	1705	282207	1	outside	Appendix H. Final-use contract
+atlas	1712	283318	1	outside	Appendix I. Full companion-formula identity index
+atlas	1779	286618	1	outside	Appendix J. Final-revision reading route

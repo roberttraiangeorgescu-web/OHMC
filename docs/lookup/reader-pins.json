@@ -1,12 +1,12 @@
 {
   "format": "omhc-response-pins/1",
-  "site_commit": "77ea41ff9c0ebe132992231521682a78dfb0ad86",
+  "site_commit": "2ff4ab8cc11a40f274c037f0d9e6110b77b053da",
   "reference_commit": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
   "responses": {
     "index": {
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json",
-      "bytes": 4654,
-      "sha256": "67a82828f76e4fc6c0a88dfe3b5eb554eb005008fad05982cc5d58acd0091668"
+      "bytes": 5294,
+      "sha256": "30d6e10c80e635342177abe138cef250b40ea9fcd3b8a3c7838f31e49c6ff6a5"
     },
     "questions": {
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json",

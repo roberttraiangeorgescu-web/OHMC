@@ -48,7 +48,13 @@ test('marketplace isolates the executable distribution from support files, studi
     return x.isDirectory()?list(dir+x.name+'/'):[dir+x.name]
   })
   const before=from.replace(/\/?$/,'/')
-  const allowed=['plugin.json','mcp.json','omhc.mjs','LICENSE',...list('core/'),...list('examples/'),...list('skills/').filter(x=>!x.includes('__pycache__')&&!x.includes('.pyc'))].sort()
+  const toolkit=['omhc-decide','omhc-evaluate','omhc-resume','omhc-source']
+  const directories=readdirSync(new URL('skills/',root),{withFileTypes:true}).filter(x=>x.isDirectory()).map(x=>x.name).sort()
+  assert.deepEqual(directories,['omhc-c7',...toolkit])
+  const pluginSkills=toolkit.flatMap(name=>list('skills/'+name+'/')).filter(x=>!x.includes('__pycache__')&&!x.includes('.pyc'))
+  assert.ok(list('skills/omhc-c7/').includes('skills/omhc-c7/LICENSE'))
+  assert.ok(!list(before).some(x=>x.includes('/omhc-c7/')))
+  const allowed=['plugin.json','mcp.json','omhc.mjs','LICENSE',...list('core/'),...list('examples/'),...pluginSkills].sort()
   assert.deepEqual(list(before).map(f=>f.slice(before.length)).sort(),allowed)
   for(const name of allowed)assert.equal(read(before+name),read(name))
 })

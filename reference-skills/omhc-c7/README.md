@@ -4,6 +4,18 @@ OMHC stands for Ontodynamic Meta-Hyperstructural Cognition. This is an experimen
 
 **Start with [SKILL.md](SKILL.md).** For a first application [entry.md](entry.md) puts four verbatim selections in one small read. On a specific question go directly to the applicable source. For example, an operation can have succeeded even if the caller received no answer. Check [the actual terms for a retry](https://roberttraiangeorgescu-web.github.io/OHMC/v1/topics/retry.json).
 
+## Use full mode
+
+Choose the skill and add your question to either prompt.
+
+> Use $omhc-c7 in full mode throughout this conversation. Recheck the evidence when it changes and verify the final result.
+
+> Folosește $omhc-c7 în modul complet pe tot parcursul acestei conversații. Reevaluează dovezile când se schimbă și verifică rezultatul final.
+
+For one task use `$omhc-c7 Full mode for this task.` A later `$omhc-c7 Resume this investigation from the last verified result.` can point to an existing decision or handoff. Supply it if the new chat cannot see it. You can pause, narrow or end use at any time.
+
+Start with [the full procedure](full.md) and [operating passages](activation.json). A host can show this skill even when files are missing. Check the actual four works before claiming full access. The [worked example](case.md) follows conflicting manuals, a missing revision and a corrected release note. Use the [optional verifier](https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/docs/lookup/verify_c7.py) from a trusted copy of the matching repository version to check the package offline.
+
 ## Test a decision before using C7 on a project
 
 [Four reports agree. How many observations support them?](challenge/README.md) Work offline from the supplied data. Check your answer against the public key only after committing to it. This exercise cannot establish a performance advantage.

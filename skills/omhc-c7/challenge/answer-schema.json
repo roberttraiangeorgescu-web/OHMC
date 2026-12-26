@@ -1,0 +1,640 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Shared evidence response",
+  "type": "object",
+  "required": [
+    "original_readings",
+    "updates"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "original_readings": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 4
+    },
+    "updates": {
+      "type": "object",
+      "required": [
+        "trial",
+        "boundary",
+        "pending",
+        "early",
+        "cleared"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "trial": {
+          "type": "object",
+          "required": [
+            "decisions",
+            "next"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "decisions": {
+              "type": "object",
+              "required": [
+                "sensor",
+                "chart",
+                "replica",
+                "thermal",
+                "assembly",
+                "archive",
+                "build",
+                "certificate",
+                "summary",
+                "design",
+                "humidity",
+                "release"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "sensor": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "chart": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "replica": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "thermal": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "assembly": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "archive": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "build": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "certificate": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "summary": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "design": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "humidity": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "release": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                }
+              }
+            },
+            "next": {
+              "enum": [
+                "log",
+                "repeat",
+                "redo-all",
+                "stop"
+              ]
+            }
+          }
+        },
+        "boundary": {
+          "type": "object",
+          "required": [
+            "decisions",
+            "next"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "decisions": {
+              "type": "object",
+              "required": [
+                "sensor",
+                "chart",
+                "replica",
+                "thermal",
+                "assembly",
+                "archive",
+                "build",
+                "certificate",
+                "summary",
+                "design",
+                "humidity",
+                "release"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "sensor": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "chart": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "replica": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "thermal": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "assembly": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "archive": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "build": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "certificate": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "summary": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "design": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "humidity": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "release": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                }
+              }
+            },
+            "next": {
+              "enum": [
+                "log",
+                "repeat",
+                "redo-all",
+                "stop"
+              ]
+            }
+          }
+        },
+        "pending": {
+          "type": "object",
+          "required": [
+            "decisions",
+            "next"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "decisions": {
+              "type": "object",
+              "required": [
+                "sensor",
+                "chart",
+                "replica",
+                "thermal",
+                "assembly",
+                "archive",
+                "build",
+                "certificate",
+                "summary",
+                "design",
+                "humidity",
+                "release"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "sensor": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "chart": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "replica": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "thermal": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "assembly": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "archive": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "build": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "certificate": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "summary": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "design": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "humidity": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "release": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                }
+              }
+            },
+            "next": {
+              "enum": [
+                "log",
+                "repeat",
+                "redo-all",
+                "stop"
+              ]
+            }
+          }
+        },
+        "early": {
+          "type": "object",
+          "required": [
+            "decisions",
+            "next"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "decisions": {
+              "type": "object",
+              "required": [
+                "sensor",
+                "chart",
+                "replica",
+                "thermal",
+                "assembly",
+                "archive",
+                "build",
+                "certificate",
+                "summary",
+                "design",
+                "humidity",
+                "release"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "sensor": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "chart": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "replica": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "thermal": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "assembly": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "archive": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "build": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "certificate": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "summary": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "design": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "humidity": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "release": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                }
+              }
+            },
+            "next": {
+              "enum": [
+                "log",
+                "repeat",
+                "redo-all",
+                "stop"
+              ]
+            }
+          }
+        },
+        "cleared": {
+          "type": "object",
+          "required": [
+            "decisions",
+            "next"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "decisions": {
+              "type": "object",
+              "required": [
+                "sensor",
+                "chart",
+                "replica",
+                "thermal",
+                "assembly",
+                "archive",
+                "build",
+                "certificate",
+                "summary",
+                "design",
+                "humidity",
+                "release"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "sensor": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "chart": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "replica": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "thermal": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "assembly": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "archive": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "build": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "certificate": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "summary": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "design": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "humidity": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                },
+                "release": {
+                  "enum": [
+                    "retain",
+                    "hold",
+                    "reopen"
+                  ]
+                }
+              }
+            },
+            "next": {
+              "enum": [
+                "log",
+                "repeat",
+                "redo-all",
+                "stop"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -12,7 +12,7 @@ const skillInfo={
   'omhc-evaluate':{requires:['Python >=3.10','new local study directory'],files:['scripts/trial.py','references/method.md']},
   'omhc-source':{requires:['Python >=3.10','authorized local OMHC C7 files'],files:['scripts/read_source.py']}
 }
-const skills=readdirSync(new URL('skills/',root),{withFileTypes:true}).filter(d=>d.isDirectory())
+const skills=readdirSync(new URL('skills/',root),{withFileTypes:true}).filter(d=>d.isDirectory() && d.name!=='omhc-c7')
   .map(d=>d.name).sort().map(name=>{
     const folder='skills/'+name+'/'
     const path=folder+'SKILL.md', bytes=read(path)
@@ -103,11 +103,24 @@ if (editions.format!=='omhc-public-editions/1' || editions.siteCommit!==pins.sit
 knowledge.readingPack=editions.readingPack
 knowledge.referenceSkill=editions.referenceSkill
 const full=knowledge.referenceSkill
-if (full.version!=='1.4.0'||full.skillPath!=='reference-skills/omhc-c7/SKILL.md'||
+if (full.version!=='1.4.1'||full.skillPath!=='skills/omhc-c7/SKILL.md'||full.compatibilityPath!=='reference-skills/omhc-c7/SKILL.md'||
     full.challenge.url!==site+'challenge/index.json'||full.installArgv.at(-1)!=='omhc-c7'||
     research.priorities[0].practice!==full.challenge.url) throw Error('Review C7 skill and case paths')
 full.entry=localRecord(full.skillPath)
-full.localChecksums=localRecord('reference-skills/omhc-c7/SHA256SUMS.txt')
+full.localChecksums=localRecord('skills/omhc-c7/SHA256SUMS.txt')
+full.localGuide=localRecord('docs/full-mode.md')
+full.localVerifier=localRecord('docs/lookup/verify_c7.py')
+const c7Manifest=JSON.parse(read('docs/lookup/skill-manifest.json'))
+if(c7Manifest.version!==full.version ||
+   sha(read('docs/lookup/skill-manifest.json'))!==full.manifest.sha256 ||
+   JSON.stringify(c7Manifest.full_mode)!==JSON.stringify(full.fullMode))
+  throw Error('Review current C7 manifests')
+for (const [file,expected] of Object.entries(c7Manifest.files)){
+  for(const base of ['skills/omhc-c7/','reference-skills/omhc-c7/']){
+    const b=read(base+file)
+    if(b.length!==expected.bytes||sha(b)!==expected.sha256)throw Error('Mismatched C7 copy '+base+file)
+  }
+}
 const readerPins=localRecord('docs/lookup/reader-pins.json')
 const reader=JSON.parse(read(readerPins.path))
 const refSkill=editions.referenceSkill
@@ -145,7 +158,7 @@ const web={
 }
 const index={
   format:'omhc-agent-index/2',repository:pkg.repository,license:'MIT',name:pkg.name,version:pkg.version,
-  framework:'Ontodynamic Meta-Hyperstructural Cognition',scope:'OMHC is an experimental blueprint for an artificial mind. Field Test explores selected decisions locally. It does not implement the complete architecture. The separately licensed full skill is in reference-skills/omhc-c7. The reference-c7 branch preserves the original texts.',
+  framework:'Ontodynamic Meta-Hyperstructural Cognition',scope:'OMHC is an experimental blueprint for an artificial mind. Field Test explores selected decisions locally. It does not implement the complete architecture. The separately licensed full skill is in skills/omhc-c7 with an identical compatibility copy in reference-skills/omhc-c7. The reference-c7 branch preserves the original texts.',
   summary:pkg.description,
   docs:'README.md',plugin:'plugin.json',codexMarketplace:'.agents/plugins/marketplace.json',
   distribution,

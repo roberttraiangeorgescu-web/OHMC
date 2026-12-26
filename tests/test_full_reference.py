@@ -26,7 +26,7 @@ class FullReference(unittest.TestCase):
         self.assertEqual(digest(ref.read_bytes()), '3ab509c051ea24f92ce30748e18a1f167048d422fa9a8adc5c2c481ff9c77b85')
         docs = exact(ref)['documents']
         routes = exact(SKILL / 'routes.json')
-        self.assertEqual(routes['version'], '1.4.0')
+        self.assertEqual(routes['version'], '1.4.1')
         data, offsets = {}, {}
         for doc in docs:
             k = doc['key']
@@ -67,15 +67,22 @@ class FullReference(unittest.TestCase):
         self.assertEqual(sorted(lines), sorted(f'{v}  {k}' for k, v in expected.items()))
         self.assertIn('OMHC C7 reference permission', (SKILL / 'LICENSE').read_text('utf-8'))
         config = exact(ROOT / 'skills.sh.json')
-        self.assertIn('./reference-skills', config['paths'])
+        self.assertNotIn('./reference-skills', config.get('paths', []))
+        primary = ROOT / 'skills/omhc-c7'
+        self.assertEqual({p.relative_to(primary).as_posix():digest(p.read_bytes())
+                          for p in primary.rglob('*') if p.is_file()},
+                         {p.relative_to(SKILL).as_posix():digest(p.read_bytes())
+                          for p in SKILL.rglob('*') if p.is_file()})
         self.assertEqual(config['groupings'][0]['skills'], ['omhc-c7'])
         self.assertFalse((ROOT / 'plugins/omhc-field-test/reference-skills').exists())
         self.assertFalse((ROOT / 'plugins/omhc-field-test/skills/omhc-c7').exists())
-        for s in (ROOT / 'skills').glob('*/SKILL.md'):
+        toolkit = [s for s in (ROOT / 'skills').glob('*/SKILL.md') if s.parent != primary]
+        self.assertEqual({s.parent.name for s in toolkit}, {'omhc-decide','omhc-resume','omhc-source','omhc-evaluate'})
+        for s in toolkit:
             self.assertIn('https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill', s.read_text('utf-8'))
         skill = (SKILL / 'SKILL.md').read_text('utf-8')
         self.assertIn('name: omhc-c7\n', skill)
-        self.assertIn('version: "1.4.0"', skill)
+        self.assertIn('version: "1.4.1"', skill)
         self.assertNotRegex(skill.lower(), r'wallet|donat|support\.json|transfer funds')
 
     def test_case_from_dependencies(self):

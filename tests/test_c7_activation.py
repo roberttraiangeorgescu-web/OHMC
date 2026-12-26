@@ -1,0 +1,100 @@
+"""Read the public C7 package offline and reject damaged or mixed installations."""
+import importlib.util
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+C7 = ROOT / "reference-skills/omhc-c7"
+CHECK = ROOT / "docs/lookup/verify_c7.py"
+SPEC = importlib.util.spec_from_file_location("verify_c7", CHECK)
+MODULE = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(MODULE)
+
+
+class Activation(unittest.TestCase):
+    def test_all_works_and_routes(self):
+        info, sources, indexes = MODULE.verify(C7)
+        self.assertEqual(info["version"], "1.4.1")
+        self.assertEqual((info["release_files_verified"], info["source_lines"],
+                          info["source_bytes"]), (29, 82048, 6476204))
+        self.assertEqual((info["operating_ranges"], info["indexed_blocks"],
+                          info["named_passages"]), (24, 963, 80))
+        routes = indexes["route"]
+        profile = routes["master-profile"]
+        a, b = profile["bytes"]
+        data = sources["master"][a:b + 1]
+        for n in range(1, 16):
+            self.assertIn(f"### 35.6.N{n:02d} ".encode(), data)
+        anchor = json.loads((C7 / "activation.json").read_bytes())
+        self.assertIn("master-profile", anchor["conditional"]["distributed"])
+        self.assertTrue({"native-resume", "native-handoff", "max-resume", "master-context"}
+                        <= set(anchor["conditional"]["resume"]))
+        for key, route in routes.items():
+            first, last = route["lines"]
+            self.assertLessEqual(last - first + 1, 200, key)
+            line = sources[route["source"]].split(b"\n")[first - 1]
+            self.assertTrue(line.startswith(b"#"), key)
+        self.assertIn(anchor["prompts"]["en"], (C7 / "agents/openai.yaml").read_text("utf-8"))
+        self.assertTrue(all(p in (C7 / "README.md").read_text("utf-8")
+                            for p in anchor["prompts"].values()))
+        self.assertTrue((C7 / anchor["guide"]).is_file())
+
+    def test_a_listing_and_a_partial_collection_are_insufficient(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dst = Path(tmp)
+            shutil.copyfile(C7 / "SKILL.md", dst / "SKILL.md")
+            with self.assertRaises(ValueError):
+                MODULE.verify(dst)
+            for name, *_ in MODULE.ORIGINALS.values():
+                shutil.copyfile(C7 / name, dst / name)
+            self.assertFalse(MODULE.verify(dst, sources_only=True)[0]["package_checked"])
+            with self.assertRaises(ValueError):
+                MODULE.verify(dst)
+            for name, *_ in MODULE.ORIGINALS.values():
+                path = dst / name
+                original = path.read_bytes()
+                for bad in (original[:-1], bytes([original[0] ^ 1]) + original[1:]):
+                    path.write_bytes(bad)
+                    with self.assertRaisesRegex(ValueError, "Unexpected bytes"):
+                        MODULE.verify(dst, sources_only=True)
+                path.write_bytes(original)
+
+    def test_mixed_edition_or_untrusted_local_list(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dst = Path(tmp) / "omhc-c7"
+            shutil.copytree(C7, dst)
+            for name in ("activation.json", "routes.json", "SKILL.md", "full.md", "agents/openai.yaml"):
+                path = dst / name
+                raw = path.read_bytes()
+                path.write_bytes(raw + b" ")
+                with self.assertRaisesRegex(ValueError, "Unexpected bytes"):
+                    MODULE.verify(dst)
+                path.write_bytes(raw)
+            (dst / "SHA256SUMS.txt").write_text("0" * 64 + "  ../unrelated\n", encoding="ascii")
+            with self.assertRaisesRegex(ValueError, "SHA256SUMS.txt"):
+                MODULE.verify(dst)
+
+    def test_command_line_readback(self):
+        def run(*args):
+            return subprocess.run([sys.executable, "-B", str(CHECK), str(C7), *args],
+                                  stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=30)
+        for args, raw in [(("--route", "master-update"), b"62.3 Retraction propagation"),
+                          (("--topic", "test-profile"), b"35.6.N15"),
+                          (("--read", "max", "55", "63"), b"OISTX/LLM-TEST/1")]:
+            result = run(*args)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertIn(raw, result.stdout)
+        for args in [("--route", "unknown"), ("--read", "master", "0", "1"),
+                     ("--read", "max", "22", "222"), ("--read", "atlas", "1783", "1784")]:
+            result = run(*args)
+            self.assertEqual(result.returncode, 2)
+            self.assertEqual(result.stdout, b"")
+
+
+if __name__ == "__main__":
+    unittest.main()

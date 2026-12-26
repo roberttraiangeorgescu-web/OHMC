@@ -1,5 +1,7 @@
 # OMHC C7 research lookup
 
+For the installed [full C7 skill](../full-mode.md), [verify_c7.py](verify_c7.py) checks the four original works and the 29 named v1.4.1 files offline. This differs from verifying a web response with check.py. The [24 operating passages](../../skills/omhc-c7/activation.json) complement the 80 topical questions. Each indexed passage has exact line and byte ranges.
+
 For the widest selection, use the [80-question reader](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/), [Markdown directory](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.md) or [machine guide](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json). Existing clients can keep using the 25-topic v1 interface below.
 
 [Team routes](https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json) name the relevant IDs. For MAX start with `frontier`, `agent-host` and `test-profile`. The two indexes plus 80 source excerpts have local verification records. The separate team map has its own checksum in [editions.json](editions.json) under `referenceSkill.distributed`.
@@ -62,7 +64,7 @@ Plainweb receives the public URL and may cache or abbreviate content. The projec
 
 ## Check the whole response offline
 
-Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/77ea41ff9c0ebe132992231521682a78dfb0ad86). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
+Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/2ff4ab8cc11a40f274c037f0d9e6110b77b053da). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
 
 The [skill manifest](skill-manifest.json) and [reader index](reader-index.json) preserve the exact public responses. The repository tests check the version, skill revision, all bundled file hashes and links to the reader, team and review guides. Both snapshots are reference data.
 

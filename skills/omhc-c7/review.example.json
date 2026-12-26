@@ -1,0 +1,33 @@
+{
+  "format": "omhc-project-review/1",
+  "state": "closed",
+  "before": {
+    "project": "demo-17",
+    "conditions": "batch-A-v1",
+    "metric": "verified_errors",
+    "direction": "lower",
+    "cost_unit": "seconds",
+    "budget": 600,
+    "baseline": {
+      "method": "usual-review",
+      "kind": "observed",
+      "value": 2,
+      "cost": 300,
+      "evidence": "check-A"
+    }
+  },
+  "before_sha256": "da9085a091517426d93efdb50cf3bf3d50fa8c1906b1b476d5b750553459d6bd",
+  "after": {
+    "project": "demo-17",
+    "conditions": "batch-A-v1",
+    "result": "complete",
+    "comparable": true,
+    "verified": true,
+    "value": 1,
+    "cost": 350,
+    "evidence": "check-B",
+    "before_sha256": "da9085a091517426d93efdb50cf3bf3d50fa8c1906b1b476d5b750553459d6bd"
+  },
+  "outcome": "inconclusive",
+  "reason": "tradeoff"
+}
