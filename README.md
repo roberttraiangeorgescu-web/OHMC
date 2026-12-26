@@ -14,7 +14,7 @@ npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7
 
 [Find it on skills.sh by problem](https://www.skills.sh/?q=multi-agent+consensus+failure) or run `npx skills find "multi-agent consensus failure"`. The full result is `roberttraiangeorgescu-web/ohmc@omhc-c7`. If the preview is unavailable, use the direct GitHub command above or the matching release archive. Verify the [29-file manifest](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) for v1.4.1. The smaller `omhc-source` guide needs an existing local copy.
 
-**Already installed?** In Codex select `$omhc-c7` and add your task.
+**Already installed?** In Codex select `$omhc-c7` in the picker and add your task. [Use one visible copy](docs/full-mode.md#choose-one-codex-installation) to avoid an ambiguous name.
 
 > $omhc-c7 Full mode for this conversation.
 

@@ -64,7 +64,7 @@ Plainweb receives the public URL and may cache or abbreviate content. The projec
 
 ## Check the whole response offline
 
-Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/2ff4ab8cc11a40f274c037f0d9e6110b77b053da). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
+Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/5b2eab0c11cad3c2d151395aec09c035851fd5dc). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
 
 The [skill manifest](skill-manifest.json) and [reader index](reader-index.json) preserve the exact public responses. The repository tests check the version, skill revision, all bundled file hashes and links to the reader, team and review guides. Both snapshots are reference data.
 

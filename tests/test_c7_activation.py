@@ -79,6 +79,22 @@ class Activation(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "SHA256SUMS.txt"):
                 MODULE.verify(dst)
 
+    def test_selection_and_permission_are_distinct(self):
+        manifest = json.loads((ROOT / "docs/lookup/skill-manifest.json").read_bytes())
+        mode = manifest["full_mode"]
+        codex = mode["codex"]
+        self.assertEqual(codex["skill"], "omhc-c7")
+        self.assertTrue(codex["prefer_one_visible_copy"])
+        self.assertFalse(codex["guarantees_model_use"])
+        self.assertEqual(mode["permission"], "none")
+        self.assertFalse(mode["starts_workers"])
+        self.assertIn("exact path", codex["on_multiple_matches"])
+        self.assertIn("full.md", codex["on_context_gap"])
+        text = (ROOT / "docs/full-mode.md").read_text(encoding="utf-8")
+        headings = [s[3:].lower().replace(" ", "-") for s in text.splitlines() if s.startswith("## ")]
+        self.assertIn(codex["guide"].split("#")[-1], headings)
+        self.assertIn("pause", codex["intent"])
+
     def test_command_line_readback(self):
         def run(*args):
             return subprocess.run([sys.executable, "-B", str(CHECK), str(C7), *args],

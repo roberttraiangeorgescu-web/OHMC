@@ -4,7 +4,7 @@
 
 [Apply full mode across turns](docs/full-mode.md) · [24 operating passages](skills/omhc-c7/activation.json) · [Check a local installation](docs/lookup/verify_c7.py) · [Conflicting manuals in JSON](https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/index.json)
 
-After selecting the installed skill, ask for full mode for one task or conversation. Recheck source access after a context gap. A skill name or listing cannot establish application.
+In Codex [use one installation](docs/full-mode.md#choose-one-codex-installation) or select the intended path in the picker. After selecting the installed skill, ask for full mode for one task or conversation. Recheck source access after a context gap. A skill name or listing cannot establish application.
 
 ## Recheck decisions when evidence changes
 

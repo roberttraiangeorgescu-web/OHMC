@@ -4,7 +4,7 @@
 
 [Activate and resume full mode](full-mode.md) · [Verify the four works offline](lookup/verify_c7.py) · [Conflicting manuals example](../skills/omhc-c7/case.md)
 
-Select the installed skill and ask for full mode for the task or conversation. For instance, in Codex use `$omhc-c7 Full mode for this conversation.` Add your question. An agent should check the actual material and any unresolved condition at each point of use.
+In Codex, [check for an existing copy](full-mode.md#choose-one-codex-installation) before installing. Select the installed skill and ask for full mode for the task or conversation. For instance, in Codex use `$omhc-c7 Full mode for this conversation.` Add your question. An agent should check the actual material and any unresolved condition at each point of use.
 
 [Download the four original files and reading aids](https://github.com/roberttraiangeorgescu-web/OHMC/archive/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5.zip) · [Reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE) · [25 questions and exact source ranges](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/reference.json) · [Architecture overview](source.md)
 

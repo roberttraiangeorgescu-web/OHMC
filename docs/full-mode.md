@@ -12,6 +12,12 @@ Use “for this task” to cover just one investigation and its follow-ups. For 
 
 [Install and inspect the files](knowledge.md#install-the-reference-from-the-zip) · [Full procedure](../skills/omhc-c7/full.md) · [Operating passages](../skills/omhc-c7/activation.json) · [Worked example](../skills/omhc-c7/case.md)
 
+## Choose one Codex installation
+
+Check the skill picker before installing. If a personal copy is already available in the project, select it. You do not need a second project copy. If you see two entries, select the intended one in the picker. Check the path and version before using its sources. Keep local edits and avoid mixing files from different installations.
+
+If the path is unclear, ask the agent to identify the selected SKILL.md and its edition. A client using the App Server can list the available skills, check the enabled path and supply that exact skill item. After a context gap, reselect the skill and provide the last confirmed state if necessary. A quoted mention, an old instruction or a file left in context cannot override a pause or withdrawal.
+
 ## What should happen
 
 1. **Establish access.** The agent checks the four works in the selected folder and reads the relevant operating material. The Master governs OMHC meaning. The native bootstrap gives the conversational procedure. MAX v2.2.0 guides ambitious work within available resources. Metaatlas V31 supplies orientation and qualifications. V31's historical MAX v2.1.0 label stays visible.
@@ -39,7 +45,18 @@ For a project where the owner wants a reminder after compaction, the following p
 
 ### What the Codex check established
 
-In a local test with Codex CLI 0.180.0-alpha.5.1 and a fixed synthetic response, explicit picker selection and a typed skill mention each delivered the complete SKILL.md on the first input and one unmarked follow-up. An unrelated control did not include that text. The application left the longer documents for the agent to read. After forced compaction with an intentionally uninformative summary, the earlier mention survived but the full entry text was absent. Explicit reselection restored it. The optional reminder survived in a separate test. These are observations about input delivery on one version. A model's choices, real summaries and other hosts can differ.
+The following observations come from Codex CLI 0.180.0-alpha.5.1 using an isolated App Server with synthetic messages and a fixed local response. The check looked for the complete SKILL.md in the input sent by the client. No model was asked to solve a problem.
+
+| Input or change | What reached the model input |
+| --- | --- |
+| A single visible copy, selected in the picker or named with `$omhc-c7` | The complete entry on the first input and one unmarked follow-up. Both English and Romanian requests with the marker worked. |
+| Personal and project copies both visible | Picker selection delivered the entry. Typing the marker alone did not deliver the entry in either language. |
+| The words “Use full OHMC C7” without a marker or picker | No automatic entry in the captured request. A model could still choose to read the skill. |
+| Forced compaction with an uninformative summary | The original mention and project reminder survived. The complete entry disappeared until explicit reselection. |
+| Quoted marker with one copy, or a pause after selection | Entry text could be present even when the user had not authorized its use or had paused it. |
+| Unrelated control | No complete entry. |
+
+The longer guide and original works still require retrieval. A reminder can help an agent recover. Only the user's current instruction determines scope. Delivery does not demonstrate correct use, measured benefit or reliable recall on other hosts.
 
 ## Verify the selected installation offline
 
