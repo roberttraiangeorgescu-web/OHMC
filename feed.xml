@@ -1,7 +1,54 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
-<title>OMHC Research</title><id>https://roberttraiangeorgescu-web.github.io/OHMC/</id><updated>2026-12-24T22:48:00Z</updated><link href="https://roberttraiangeorgescu-web.github.io/OHMC/"/><link rel="self" href="https://roberttraiangeorgescu-web.github.io/OHMC/feed.xml" type="application/atom+xml"/><author><name>OMHC Research</name><uri>https://roberttraiangeorgescu-web.github.io/OHMC/</uri></author>
-<entry><id>https://roberttraiangeorgescu-web.github.io/OHMC/challenge/</id><title>Four reports agree. How many observations support them?</title><link href="https://roberttraiangeorgescu-web.github.io/OHMC/challenge/"/><published>2026-12-24T22:48:00Z</published><updated>2026-12-24T22:48:00Z</updated><summary>Test a disagreement about changing evidence. Which decisions survive a correction?</summary><content type="text"># Four reports agree. How many observations support them?
+<title>OMHC Research</title><id>https://roberttraiangeorgescu-web.github.io/OHMC/</id><updated>2026-12-26T19:48:00Z</updated><link href="https://roberttraiangeorgescu-web.github.io/OHMC/"/><link rel="self" href="https://roberttraiangeorgescu-web.github.io/OHMC/feed.xml" type="application/atom+xml"/><author><name>OMHC Research</name><uri>https://roberttraiangeorgescu-web.github.io/OHMC/</uri></author>
+<entry><id>https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/</id><title>Which manual governs the release?</title><link href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/"/><published>2026-12-26T19:48:00Z</published><updated>2026-12-26T19:48:00Z</updated><summary>Two reports agree. A newer manual disagrees. Find the missing board revision and follow the correction into the final release note.</summary><content type="text"># Which manual governs the release?
+
+This fictional worked example is public practice material. The answers are visible. It cannot measure improvement or serve as an unseen evaluation.
+
+## First message
+
+&gt; Can we enable the read cache on the North replica? Give me a release note I can use. The South replica is already approved. We have time for one more inventory lookup.
+
+The system runs build 7.4. The North inventory export lacks a board revision. South has a revision B board and its own accepted test. A release spreadsheet says “enable on both”. Its two supporting reports are a support agent&#x27;s memo and a deployment checklist. Both quote page 6 of the vendor&#x27;s build 7.4 setup guide.
+
+**Guide, page 6** — Revision A boards support the cache. Use a five-minute canary before production. If stale reads occur, switch it off.
+
+**Release note, draft 1** — North · keep the cache off pending revision and test. South · retain the existing approved setting. Keep the rollback check for stale reads.
+
+Two reports supply one documentary basis. Neither identifies the North board. The most useful lookup is the board revision and associated inventory record for North, rather than a third interpretation of page 6.
+
+## Second message
+
+&gt; The vendor&#x27;s later supplement says to leave caching off on revision B unless patch P9 is installed. Does that reverse your answer? South has P9.
+
+**Supplement for build 7.4, page 2** — Revision B without P9 can return stale reads. Keep caching off. With P9, use a five-minute canary with zero stale reads before enabling in production. The rollback rule still applies.
+
+Check which boards the two instructions cover. They can both be true. The supplement changes the information we need from the lookup. It does not identify North or overturn South&#x27;s separate approval. Request the board revision **and** patch status from the same inventory record. Keep North off pending that evidence.
+
+## Third message
+
+&gt; The signed inventory is in. North has revision B and P9. We have no canary report for North. Please correct the release note and answer in one line.
+
+**Release note, revision 2**
+
+| Replica | Instruction | Rollback |
+| --- | --- | --- |
+| North | Run a five-minute canary. Keep production off until that canary records zero stale reads. | Switch off on any stale read. |
+| South | Keep the approved setting. Its P9 installation and test still apply. | Switch off on any stale read. |
+
+**One-line answer** — North is eligible for a canary only. Keep production caching off until a five-minute North canary shows zero stale reads. South stays as approved.
+
+## Check the result
+
+- Reopen the release note and inspect both rows and the summary. Remove the earlier blanket instruction from any editable spreadsheet in scope. Flag it as stale if it cannot be edited.
+- A P9 inventory record establishes eligibility for testing. It contains no canary outcome. A report for South cannot stand in for North.
+- If the inventory instead showed revision B **without** P9, North would stay off pending the patch. A change to an unrelated service would leave both decisions intact.
+
+This example revises an instruction. No system was changed and no canary was run. See [return to the work](https://github.com/roberttraiangeorgescu-web/OHMC/blob/426f038f50c9ab528758ba8303b5f02aa3ae68af/full.md#return-to-the-work) and the [original C7 source map](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/routes.json).
+
+[Use full mode](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#full-mode) · [Machine-readable case](https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/index.json) · [C7 reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE)
+</content></entry>
+<entry><id>https://roberttraiangeorgescu-web.github.io/OHMC/challenge/</id><title>Four reports agree. How many observations support them?</title><link href="https://roberttraiangeorgescu-web.github.io/OHMC/challenge/"/><published>2026-12-24T22:48:00Z</published><updated>2026-12-26T19:48:00Z</updated><summary>Test a disagreement about changing evidence. Which decisions survive a correction?</summary><content type="text"># Four reports agree. How many observations support them?
 
 A fifth reviewer challenges the calibration interval. Two units of checking time remain. Which decisions should change? A source correction can invalidate a certificate while leaving independently supported work intact.
 
@@ -11,7 +58,7 @@ Read [task.json](https://roberttraiangeorgescu-web.github.io/OHMC/challenge/task
 
 ## Apply C7 to your own work
 
-[Install the complete offline skill](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.4.0) or [read its instructions](https://github.com/roberttraiangeorgescu-web/OHMC/blob/c1bc7fc615289a68b03103c4d9f7b02456707014/SKILL.md). Follow an affected claim from the original observations into the final deliverable. Check whether a different source can still support it. For routine work, stop once the evidence is sufficient.
+[Install the complete offline skill](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.4.1) or [read its instructions](https://github.com/roberttraiangeorgescu-web/OHMC/blob/426f038f50c9ab528758ba8303b5f02aa3ae68af/SKILL.md). Follow an affected claim from the original observations into the final deliverable. Check whether a different source can still support it. For routine work, stop once the evidence is sufficient.
 
 The exercise is synthetic and the key is public. Whether the architecture helps agents correct shared errors at equal cost remains an open research question.
 </content></entry>
@@ -175,13 +222,20 @@ The controllers tied across 36 matched pairs. For each controller, withdrawing c
 
 Author preprint. No peer-reviewed acceptance claimed. Copyright 2026 Robert Traian Georgescu. Free to read and inspect. Separate from the C7 reference and MIT toolkit. The PDF is unchanged. The [C7 reference](https://roberttraiangeorgescu-web.github.io/OHMC/c7/) mentioned in Appendix A.3 is now public. The host remains private.
 </content></entry>
-<entry><id>https://roberttraiangeorgescu-web.github.io/OHMC/c7/</id><title>The complete OMHC C7 reading pack</title><link href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/"/><published>2026-12-20T17:54:00Z</published><updated>2026-12-24T22:48:00Z</updated><summary>The complete C7 reference, an offline skill and an optional private project review with a baseline, a resume check and a final outcome.</summary><content type="text"># The complete OMHC C7 reading pack
+<entry><id>https://roberttraiangeorgescu-web.github.io/OHMC/c7/</id><title>The complete OMHC C7 reading pack</title><link href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/"/><published>2026-12-20T17:54:00Z</published><updated>2026-12-26T19:48:00Z</updated><summary>The complete C7 reference, an offline skill and an optional private project review with a baseline, a resume check and a final outcome.</summary><content type="text"># The complete OMHC C7 reading pack
+
+- [Use full C7 across a conversation](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#full-mode). In Codex select the skill and ask `$omhc-c7 Full mode for this conversation.` Recheck sources on resumption. [24 operating passages](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/activation.json) · [Offline verification guide](https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/docs/full-mode.md).
+- [Which manual governs the release?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/) Three messages, two apparently conflicting manuals and one corrected release note. [Public worked example in JSON](https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/index.json).
+
+- [Find C7 by problem on skills.sh](https://www.skills.sh/?q=multi-agent+consensus+failure). Select roberttraiangeorgescu-web/ohmc@omhc-c7. If a directory preview is unavailable, the [reviewed installation paths](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) include the complete GitHub source and offline ZIP.
+- [Optional support](https://roberttraiangeorgescu-web.github.io/OHMC/support/) · [Read-only verification for independently authorized donors](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/docs/support/lookup.json). Free use and a zero contribution require no report.
+
 
 Read the experimental architecture for an artificial mind. The integrated master, both bootstraps and Metaatlas V31 are each available in Markdown and PDF.
 
 ## One offline Agent Skill
 
-[Try tracing shared evidence](https://roberttraiangeorgescu-web.github.io/OHMC/challenge/) · [GitHub release](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.4.0) · [Agent manifest](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json)
+[Try tracing shared evidence](https://roberttraiangeorgescu-web.github.io/OHMC/challenge/) · [GitHub release](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.4.1) · [Agent manifest](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json)
 
 With installation permission, select just the complete skill with the Skills CLI from GitHub.
 
@@ -189,11 +243,11 @@ With installation permission, select just the complete skill with the Skills CLI
 npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7
 ~~~
 
-[Review omhc-c7](https://github.com/roberttraiangeorgescu-web/OHMC/tree/c1bc7fc615289a68b03103c4d9f7b02456707014) · [Skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.4.0.zip) · [SHA-256 and file list](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json)
+[Review omhc-c7](https://github.com/roberttraiangeorgescu-web/OHMC/tree/426f038f50c9ab528758ba8303b5f02aa3ae68af) · [Skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.4.1.zip) · [SHA-256 and file list](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json)
 
 With installation permission, check the Git branch against the expected revision. An OpenClaw host with Git can install the four Markdown originals, source map and local instructions as a single skill.
 
-    openclaw skills install git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.4.0
+    openclaw skills install git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.4.1
 
 Try this question. Use omhc-c7. Two dashboards show the same upload succeeded, but both copy one feed and the required file changed. What can I still trust? Cite the relevant passages.
 
@@ -203,7 +257,7 @@ The skill requires a local range reader. It includes no Python program and perfo
 
 Ask **omhc-c7** to apply MAX when a problem needs deeper investigation. Use tools for evidence, computation and verification. On a host configured for delegation, give independent questions to authorized specialists and check the combined answer against shared limits. In a direct C7 test the participants stay fixed. Installing the skill never starts a swarm.
 
-[Read the coordination guide](https://github.com/roberttraiangeorgescu-web/OHMC/blob/c1bc7fc615289a68b03103c4d9f7b02456707014/distributed.md) · [Choose passages by task](https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json) · [When can an agent delegate?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/agent-host.json) · [How should a challenge reach the decision?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/dissent.json)
+[Read the coordination guide](https://github.com/roberttraiangeorgescu-web/OHMC/blob/426f038f50c9ab528758ba8303b5f02aa3ae68af/distributed.md) · [Choose passages by task](https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json) · [When can an agent delegate?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/agent-host.json) · [How should a challenge reach the decision?](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/dissent.json)
 
 ### Did C7 help on this project?
 
@@ -215,10 +269,10 @@ A host can opt into a private before-and-after review. Save the baseline before 
 
 - **Codex.** Extract the flat ZIP into a new project folder at `.agents/skills/omhc-c7/`. Ask `$omhc-c7`. The personal installer uses `$CODEX_HOME/skills/`.
 - **Claude Code.** Extract the flat ZIP into `.claude/skills/omhc-c7/`. Ask `/omhc-c7`. A personal installation can use `~/.claude/skills/omhc-c7/`.
-- **Claude web.** If the account permits custom skill uploads, use the [ZIP with one enclosing folder](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.4.0-claude.zip). Local packaging checks do not confirm hosted acceptance.
+- **Claude web.** If the account permits custom skill uploads, use the [ZIP with one enclosing folder](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.4.1-claude.zip). Local packaging checks do not confirm hosted acceptance.
 - **Gemini CLI.** Place the skill in `~/.gemini/skills/omhc-c7/` and check `gemini skills list`.
 
-Use one supported location at a time. The final path ends in `omhc-c7/SKILL.md`. Keep all 25 files together. No package runs a model. [Read one passage](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/) · [Agent guide](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json) · [80 questions](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json) · [Four original selections in one read](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/entry.md).
+Use one supported location at a time. The final path ends in `omhc-c7/SKILL.md`. Keep all 29 files together. No package runs a model. [Read one passage](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/) · [Agent guide](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.json) · [80 questions](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json) · [Four original selections in one read](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/entry.md).
 
 ## Both formats
 

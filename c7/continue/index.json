@@ -1,0 +1,73 @@
+{
+  "format": "omhc-c7-worked-example/1",
+  "version": "1.4.1",
+  "title": "Which manual governs the release?",
+  "html": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/",
+  "markdown": {
+    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/index.md",
+    "bytes": 3793,
+    "sha256": "342f57001c897a6f1d7e71faf306cdbf92faa5c0c0e33f8164444aad2cf95ef8"
+  },
+  "fictional": true,
+  "unseen_evaluation": false,
+  "answers_visible": true,
+  "executes_actions": false,
+  "authority": "none",
+  "cost": 0,
+  "steps": [
+    {
+      "step": 1,
+      "facts": [
+        "Build 7.4",
+        "North board revision unknown",
+        "South revision B with its own accepted test"
+      ],
+      "claims": [
+        {
+          "id": "memo",
+          "source": "guide-6"
+        },
+        {
+          "id": "checklist",
+          "source": "guide-6"
+        }
+      ],
+      "document": {
+        "id": "guide-6",
+        "applies": "Revision A",
+        "text": "Use a five-minute canary. Switch off on stale reads."
+      },
+      "decision": "Hold North production off. Keep the approved South setting. Look up North revision."
+    },
+    {
+      "step": 2,
+      "facts": [
+        "South P9 confirmed",
+        "North board revision still unknown"
+      ],
+      "document": {
+        "id": "supplement-2",
+        "applies": "Revision B",
+        "text": "Keep off without P9. With P9 require a five-minute canary with zero stale reads before production."
+      },
+      "decision": "Keep North off. Check revision and patch status in the same inventory record. Retain the independent South approval."
+    },
+    {
+      "step": 3,
+      "facts": [
+        "North revision B confirmed",
+        "North P9 confirmed",
+        "North canary result missing"
+      ],
+      "decision": "Run a North canary. North production stays off until a five-minute North canary shows zero stale reads. Keep South approved. Switch off on any stale read."
+    }
+  ],
+  "unchanged": "South has its own test. Keep its approved setting and rollback rule.",
+  "unresolved": "North canary result",
+  "controls": [
+    "A revision B board without P9 stays off pending the patch.",
+    "An unrelated change does not reopen either decision."
+  ],
+  "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#full-mode",
+  "reference": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE"
+}

@@ -1,7 +1,7 @@
 {
   "format": "omhc-shared-evidence/1",
   "id": "omhc-shared-evidence-1",
-  "edition": "1.4.0",
+  "edition": "1.4.1",
   "title": "Four reports agree. How many observations support them?",
   "purpose": "Practice tracing correlated evidence, selective revalidation and the cost of the next check.",
   "public_practice": true,
@@ -49,5 +49,5 @@
     }
   ],
   "skill": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
-  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/c1bc7fc615289a68b03103c4d9f7b02456707014/LICENSE"
+  "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/426f038f50c9ab528758ba8303b5f02aa3ae68af/LICENSE"
 }

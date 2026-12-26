@@ -4,3 +4,4 @@ LICENSE -text
 *.txt -text
 *.jsonl -text
 *.tsv -text
+*.yaml -text

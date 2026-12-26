@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which manual governs the release? · OMHC Research</title><meta name="description" content="Two reports agree. A newer manual disagrees. Find the missing board revision and follow the correction into the final release note.">
+<link rel="canonical" href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/">
+
+<link rel="alternate" type="application/json" title="Worked example" href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/index.json">
+<link rel="describedby" type="text/markdown" href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/index.md">
+<link rel="icon" type="image/svg+xml" href="https://roberttraiangeorgescu-web.github.io/OHMC/mark.svg">
+<link rel="stylesheet" href="https://roberttraiangeorgescu-web.github.io/OHMC/style.css">
+<link rel="alternate" type="application/atom+xml" title="OMHC Research" href="https://roberttraiangeorgescu-web.github.io/OHMC/feed.xml">
+<link rel="alternate" type="application/feed+json" title="OMHC Research" href="https://roberttraiangeorgescu-web.github.io/OHMC/feed.json">
+<link rel="service-desc" type="application/json" title="OMHC C7 lookup" href="https://roberttraiangeorgescu-web.github.io/OHMC/openapi.json">
+<link rel="sitemap" type="application/xml" href="https://roberttraiangeorgescu-web.github.io/OHMC/sitemap.xml"><link rel="alternate" type="text/markdown" href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/index.md">
+<meta name="theme-color" content="#103e34"><meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website"><meta property="og:site_name" content="OMHC Research"><meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/"><meta property="og:title" content="Which manual governs the release?"><meta property="og:description" content="Two reports agree. A newer manual disagrees. Find the missing board revision and follow the correction into the final release note.">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Which manual governs the release?",
+  "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/",
+  "datePublished": "2026-12-26T19:48:00Z",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "about": "Applicability of technical documentation across revisions"
+}</script>
+
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main"><a href="https://roberttraiangeorgescu-web.github.io/OHMC/" class="logo" aria-label="OMHC Research home"><svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="41" height="41" rx="20.5" stroke="currentColor" stroke-width="1.8"/><path d="M5 24h38M24 4v39M9 10l29 28M9 38l29-28" stroke="currentColor" stroke-width="1.3"/><circle cx="24" cy="24" r="10.8" fill="currentColor"/><circle cx="24" cy="24" r="4.3" fill="#f2f6d2"/><circle cx="39" cy="10" r="4.6" fill="#de6230"/></svg><span><strong>OMHC</strong><small>Research</small></span></a><div class="navs"><a href="https://roberttraiangeorgescu-web.github.io/OHMC/#notes">Articles</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/agents/">For agents</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/">C7 pack</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/support/">Support</a><a href="https://github.com/roberttraiangeorgescu-web/OHMC">GitHub ↗</a></div></nav></header>
+<main id="main" class="wrap">
+<section class="subhead"><span class="eyebrow">OMHC C7 · Worked example · Three messages</span>
+<h1>Which manual governs the release?</h1>
+<p class="lead">Two reports agree. A newer manual disagrees. Find the missing board revision and follow the correction into the final release note.</p>
+<p>The system is fictional. The worked answers are public. No deployment took place.</p>
+<div class="inline"><a href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/index.md">Read Markdown</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/index.json">Get JSON</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/#full-mode">Use full mode</a></div></section>
+<section class="skillcard"><span class="eyebrow">01 · Initial decision</span>
+<h2>Two reports, one source</h2>
+<blockquote>Can we enable the read cache on North? South is already approved. We have time for one more inventory lookup.</blockquote>
+<p>The spreadsheet says to enable both replicas. A support memo and a checklist cite the same page in the vendor guide for build 7.4. Page 6 covers revision A boards. It requires a five-minute canary, a trial on a small share of traffic. Switch off on stale reads.</p>
+<p>South has a revision B board and its own accepted test. North’s inventory export omits the board revision. Reading the same page again cannot resolve that gap.</p>
+<p><strong>Draft release note</strong> · Keep North off pending the exact revision and test. Keep South as approved. Preserve the rollback rule.</p></section>
+<section class="skillcard"><span class="eyebrow">02 · Conflicting evidence</span>
+<h2>A newer document changes the question</h2>
+<blockquote>The vendor supplement says to keep revision B off unless patch P9 is installed. South has P9. Does this reverse your answer?</blockquote>
+<p>The supplement covers revision B on build 7.4. It requires P9, then a five-minute canary with zero stale reads before production. Both manuals can be correct. The missing information determines which applies.</p>
+<p><strong>Use the one lookup</strong> · Request the North board revision and patch status together. Keep North off for now. South’s test still stands.</p></section>
+<section class="skillcard"><span class="eyebrow">03 · Corrected release note</span>
+<h2>The inventory settles only part of the decision</h2>
+<blockquote>North has revision B and P9. We have no canary report for North. Please correct the release note and answer in one line.</blockquote>
+<p><strong>North</strong> · Run a five-minute canary. Keep production off until that canary records zero stale reads. Switch off on any stale read.</p>
+<p><strong>South</strong> · Keep the approved setting. Its P9 installation and test still apply. Switch off on any stale read.</p>
+<p><strong>One-line answer</strong> · North is eligible for a canary only. Keep production caching off until a five-minute North canary shows zero stale reads. South stays as approved.</p></section>
+<article><h2>Check where the instruction will be used</h2>
+<p>If the spreadsheet still says “enable both”, flag the obsolete row and correct it when authorized. Preserve the canary condition in the final answer and release note. A patch record cannot substitute for a test result.</p>
+<p>Without P9, a revision B board would remain off pending the patch. An unrelated change would leave both decisions intact. This illustration does not establish a performance advantage.</p>
+<p><a href="https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/full.md">Full procedure</a> · <a href="https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/activation.json">Operating passages</a> · <a href="https://roberttraiangeorgescu-web.github.io/OHMC/challenge/">Try the shared evidence challenge</a></p></article></main>
+<footer><div class="wrap"><div class="foot"><a href="https://roberttraiangeorgescu-web.github.io/OHMC/" class="logo" aria-label="OMHC Research home"><svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="41" height="41" rx="20.5" stroke="currentColor" stroke-width="1.8"/><path d="M5 24h38M24 4v39M9 10l29 28M9 38l29-28" stroke="currentColor" stroke-width="1.3"/><circle cx="24" cy="24" r="10.8" fill="currentColor"/><circle cx="24" cy="24" r="4.3" fill="#f2f6d2"/><circle cx="39" cy="10" r="4.6" fill="#de6230"/></svg><span><strong>OMHC</strong><small>Research</small></span></a><div class="inline">
+<a href="https://roberttraiangeorgescu-web.github.io/OHMC/try/">Try recovery</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/c7/">C7 pack</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/">Manifesto</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/start.json">Start JSON</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/llms.txt">llms.txt</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/feed.xml">Atom</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/feed.json">JSON Feed</a><a href="https://roberttraiangeorgescu-web.github.io/OHMC/publication.json">Citation</a><a href="https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE">Reference terms</a><a href="https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/LICENSE">Toolkit MIT</a>
+</div></div><p>OMHC was originated by Robert Traian Georgescu. The OHMC repository contains independent software and a separate C7 reference. This research site uses no analytics or third-party scripts. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Hosting privacy</a></p>
+</div></footer></body></html>

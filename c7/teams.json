@@ -1,8 +1,8 @@
 {
   "format": "omhc-distributed-guide/1",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "source_revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
-  "skill_revision": "c1bc7fc615289a68b03103c4d9f7b02456707014",
+  "skill_revision": "426f038f50c9ab528758ba8303b5f02aa3ae68af",
   "purpose": "Choose the C7 source passages for one agent, a fixed team or an authorized multi-agent host.",
   "authority": "none",
   "cost": 0,
@@ -15,8 +15,8 @@
   "measured_collective_advantage": "unestablished",
   "guide": {
     "url": "https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/distributed.md",
-    "bytes": 6476,
-    "sha256": "be99fb7646eded69ca7976f94c71c3298225524a577f4d14cc372463cd9cd447"
+    "bytes": 8404,
+    "sha256": "eeb5249be6ff53b4b1f583a130f8fd527118c6bdf9e6faf2daa2c56df3e77833"
   },
   "html": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#teams",
   "reader": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/index.html",

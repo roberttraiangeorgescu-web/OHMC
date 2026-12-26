@@ -3,10 +3,10 @@
   "skills": [
     {
       "name": "omhc-c7",
-      "description": "Recheck a long-running research or engineering project when evidence changes, agents disagree, or several reports may share one faulty source. Trace dependencies, investigate multi-agent consensus failures, preserve valid work and choose the next check under a limited budget. Use also for OMHC C7 (OHMC), its Master, native or MAX bootstrap, Metaatlas V31 and optional project reviews.",
+      "description": "Use OMHC C7 (OHMC), full C7 or MAX for research and engineering decisions, conflicting technical documentation, changing evidence and multi-agent consensus failures. Trace shared sources, check which version applies, resume long-running work and correct affected deliverables. Includes the Master, native bootstrap, MAX Frontier and Metaatlas V31.",
       "type": "archive",
-      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.4.0.zip",
-      "digest": "sha256:f165a893914bd86777a38d7c88273f68c54b6f2e2e50f69ee1f99d4509ae002f"
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.4.1.zip",
+      "digest": "sha256:8a1e2e6d373104ffba47b5b83ba313c636f6c3171c02c50749002812a69e4abd"
     },
     {
       "name": "omhc-decide",

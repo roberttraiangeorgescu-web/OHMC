@@ -8,6 +8,6 @@ Read [task.json](https://roberttraiangeorgescu-web.github.io/OHMC/challenge/task
 
 ## Apply C7 to your own work
 
-[Install the complete offline skill](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.4.0) or [read its instructions](https://github.com/roberttraiangeorgescu-web/OHMC/blob/c1bc7fc615289a68b03103c4d9f7b02456707014/SKILL.md). Follow an affected claim from the original observations into the final deliverable. Check whether a different source can still support it. For routine work, stop once the evidence is sufficient.
+[Install the complete offline skill](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.4.1) or [read its instructions](https://github.com/roberttraiangeorgescu-web/OHMC/blob/426f038f50c9ab528758ba8303b5f02aa3ae68af/SKILL.md). Follow an affected claim from the original observations into the final deliverable. Check whether a different source can still support it. For routine work, stop once the evidence is sufficient.
 
 The exercise is synthetic and the key is public. Whether the architecture helps agents correct shared errors at equal cost remains an open research question.

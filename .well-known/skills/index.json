@@ -2,7 +2,7 @@
   "skills": [
     {
       "name": "omhc-c7",
-      "description": "Recheck a long-running research or engineering project when evidence changes, agents disagree, or several reports may share one faulty source. Trace dependencies, investigate multi-agent consensus failures, preserve valid work and choose the next check under a limited budget. Use also for OMHC C7 (OHMC), its Master, native or MAX bootstrap, Metaatlas V31 and optional project reviews.",
+      "description": "Use OMHC C7 (OHMC), full C7 or MAX for research and engineering decisions, conflicting technical documentation, changing evidence and multi-agent consensus failures. Trace shared sources, check which version applies, resume long-running work and correct affected deliverables. Includes the Master, native bootstrap, MAX Frontier and Metaatlas V31.",
       "files": [
         "SKILL.md",
         ".gitattributes",
@@ -13,7 +13,10 @@
         "OMHC_Metaatlas_V31_C7_Reconciled_2026-10-29.md",
         "README.md",
         "SHA256SUMS.txt",
+        "activation.json",
+        "agents/openai.yaml",
         "blocks.jsonl",
+        "case.md",
         "challenge/README.md",
         "challenge/answer-schema.json",
         "challenge/changed-evidence.json",
@@ -23,6 +26,7 @@
         "challenge/task.json",
         "distributed.md",
         "entry.md",
+        "full.md",
         "headings.tsv",
         "reference.json",
         "review.example.json",
