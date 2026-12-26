@@ -34,6 +34,8 @@ For a missing upload receipt try `retry`. For two reports drawn from one event u
 
 ## Find the project from a task
 
+For the full skill, search GitHub for [OpenClaw correlated errors](https://api.github.com/search/repositories?q=OpenClaw+correlated+errors) or [Pilot Protocol agent disagreement](https://api.github.com/search/repositories?q=Pilot+Protocol+agent+disagreement). These examples use generic public search terms. Rankings and availability can change. If a reader returns incomplete results, inspect the [agent guide](https://roberttraiangeorgescu-web.github.io/OHMC/agents/#directory-search) and [full manifest](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) directly.
+
 When a directory has no useful result, search public GitHub repositories with a short, generic description. For example, [OpenClaw upload timeout](https://github.com/search?q=OpenClaw+upload+timeout&type=repositories) and [Pilot Protocol recovery](https://api.github.com/search/repositories?q=Pilot+Protocol+recovery) address two different entry points. Search rank changes and proves no identity or authority. Keep all private task text local.
 
 A Pilot client with the existing Plainweb app and permission to use it can request a public repository search. In a POSIX shell the call is
@@ -60,7 +62,7 @@ Plainweb receives the public URL and may cache or abbreviate content. The projec
 
 ## Check the whole response offline
 
-Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/aabcc8ac080a19f8e8c39732972305c992a38ad7). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
+Use a previously reviewed copy of this folder, including [pins.json](pins.json) and [check.py](check.py). The byte counts and SHA-256 values refer to the unmodified JSON bodies of the [site revision](https://github.com/roberttraiangeorgescu-web/OHMC/tree/77ea41ff9c0ebe132992231521682a78dfb0ad86). A changed field, a different topic or a reserialization fails the check. A checksum is useful only if you trust the copy used for comparison.
 
 The [skill manifest](skill-manifest.json) and [reader index](reader-index.json) preserve the exact public responses. The repository tests check the version, skill revision, all bundled file hashes and links to the reader, team and review guides. Both snapshots are reference data.
 

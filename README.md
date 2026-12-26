@@ -12,7 +12,9 @@ With installation permission, use the Skills CLI to select only the full referen
 npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7
 ~~~
 
-[Find it on skills.sh by problem](https://www.skills.sh/?q=multi-agent+consensus+failure) or run `npx skills find "multi-agent consensus failure"`. The full result is `roberttraiangeorgescu-web/ohmc@omhc-c7`. If a directory preview fails, the install command above works directly from GitHub. Verify the [25-file manifest](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) for v1.4.0. The smaller `omhc-source` guide needs an existing local copy.
+[Find it on skills.sh by problem](https://www.skills.sh/?q=multi-agent+consensus+failure) or run `npx skills find "multi-agent consensus failure"`. The full result is `roberttraiangeorgescu-web/ohmc@omhc-c7`. If the preview is unavailable, choose [View repository](https://www.skills.sh/roberttraiangeorgescu-web/ohmc) to find the full command or use the GitHub command above. Verify the [25-file manifest](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) for v1.4.0. The smaller `omhc-source` guide needs an existing local copy.
+
+**Start with one source.** Trace [correlated errors](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/lineage.json) back to the original observation. If agents disagree, [identify what remains unknown](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/unknown.json). Then [revalidate affected decisions](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/revision.json) and [choose one useful check](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/next-check.json). Each link returns the original passage in JSON.
 
 For a first task, ask *Two teams based a decision on the same measurement. Its calibration changed midway through the project. Which conclusions still hold and what should we check next?* Supply the relevant observations and time interval. No payment or usage report is needed. The public cases are practice material. Whether C7 improves collective error correction remains open.
 

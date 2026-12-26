@@ -4,6 +4,7 @@
 
 ## Recheck decisions when evidence changes
 
+- Investigate [correlated errors](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/lineage.json) or [agent disagreement](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/unknown.json). When evidence changes, [revalidate decisions](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/revision.json) and [choose the next check](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/next-check.json). These links return source text in JSON.
 - [Search by problem](https://www.skills.sh/?q=multi-agent+consensus+failure). Full result roberttraiangeorgescu-web/ohmc@omhc-c7. If the preview fails, use the GitHub source below.
 - [Verification guide for independently authorized donors](docs/support/lookup.json). The guide never initiates a transfer.
 
