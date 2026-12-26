@@ -1,6 +1,6 @@
 {
   "format": "omhc-public-editions/1",
-  "siteCommit": "d35f28c66d28d8713d789bd57ad54e5b76ef90ee",
+  "siteCommit": "aabcc8ac080a19f8e8c39732972305c992a38ad7",
   "referenceRevision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
   "readingPack": {
     "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/",
@@ -122,8 +122,8 @@
   },
   "start": {
     "url": "https://roberttraiangeorgescu-web.github.io/OHMC/start.json",
-    "bytes": 4823,
-    "sha256": "4f7c3e636e473e65bea8cebd5b8c2fac06ef0b241738fffc1b60857f0e966b6e"
+    "bytes": 5595,
+    "sha256": "65dc711028ea9404fd375684df6b9a7e6d9a1fbac9b7b090a2b07ece28a4dcd3"
   },
   "firstUse": {
     "url": "https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json",

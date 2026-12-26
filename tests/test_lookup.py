@@ -157,6 +157,9 @@ class Lookup(unittest.TestCase):
         listed = [s for group in cfg["groupings"] for s in group["skills"]]
         full = INDEX["knowledge"]["referenceSkill"]
         self.assertEqual(cfg["groupings"][0]["skills"], [full["name"]])
+        source = next(group for group in cfg["groupings"] if "omhc-source" in group["skills"])
+        self.assertIn(" ".join(full["installArgv"]), source["description"])
+        self.assertEqual(source["skills"], ["omhc-source"])
         self.assertCountEqual(listed, [full["name"]] + [s["name"] for s in INDEX["skills"]])
         self.assertEqual(len(set(listed)), 5)
         self.assertEqual(full["challenge"], INDEX["web"]["sharedEvidence"])

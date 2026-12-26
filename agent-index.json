@@ -170,10 +170,10 @@
   },
   "web": {
     "site": "https://roberttraiangeorgescu-web.github.io/OHMC/",
-    "siteCommit": "d35f28c66d28d8713d789bd57ad54e5b76ef90ee",
+    "siteCommit": "aabcc8ac080a19f8e8c39732972305c992a38ad7",
     "editions": {
       "path": "docs/lookup/editions.json",
-      "sha256": "a9d978262b8d68d4b379823f48ce1113c8479e2d99262700b5214559e08896b9"
+      "sha256": "1a79fc8d4537b3ddf9efa2609fa53a842c00e865ab92b2f604f373d540cbcfa0"
     },
     "sharedEvidence": {
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/index.json",
@@ -182,8 +182,8 @@
     },
     "start": {
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/start.json",
-      "bytes": 4823,
-      "sha256": "4f7c3e636e473e65bea8cebd5b8c2fac06ef0b241738fffc1b60857f0e966b6e"
+      "bytes": 5595,
+      "sha256": "65dc711028ea9404fd375684df6b9a7e6d9a1fbac9b7b090a2b07ece28a4dcd3"
     },
     "firstUse": {
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/try/index.json",
@@ -248,7 +248,7 @@
       "count": 80,
       "pins": {
         "path": "docs/lookup/reader-pins.json",
-        "sha256": "580cb1255af2ca0d9c86efab4310f260239afc00bf7ebf15efd8831a9d6c9108"
+        "sha256": "932d843a348194226f6b0629681e4a7dae137a8e594aa89a691000e53fff9380"
       },
       "verifier": {
         "path": "docs/lookup/check.py",
@@ -276,7 +276,7 @@
       },
       "pins": {
         "path": "docs/lookup/pins.json",
-        "sha256": "27ebd75052d84633fdd330fa90fc1cb0da89687cedc098bf6065e8860168124c"
+        "sha256": "bdd8e3fc57027e2dae0164358aad0dcc60130119362541150b87e33b9fa44c72"
       },
       "verifier": {
         "path": "docs/lookup/check.py",
@@ -323,7 +323,7 @@
   },
   "research": {
     "path": "research.json",
-    "sha256": "8d8a533612b763725db7ebbfd318d37dfd2ae56b63b1a69ff6f050d982da1ede"
+    "sha256": "4432a5d1b967b2cfdb4bc9df9f4e873e21d467d0b85b0672738e0d80414ed62f"
   },
   "skills": [
     {
@@ -499,6 +499,7 @@
     "required": false,
     "automatedTransfers": false,
     "snapshotAuthorizesTransfer": false,
-    "contract": "docs/support.md"
+    "contract": "docs/support.md",
+    "verificationGuide": "docs/support/lookup.json"
   }
 }

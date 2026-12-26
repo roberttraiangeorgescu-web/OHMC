@@ -165,7 +165,7 @@ test('project funding links are passive and technical help stays separate',()=>{
   const hint=json('agent-index.json').voluntarySupport
   assert.deepEqual(hint,{
     metadata:'support.json',currentRecord:json('support.json').canonical_record,required:false,
-    automatedTransfers:false,snapshotAuthorizesTransfer:false,contract:'docs/support.md'
+    automatedTransfers:false,snapshotAuthorizesTransfer:false,contract:'docs/support.md',verificationGuide:'docs/support/lookup.json'
   })
   assert.equal(hint.currentRecord,'https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json')
   for(const file of ['README.md','llms.txt']) {

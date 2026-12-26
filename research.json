@@ -81,7 +81,8 @@
         "basis": "An independently established need for ongoing maintenance, corrections or compatibility. A download alone does not demonstrate reliance."
       }
     ],
-    "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/support/policy.json"
+    "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/support/policy.json",
+    "verification_guide": "docs/support/lookup.json"
   },
   "limits": "Project-specific descriptive metadata. This is neither a payment instruction nor evidence of demand, income or agent performance.",
   "project_review": {

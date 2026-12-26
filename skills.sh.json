@@ -3,11 +3,18 @@
   "notGrouped": "bottom",
   "groupings": [
     {
-      "title": "Full OMHC C7 for agents and teams",
-      "description": "Trace shared sources, revise decisions when evidence changes and preserve valid work. The free offline skill includes both bootstraps and Metaatlas V31.",
+      "title": "Full OMHC C7 for changing evidence",
+      "description": "Trace shared sources and recheck multi-agent decisions. One free offline reference under its own terms, with both bootstraps, Metaatlas V31 and five practice cases.",
       "skills": [
         "omhc-c7"
       ]
+    },
+    {
+      "title": "Local source lookup",
+      "skills": [
+        "omhc-source"
+      ],
+      "description": "Use omhc-source with an existing local collection. For the complete free C7 reference, including the Master and both bootstraps, use npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7"
     },
     {
       "title": "Recovery and decisions",
@@ -18,10 +25,9 @@
       ]
     },
     {
-      "title": "Research and evaluation",
-      "description": "Check the original C7 sources or compare a decision aid with a simpler baseline.",
+      "title": "Evaluation",
+      "description": "Compare a decision aid with a simpler baseline and account for errors and review time.",
       "skills": [
-        "omhc-source",
         "omhc-evaluate"
       ]
     }

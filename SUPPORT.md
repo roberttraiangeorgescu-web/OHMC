@@ -2,6 +2,10 @@
 
 **The [full C7 reference](https://github.com/roberttraiangeorgescu-web/OHMC/tree/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5) and the [Field Test toolkit](README.md) are free.** No account, donation, report or response is needed. The required and default amounts are both zero. For setup or errors, see [technical help](.github/SUPPORT.md).
 
+[Bank and crypto details](#public-receiving-details) · [Current JSON record](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json) · [Verification guide for software](docs/support/lookup.json)
+
+**Already authorized to contribute?** Check the current recipient details and your own giving policy, then use one confirmed route through your bank or wallet. There is no checkout or automatic collection. If the recipient, payment history, permissions, fees or route are uncertain, stop. A contribution of zero is always valid.
+
 ## Help investigate shared errors
 
 Can teams of AI agents detect and correct shared errors when evidence changes while preserving valid work within a fixed budget?
@@ -41,6 +45,8 @@ The two separate rows refer to the [free C7 reference](reference-skills/omhc-c7/
 BTC is a reference. A donor may prefer an equivalent in **any listed cryptocurrency on its exact network** or an **optional bank transfer in a listed currency**. Use a current, independently verified quote. Choose one route. An unlisted token, network or currency has no confirmed route here. For a bank transfer, confirm that the receiving account permits the intended contribution. No automatic exchange is assumed.
 
 Before considering any contribution, check the [verification rules](docs/support.md) and [current machine record](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json). A copy, release or link can be stale. The validity window includes the issue time and excludes the expiry time.
+
+For Revolut, check the [details for the exact currency](https://help.revolut.com/en-RO/help/transfers/inbound-transfers/how-to-receive-money-from-another-bank/what-currency-and-details-to-choose-for-a-top-up-by-transfer/). [Personal accounts](https://www.revolut.com/en-RO/legal/terms/) exclude business use. Confirm account eligibility for the intended purpose before using a bank route.
 
 ## Public receiving details
 

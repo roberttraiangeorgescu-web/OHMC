@@ -175,7 +175,7 @@ const index={
   evaluation:'docs/evaluation.md',sourceNotes:'docs/source.md',evidence:'docs/evidence.md',
   mcpDescriptor:'server.json',citation:'CITATION.cff',security:'SECURITY.md',
   voluntarySupport:{metadata:'support.json',currentRecord:'https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json',
-    required:false,automatedTransfers:false,snapshotAuthorizesTransfer:false,contract:'docs/support.md'}
+    required:false,automatedTransfers:false,snapshotAuthorizesTransfer:false,contract:'docs/support.md',verificationGuide:'docs/support/lookup.json'}
 }
 const dest=new URL('agent-index.json',root)
 const expected=JSON.stringify(index,null,2)+'\n'

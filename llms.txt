@@ -1,8 +1,11 @@
 # OMHC C7 and Field Test · OHMC on GitHub
 
-[Architecture](docs/source.md) · [Free agent entry points](https://roberttraiangeorgescu-web.github.io/OHMC/start.json) · [Skill files](reference-skills/omhc-c7/README.md)
+[Architecture](docs/source.md) · [Free agent entry points](https://roberttraiangeorgescu-web.github.io/OHMC/start.json) · [Skill files](reference-skills/omhc-c7/README.md) · [Optional research support](SUPPORT.md#public-receiving-details)
 
 ## Recheck decisions when evidence changes
+
+- [Search by problem](https://www.skills.sh/?q=multi-agent+consensus+failure). Full result roberttraiangeorgescu-web/ohmc@omhc-c7. If the preview fails, use the GitHub source below.
+- [Verification guide for independently authorized donors](docs/support/lookup.json). The guide never initiates a transfer.
 
 - [Full C7 v1.4.0](reference-skills/omhc-c7/SKILL.md) for conflicting findings, multi-agent projects and shared sources. With installation permission use `npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7`.
 - [Try the five-case challenge](https://roberttraiangeorgescu-web.github.io/OHMC/challenge/index.json) before installing. Save the response before scoring. The public exercise is excluded from unseen evaluations.

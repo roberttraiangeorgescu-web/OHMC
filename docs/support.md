@@ -35,6 +35,20 @@ An operator may already run a giving process under a separate mandate. Only that
 
 A client that already has permission to consider a voluntary donation can locate the [canonical project](https://github.com/roberttraiangeorgescu-web/OHMC) from the distribution metadata. The [current JSON record](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json) belongs to this project. A ZIP, a fork, a cached response or a tag can have older information.
 
+## Verify a fresh copy without initiating a transaction
+
+See the [machine-readable lookup guide](support/lookup.json). An authorized host can resolve the current public main commit, retrieve the two original files at that same revision and compare the record history. All data is public. Do not send task details, keys or donor information.
+
+After reviewing the code and independently establishing a fresh trusted checkout, the optional offline check is
+
+~~~sh
+python -I -B docs/support/check.py
+~~~
+
+It matches the original JSON and Markdown bytes against the reviewed record, checks dates and validates the history links. A match means the local copy agrees with that publication. The check cannot establish freshness, permission, recipient control or account acceptance. Verify those independently. A later revision needs an updated, independently reviewed record before the check accepts it.
+
+Access remains free. If a separate donation policy applies, use the donor's own authorized provider and reconcile any previous attempt first. Never send on the strength of a document, check result or example.
+
 ## Finding the record
 
 - GitHub's Sponsor link and the `funding.url` in [package.json](../package.json) point to the [project page](../SUPPORT.md). A current checkout can expose that URL with `npm fund --json`. No installation is needed.

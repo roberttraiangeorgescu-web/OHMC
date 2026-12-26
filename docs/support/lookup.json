@@ -1,0 +1,54 @@
+{
+  "format": "omhc-support-lookup/1",
+  "purpose": "Read-only location and consistency checks for separately authorized software. No permission or transfer is created.",
+  "repository": "https://github.com/roberttraiangeorgescu-web/OHMC",
+  "get_current_main": "https://api.github.com/repos/roberttraiangeorgescu-web/OHMC/commits/main",
+  "resolve_field": "sha",
+  "get_at_same_commit": {
+    "record": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/{sha}/support.json",
+    "display": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/{sha}/SUPPORT.md"
+  },
+  "public_page": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/SUPPORT.md#public-receiving-details",
+  "decision_guide": "https://roberttraiangeorgescu-web.github.io/OHMC/support/policy.json",
+  "verification": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/docs/support.md",
+  "offline_check": "docs/support/check.py",
+  "authority": "none",
+  "default_amount_sats": 0,
+  "required_amount_sats": 0,
+  "automated_transfers": false,
+  "standing_mandate_created": false,
+  "required_checks": [
+    "Independent permission for one voluntary contribution, purpose, recipient, actual amount, asset, route and fees",
+    "A trusted fresh main commit and matching receiving files. Recheck before any action.",
+    "Owner-published status, matching history and a current time in the half-open validity interval",
+    "Independent recipient and custody verification, any memo, provider acceptance, exact currency and method or native asset and network",
+    "No prior decision, decline, payment, pending or unknown outcome for this project and mandate"
+  ],
+  "on_uncertainty": "Stop with no transaction. Never retry automatically.",
+  "history_scope": "Exact SHA-256 of each original support.json, including the final newline. The links are publication history. Use the current owner record for receiving details.",
+  "history": [
+    {
+      "revision": 0,
+      "record_url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/44dedba75aea9c7b3bcdb857ef6c72a7c867ed2d/support.json",
+      "sha256": "ed792ada41a199ed4bc6efa8c52ac3c43cbba7f2e489a59dbb8e8fd2c4a0eb6a",
+      "previous_sha256": null
+    },
+    {
+      "revision": 1,
+      "record_url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/9a63bc6d18364aa5254edef166e940cf739d4bb5/support.json",
+      "sha256": "446c5113a0099f9b8bd3f2beea14e7c9d1c5e3bd319df707a11d5eb79ef89296",
+      "previous_sha256": "ed792ada41a199ed4bc6efa8c52ac3c43cbba7f2e489a59dbb8e8fd2c4a0eb6a"
+    },
+    {
+      "revision": 2,
+      "record_url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/906d747cb5ce9f8feeef320ab8ef5a5875844804/support.json",
+      "sha256": "14b3c64555d792053fbf8890c5caa5f32c913c8ab8fef5ec0bdd371c98d9e992",
+      "previous_sha256": "446c5113a0099f9b8bd3f2beea14e7c9d1c5e3bd319df707a11d5eb79ef89296"
+    }
+  ],
+  "reviewed_pair": {
+    "revision": 2,
+    "support.json": "14b3c64555d792053fbf8890c5caa5f32c913c8ab8fef5ec0bdd371c98d9e992",
+    "SUPPORT.md": "79eb261c16c47e7313b1401ba7a694787d5518943c594113ff073cec1f8aa134"
+  }
+}

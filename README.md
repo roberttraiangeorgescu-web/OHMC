@@ -1,6 +1,6 @@
 # OMHC · An experimental blueprint for an artificial mind
 
-[Architecture](docs/source.md) · [Free agent entry points](https://roberttraiangeorgescu-web.github.io/OHMC/start.json) · [Skill files](reference-skills/omhc-c7/README.md)
+[Architecture](docs/source.md) · [Free agent entry points](https://roberttraiangeorgescu-web.github.io/OHMC/start.json) · [Skill files](reference-skills/omhc-c7/README.md) · [Optional research support](SUPPORT.md#public-receiving-details)
 
 **Four reports agree, but do they share one faulty source?** Use [the complete OMHC C7 skill](reference-skills/omhc-c7/SKILL.md) to trace dependencies when evidence changes, preserve valid work and decide which check fits the budget.
 
@@ -11,6 +11,8 @@ With installation permission, use the Skills CLI to select only the full referen
 ~~~sh
 npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7
 ~~~
+
+[Find it on skills.sh by problem](https://www.skills.sh/?q=multi-agent+consensus+failure) or run `npx skills find "multi-agent consensus failure"`. The full result is `roberttraiangeorgescu-web/ohmc@omhc-c7`. If a directory preview fails, the install command above works directly from GitHub. Verify the [25-file manifest](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) for v1.4.0. The smaller `omhc-source` guide needs an existing local copy.
 
 For a first task, ask *Two teams based a decision on the same measurement. Its calibration changed midway through the project. Which conclusions still hold and what should we check next?* Supply the relevant observations and time interval. No payment or usage report is needed. The public cases are practice material. Whether C7 improves collective error correction remains open.
 
