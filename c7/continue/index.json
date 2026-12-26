@@ -1,12 +1,12 @@
 {
   "format": "omhc-c7-worked-example/1",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "title": "Which manual governs the release?",
   "html": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/",
   "markdown": {
     "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/index.md",
     "bytes": 3793,
-    "sha256": "342f57001c897a6f1d7e71faf306cdbf92faa5c0c0e33f8164444aad2cf95ef8"
+    "sha256": "4c176314cc573206b4c4ce552a4ba22ff0af9dffd3dee3d6ce6a7d8cfa74c7a3"
   },
   "fictional": true,
   "unseen_evaluation": false,

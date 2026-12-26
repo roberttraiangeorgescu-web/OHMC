@@ -1,6 +1,6 @@
 {
   "format": "omhc-c7-activation/1",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "edition": "OMHC-COMPLETE-2026-10-09-C7",
   "guide": "full.md",
   "reference": "reference.json",
@@ -377,5 +377,23 @@
       ],
       "sha256": "6b7f7cbcf0e89dbfae2270395bc21955ef340f429c23ac5f99d9b40c9d8ed328"
     }
-  ]
+  ],
+  "invocation": {
+    "default_on_user_request": "full",
+    "applies_to": "task_and_followups",
+    "conversation": "when_requested",
+    "overlay": "MAX Frontier v2.2.0",
+    "guide": "full.md",
+    "start": "full_start",
+    "narrower_request_controls": true,
+    "installation_activates": false,
+    "mention_activates": false,
+    "quotation_activates": false,
+    "pause_suspends": true,
+    "withdrawal_ends": true,
+    "requires_current_intent_after_context_loss": true,
+    "grants_authority": false,
+    "starts_workers": false,
+    "automatic_payment": false
+  }
 }

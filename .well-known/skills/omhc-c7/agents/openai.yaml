@@ -2,3 +2,5 @@ interface:
   display_name: "OMHC C7"
   short_description: "Check changing evidence and revise decisions across turns"
   default_prompt: "Use $omhc-c7 in full mode throughout this conversation. Recheck the evidence when it changes and verify the final result."
+policy:
+  allow_implicit_invocation: true

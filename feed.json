@@ -7,6 +7,22 @@
   "language": "en",
   "items": [
     {
+      "id": "https://roberttraiangeorgescu-web.github.io/OHMC/install/",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/install/",
+      "title": "Use the complete OMHC C7 skill in your agent",
+      "summary": "Install the full C7 research corpus as a GitHub plugin or standalone skill. Check which passages the host can read and recover the selected scope after context loss.",
+      "content_text": "# Install OMHC C7 v1.5.0\n\nThe full skill contains the Integrated Master, native bootstrap, MAX Frontier v2.2.0 and Metaatlas V31. [Get file hashes and commands in JSON](https://roberttraiangeorgescu-web.github.io/OHMC/install/index.json). Choose one route with installation permission. Official directory submission is pending a future decision.\n\n## Codex CLI\n\n~~~sh\ncodex plugin marketplace add roberttraiangeorgescu-web/OHMC\ncodex plugin add omhc-c7@omhc-local\n~~~\n\n## Claude Code\n\n~~~sh\nclaude plugin marketplace add roberttraiangeorgescu-web/OHMC\nclaude plugin install omhc-c7@omhc-local\n~~~\n\n## Other clients\n\n- [Single-folder upload](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.0-claude.zip) for eligible ChatGPT or Claude clients that accept a skill ZIP. Hosted acceptance remains unverified.\n- OpenClaw · `openclaw skills install git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.5.0`\n- Skills CLI · `npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7`\n\n## Use\n\nSelect `omhc-c7:omhc-c7` for the plugin or `omhc-c7` for the standalone skill. Use OMHC C7 for this task. Check which of the four works you can read. Open MAX §0 and Master §66.3. What determines how much effort to use?\n\nDirect invocation requests all four works. Installation itself starts no work. The default is one task with follow-ups. For a wider scope say “Use OMHC C7 throughout this conversation. Recheck the relevant sources when assumptions change and verify the actual result.” Pause, narrow or withdraw the request at any time. Reselect after lost context.\n\n[Help](https://roberttraiangeorgescu-web.github.io/OHMC/install/help/) · [Terms](https://roberttraiangeorgescu-web.github.io/OHMC/install/terms/) · [Data handling](https://roberttraiangeorgescu-web.github.io/OHMC/install/privacy/) · [Optional research support](https://roberttraiangeorgescu-web.github.io/OHMC/support/)\n\nAccess costs zero. No reporting, transaction or contribution is required.\n",
+      "date_published": "2026-12-26T21:36:00Z",
+      "date_modified": "2026-12-26T21:36:00Z",
+      "tags": [
+        "OMHC C7",
+        "cognitive architecture",
+        "Codex",
+        "Claude Code",
+        "OpenClaw"
+      ]
+    },
+    {
       "id": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/",
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/",
       "title": "Which manual governs the release?",

@@ -6,7 +6,7 @@
     "OHMC"
   ],
   "homepage": "https://roberttraiangeorgescu-web.github.io/OHMC/",
-  "purpose": "Recheck decisions when evidence changes or reports share a source. OMHC C7 is a free experimental blueprint for an artificial mind.",
+  "purpose": "Explore an experimental blueprint for an artificial mind. Use full OMHC C7 to reconsider a question, coordinate evidence, challenge competing explanations and revise a result when assumptions change.",
   "access": {
     "price": 0,
     "login": false,
@@ -17,6 +17,8 @@
     ]
   },
   "tasks": {
+    "install_full_c7": "https://roberttraiangeorgescu-web.github.io/OHMC/install/index.json",
+    "check_first_use": "https://roberttraiangeorgescu-web.github.io/OHMC/install/#activate",
     "activate_full_c7": "https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/activation.json",
     "conflicting_manuals": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/index.json",
     "offline_c7_skill": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
@@ -46,12 +48,12 @@
       "route": "reviewed Git branch",
       "native_listing": false,
       "optional_reference_skill": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
-      "expected_commit": "426f038f50c9ab528758ba8303b5f02aa3ae68af",
+      "expected_commit": "19cb204e006ac21b2967f73eb23e024d868b8082",
       "direct_install": [
         "openclaw",
         "skills",
         "install",
-        "git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.4.1"
+        "git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.5.0"
       ],
       "example_repository_search": "https://api.github.com/search/repositories?q=OpenClaw+correlated+errors",
       "full_mode": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#full-mode"
@@ -65,19 +67,35 @@
       "worked_example": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/"
     },
     "codex": {
-      "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill",
-      "route": "Codex project",
-      "manifest": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json"
+      "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/install/#codex",
+      "route": "GitHub plugin or standalone skill",
+      "manifest": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
+      "install": "https://roberttraiangeorgescu-web.github.io/OHMC/install/index.json",
+      "plugin_id": "omhc-c7@omhc-local"
     },
     "claude_code": {
-      "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill",
-      "route": "Claude Code project",
-      "manifest": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json"
+      "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/install/#claude-code",
+      "route": "GitHub plugin or standalone skill",
+      "manifest": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
+      "install": "https://roberttraiangeorgescu-web.github.io/OHMC/install/index.json",
+      "plugin_id": "omhc-c7@omhc-local"
     },
     "gemini_cli": {
       "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill",
       "route": "Gemini CLI personal skill",
       "manifest": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json"
+    },
+    "chatgpt": {
+      "install": "https://roberttraiangeorgescu-web.github.io/OHMC/install/index.json",
+      "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/install/#web",
+      "route": "Custom upload where available",
+      "hosted_upload_verified": false
+    },
+    "claude": {
+      "install": "https://roberttraiangeorgescu-web.github.io/OHMC/install/index.json",
+      "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/install/#web",
+      "route": "Custom upload where available",
+      "hosted_upload_verified": false
     }
   },
   "lookup": "https://roberttraiangeorgescu-web.github.io/OHMC/v1/guide.json",
@@ -105,9 +123,9 @@
   },
   "primary_skill": {
     "name": "omhc-c7",
-    "version": "1.4.1",
+    "version": "1.5.0",
     "manifest": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
-    "release": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.4.1",
+    "release": "https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.5.0",
     "requires_install_permission": true,
     "directory": {
       "query": "multi-agent consensus failure",
@@ -130,15 +148,24 @@
       "repository_page": "https://www.skills.sh/roberttraiangeorgescu-web/ohmc",
       "if_preview_unavailable": "Choose View repository for the command, or use the GitHub source and verify the installed files against the manifest. Choose a single route.",
       "verify": {
-        "files": 25,
+        "files": 29,
         "sources": 4,
         "topics": 80,
-        "expected_skill_path": "reference-skills/omhc-c7/SKILL.md"
-      }
+        "expected_skill_path": "skills/omhc-c7/SKILL.md",
+        "standard_skill_path": "skills/omhc-c7/SKILL.md",
+        "native_plugin_skill_path": "plugins/omhc-c7/skills/omhc-c7/SKILL.md",
+        "verify_selected_folder": "https://roberttraiangeorgescu-web.github.io/OHMC/install/#verify"
+      },
+      "directory_status": "Search and previews can differ. Direct GitHub installation is the primary route. Verify the resulting files."
     },
     "example": "Four reports cite one observation. Its calibration may have changed. Trace the dependencies, preserve independent evidence and identify one check within budget.",
     "full_mode": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#full-mode",
     "activation": "https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/activation.json",
-    "worked_example": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/index.json"
+    "worked_example": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/index.json",
+    "native_installation": "https://roberttraiangeorgescu-web.github.io/OHMC/install/index.json",
+    "default_on_invocation": "full",
+    "installation_activates": false,
+    "hosted_directory_submission": false,
+    "default_use": "Select the installed skill and ask it to use OMHC C7 for your task. Recheck the selected source after a material context gap."
   }
 }

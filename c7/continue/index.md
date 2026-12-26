@@ -41,6 +41,6 @@ Check which boards the two instructions cover. They can both be true. The supple
 - A P9 inventory record establishes eligibility for testing. It contains no canary outcome. A report for South cannot stand in for North.
 - If the inventory instead showed revision B **without** P9, North would stay off pending the patch. A change to an unrelated service would leave both decisions intact.
 
-This example revises an instruction. No system was changed and no canary was run. See [return to the work](https://github.com/roberttraiangeorgescu-web/OHMC/blob/426f038f50c9ab528758ba8303b5f02aa3ae68af/full.md#return-to-the-work) and the [original C7 source map](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/routes.json).
+This example revises an instruction. No system was changed and no canary was run. See [return to the work](https://github.com/roberttraiangeorgescu-web/OHMC/blob/19cb204e006ac21b2967f73eb23e024d868b8082/full.md#return-to-the-work) and the [original C7 source map](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/routes.json).
 
 [Use full mode](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#full-mode) · [Machine-readable case](https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/index.json) · [C7 reference terms](https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE)

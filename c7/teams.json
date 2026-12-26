@@ -1,8 +1,8 @@
 {
   "format": "omhc-distributed-guide/1",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "source_revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
-  "skill_revision": "426f038f50c9ab528758ba8303b5f02aa3ae68af",
+  "skill_revision": "19cb204e006ac21b2967f73eb23e024d868b8082",
   "purpose": "Choose the C7 source passages for one agent, a fixed team or an authorized multi-agent host.",
   "authority": "none",
   "cost": 0,

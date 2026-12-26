@@ -1,7 +1,7 @@
 {
   "format": "omhc-project-review-guide/1",
-  "version": "1.4.1",
-  "skill_revision": "426f038f50c9ab528758ba8303b5f02aa3ae68af",
+  "version": "1.5.0",
+  "skill_revision": "19cb204e006ac21b2967f73eb23e024d868b8082",
   "purpose": "Record one optional, private comparison of the usual method and C7. An observation does not establish general efficacy.",
   "enabled_by_default": false,
   "requires_prior_opt_in": true,
