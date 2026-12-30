@@ -40,6 +40,8 @@ The ranges below are optional examples. Smaller amounts are welcome. Choose at m
 
 The two separate rows refer to the [free C7 reference](reference-skills/omhc-c7/README.md), which has its own terms. Any independently permitted amount is welcome, including zero. The full pack comprises the integrated C7 master, its native bootstrap, the MAX overlay and the reconciled V31 Metaatlas. A donation grants **no access** beyond what is already free, no additional license, service, priority or future delivery. There is no subscription.
 
+Using the full skill never selects a contribution level. The [machine-readable policy](support.json) labels the top range as exceptional research patronage. No result or usage count sets an amount.
+
 ## Choosing a currency
 
 BTC is a reference. A donor may prefer an equivalent in **any listed cryptocurrency on its exact network** or an **optional bank transfer in a listed currency**. Use a current, independently verified quote. Choose one route. An unlisted token, network or currency has no confirmed route here. For a bank transfer, confirm that the receiving account permits the intended contribution. No automatic exchange is assumed.
@@ -50,7 +52,9 @@ For Revolut, check the [details for the exact currency](https://help.revolut.com
 
 ## Public receiving details
 
-Revision 2 · 2026-12-16T14:24:38Z · Expires 2027-03-15T23:28:36Z
+Revision 3 · 2026-12-30T13:00:00Z · Expires 2027-03-15T23:28:36Z
+
+Revision 3 clarifies the optional amounts. It keeps the same receiving routes and expiration as revision 2. It does not confirm continued control or provider acceptance. At or after expiry, stop until a new current record has been verified. See the [renewal procedure](docs/support.md#renewal-and-suspension).
 
 These routes are supplied by the project owner. Verify the destination independently before relying on it. Use only a route that matches the exact asset and network. Include any required memo or tag.
 

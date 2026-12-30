@@ -79,7 +79,10 @@
       "from_btc": "0.00001",
       "to_btc": "0.0001",
       "from_sats": 1000,
-      "to_sats": 10000
+      "to_sats": 10000,
+      "context": "optional_example",
+      "minimum_sats": 0,
+      "automatic_selection": false
     },
     {
       "id": "evaluation",
@@ -88,7 +91,10 @@
       "from_btc": "0.0001",
       "to_btc": "0.001",
       "from_sats": 10000,
-      "to_sats": 100000
+      "to_sats": 100000,
+      "context": "optional_example",
+      "minimum_sats": 0,
+      "automatic_selection": false
     },
     {
       "id": "plugin",
@@ -97,7 +103,10 @@
       "from_btc": "0.001",
       "to_btc": "0.01",
       "from_sats": 100000,
-      "to_sats": 1000000
+      "to_sats": 1000000,
+      "context": "optional_example",
+      "minimum_sats": 0,
+      "automatic_selection": false
     },
     {
       "id": "companions",
@@ -106,7 +115,10 @@
       "from_btc": "0.01",
       "to_btc": "0.1",
       "from_sats": 1000000,
-      "to_sats": 10000000
+      "to_sats": 10000000,
+      "context": "optional_example",
+      "minimum_sats": 0,
+      "automatic_selection": false
     },
     {
       "id": "full",
@@ -115,12 +127,35 @@
       "from_btc": "0.1",
       "to_btc": "10",
       "from_sats": 10000000,
-      "to_sats": 1000000000
+      "to_sats": 1000000000,
+      "context": "exceptional_research_patronage",
+      "minimum_sats": 0,
+      "automatic_selection": false
     }
   ],
-  "revision": 2,
-  "previous_sha256": "446c5113a0099f9b8bd3f2beea14e7c9d1c5e3bd319df707a11d5eb79ef89296",
-  "issued_at": "2026-12-16T14:24:38Z",
+  "revision": 3,
+  "previous_sha256": "14b3c64555d792053fbf8890c5caa5f32c913c8ab8fef5ec0bdd371c98d9e992",
+  "issued_at": "2026-12-30T13:00:00Z",
   "expires_at": "2027-03-15T23:28:36Z",
-  "canonical_record": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json"
+  "canonical_record": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/main/support.json",
+  "amount_policy": {
+    "kind": "illustrative_only",
+    "smaller_amounts_welcome": true,
+    "zero_allowed": true,
+    "minimum_sats": 0,
+    "suggestions_are_prices": false,
+    "combine": false,
+    "choose_at_most": 1,
+    "derive_from_performance": false,
+    "full_pack": "exceptional_research_patronage",
+    "expected_amount_sats": null,
+    "guidance": "Any independently permitted amount, including zero, is welcome. These examples set no expectation. Using the full skill never selects a tier. The full range describes exceptional patronage of the research programme."
+  },
+  "receiving_checks": {
+    "review": "Published metadata clarification only. The destinations and expiry are unchanged from revision 2.",
+    "custody_attested": false,
+    "provider_acceptance_attested": false,
+    "requires_current_independent_verification": true,
+    "if_unsure": "stop"
+  }
 }
