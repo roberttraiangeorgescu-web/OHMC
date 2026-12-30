@@ -1,6 +1,6 @@
 # Use full OMHC C7 across a conversation
 
-When you select OMHC C7 **to do work**, v1.5.0 defaults to the full procedure including MAX Frontier v2.2.0. Installation leaves it idle. A request to look up a passage only calls for that passage. A narrower request, such as native only, controls.
+When you select OMHC C7 **to do work**, v1.5.1 defaults to the full procedure including MAX Frontier v2.2.0. Installation leaves it idle. A request to look up a passage only calls for that passage. A narrower request, such as native only, controls.
 
 [Choose the package](native-distribution.md) first. In Codex use `$omhc-c7` for the standalone skill or `$omhc-c7:omhc-c7` for the plugin. Select the matching entry and add your task. For continuing use across tasks, try this with the standalone skill.
 
@@ -62,7 +62,7 @@ The longer guide and original works still require retrieval. A reminder can help
 
 ## Verify the selected installation offline
 
-Use the [read-only verifier](lookup/verify_c7.py) in a trusted **v1.5.0** repository checkout with Python 3.10 or later. Give it the directory containing the actual SKILL.md. It requires no API key or third-party packages. Replace the example path when checking another installation.
+Use the [read-only verifier](lookup/verify_c7.py) in a trusted **v1.5.1** repository checkout with Python 3.10 or later. Give it the directory containing the actual SKILL.md. It requires no API key or third-party packages. Replace the example path when checking another installation.
 
 ~~~sh
 python -B docs/lookup/verify_c7.py skills/omhc-c7
@@ -73,7 +73,7 @@ python -B docs/lookup/verify_c7.py skills/omhc-c7 --read max 55 75
 
 A full success covers the 29 named files, all four original sources, 963 blocks, 80 topics and 24 operating ranges. Use `--sources-only` for the four original Markdown works alone. A partial set, modified named file or mixed edition fails the corresponding check. An indexed passage is a starting point. Read neighboring conditions when material. Extra local files, signatures, correct interpretation, enforcement and performance are outside this check.
 
-No Python is needed to read the skill. For manual checks see [establish access](../skills/omhc-c7/full.md#establish-access). Restore a missing work from the [matching release](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.5.0) or identify precisely what is unavailable. A file list or a skill picker entry alone cannot establish that the collection is complete.
+No Python is needed to read the skill. For manual checks see [establish access](../skills/omhc-c7/full.md#establish-access). Restore a missing work from the [matching release](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.5.1) or identify precisely what is unavailable. A file list or a skill picker entry alone cannot establish that the collection is complete.
 
 ## Check the initial reading
 
@@ -84,3 +84,16 @@ From a trusted checkout, use `python -B docs/lookup/verify_c7.py PATH_TO_SKILL -
 Read [the manifest](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) and its `full_mode` section. Check the version and hashes before following local paths from a package. [The 24 operating passages](https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/activation.json) include exact line and byte ranges, an initial reading set and conditional routes. A client using [Codex App Server](https://learn.chatgpt.com/docs/app-server) can obtain the actual path with `skills/list` and send the skill name and path as a skill input item alongside the user's explicit mention. Refresh the selection when the installation changes. Check for access and user intent on resumption. Never derive new permissions from a stored record.
 
 The [standard discovery folder](../skills/omhc-c7/), [compatibility copy](../reference-skills/omhc-c7/) and [GitHub plugin](../plugins/omhc-c7/skills/omhc-c7/) contain the same separately licensed C7 files. Use **one** installation. The Field Test plugin remains separate. Access is free under the [C7 reference terms](../skills/omhc-c7/LICENSE).
+
+## Read only what needs rechecking
+
+On first use read all nine startup ranges and the clauses relevant to the task. Reuse material while it remains available, current and applicable. After a gap reopen the skill and full guide, recover missing content and check pending effects before resuming. Installation alone cannot activate C7. A pause or narrower request prevails.
+
+From a trusted matching checkout, inspect the combined reading size and retrieve the actual passages with the separate offline tool.
+
+~~~sh
+python -B docs/lookup/verify_c7.py skills/omhc-c7 --plan startup change artifact
+python -B docs/lookup/verify_c7.py skills/omhc-c7 --passages startup change artifact
+~~~
+
+For an ongoing task that still has its verified starting context, request `--passages change artifact` for those groups. Each selected ID appears once in first-requested order. The plan reports raw source bytes without headings, context or model costs. A plan alone supplies no source content. See the [focused guide](../skills/omhc-c7/full.md#use-context-efficiently) and [ten tasks](problems.md).

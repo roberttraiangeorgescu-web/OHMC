@@ -19,7 +19,7 @@ SPEC.loader.exec_module(MODULE)
 class Activation(unittest.TestCase):
     def test_all_works_and_routes(self):
         info, sources, indexes = MODULE.verify(C7)
-        self.assertEqual(info["version"], "1.5.0")
+        self.assertEqual(info["version"], "1.5.1")
         self.assertEqual((info["release_files_verified"], info["source_lines"],
                           info["source_bytes"]), (29, 82048, 6476204))
         self.assertEqual((info["operating_ranges"], info["indexed_blocks"],
@@ -94,6 +94,33 @@ class Activation(unittest.TestCase):
         headings = [s[3:].lower().replace(" ", "-") for s in text.splitlines() if s.startswith("## ")]
         self.assertIn(codex["guide"].split("#")[-1], headings)
         self.assertIn("pause", codex["intent"])
+
+    def test_context_budget_and_complete_passages(self):
+        _, sources, ix = MODULE.verify(C7)
+        groups = ["startup", "resume", "artifact", "distributed", "change", "master-profile"]
+        plan = MODULE.selection(ix, groups)
+        keys = plan["routes"]
+        self.assertTrue(plan["includes_startup"])
+        self.assertGreater(plan["repeated_route_bytes_avoided"], 0)
+        self.assertEqual(len(keys), len(set(keys)))
+        self.assertEqual(keys[:len(ix["startup"])], ix["startup"])
+        self.assertTrue({"master-profile", "max-packet", "master-update"} <= set(keys))
+        self.assertFalse(MODULE.selection(ix, ["change"])["includes_startup"])
+        self.assertIn("max-research", MODULE.selection(ix, ["evaluation"])["routes"])
+        raw = []
+        for k in keys:
+            row = ix["route"][k]
+            a, b = row["bytes"]
+            raw.append(sources[row["source"]][a:b + 1])
+        self.assertEqual(sum(map(len, raw)), plan["source_bytes"])
+        cmd = [sys.executable, "-B", str(CHECK), str(C7)]
+        self.assertEqual(json.loads(subprocess.check_output(cmd + ["--plan", *groups])), plan)
+        out = subprocess.check_output(cmd + ["--passages", *groups]).replace(b"\r\n", b"\n")
+        for k, body in zip(keys, raw):
+            self.assertIn(body, out)
+            self.assertEqual(out.count(("--" + "- " + k + " ").encode()), 1)
+        invalid = subprocess.run(cmd + ["--passages", "startup", "invented"], capture_output=True)
+        self.assertEqual((invalid.returncode, invalid.stdout), (2, b""))
 
     def test_command_line_readback(self):
         def run(*args):

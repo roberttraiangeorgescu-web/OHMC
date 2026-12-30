@@ -50,7 +50,7 @@ class NativeC7(unittest.TestCase):
         self.assertEqual(ref["openclaw"]["expectedCommit"], how["source_revision"])
         self.assertEqual(how["verifier"]["sha256"], digest(CHECK))
         self.assertEqual(how["skill"], "omhc-c7")
-        self.assertEqual(how["version"], "1.5.0")
+        self.assertEqual(how["version"], "1.5.1")
         self.assertFalse(how["official_directory_submission"])
         self.assertFalse(how["hosted_upload_verified"])
 

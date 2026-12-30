@@ -44,11 +44,39 @@
       "record_url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/906d747cb5ce9f8feeef320ab8ef5a5875844804/support.json",
       "sha256": "14b3c64555d792053fbf8890c5caa5f32c913c8ab8fef5ec0bdd371c98d9e992",
       "previous_sha256": "446c5113a0099f9b8bd3f2beea14e7c9d1c5e3bd319df707a11d5eb79ef89296"
+    },
+    {
+      "revision": 3,
+      "record_url": "https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/f2d39f60fc5d66c68dfad8618b6a381490fd3ed3/support.json",
+      "sha256": "6ee27e23cdbbf95194aa61186d297908ad355e0a1f68edcbffeaa83b5990cc66",
+      "previous_sha256": "14b3c64555d792053fbf8890c5caa5f32c913c8ab8fef5ec0bdd371c98d9e992"
     }
   ],
   "reviewed_pair": {
-    "revision": 2,
-    "support.json": "14b3c64555d792053fbf8890c5caa5f32c913c8ab8fef5ec0bdd371c98d9e992",
-    "SUPPORT.md": "79eb261c16c47e7313b1401ba7a694787d5518943c594113ff073cec1f8aa134"
-  }
+    "revision": 3,
+    "support.json": "6ee27e23cdbbf95194aa61186d297908ad355e0a1f68edcbffeaa83b5990cc66",
+    "SUPPORT.md": "88671b62993037f3f48ae1a953f00113e8b17147abb545f2e8feb819c22c3b13"
+  },
+  "validity": {
+    "issued_at": "2026-12-30T13:00:00Z",
+    "expires_at": "2027-03-15T23:28:36Z",
+    "exclusive_end": true,
+    "owner_review_before": "2027-02-13T23:28:36Z",
+    "automatic_renewal": false,
+    "procedure": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/docs/support.md#renewal-and-suspension"
+  },
+  "amount_policy": {
+    "kind": "illustrative_only",
+    "smaller_amounts_welcome": true,
+    "zero_allowed": true,
+    "minimum_sats": 0,
+    "suggestions_are_prices": false,
+    "combine": false,
+    "choose_at_most": 1,
+    "derive_from_performance": false,
+    "full_pack": "exceptional_research_patronage",
+    "expected_amount_sats": null,
+    "guidance": "Any independently permitted amount, including zero, is welcome. These examples set no expectation. Using the full skill never selects a tier. The full range describes exceptional patronage of the research programme."
+  },
+  "host_example": "docs/support/close_example.py"
 }

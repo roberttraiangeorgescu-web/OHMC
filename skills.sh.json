@@ -4,7 +4,7 @@
   "groupings": [
     {
       "title": "Full OMHC C7 · An experimental architecture for an artificial mind",
-      "description": "Investigate a changing problem, trace common sources and correct dependent work. Use npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7 and select OMHC C7 for your task. All four works are included.",
+      "description": "Recover a research handoff, check a multi-agent consensus failure or revise a design when evidence changes. Use npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7 for the four-work reference.",
       "skills": [
         "omhc-c7"
       ]

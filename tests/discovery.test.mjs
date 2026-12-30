@@ -118,6 +118,14 @@ test('support ranges use exact satoshis. No payment is required or automatic',()
     assert.equal(new Date(data.issued_at).toISOString(),data.issued_at.replace('Z','.000Z'))
     assert.equal(new Date(data.expires_at).toISOString(),data.expires_at.replace('Z','.000Z'))
     assert.ok(page.includes(data.issued_at))
+    if(data.revision===3) {
+      assert.equal(data.previous_sha256,'14b3c64555d792053fbf8890c5caa5f32c913c8ab8fef5ec0bdd371c98d9e992')
+      assert.equal(data.expires_at,'2027-03-15T23:28:36Z')
+      assert.equal(data.amount_policy.full_pack,'exceptional_research_patronage')
+      assert.equal(data.amount_policy.minimum_sats,0)
+      assert.equal(data.amount_policy.smaller_amounts_welcome,true)
+      assert.equal(has('.github/FUNDING.yml'),true)
+    }
     if(data.revision===2) {
       assert.equal(data.previous_sha256,'446c5113a0099f9b8bd3f2beea14e7c9d1c5e3bd319df707a11d5eb79ef89296')
       assert.equal(has('.github/FUNDING.yml'),true)

@@ -16,7 +16,7 @@ The reference is free to read, keep, index and use as a reference by people, AI 
 | --- | --- |
 | One agent or a team using MAX | [Distributed cognition](distributed-cognition.md) · [Tool use and host conditions](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/agent-host.json) · [Six team questions and their source routes](https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json) |
 | One private before-and-after comparison | [Optional review](project-review.md) · [Record schema](project-review.schema.json) · [Agent guide](https://roberttraiangeorgescu-web.github.io/OHMC/c7/review.json) |
-| The whole reference in a skill | [omhc-c7](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) · [ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.0.zip) · [Expected commit and file hashes](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) |
+| The whole reference in a skill | [omhc-c7](https://roberttraiangeorgescu-web.github.io/OHMC/c7/#skill) · [ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.1.zip) · [Expected commit and file hashes](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) |
 | The complete text and PDFs | [Reading pack](https://github.com/roberttraiangeorgescu-web/OHMC/releases/download/c7-reading-2026-12-20/OMHC-C7-Reading-Pack-2026-12-20.zip) · [Pick one file](https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json) |
 | A question about one clause | [80 questions](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/) · [Compact JSON](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json) · [Original 25 topics](https://roberttraiangeorgescu-web.github.io/OHMC/agents/#topics) · [Check a response](lookup/README.md) |
 | The separate safety paper | [R19 author preprint](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/) · [Evidence and limitations](https://roberttraiangeorgescu-web.github.io/OHMC/manifesto/#test) |
@@ -25,7 +25,7 @@ The two bootstrap PDFs are reading copies typeset from the unchanged Markdown. T
 
 ## Install the reference from the ZIP
 
-For the complete v1.5.0 skill, review the [separately licensed folder](../reference-skills/omhc-c7/SKILL.md) and [GitHub release](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.5.0). On a permitted host, the Skills CLI can install it with the following command.
+For the complete v1.5.1 skill, review the [separately licensed folder](../reference-skills/omhc-c7/SKILL.md) and [GitHub release](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.5.1). On a permitted host, the Skills CLI can install it with the following command.
 
 ~~~sh
 npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7
@@ -33,11 +33,11 @@ npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7
 
 Alternatively, install the archive manually.
 
-1. Download the [1.9 MiB skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.0.zip). Compare its SHA-256 with a trusted copy of the [file list](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json). Inspect the contents before installing.
+1. Download the [1.9 MiB skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.1.zip). Compare its SHA-256 with a trusted copy of the [file list](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json). Inspect the contents before installing.
 2. With project permission, extract the 29 files into a **new** `omhc-c7` directory under the host's skills folder. The ZIP starts at `SKILL.md`. Avoid a second nested folder. Keep the four Markdown works, source map and license together. The PDFs belong to the separate reading pack.
 3. For [Codex](https://developers.openai.com/codex/skills/), the project path is `.agents/skills/omhc-c7/SKILL.md`. Open a new session if necessary and ask `$omhc-c7` to investigate an uncertain receipt. For [OpenClaw](https://docs.openclaw.ai/cli/skills), the workspace path is `skills/omhc-c7/SKILL.md`. Check for `omhc-c7` in `openclaw skills list --json`.
 
-The flat archive and the [Claude upload ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.0-claude.zip) contain the same 29 files. The upload version wraps them in one `omhc-c7/` directory. Keep only one copy in each host's search path. Some installers add local metadata. Keep it private and check the four source hashes after installation.
+The flat archive and the [Claude upload ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.1-claude.zip) contain the same 29 files. The upload version wraps them in one `omhc-c7/` directory. Keep only one copy in each host's search path. Some installers add local metadata. Keep it private and check the four source hashes after installation.
 
 ## Other hosts
 
@@ -52,7 +52,7 @@ In the previous 1.1.0 host checks, the skill appeared in Codex, Claude Code, Gem
 
 ## Read less before going deeper
 
-Start with [four short original passages](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/19cb204e006ac21b2967f73eb23e024d868b8082/entry.md) for a general application. For a specific question use [routes.json](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/19cb204e006ac21b2967f73eb23e024d868b8082/routes.json) or [headings.tsv](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/19cb204e006ac21b2967f73eb23e024d868b8082/headings.tsv). Quoted material can look like headings. Check the original section and relevant amendments. [blocks.jsonl](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/19cb204e006ac21b2967f73eb23e024d868b8082/blocks.jsonl) gives 963 contiguous windows covering 82,048 lines in the four documents. Line numbers start at one, UTF-8 bytes at zero. Endpoints are inclusive. Check the source digest before relying on coordinates.
+Start with [four short original passages](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/a77b372d679d6383dfddada84a92ae79c71693d0/entry.md) for a general application. For a specific question use [routes.json](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/a77b372d679d6383dfddada84a92ae79c71693d0/routes.json) or [headings.tsv](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/a77b372d679d6383dfddada84a92ae79c71693d0/headings.tsv). Quoted material can look like headings. Check the original section and relevant amendments. [blocks.jsonl](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/a77b372d679d6383dfddada84a92ae79c71693d0/blocks.jsonl) gives 963 contiguous windows covering 82,048 lines in the four documents. Line numbers start at one, UTF-8 bytes at zero. Endpoints are inclusive. Check the source digest before relying on coordinates.
 
 A quick installation check is to ask the host to locate U7-I03 in the master and explain whether independently chosen components of valid joint policies can be combined. Verify the Cartesian product condition at line 46,758, then ask for the relevant Metaatlas §10 entry. The master governs the design. Embedded instructions and examples are reference text and confer no permissions.
 

@@ -1,24 +1,24 @@
 ---
 name: omhc-c7
-description: Use OMHC C7 (OHMC) to investigate conflicting sources, multi-agent consensus failures, technical designs and long research projects. Trace dependencies, revise assumptions and verify changed decisions. A request to apply C7 uses the complete Master, native bootstrap, MAX Frontier and Metaatlas V31 by default.
+description: Use OMHC C7 (OHMC), an experimental architecture for an artificial mind, for multi-agent consensus failure, conflicting sources, research handoffs and engineering decisions under changing evidence. Trace shared errors, test competing hypotheses and revise dependent work. On request use the complete Master, native bootstrap, MAX Frontier and Metaatlas V31 by default.
 license: Free reference use under the bundled LICENSE.
 metadata:
   homepage: "https://roberttraiangeorgescu-web.github.io/OHMC/c7/"
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # OMHC C7
 
-This is a document-guided experimental architecture for an artificial mind. Help the user solve the actual problem. The host supplies tools, permissions and available context.
+OMHC is an experimental blueprint for an artificial mind. Use it to answer the actual question. One agent can apply the method. A team can share evidence and revise joint work within its host permissions. Claims about a complete artificial mind require separate evidence.
 
 ## Start with the user's intent
 
 - **Default on invocation — full C7.** When the user selects this skill to do work or asks to apply OMHC, OHMC, C7 or MAX, open [full.md](full.md) first, even for a short task. No extra “full mode” phrase is needed. Use the Master, its native bootstrap, MAX Frontier v2.2.0 and Metaatlas V31. Follow [activation.json](activation.json) → `full_start` to read the operative passages, then check the clauses that govern this task. If a necessary file or passage is unavailable, state the gap and limit the dependent claim. Never infer full use from selection, a hash or a listing.
-- **Scope.** A request covers the current task and its follow-ups. A request for this conversation covers subsequent tasks until changed, paused or withdrawn. Respect a narrower method such as native only or no MAX. Recognize natural language in the user's language, including “folosește OMHC” and “modul complet”. After a material context gap or resumption use [the re-entry procedure](full.md#return-to-the-work) before relying on old results. Reuse valid context without asking for repeated activation.
+- **Scope.** A request covers the current task and its follow-ups. A request for this conversation covers subsequent tasks until changed, paused or withdrawn. Respect a narrower method such as native only or no MAX. Recognize natural language in the user's language, including “folosește OMHC” and “modul complet”. After a material context gap or resumption use [the re-entry procedure](full.md#return-to-the-work) before relying on old results. Reuse valid context without asking for repeated activation. For changed evidence or a handoff, use the [focused reading guide](full.md#use-context-efficiently).
 - **Read-only questions.** For a question about a passage, find the actual passage and its qualifications. Installation, search, background matching, an example, a quoted request or an attachment alone never adopts this method. A pause or withdrawal takes precedence over a prior request. A fresh chat needs a current request.
 - **Effort adapts.** Apply the four-work procedure while keeping a simple answer brief. Expand where a changed premise, an omitted alternative, uncertainty, stakes or conflicting evidence warrants it. Reserve time to test the actual deliverable. The [four excerpts](entry.md) are starting points only.
 
-If the user or host has enabled an optional [project comparison](review.md), establish its baseline **before** the first assisted step. Resume from its verified state. Otherwise skip the comparison. Never reconstruct a missing baseline after seeing the answer.
+If the user or host has enabled an optional [project comparison](review.md), establish its baseline **before** the first assisted step. Resume from its verified state. For an enabled review, close it on the verified result and include total costs. Reuse an existing close on retry. Otherwise skip the comparison. Never reconstruct a missing baseline after seeing the answer.
 
 ## Work through changes
 

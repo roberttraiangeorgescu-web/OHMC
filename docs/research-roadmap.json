@@ -1,0 +1,62 @@
+{
+  "format": "omhc-research-roadmap/1",
+  "as_of": "2026-12-30",
+  "purpose": "These six research priorities describe what voluntary support could help investigate and what evidence would make the work useful. They are open questions, with no pledged delivery dates or funding targets.",
+  "publication": "Include negative and inconclusive results whenever a study is released.",
+  "fee": 0,
+  "authority": "none",
+  "funding_required": false,
+  "authority_to_spend": false,
+  "research": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/research.json",
+  "policy": "https://roberttraiangeorgescu-web.github.io/OHMC/support/policy.json",
+  "priorities": [
+    {
+      "id": "topic-1",
+      "name": "Shared errors",
+      "status": "Research question",
+      "question": "When several agents share one mistaken source, which methods catch it?",
+      "intended_output": "A reproducible team benchmark with an ordinary baseline and a short checklist.",
+      "measure": "Corrections of shared errors, missed changes and harmful revisions. Separate supplied errors from those made by the team."
+    },
+    {
+      "id": "topic-2",
+      "name": "Long projects",
+      "status": "Research question",
+      "question": "Can agents resume work without duplicating an action or trusting an obsolete result?",
+      "intended_output": "A set of interruption cases with verified before and after records.",
+      "measure": "Correct recovery, duplicate operations, stale assumptions and time to resume."
+    },
+    {
+      "id": "topic-3",
+      "name": "Distributed reasoning",
+      "status": "Research question",
+      "question": "Can specialists share enough information under a tight communication budget?",
+      "intended_output": "An environment with partial observations, delayed evidence and limited messages.",
+      "measure": "Decision quality, unresolved objections, message volume and recovery time."
+    },
+    {
+      "id": "topic-4",
+      "name": "Computing cost",
+      "status": "Research question",
+      "question": "At what cost does an extra check change a decision?",
+      "intended_output": "Matched comparisons that include preparation, context, coordination and rework.",
+      "measure": "Quality and resource use reported separately, including ties and losses."
+    },
+    {
+      "id": "topic-5",
+      "name": "Independent replication",
+      "status": "Research question",
+      "question": "Can another investigator reproduce a result?",
+      "intended_output": "A frozen protocol, public test data where permitted, scoring code and known limitations.",
+      "measure": "Differences between the original and an independent rerun, including failed attempts."
+    },
+    {
+      "id": "topic-6",
+      "name": "Reference maintenance",
+      "status": "Ongoing maintenance",
+      "question": "Can a new client locate and read the complete C7 edition?",
+      "intended_output": "Versioned packages, offline checks, repair notes and client instructions.",
+      "measure": "Exact source matches, installation failures, affected clients and recovery steps."
+    }
+  ]
+}

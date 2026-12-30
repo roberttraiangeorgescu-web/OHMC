@@ -1,7 +1,7 @@
 {
   "name": "omhc-c7",
-  "version": "1.5.0",
-  "description": "Investigate a changing research or engineering problem. Trace shared sources, test alternative explanations and update the decisions that depend on the result.",
+  "version": "1.5.1",
+  "description": "Trace a false consensus, recover an interrupted investigation and update decisions after evidence changes. Use the complete OMHC C7 experimental architecture.",
   "author": {
     "name": "Robert Traian Georgescu",
     "url": "https://github.com/roberttraiangeorgescu-web/OHMC"
@@ -18,7 +18,10 @@
     "reasoning",
     "evidence",
     "engineering",
-    "multi-agent"
+    "multi-agent",
+    "research-handoff",
+    "multi-agent-consensus",
+    "evidence-provenance"
   ],
   "icon": "./assets/omhc.png"
 }

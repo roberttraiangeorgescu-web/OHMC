@@ -103,9 +103,19 @@ if (editions.format!=='omhc-public-editions/1' || editions.siteCommit!==pins.sit
 knowledge.readingPack=editions.readingPack
 knowledge.referenceSkill=editions.referenceSkill
 const full=knowledge.referenceSkill
-if (full.version!=='1.5.0'||full.skillPath!=='skills/omhc-c7/SKILL.md'||full.compatibilityPath!=='reference-skills/omhc-c7/SKILL.md'||
+if (full.version!=='1.5.1'||full.skillPath!=='skills/omhc-c7/SKILL.md'||full.compatibilityPath!=='reference-skills/omhc-c7/SKILL.md'||
     full.challenge.url!==site+'challenge/index.json'||full.installArgv.at(-1)!=='omhc-c7'||
     research.priorities[0].practice!==full.challenge.url) throw Error('Review C7 skill and case paths')
+const problemData=JSON.parse(read('docs/problems.json'))
+const roadmapData=JSON.parse(read('docs/research-roadmap.json'))
+if (problemData.skill !== full.name || problemData.version !== full.version ||
+    problemData.tasks.length !== 10 || roadmapData.priorities.length !== 6 ||
+    full.problemGuide.sha256 !== sha(read('docs/problems.json')) ||
+    editions.researchRoadmap.sha256 !== sha(read('docs/research-roadmap.json')) ||
+    research.find_by_problem.sha256 !== full.problemGuide.sha256 ||
+    research.roadmap.sha256 !== editions.researchRoadmap.sha256)
+  throw Error('Review the task and research guides')
+full.localProblems=localRecord('docs/problems.json')
 full.entry=localRecord(full.skillPath)
 full.localChecksums=localRecord('skills/omhc-c7/SHA256SUMS.txt')
 full.localGuide=localRecord('docs/full-mode.md')
@@ -189,7 +199,7 @@ const index={
     before:localRecord('docs/review/project-before.json'),after:localRecord('docs/review/project-after.json'),
     example:localRecord('docs/review/project-review.json')
   },
-  research:{path:researchPath,sha256:sha(read(researchPath))},
+  research:{path:researchPath,sha256:sha(read(researchPath)),roadmap:localRecord('docs/research-roadmap.json')},
   skills,
   localTools:{
     runtime:'Node.js >=20',networkRequired:false,externalEffects:false,advisoryOnly:true,

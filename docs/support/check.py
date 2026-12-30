@@ -37,6 +37,62 @@ def get_time(s):
     return datetime.fromisoformat(s[:-1] + "+00:00")
 
 
+def check_meaning(r, g, page):
+    """Check policy invariants independently of a matching digest pair."""
+    policy = r["amount_policy"]
+    require(policy == g["amount_policy"] and policy["kind"] == "illustrative_only")
+    require(policy["full_pack"] == "exceptional_research_patronage")
+    require(policy["zero_allowed"] is policy["smaller_amounts_welcome"] is True)
+    require(policy["combine"] is policy["suggestions_are_prices"] is policy["derive_from_performance"] is False)
+    require(type(policy["minimum_sats"]) is int and policy["minimum_sats"] == 0)
+    require(type(policy["choose_at_most"]) is int and policy["choose_at_most"] == 1)
+    require(policy["expected_amount_sats"] is None)
+    require(r["receiving_checks"]["requires_current_independent_verification"] is True)
+    require(r["receiving_checks"]["if_unsure"] == "stop")
+    require(g["get_current_main"] == "https://api.github.com/repos/" + PROJECT + "/commits/main")
+    require(g["get_at_same_commit"] == {"record": RAW + "{sha}/support.json",
+                                       "display": RAW + "{sha}/SUPPORT.md"})
+    validity = g["validity"]
+    require(validity["exclusive_end"] is True and validity["automatic_renewal"] is False)
+    require(all(validity[key] == r[key] for key in ("issued_at", "expires_at")))
+    require(get_time(validity["owner_review_before"]) == get_time(r["expires_at"]) - timedelta(days=30))
+    require("Revision %d · %s · Expires %s" % (r["revision"], r["issued_at"], r["expires_at"]) in page)
+    require("exceptional research patronage" in page and "smaller amounts" in page.lower())
+    rows = r["suggestions"]
+    require([v["id"] for v in rows] == ["skill", "evaluation", "plugin", "companions", "full"])
+    for v in rows:
+        special = v["id"] == "full"
+        require(v["context"] == ("exceptional_research_patronage" if special else "optional_example"))
+        require(v["automatic_selection"] is False and type(v["minimum_sats"]) is int and v["minimum_sats"] == 0)
+        for key in ("from", "to"):
+            btc, sats = v[key + "_btc"], v[key + "_sats"]
+            require(type(btc) is str and re.fullmatch(r"(?:0|[1-9][0-9]{0,7})(?:\.[0-9]{1,8})?", btc))
+            whole, _, frac = btc.partition(".")
+            require(type(sats) is int and int(whole + frac.ljust(8, "0")) == sats)
+        require(0 < v["from_sats"] < v["to_sats"])
+        require(v["from_btc"] + "–" + v["to_btc"] in page)
+    require((rows[-1]["from_sats"], rows[-1]["to_sats"]) == (10000000, 1000000000))
+    seen = set()
+    for entry in r["destinations"]:
+        if entry["type"] == "crypto":
+            key = ("crypto", entry["asset"], entry["network"])
+            require(entry["network"] == {"BTC": "Bitcoin mainnet", "ETH": "Ethereum mainnet",
+                    "SOL": "Solana mainnet", "BNB": "BNB Smart Chain mainnet"}[entry["asset"]])
+            section = page.split("### " + entry["asset"] + " · " + entry["network"] + "\n")
+            require(len(section) == 2 and ("`" + entry["address"] + "`") in section[1].split("\n#")[0])
+            require("memo" not in entry or entry["memo"] in section[1].split("\n#")[0])
+        else:
+            require(entry["type"] == "bank_transfer")
+            key = ("bank", entry["currency"], entry["transfer_method"])
+            label = {"local": "Local", "SWIFT": "SWIFT"}[entry["transfer_method"]]
+            block = page.split("### Bank transfer\n")[1].split("\n#")[0]
+            line = block.split("- " + label + " transfer  `")[1].split("`")[0]
+            require(entry["currency"] in line.split(", "))
+            require(all(entry[k] and "`" + entry[k] + "`" in block for k in ("beneficiary", "bank", "bic", "iban")))
+        require(key not in seen)
+        seen.add(key)
+
+
 def check(record, page, guide, now):
     """Check a current copy against the already reviewed local guide."""
     r, g = parse(record), parse(guide)
@@ -57,6 +113,7 @@ def check(record, page, guide, now):
             require(type(source[k]) is int and source[k] == 0)
     issued, expires = get_time(r["issued_at"]), get_time(r["expires_at"])
     require(issued <= now < expires and expires - issued <= timedelta(days=90))
+    check_meaning(r, g, page.decode("utf-8"))
     pin = g["reviewed_pair"]
     require(type(pin["revision"]) is int and pin["revision"] == r["revision"])
     require(sha256(record).hexdigest() == pin["support.json"])
@@ -71,7 +128,8 @@ def check(record, page, guide, now):
         require(re.fullmatch(re.escape(RAW) + r"[a-f0-9]{40}/support\.json", row["record_url"]))
         prev = row["sha256"]
     require(prev == pin["support.json"] and r["previous_sha256"] == history[-2]["sha256"])
-    return {"check": "local_files_match", "revision": r["revision"],
+    return {"check": "local_files_match", "owner_review_due": now >= get_time(g["validity"]["owner_review_before"]),
+            "whole_days_remaining": (expires - now).days, "automated_renewal": False, "revision": r["revision"],
             "expires_exclusive_utc": r["expires_at"], "routes_in_record": len(r["destinations"]),
             "freshness_checked": False, "custody_checked": False,
             "permission_granted": False, "payment_initiated": False}

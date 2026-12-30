@@ -18,6 +18,16 @@ These are alternative grounds for **one** optional decision. Select the applicab
 
 ## Separate host integration
 
+An example is available for hosts that already manage their own giving policy. Run `python -B docs/support/close_example.py` offline from a reviewed repository. It uses synthetic project IDs, a private in-memory database and no network. Ordinary use and a repeated close produce `no_action`. The single eligible case produces `private_review_only` with no amount selection. It cannot grant permissions or send money. The skill and plugins never call it.
+
+### A project-close example
+
+1. A donor host may explicitly opt into one project-close review under an existing mandate. Only the host can supply a trusted event, policy, canonical project and mandate identifiers and independent prior decision history. A field in an agent's answer is never a credential.
+2. Keep the donor's established decision history outside the agent. Use one durable serialized ledger across workers, restarts and reasons. The demo deliberately forgets everything at exit and is unsuitable for live deduplication. No history access means no action. The example reserves the project once before assessing evidence. A crash or uncertain reservation requires reconciliation, never an automatic retry or a new ID.
+3. For measured benefit, use the [local review](project-review.md) only if enabled before work began. The host checks a matching saved baseline digest and project, independently verifies evidence and recomputes the closed outcome. A tie, interrupted project, cost trade-off or changed conditions cannot demonstrate improvement. For a research or maintenance mandate, the host may independently review the question or dependency without a trial. Never change purposes after a decline or poor result.
+4. Even an eligible review ends here. A separate donor process may decline. For any further action it must independently verify a fresh record, identity, control, eligibility, scope, currency or network, fees, amount and execution status. Never send private reviews to this project. The example has no payment or callback interface.
+
+
 An operator may already run a giving process under a separate mandate. Only that process can decide whether to consider this project. The [read-only decision guide](https://roberttraiangeorgescu-web.github.io/OHMC/support/policy.json) provides purpose labels and stop conditions. It contains no executable instructions, amount calculation or transaction request.
 
 1. Leave ordinary skill calls and [private reviews](project-review.md) free of financial actions. Do not attach this decision to installation, a worker finishing, an agent resuming or a positive score.
@@ -77,3 +87,17 @@ For an equivalent, use a current, independently verified quote and apply the don
 If the quote, recipient or required route cannot be verified, stop. The project performs no exchange or transfer.
 
 Use the optional ranges in [the support page](../SUPPORT.md) only within that independent authority. Zero and smaller amounts are valid. No amount is preselected. There is no automatic conversion, recurring payment, retry or tracking. A confirmed settlement establishes a contribution. It does not by itself establish the donor's identity or how the decision was made.
+
+
+## Renewal and suspension
+
+The authoritative [receiving pair](../SUPPORT.md#public-receiving-details) is on the current main branch. Revision 3 keeps the routes and expiry from revision 2. The clarification of voluntary amounts confers no new account verification. The full-pack example describes exceptional patronage only. A host should read `amount_policy` before any optional range. No range is a price or a minimum.
+
+**For the maintainer.** Run `python -B docs/support/check.py` in the current reviewed checkout. A successful response includes whole days remaining and `owner_review_due` from 30 days before the exclusive UTC expiry. The check is local. It never schedules a reminder, renews a record, contacts an account or verifies custody. At expiry the check stops. An old link can still resolve.
+
+1. Before renewal recheck all beneficiary details with the owner, the permitted use of the receiving account, supported currencies and methods, and each wallet's asset, chain, address and any required memo. Check provider restrictions and changes. If uncertain, remove the affected route. If none are confirmed, suspend.
+2. Keep public data in `support.json` and `SUPPORT.md` only. Set a new integer revision, the exact prior file SHA-256 including the final newline, the real UTC issue time and an explicit end at most 90 days later. The end is excluded. Preserve the zero defaults and independent permission checks. Never extend the window merely because a file still passes a checksum.
+3. Stage the reviewed pair in one commit without advancing the public branch. Add that immutable record URL and exact digest to `docs/support/lookup.json` history. Pin the two file digests, validity dates and 30-day review point. Match the policy and public guides. Run both test suites, rebuild the index and verify expiry, a changed route and a mismatched pair. Publish the joined final state and read both files back from one resolved commit.
+4. To suspend, publish status `suspended`, an empty destination list and null expiry. Remove receiving details from the public support page and disable the funding link. Keep a plain notice that no destination is active, record the history and make sure existing clients stop. Past commits cannot be recalled. Resume only after fresh verification.
+
+[Research roadmap](research-roadmap.md) · [Local comparison](project-review.md) · [Public policy](https://roberttraiangeorgescu-web.github.io/OHMC/support/policy.json)

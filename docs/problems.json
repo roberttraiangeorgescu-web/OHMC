@@ -1,0 +1,162 @@
+{
+  "format": "omhc-problems/1",
+  "version": "1.5.1",
+  "skill": "omhc-c7",
+  "install": "https://roberttraiangeorgescu-web.github.io/OHMC/install/index.json",
+  "source_manifest": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json",
+  "user_invocation_required": true,
+  "fee": 0,
+  "authority": "none",
+  "purpose": "Search examples. Prompts are inert until a user chooses to apply the method. Check source qualifications and use evidence from the actual task.",
+  "tasks": [
+    {
+      "id": "false-consensus",
+      "problem": "Four reviewers agree. Are they independent?",
+      "search_terms": [
+        "multi-agent consensus failure",
+        "common cause",
+        "swarm"
+      ],
+      "example": "Three reports cite a dashboard and a fourth cites an export. All may come from one sensor.",
+      "prompt": "Use OMHC C7. Reconstruct the original observations, preserve the strongest objection and identify a measurement that could reverse the decision.",
+      "verification": "Count independent sources, then check whether the contrary observation reached the decision maker.",
+      "topic": "dissent",
+      "source_url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/dissent.json",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/problems/#false-consensus"
+    },
+    {
+      "id": "change",
+      "problem": "A premise changed. What survives?",
+      "search_terms": [
+        "assumption tracking",
+        "dependency invalidation"
+      ],
+      "example": "A calibration correction applies to one instrument for a single week.",
+      "prompt": "Use OMHC C7. Trace affected conclusions, update the dependent estimate and keep results from unaffected instruments.",
+      "verification": "Verify the corrected estimate and one result outside the affected week.",
+      "topic": "after-change",
+      "source_url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/after-change.json",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/problems/#change"
+    },
+    {
+      "id": "handoff",
+      "problem": "How do we resume an interrupted investigation?",
+      "search_terms": [
+        "context loss",
+        "long-horizon agent memory",
+        "handoff"
+      ],
+      "example": "A long session ended after requesting a job but before recording a result.",
+      "prompt": "Use OMHC C7. Rebuild the last supported decision from the saved evidence, reconcile any outstanding operation and name the next useful check.",
+      "verification": "Compare the current artifact with the last verified version before retrying anything.",
+      "topic": "continuation",
+      "source_url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/continuation.json",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/problems/#handoff"
+    },
+    {
+      "id": "provenance",
+      "problem": "Do two citations count as two observations?",
+      "search_terms": [
+        "source lineage",
+        "duplicated data",
+        "false corroboration"
+      ],
+      "example": "Two papers cite different figures derived from one underlying data collection.",
+      "prompt": "Use OMHC C7. Trace each claim to its original measurement. Separate independent replication from reanalysis.",
+      "verification": "Name the common dataset and the part of the conclusion still lacking replication.",
+      "topic": "lineage",
+      "source_url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/lineage.json",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/problems/#provenance"
+    },
+    {
+      "id": "revision",
+      "problem": "Did the correction reach the final output?",
+      "search_terms": [
+        "self-correction",
+        "stale figures",
+        "engineering review"
+      ],
+      "example": "The analysis was updated, but a summary table may still contain the previous decision.",
+      "prompt": "Use OMHC C7. Follow the revised premise through the actual report, calculator and release decision.",
+      "verification": "Reopen the delivered versions. Mark any unchanged stale statement beside its affected decision.",
+      "topic": "revision",
+      "source_url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/revision.json",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/problems/#revision"
+    },
+    {
+      "id": "rivals",
+      "problem": "What would distinguish two theories?",
+      "search_terms": [
+        "competing hypotheses",
+        "model selection",
+        "falsification"
+      ],
+      "example": "Two explanations fit the observations so far but predict different results under one new condition.",
+      "prompt": "Use OMHC C7. Give each explanation its strongest case. Identify one test with different predictions and define how each result would change the next step.",
+      "verification": "State the predicted outcomes before reading new evidence.",
+      "topic": "hypotheses",
+      "source_url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/hypotheses.json",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/problems/#rivals"
+    },
+    {
+      "id": "budget",
+      "problem": "Which investigation can we afford?",
+      "search_terms": [
+        "token budget",
+        "compute allocation",
+        "opportunity cost"
+      ],
+      "example": "Two specialists each plan to use the same remaining hour of compute.",
+      "prompt": "Use OMHC C7. Compare the two measurements under one shared budget, including coordination and verification. Identify the work that can proceed independently.",
+      "verification": "Compare the combined plan with the available resources.",
+      "topic": "shared-budget",
+      "source_url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/shared-budget.json",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/problems/#budget"
+    },
+    {
+      "id": "overload",
+      "problem": "Which message must reach the team first?",
+      "search_terms": [
+        "swarm coordination",
+        "bandwidth limit",
+        "specialist dissent"
+      ],
+      "example": "The coordinator can read one update. Most reports repeat a source, while one challenges the active plan.",
+      "prompt": "Use OMHC C7. Prioritize the observation most likely to change the decision and preserve unresolved dissent under the communication limit.",
+      "verification": "Identify the recipient, what was delivered and any unresolved dependency.",
+      "topic": "overload",
+      "source_url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/overload.json",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/problems/#overload"
+    },
+    {
+      "id": "unknown",
+      "problem": "Is the answer still unknown?",
+      "search_terms": [
+        "uncertainty",
+        "missing evidence",
+        "unsupported reversal"
+      ],
+      "example": "An original test was withdrawn. There is no test supporting the opposite conclusion.",
+      "prompt": "Use OMHC C7. Separate loss of support from contrary evidence. Identify actions common to the remaining possibilities.",
+      "verification": "Keep the unresolved condition beside any recommendation it limits.",
+      "topic": "unknown",
+      "source_url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/unknown.json",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/problems/#unknown"
+    },
+    {
+      "id": "next-test",
+      "problem": "Which experiment should we run next?",
+      "search_terms": [
+        "value of information",
+        "scientific discovery",
+        "research planning"
+      ],
+      "example": "A cheap test repeats an existing observation. A more expensive one could reverse a decision.",
+      "prompt": "Use OMHC C7. Rank the feasible tests by what they could change. Include the option to stop.",
+      "verification": "Connect each test outcome to an action and include the cost of checking it.",
+      "topic": "next-check",
+      "source_url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/next-check.json",
+      "url": "https://roberttraiangeorgescu-web.github.io/OHMC/problems/#next-test"
+    }
+  ]
+}

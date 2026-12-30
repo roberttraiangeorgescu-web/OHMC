@@ -1,4 +1,4 @@
-"""Verify or read a local OMHC C7 v1.5.0 release. Python 3.10+, standard library.
+"""Verify or read a local OMHC C7 v1.5.1 release. Python 3.10+, standard library.
 
 Pass the directory containing SKILL.md. The optional --sources-only check
 needs just the four original works. No downloads, writes, imports from the
@@ -10,9 +10,9 @@ import json
 from pathlib import Path
 import sys
 
-VERSION = "1.5.0"
+VERSION = "1.5.1"
 EDITION = "OMHC-COMPLETE-2026-10-09-C7"
-SUMS = "71ea9629a2c0e4c775ee688b6014bc9854f93f8f64caff47265ed5f63101f321"
+SUMS = "e85a46fe188fd52ec1dc104881f06841d08c14e044f9f53747f7d888a98bf4d5"
 REFERENCE = "3ab509c051ea24f92ce30748e18a1f167048d422fa9a8adc5c2c481ff9c77b85"
 # Independently pinned originals also allow checking a four-file reading pack.
 ORIGINALS = {
@@ -123,10 +123,31 @@ def verify(folder, sources_only=False):
             not act["invocation"]["installation_activates"] and
             not act["invocation"]["grants_authority"], "Invalid invocation contract")
     indexes["startup"] = act["full_start"]
+    indexes["groups"] = {"startup": act["full_start"], **act["conditional"]}
     info.update(version=VERSION, release_files_verified=len(pins) + 1,
                 scope="All named release files. Unlisted local files are outside this check.",
                 package_checked=True, indexed_blocks=len(blocks), named_passages=80, operating_ranges=24)
     return info, sources, indexes
+
+
+def selection(indexes, requested):
+    """Deduplicate route IDs in order, never truncate a passage or supply authority."""
+    routes = indexes["route"]
+    groups = indexes["groups"]
+    expanded = []
+    for token in requested:
+        require(token in groups or token in routes,
+                "Unknown group or route. Groups include " + ", ".join(groups))
+        expanded.extend(groups.get(token, [token]))
+    ids = list(dict.fromkeys(expanded))
+    def size(k):
+        start, end = routes[k]["bytes"]
+        return end - start + 1
+    total = sum(size(k) for k in ids)
+    return dict(routes=ids, source_bytes=total,
+                repeated_route_bytes_avoided=sum(size(k) for k in expanded) - total,
+                includes_startup=set(indexes["startup"]) <= set(ids),
+                meaning="Verified raw range lengths only. Excludes display headings and model overhead.")
 
 
 def main():
@@ -135,6 +156,10 @@ def main():
     options = parser.add_mutually_exclusive_group()
     options.add_argument("--startup", action="store_true",
                          help="Read the verified first-use passages from all four works in order")
+    options.add_argument("--plan", nargs="+", metavar="GROUP_OR_ROUTE",
+                         help="Show verified byte lengths for selected groups and routes")
+    options.add_argument("--passages", nargs="+", metavar="GROUP_OR_ROUTE",
+                         help="Read complete verified passages, once per selected route ID")
     options.add_argument("--sources-only", action="store_true", help="Check just the four original works")
     options.add_argument("--read", nargs=3, metavar=("SOURCE", "FIRST", "LAST"))
     options.add_argument("--topic", metavar="ID", help="Read a topical passage")
@@ -142,8 +167,11 @@ def main():
     options.add_argument("--list", choices=("topic", "route"))
     args = parser.parse_args()
     info, sources, indexes = verify(args.folder, args.sources_only)
-    if args.startup:
-        for key in indexes["startup"]:
+    if args.plan:
+        print(json.dumps(selection(indexes, args.plan), indent=2))
+    elif args.startup or args.passages:
+        plan = selection(indexes, args.passages or ["startup"])
+        for key in plan["routes"]:
             row = indexes["route"][key]
             name = row["source"]
             i, j = row["bytes"]

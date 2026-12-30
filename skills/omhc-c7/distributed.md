@@ -51,6 +51,12 @@ On interruption, preserve only authorized state. Record the last verified result
 
 Sources · Master SI.2.4 and §13.3 · MAX §§7–9, 14, 18. Routes `overload`, `review`, `retry`, `checkpoint`.
 
+## Test the join under a tight budget
+
+Suppose two analysts each allocate the same last hour of compute. Their proposals pass separately and fail together. Check the combined cost before accepting either plan. Compare the value of the two measurements, keep the strongest contrary observation with its source and identify what would reverse the choice. When an upstream claim changes, update the selected work and the dependent output. Check a decision that should have stayed the same.
+
+If authorized to compare methods, record participant costs and parent coordination separately, including reused context where observable. Count a shared analyst once for the whole run. Show how costs are allocated when quoting a per-team figure. Distinguish correction of a supplied error from recovery of an error the participants made. If none arose, there is no recovery rate to estimate.
+
 ## Report the evidence
 
 Name the actual participants and tools when material, the decision affected by the evidence and the checks that remain open. For a claim about a whole artificial mind, C7 asks whether the **same configuration** selectively shares information, uses it across processes, tracks its actual capabilities, regulates inquiry, integrates history and adapts through feedback. The original source reports the combined assessment as open. An installed skill, simulated roles or a successful handoff cannot establish whole-system performance or consciousness.

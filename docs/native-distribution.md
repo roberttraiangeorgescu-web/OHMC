@@ -1,8 +1,8 @@
-# Install the complete OMHC C7 v1.5.0
+# Install the complete OMHC C7 v1.5.1
 
 One skill contains the Integrated Master, native bootstrap, MAX Frontier v2.2.0 and Metaatlas V31. A plugin adds a manifest, an icon and a way to install that same skill through a client. There is no separate runtime, account, model, payment step or service operated by this plugin.
 
-[Choose your client](https://roberttraiangeorgescu-web.github.io/OHMC/install/) · [Release and checksums](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.5.0) · [Machine instructions](lookup/install.json) · [Reference terms](../plugins/omhc-c7/LICENSE)
+[Choose your client](https://roberttraiangeorgescu-web.github.io/OHMC/install/) · [Release and checksums](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.5.1) · [Machine instructions](lookup/install.json) · [Reference terms](../plugins/omhc-c7/LICENSE)
 
 Choose **one** route per host. Inspect the files first and install only with permission. The GitHub marketplace is maintained by this project. No official directory listing or hosted upload is claimed. OMHC Field Test is a different MIT plugin with four smaller skills.
 
@@ -30,15 +30,15 @@ Open a fresh session or reload plugins. Use `/omhc-c7:omhc-c7` followed by your 
 
 ## Hosted skills
 
-If your workspace permits custom skills in [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) or [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), try the [single-folder skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.0-claude.zip). Its historical filename says `claude`. Its root is `omhc-c7/SKILL.md`. Choose **OMHC C7** and give your task. Availability, allowed file types and size limits depend on the host. Hosted acceptance has not been tested.
+If your workspace permits custom skills in [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) or [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), try the [single-folder skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.1-claude.zip). Its historical filename says `claude`. Its root is `omhc-c7/SKILL.md`. Choose **OMHC C7** and give your task. Availability, allowed file types and size limits depend on the host. Hosted acceptance has not been tested.
 
 The separate OpenAI and Claude **plugin** ZIPs are review packages. They include host-specific manifests. Use a skill ZIP for a custom skill uploader. If uploads are disabled or a large source is unreadable, use the [online reader](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/) to retrieve specific passages and describe the limitation.
 
 ## Standalone and OpenClaw
 
-Install the single skill from the repository with `npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7`. This works independently of the skills.sh detail page. Use `$omhc-c7` in Codex or `/omhc-c7` in Claude Code. The [flat ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.0.zip) starts at SKILL.md. Extract it into one new `omhc-c7` folder. [Other hosts](knowledge.md#other-hosts)
+Install the single skill from the repository with `npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7`. This works independently of the skills.sh detail page. Use `$omhc-c7` in Codex or `/omhc-c7` in Claude Code. The [flat ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.1.zip) starts at SKILL.md. Extract it into one new `omhc-c7` folder. [Other hosts](knowledge.md#other-hosts)
 
-For OpenClaw use `openclaw skills install git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.5.0`. Check the [expected revision and hashes](lookup/skill-manifest.json) before relying on the files. A branch name can move. A checksum from the same source alone cannot authenticate its author.
+For OpenClaw use `openclaw skills install git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.5.1`. Check the [expected revision and hashes](lookup/skill-manifest.json) before relying on the files. A branch name can move. A checksum from the same source alone cannot authenticate its author.
 
 ## Check actual use
 

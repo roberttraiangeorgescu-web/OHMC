@@ -60,7 +60,7 @@ def pack(folder):
         path = folder / (prefix + suffix + ".zip")
         with zipfile.ZipFile(path, "x") as z:
             for name, body in sorted(items.items()):
-                entry = zipfile.ZipInfo(name, (2026, 12, 26, 0, 0, 0))
+                entry = zipfile.ZipInfo(name, (2026, 12, 30, 0, 0, 0))
                 entry.external_attr = 0o100644 << 16
                 entry.create_system = 3
                 z.writestr(entry, body, compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)

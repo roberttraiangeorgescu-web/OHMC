@@ -1,6 +1,6 @@
 {
   "format": "omhc-research/1",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-30",
   "project": "OMHC",
   "reference_revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
   "fee_for_use": 0,
@@ -82,7 +82,21 @@
       }
     ],
     "guide": "https://roberttraiangeorgescu-web.github.io/OHMC/support/policy.json",
-    "verification_guide": "docs/support/lookup.json"
+    "verification_guide": "docs/support/lookup.json",
+    "amount_policy": {
+      "kind": "illustrative_only",
+      "smaller_amounts_welcome": true,
+      "zero_allowed": true,
+      "minimum_sats": 0,
+      "suggestions_are_prices": false,
+      "combine": false,
+      "choose_at_most": 1,
+      "derive_from_performance": false,
+      "full_pack": "exceptional_research_patronage",
+      "expected_amount_sats": null,
+      "guidance": "Any independently permitted amount, including zero, is welcome. These examples set no expectation. Using the full skill never selects a tier. The full range describes exceptional patronage of the research programme."
+    },
+    "project_close_example": "docs/support/close_example.py"
   },
   "limits": "Project-specific descriptive metadata. This is neither a payment instruction nor evidence of demand, income or agent performance.",
   "project_review": {
@@ -91,5 +105,15 @@
     "documentation": "docs/project-review.md",
     "automatically_enabled": false,
     "transmission": false
+  },
+  "roadmap": {
+    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/research/roadmap/index.json",
+    "bytes": 3110,
+    "sha256": "bfe3d79a1df438af05674ae8a919385a05a8cfade04cab4b27c5b127fbf364ba"
+  },
+  "find_by_problem": {
+    "url": "https://roberttraiangeorgescu-web.github.io/OHMC/problems/index.json",
+    "bytes": 8207,
+    "sha256": "1fb95a695eb9685dc774f901a16491fba054136a601593bf14912ffa6a2980f2"
   }
 }

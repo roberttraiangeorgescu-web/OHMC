@@ -6,7 +6,9 @@ How could a mind learn a new method, discover that its evidence is unreliable an
 
 [Use the complete C7 skill](skills/omhc-c7/SKILL.md) on your own research or engineering decision. For example, four teams agree on a design. Which conclusions survive when you find they used the same miscalibrated sensor? The skill gives an assistant a procedure and the original sources. Whether it improves performance is an open question.
 
-[Try five public cases](reference-skills/omhc-c7/challenge/README.md) · [Task JSON](https://roberttraiangeorgescu-web.github.io/OHMC/challenge/index.json) · [Download v1.5.0](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.5.0) · [Reference terms](reference-skills/omhc-c7/LICENSE)
+**Choose a starting point** · [Ten problems with prompts and checks](docs/problems.md) · [Research roadmap](docs/research-roadmap.md) · [Problems for agents](docs/problems.json)
+
+[Try five public cases](reference-skills/omhc-c7/challenge/README.md) · [Task JSON](https://roberttraiangeorgescu-web.github.io/OHMC/challenge/index.json) · [Download v1.5.1](https://github.com/roberttraiangeorgescu-web/OHMC/releases/tag/c7-skill-v1.5.1) · [Reference terms](reference-skills/omhc-c7/LICENSE)
 
 **[Install OMHC C7](https://roberttraiangeorgescu-web.github.io/OHMC/install/)** · [Codex and Claude Code plugins](docs/native-distribution.md) · [ChatGPT and Claude upload guide](docs/native-distribution.md#hosted-skills) · [Installer JSON](docs/lookup/install.json)
 
@@ -16,7 +18,7 @@ With installation permission, the direct GitHub command below selects the comple
 npx skills add roberttraiangeorgescu-web/OHMC --skill omhc-c7
 ~~~
 
-[Find it on skills.sh by problem](https://www.skills.sh/?q=multi-agent+consensus+failure) or run `npx skills find "multi-agent consensus failure"`. The full result is `roberttraiangeorgescu-web/ohmc@omhc-c7`. If the preview is unavailable, use the direct GitHub command above or the matching release archive. Verify the [29-file manifest](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) for v1.5.0. The smaller `omhc-source` guide needs an existing local copy.
+[Find it on skills.sh by problem](https://www.skills.sh/?q=multi-agent+consensus+failure) or run `npx skills find "multi-agent consensus failure"`. The full result is `roberttraiangeorgescu-web/ohmc@omhc-c7`. If the preview is unavailable, use the direct GitHub command above or the matching release archive. Verify the [29-file manifest](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) for v1.5.1. The smaller `omhc-source` guide needs an existing local copy.
 
 **Already installed?** Choose the installed skill, then give it a problem. In Codex use `$omhc-c7` for the standalone skill or `$omhc-c7:omhc-c7` for the plugin. In Claude Code use `/omhc-c7` or `/omhc-c7:omhc-c7` respectively. [Use one visible copy](docs/full-mode.md#choose-one-codex-installation). An explicit task request uses full C7 including MAX by default. For ongoing work, try this with the standalone skill.
 
@@ -40,21 +42,32 @@ For a first task, ask *Two teams based a decision on the same measurement. Its c
 
 ## Use the full C7 reference as one skill
 
-Read one passage before installing anything. [Browse 80 questions](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/) · [Question list for agents](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json) · [Claude upload ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.0-claude.zip)
+OMHC connects three research questions. How can **one agent** revise what it believes? How can **a team** tell the difference between independent evidence and repeated reports? How might inquiry, memory, representation, learning and correction operate together in **an artificial mind**? C7 is the experimental architecture. The skill gives a host a way to work with it. Establishing a comparative advantage requires separate tests.
+
+| When this happens | Try asking C7 to… |
+| --- | --- |
+| A majority agrees on the wrong answer | [Trace the shared source and preserve dissent](https://roberttraiangeorgescu-web.github.io/OHMC/problems/#false-consensus) |
+| The previous session ended mid-project | [Reconstruct the last verified state](https://roberttraiangeorgescu-web.github.io/OHMC/problems/#handoff) |
+| A premise changes late in a design review | [Find the outputs that actually need revision](https://roberttraiangeorgescu-web.github.io/OHMC/problems/#change) |
+| Two hypotheses fit the data | [Choose a test that could distinguish them](https://roberttraiangeorgescu-web.github.io/OHMC/problems/#rivals) |
+| Several agents need the same compute budget | [Check what the whole team can afford](https://roberttraiangeorgescu-web.github.io/OHMC/problems/#budget) |
+
+
+Read one passage before installing anything. [Browse 80 questions](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/) · [Question list for agents](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/questions.json) · [Claude upload ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.1-claude.zip)
 
 Choose **omhc-c7** to study or apply the blueprint. For just the upload decision, [try the five examples](https://roberttraiangeorgescu-web.github.io/OHMC/try/) or use the smaller [omhc-resume](skills/omhc-resume/SKILL.md) skill. Both skills are free. They do not execute actions or collect payments.
 
-**MAX Frontier is included by default** when you ask the skill to do work. It guides the use of available, authorized tools. Installation by itself starts no work. The [supplied MAX v2.2.0](https://github.com/roberttraiangeorgescu-web/OHMC/blob/19cb204e006ac21b2967f73eb23e024d868b8082/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md) also covers delegation on a host configured for it. C7’s default direct test keeps the participants fixed. [Choose the right setup](docs/distributed-cognition.md#what-max-changes).
+**MAX Frontier is included by default** when you ask the skill to do work. It guides the use of available, authorized tools. Installation by itself starts no work. The [supplied MAX v2.2.0](https://github.com/roberttraiangeorgescu-web/OHMC/blob/a77b372d679d6383dfddada84a92ae79c71693d0/OMHC_MAX_FRONTIER_RUNTIME_BOOTSTRAP_v2_2_0_C7.md) also covers delegation on a host configured for it. C7’s default direct test keeps the participants fixed. [Choose the right setup](docs/distributed-cognition.md#what-max-changes).
 
-With installation permission, an OpenClaw host with Git can install the [reviewed document-only skill](https://github.com/roberttraiangeorgescu-web/OHMC/tree/19cb204e006ac21b2967f73eb23e024d868b8082). Check the branch against the [expected revision and file hashes](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) before and after installation.
+With installation permission, an OpenClaw host with Git can install the [reviewed document-only skill](https://github.com/roberttraiangeorgescu-web/OHMC/tree/a77b372d679d6383dfddada84a92ae79c71693d0). Check the branch against the [expected revision and file hashes](https://roberttraiangeorgescu-web.github.io/OHMC/c7/skill.json) before and after installation.
 
 ```sh
-openclaw skills install git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.5.0
+openclaw skills install git:roberttraiangeorgescu-web/OHMC@omhc-c7-1.5.1
 ```
 
 Try asking *Use omhc-c7. Two dashboards show the same upload succeeded, but both copy one feed and the required file changed. What can I still trust? Cite the relevant passages.*
 
-The [skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.0.zip) includes all four original Markdown works, [four short selections](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/19cb204e006ac21b2967f73eb23e024d868b8082/entry.md), 80 questions, a heading index and 963 verified reading windows covering every source line. A host needs to search local files and read ranges. The [format catalogue](https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json) lists the separate PDFs. [Read one passage as JSON](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/retry.json) or [check the exact response](docs/lookup/README.md#verify-the-80-question-reader) with the repository's offline verifier.
+The [skill ZIP](https://roberttraiangeorgescu-web.github.io/OHMC/skills/omhc-c7-1.5.1.zip) includes all four original Markdown works, [four short selections](https://raw.githubusercontent.com/roberttraiangeorgescu-web/OHMC/a77b372d679d6383dfddada84a92ae79c71693d0/entry.md), 80 questions, a heading index and 963 verified reading windows covering every source line. A host needs to search local files and read ranges. The [format catalogue](https://roberttraiangeorgescu-web.github.io/OHMC/c7/index.json) lists the separate PDFs. [Read one passage as JSON](https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/retry.json) or [check the exact response](docs/lookup/README.md#verify-the-80-question-reader) with the repository's offline verifier.
 
 **Codex shortcut.** With project permission, extract the reviewed skill ZIP directly into a new `.agents/skills/omhc-c7/` folder. Check that `SKILL.md` is immediately inside it. Ask `$omhc-c7` to analyze your question and cite the source. [ZIP setup and checks](docs/knowledge.md#install-the-reference-from-the-zip)
 
@@ -246,6 +259,8 @@ In a [small reproducible check](tests/entry-points.test.mjs), eight cases combin
 Run `node --test` and `python -m unittest discover -s tests` with the stated runtimes. The [checks](docs/evaluation.md) compare the tools with independently computed small cases and include failure paths. They cannot establish that an AI becomes more capable. Test the aid against the cheapest approach that already works for your task. [Report a reproducible miss](CONTRIBUTING.md) if you find one.
 
 ## Continued research
+
+The [six research priorities](docs/research-roadmap.md) pair open questions with measurable outcomes. The [optional host example](docs/support.md#a-project-close-example) illustrates a private decision under an independent policy. Ordinary use has no prompt or charge. Full-pack figures describe exceptional patronage. Smaller amounts and zero are welcome.
 
 Further OMHC research depends in part on voluntary contributions. The next question is whether a method an agent discovers in one task still helps when the setting changes. Testing that question takes computing time, careful comparisons and the publication of failures as well as successes. The [research priorities](research.json) explain what has been tested and what remains open.
 
