@@ -1,6 +1,6 @@
 {
   "format": "omhc-c7-activation/1",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "edition": "OMHC-COMPLETE-2026-10-09-C7",
   "guide": "full.md",
   "reference": "reference.json",
@@ -61,7 +61,8 @@
     "evaluation": [
       "master-evaluation",
       "atlas-evidence",
-      "atlas-comparison"
+      "atlas-comparison",
+      "max-research"
     ]
   },
   "ranges": [
@@ -395,5 +396,17 @@
     "grants_authority": false,
     "starts_workers": false,
     "automatic_payment": false
+  },
+  "reading_policy": {
+    "first_use": "full_start",
+    "reuse": "Only while material meaning, scope and edition remain current and available.",
+    "reentry": [
+      "SKILL.md",
+      "full.md"
+    ],
+    "missing_content": "Recover missing startup ranges and affected qualifications before relying on them.",
+    "duplicate_route": "Read each selected route once per request. Recheck on material change.",
+    "explicitly_paused": "stop",
+    "authority": "none"
   }
 }
