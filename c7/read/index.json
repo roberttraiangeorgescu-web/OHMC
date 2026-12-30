@@ -7,10 +7,10 @@
   "cost": 0,
   "authority": "none",
   "sends_task": false,
-  "version": "1.5.0",
+  "version": "1.5.1",
   "terms": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5/LICENSE",
   "edition": "OMHC-COMPLETE-2026-10-09-C7",
-  "skill_revision": "19cb204e006ac21b2967f73eb23e024d868b8082",
+  "skill_revision": "a77b372d679d6383dfddada84a92ae79c71693d0",
   "source_revision": "65a0686b666cf77b476bc5ee9d04e8ccbadc0cb5",
   "question_count": 80,
   "example": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/read/retry.json",
@@ -30,7 +30,7 @@
   "full_map": {
     "url": "https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/routes.json",
     "bytes": 27886,
-    "sha256": "a18b4345c35dadbddb426461e0e4c242ad229a023d68ae567db03d350d1d2944"
+    "sha256": "540c9cfdb7aa671cd475054bd00b1aa20becac20b3cc649fb876379dae496ce9"
   },
   "heading_search": {
     "url": "https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/headings.tsv",
@@ -88,23 +88,23 @@
   "distributed": {
     "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/teams.json",
     "bytes": 8094,
-    "sha256": "9129a1ef03082df6b8ed43f0739bb60fbecbae4ee69adc8cd43fd5bb88b0944e"
+    "sha256": "3236bf5eb99790bac67bf960830b8124d2ddeba547d86f8e25070e2420a7282d"
   },
   "project_review": {
     "url": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/review.json",
     "bytes": 2734,
-    "sha256": "da0670a37a69df3495b6533a931536e8f8ab33dd3cb8b1a1153981a8c20af8d2"
+    "sha256": "8f942a74360c52b2d620fbc3916d918f424544c36d7f4126f819b62ef85c5070"
   },
   "full_mode": {
     "guide": {
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/full.md",
-      "bytes": 9370,
-      "sha256": "fbbc26d23d40e518b377758a2007d30608e9bec9d166207e663ce38972df8bdb"
+      "bytes": 11598,
+      "sha256": "ea31341249bfd7fd33f53fdac9f264f079d05c984ffc42d6978d0d3baf80c3fb"
     },
     "ranges": {
       "url": "https://roberttraiangeorgescu-web.github.io/OHMC/.well-known/skills/omhc-c7/activation.json",
-      "bytes": 8820,
-      "sha256": "92e87d038043ef2f582af786d56ad9e2f38000ea226974e646d492a25c43fdf5"
+      "bytes": 9314,
+      "sha256": "ba621532657b7dcc6ec3e38ed498f8f9136a384e1c67049ad5eda03972c209d8"
     },
     "page": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/#full-mode",
     "example": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/continue/",

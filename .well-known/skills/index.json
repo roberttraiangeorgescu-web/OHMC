@@ -2,7 +2,7 @@
   "skills": [
     {
       "name": "omhc-c7",
-      "description": "Use OMHC C7 (OHMC) to investigate conflicting sources, multi-agent consensus failures, technical designs and long research projects. Trace dependencies, revise assumptions and verify changed decisions. A request to apply C7 uses the complete Master, native bootstrap, MAX Frontier and Metaatlas V31 by default.",
+      "description": "Use OMHC C7 (OHMC), an experimental architecture for an artificial mind, for multi-agent consensus failure, conflicting sources, research handoffs and engineering decisions under changing evidence. Trace shared errors, test competing hypotheses and revise dependent work. On request use the complete Master, native bootstrap, MAX Frontier and Metaatlas V31 by default.",
       "files": [
         "SKILL.md",
         ".gitattributes",

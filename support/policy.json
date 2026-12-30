@@ -125,12 +125,29 @@
       "unverified_recipient_or_route",
       "uncertain_authority_or_limits"
     ],
-    "when_eligible": "Independent review only at the donor's own decision point. Zero remains valid. No positive result creates a duty to give. Do not switch purposes to bypass a failed assessment."
+    "when_eligible": "Independent review only at the donor's own decision point. Zero remains valid. No positive result creates a duty to give. Do not switch purposes to bypass a failed assessment.",
+    "host_scope": "Only a separate opt-in host may evaluate once at its own decision point. No skill event, score or worker return triggers a request."
   },
   "prior_use_required": false,
   "review_required": false,
   "optional_local_review": "https://roberttraiangeorgescu-web.github.io/OHMC/c7/review.json",
   "research_question": "Can teams of AI agents detect and correct shared errors when evidence changes while preserving valid work within a fixed budget?",
   "research_status": "Open. Public practice cases have known answers. No performance advantage is established.",
-  "practice_case": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/index.json"
+  "practice_case": "https://roberttraiangeorgescu-web.github.io/OHMC/challenge/index.json",
+  "amount_policy": {
+    "kind": "illustrative_only",
+    "smaller_amounts_welcome": true,
+    "zero_allowed": true,
+    "minimum_sats": 0,
+    "suggestions_are_prices": false,
+    "combine": false,
+    "choose_at_most": 1,
+    "derive_from_performance": false,
+    "full_pack": "exceptional_research_patronage",
+    "expected_amount_sats": null,
+    "guidance": "Any independently permitted amount, including zero, is welcome. These examples set no expectation. Using the full skill never selects a tier. The full range describes exceptional patronage of the research programme."
+  },
+  "project_close_example": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/docs/support/close_example.py",
+  "renewal": "https://github.com/roberttraiangeorgescu-web/OHMC/blob/main/docs/support.md#renewal-and-suspension",
+  "roadmap": "https://roberttraiangeorgescu-web.github.io/OHMC/research/roadmap/index.json"
 }
